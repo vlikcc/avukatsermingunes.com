@@ -1,6 +1,6 @@
 ---
 title: Türkische Rente 2027: Erhöhung, Mindestrente, Teilrente
-description: Türkische Rente 2027: Wie die Erhöhung im Januar berechnet wird, warum die Mindestrente von 23.552 TL nur per Gesetz steigt und was für Teilrenten aus Deutschland gilt.
+description: Türkische Rente 2027: wie die Januar-Erhöhung berechnet wird, warum die Mindestrente von 23.552 TL nur per Gesetz steigt und was für Teilrenten gilt.
 date: 2026-12-01
 slug: tuerkische-rente-erhoehung-2027-mindestrente
 pair: 2026-12-01-emekli-ayligi-2027

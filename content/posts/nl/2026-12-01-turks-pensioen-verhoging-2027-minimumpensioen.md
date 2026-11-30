@@ -1,6 +1,6 @@
 ---
 title: Turks pensioen 2027: verhoging, minimum en deelpensioen
-description: Turks pensioen 2027: hoe de verhoging in januari wordt berekend, waarom het minimumpensioen van 23.552 TL alleen bij wet stijgt en wat geldt voor een deelpensioen.
+description: Turks pensioen 2027: hoe de verhoging in januari werkt, waarom het minimum van 23.552 TL alleen bij wet stijgt en wat voor een deelpensioen geldt.
 date: 2026-12-01
 slug: turks-pensioen-verhoging-2027-minimumpensioen
 pair: 2026-12-01-emekli-ayligi-2027
