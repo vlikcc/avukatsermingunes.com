@@ -46,12 +46,12 @@ Am Todestag und den zwei folgenden Tagen (insgesamt drei Tage) ruht die Vollstre
 Drei Punkte sind für die Schulden wichtig:
 
 - War die Zahlungsunfähigkeit des Erblassers bei seinem Tod offenkundig oder amtlich festgestellt, gilt die Erbschaft als ausgeschlagen (Art. 605 Abs. 2 TMK). Wie diese Vermutung in der Praxis geltend gemacht und bewiesen wird, regelt das Gesetz nicht. Im Zweifel ist eine ausdrückliche Ausschlagung innerhalb von drei Monaten der sicherere Weg (Einschätzung der Autorin).
-- Der Anteil des Ausschlagenden geht an diejenigen, die erben würden, wenn er beim Erbfall nicht mehr gelebt hätte (Art. 611 Abs. 1). Schlagen die Kinder aus, werden die Enkel Erben und müssen ihrerseits ausschlagen. Schlagen alle nächsten gesetzlichen Erben aus, wird der Nachlass vom Friedensgericht nach Konkursregeln liquidiert (Art. 612 TMK; Art. 180 İİK).
+- Der Anteil des Ausschlagenden geht an diejenigen, die erben würden, wenn er beim Erbfall nicht mehr gelebt hätte (Art. 611 Abs. 1). Die Ausschlagung eines Kindes kann so dessen eigene Kinder (die Enkel) zu Erben machen. Schlagen alle Nachkommen aus, geht ihr Anteil an den überlebenden Ehegatten (Art. 613); schlagen alle nächsten gesetzlichen Erben aus, wird der Nachlass vom Friedensgericht nach Konkursregeln liquidiert (Art. 612 TMK; Art. 180 İİK). Diese Frage ist umstritten: Wie diese Vorschriften zusammenwirken, etwa ob die Enkel gesondert ausschlagen müssen, wenn alle Kinder ausgeschlagen haben, regelt das Gesetz nicht ausdrücklich, und eine verbindliche Gerichtsentscheidung wurde für diesen Beitrag nicht überprüft. Wer in der Familie ausschlagen sollte, ist daher gemeinsam zu prüfen.
 - Wer die Erbschaft eines zahlungsunfähigen Erblassers ausschlägt, haftet den Gläubigern bis zur Höhe dessen, was er in den letzten fünf Jahren vor dem Tod von ihm erhalten hat und bei einer Teilung ausgleichen müsste. Übliche Ausbildungskosten und die übliche Aussteuer sind ausgenommen; gutgläubige Erben haften nur in Höhe der noch vorhandenen Bereicherung (Art. 618 TMK).
 
 ## Amtliches Inventar: wenn die Schulden unklar sind
 
-Gibt es Vermögen und Schulden und ist offen, was überwiegt, können Sie ein amtliches Inventar verlangen. Jeder Erbe, der ausschlagen darf, beantragt es in der Form der Ausschlagung **innerhalb eines Monats** beim Friedensrichter. Der Antrag eines Erben wirkt für alle (Art. 619 TMK). Wann diese Monatsfrist beginnt, sagt das Gesetz nicht ausdrücklich. Es wird die Ansicht vertreten, dass sie wie die Ausschlagungsfrist ab Kenntnis vom Tod läuft; eine für diesen Beitrag überprüfte verbindliche Gerichtsentscheidung dazu wurde nicht gefunden. Sicherer ist es, die Frist ab dem Tag zu berechnen, an dem Sie vom Tod erfahren haben.
+Gibt es Vermögen und Schulden und ist offen, was überwiegt, können Sie ein amtliches Inventar verlangen. Jeder Erbe, der ausschlagen darf, beantragt es in der Form der Ausschlagung **innerhalb eines Monats** beim Friedensrichter. Der Antrag eines Erben wirkt für alle (Art. 619 TMK). Dieser Punkt ist umstritten: Wann diese Monatsfrist beginnt, sagt das Gesetz nicht ausdrücklich. Es wird die Ansicht vertreten, dass sie wie die Ausschlagungsfrist ab Kenntnis vom Tod läuft; eine für diesen Beitrag überprüfte verbindliche Gerichtsentscheidung dazu wurde nicht gefunden. Sicherer ist es, die Frist ab dem Tag zu berechnen, an dem Sie vom Tod erfahren haben.
 
 Das Inventar erstellt das Friedensgericht; die Erben müssen ihnen bekannte Schulden melden (Art. 620). Das Gericht ruft die Gläubiger zweimal im Abstand von einem Monat öffentlich auf; die Anmeldefrist beträgt mindestens einen Monat ab der zweiten Bekanntmachung (Art. 621). Schulden, die sich aus amtlichen Registern ergeben, werden direkt eingetragen (Art. 622). Die Kosten trägt der Nachlass, reicht er nicht aus, die Erben, die das Inventar beantragt haben (Art. 623).
 
@@ -83,7 +83,7 @@ Seit dem 15. Oktober 2026 erhalten Erben über e-Devlet den Risk-Merkezi-Bericht
 
 ### Geht die Schuld auf meine Kinder über, wenn ich ausschlage?
 
-Ihr Anteil geht an die Nächstberufenen, als hätten Sie beim Erbfall nicht mehr gelebt (Art. 611 Abs. 1 TMK). Ihre Kinder können so Erben werden und müssen selbst ausschlagen. Schlagen alle nächsten Erben aus, wird der Nachlass nach Konkursregeln liquidiert (Art. 612).
+Ihr Anteil geht an die Nächstberufenen, als hätten Sie beim Erbfall nicht mehr gelebt (Art. 611 Abs. 1 TMK). Ihre Kinder können so Erben werden. Schlagen alle nächsten Erben aus, wird der Nachlass nach Konkursregeln liquidiert (Art. 612). Wann auch die Enkel gesondert ausschlagen müssen, ist umstritten; siehe oben.
 
 ## Quellen
 

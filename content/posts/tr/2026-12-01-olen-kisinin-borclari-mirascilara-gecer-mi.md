@@ -46,12 +46,12 @@ Borçların mirası aştığı açıksa ya da aşmasından endişe ediyorsanız 
 Borç açısından üç noktayı bilmek gerekir:
 
 - Mirasbırakanın ödemeden aczi ölüm tarihinde açıkça belli veya resmen tespit edilmişse miras reddedilmiş sayılır (TMK m. 605/2). Bu karinenin uygulamada nasıl ileri sürüleceği ve ispatı kanunda düzenlenmemiştir. Şüphe varsa üç ay içinde açık ret beyanında bulunmak daha güvenli yoldur (yazarın değerlendirmesi).
-- Reddeden mirasçının payı, o kişi miras açıldığında sağ değilmiş gibi hak sahiplerine geçer (m. 611/1). Çocuklar reddederse torunlar mirasçı olur ve onların da ayrıca ret beyanında bulunması gerekir. En yakın yasal mirasçıların tamamı reddederse miras sulh mahkemesince iflas hükümlerine göre tasfiye edilir (m. 612; İİK m. 180).
+- Reddeden mirasçının payı, o kişi miras açıldığında sağ değilmiş gibi hak sahiplerine geçer (m. 611/1). Bir çocuğun reddi böylece kendi çocuklarını (torunları) mirasçı yapabilir. Altsoyun tamamı reddederse payları sağ kalan eşe geçer (m. 613); en yakın yasal mirasçıların tamamı reddederse miras sulh mahkemesince iflas hükümlerine göre tasfiye edilir (m. 612; İİK m. 180). Bu konu tartışmalıdır: bu hükümlerin birlikte nasıl uygulanacağı, örneğin bütün çocuklar reddettiğinde torunların ayrıca reddetmesi gerekip gerekmediği kanunda açıkça düzenlenmemiştir ve bu yazı için bağlayıcı bir yargı kararı doğrulanmamıştır. Aile içinde kimin ret beyanında bulunacağını birlikte değerlendirmek gerekir.
 - Ödemeden aciz bir mirasbırakanın mirasını reddeden mirasçı, ölümden önceki beş yıl içinde ondan aldığı ve paylaşmada geri vermekle yükümlü olacağı değer ölçüsünde alacaklılara karşı sorumludur. Olağan eğitim giderleri ve âdet üzere verilen çeyiz hariçtir; iyiniyetli mirasçı yalnız kalan zenginleşmesi ölçüsünde sorumludur (m. 618).
 
 ## Resmî defter tutulması: borçlar belli değilse
 
-Terekede hem mal hem borç varsa ve hangisinin ağır bastığı bilinmiyorsa resmî defter tutulmasını isteyebilirsiniz. Mirası reddetme hakkı olan her mirasçı bunu, ret usulüne uyarak, **bir ay içinde** sulh hâkiminden ister. Bir mirasçının istemi diğerleri için de hüküm doğurur (TMK m. 619). Kanun bu bir aylık sürenin hangi tarihte başladığını ayrıca yazmaz. Bunun ret süresindeki gibi ölümün öğrenilmesinden hesaplanacağı görüşü vardır; bu konuda bu yazı için doğrulanmış bağlayıcı bir yargı kararı bulunamadı. Bu nedenle süreyi ölümü öğrendiğiniz günden itibaren hesaplamak daha güvenlidir.
+Terekede hem mal hem borç varsa ve hangisinin ağır bastığı bilinmiyorsa resmî defter tutulmasını isteyebilirsiniz. Mirası reddetme hakkı olan her mirasçı bunu, ret usulüne uyarak, **bir ay içinde** sulh hâkiminden ister. Bir mirasçının istemi diğerleri için de hüküm doğurur (TMK m. 619). Bu konu tartışmalıdır: Kanun bu bir aylık sürenin hangi tarihte başladığını ayrıca yazmaz. Bunun ret süresindeki gibi ölümün öğrenilmesinden hesaplanacağı görüşü vardır; bu konuda bu yazı için doğrulanmış bağlayıcı bir yargı kararı bulunamadı. Bu nedenle süreyi ölümü öğrendiğiniz günden itibaren hesaplamak daha güvenlidir.
 
 Defteri sulh mahkemesi tutar; mirasçılar bildikleri borçları mahkemeye bildirmek zorundadır (m. 620). Mahkeme alacaklıları bir ay arayla iki kez ilanla çağırır; bildirim süresi ikinci ilandan itibaren en az bir aydır (m. 621). Resmî kayıtlardan anlaşılan borçlar doğrudan deftere yazılır (m. 622). Giderler terekeden, terekeden karşılanamazsa defter isteyen mirasçılardan alınır (m. 623).
 
@@ -83,7 +83,7 @@ Hayır. Kredi kartı borcu tereke borcudur ve mirası reddetmeyen mirasçılara 
 
 ### Mirası reddedersem borç kardeşime veya çocuğuma geçer mi?
 
-Reddeden mirasçının payı, o kişi hiç sağ değilmiş gibi sıradaki hak sahiplerine geçer (TMK m. 611/1). Bu yüzden çocuklarınız mirasçı olabilir ve onların da ayrıca reddetmesi gerekir. En yakın mirasçıların hepsi reddederse miras iflas hükümlerine göre tasfiye edilir (m. 612).
+Reddeden mirasçının payı, o kişi hiç sağ değilmiş gibi sıradaki hak sahiplerine geçer (TMK m. 611/1). Bu yüzden çocuklarınız mirasçı olabilir. En yakın mirasçıların hepsi reddederse miras iflas hükümlerine göre tasfiye edilir (m. 612). Hangi durumda torunların da ayrıca reddetmesi gerektiği tartışmalıdır; yukarıdaki açıklamaya bakın.
 
 ## Kaynaklar
 
@@ -101,5 +101,3 @@ Reddeden mirasçının payı, o kişi hiç sağ değilmiş gibi sıradaki hak sa
 - bildiğiniz borçlar, Risk Merkezi raporu ve varsa kredi sözleşmesi ile hayat sigortası poliçesi,
 - Türkiye'deki ve yurt dışındaki bilinen mallar,
 - ölümden sonra hesaplardan yapılan ödeme veya çekimler.
-
-Ret ve resmî defter süreleri TMK m. 606 ve 619'da düzenlenmiştir; görüşmede süreler sizin tarihlerinize göre birlikte hesaplanabilir.
