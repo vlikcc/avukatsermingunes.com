@@ -59,7 +59,7 @@ Hoe de bevoegdheid van artikel 89 zich verhoudt tot de HMK-regels over voorlopig
 
 De ontbonden vereniging wordt uit het verenigingsregister (dernekler kütüğü) geschrapt zodra vereffening en overdracht zijn afgerond (artikel 15 lid 2 wet nr. 5253). Over de bestemming van het vermogen wijzen twee bepalingen een andere kant op. Volgens artikel 54 lid 3 TMK gaat het vermogen van een rechtspersoon waarvan de rechtspersoonlijkheid door een rechterlijke beslissing eindigt omdat zij een ongeoorloofd of onzedelijk doel nastreefde, "in elk geval" naar de betrokken publieke instelling. Artikel 15 lid 1 wet nr. 5253 draagt het geld, de goederen en de rechten van een door de rechter ontbonden vereniging daarentegen bij rechterlijke beslissing over aan de vereniging met het meest verwante doel die op de datum van sluiting de meeste leden had. Dit punt is omstreden. De wet regelt niet hoe beide bepalingen zich tot elkaar verhouden, en voor deze bijdrage is geen gecontroleerde bindende rechterlijke beslissing gevonden; welke bepaling een rechter in een concreet geval toepast, is onzeker. Meer daarover in de bijdrage over [artikel 54 TMK](/nl/publicaties/wetgeving/artikel-54-turks-burgerlijk-wetboek-bestemming-vermogen).
 
-Besluit een vereniging waartegen een ontbindingszaak loopt zelf tot ontbinding en overdracht van haar vermogen, dan wordt niets overgedragen tot de zaak is afgerond (artikel 15 lid 3 wet nr. 5253).
+Besluit een vereniging waartegen een onderzoek of rechtszaak met het oog op ontbinding loopt zelf tot ontbinding en overdracht van haar vermogen, dan wordt niets overgedragen tot het onderzoek en de zaak zijn afgerond (artikel 15 lid 3 wet nr. 5253).
 
 ## Belangrijk voor wie in het buitenland woont
 

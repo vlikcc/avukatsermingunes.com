@@ -59,7 +59,7 @@ Wie sich die Maßnahmenbefugnis nach Art. 89 zu den Vorschriften über einstweil
 
 Der aufgelöste Verein wird nach Abschluss von Liquidation und Vermögensübertragung aus dem Vereinsregister (dernekler kütüğü) gelöscht (Art. 15 Abs. 2 Gesetz Nr. 5253). Wohin das Vermögen geht, beantworten zwei Vorschriften unterschiedlich: Nach Art. 54 Abs. 3 TMK fällt das Vermögen einer juristischen Person, deren Persönlichkeit wegen eines rechts- oder sittenwidrigen Zwecks durch Gerichtsentscheidung endet, „in jedem Fall“ an die zuständige öffentliche Einrichtung. Art. 15 Abs. 1 Gesetz Nr. 5253 überträgt Geld, Sachen und Rechte eines gerichtlich aufgelösten Vereins dagegen durch Gerichtsbeschluss an den Verein mit dem nächstliegenden Zweck, der am Tag der Schließung die meisten Mitglieder hat. Die Frage ist umstritten. Das Gesetz regelt nicht ausdrücklich, wie beide Vorschriften zueinander stehen, und für diesen Beitrag wurde keine geprüfte bindende Gerichtsentscheidung gefunden; welcher Vorschrift ein Gericht im Einzelfall folgt, ist offen. Näheres im Beitrag zu [Art. 54 TMK](/de/publikationen/gesetze/art-54-tmk-vereinsvermoegen-aufloesung-tuerkei).
 
-Beschließt ein Verein, gegen den eine Auflösungsklage läuft, selbst die Auflösung und die Übertragung seines Vermögens, wird bis zum Abschluss des Verfahrens nichts übertragen (Art. 15 Abs. 3 Gesetz Nr. 5253).
+Beschließt ein Verein, gegen den ein Ermittlungs- oder Gerichtsverfahren auf Auflösung läuft, selbst die Auflösung und die Übertragung seines Vermögens, wird bis zum Abschluss dieser Verfahren nichts übertragen (Art. 15 Abs. 3 Gesetz Nr. 5253).
 
 ## Wichtig für Vereinsmitglieder in Deutschland
 

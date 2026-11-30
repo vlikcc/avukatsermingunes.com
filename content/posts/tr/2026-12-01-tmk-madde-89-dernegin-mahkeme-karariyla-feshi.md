@@ -51,7 +51,7 @@ HMK'daki ihtiyati tedbir hükümleri (m. 389 vd.) ile m. 89'daki önlem yetkisin
 
 Feshedilen derneğin kaydı, tasfiye ve devir işlemleri tamamlandıktan sonra dernekler kütüğünden silinir (5253 sayılı Kanun m. 15/2). Malvarlığının kime geçeceği konusunda iki hüküm farklı yönleri gösterir: TMK m. 54/3'e göre hukuka veya ahlâka aykırı amaç güttüğü için mahkeme kararıyla sona eren tüzel kişinin malvarlığı “her hâlde ilgili kamu kuruluşuna geçer”; 5253 sayılı Kanun m. 15/1 ise mahkeme kararıyla feshedilen derneğin para, mal ve haklarını, mahkeme kararıyla amacına en yakın ve kapatıldığı tarihte en fazla üyeye sahip derneğe devreder. Bu konu tartışmalıdır. Kanunda iki hükmün nasıl bağdaştırılacağına dair açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur; somut bir uyuşmazlıkta mahkemenin hangi hükmü esas alacağı kesin değildir. Ayrıntı için [TMK m. 54](/yayinlar/mevzuat/tmk-madde-54-malvarliginin-ozgulenmesi) yazısına bakabilirsiniz.
 
-Fesih davası açılmış bir dernek, davadan kaçmak için kendi genel kuruluyla fesih ve mal devri kararı alırsa devir dava sonuçlanıncaya kadar yapılmaz (5253 sayılı Kanun m. 15/3).
+Feshedilmesi için hakkında soruşturma veya dava açılmış bir dernek kendisi fesih ve mal devri kararı alırsa, devir soruşturma ve dava sonuçlanıncaya kadar yapılmaz (5253 sayılı Kanun m. 15/3).
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

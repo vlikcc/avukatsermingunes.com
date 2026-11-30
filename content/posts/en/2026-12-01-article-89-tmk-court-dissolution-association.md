@@ -59,7 +59,7 @@ The law does not say expressly how the power under Article 89 relates to the HMK
 
 The dissolved association is removed from the register of associations (dernekler kütüğü) once liquidation and transfer are complete (Article 15(2) of Act No. 5253). Two provisions point in different directions on where the assets go. Under Article 54(3) TMK, the assets of a legal person whose personality ends by court decision because it pursued an unlawful or immoral purpose pass "in every case" to the relevant public body. Article 15(1) of Act No. 5253, by contrast, transfers the money, property and rights of an association dissolved by court, by court order, to the association with the closest purpose that had the most members on the date of closure. This point is disputed. The law does not say how the two provisions fit together, and no verified binding court decision was found for this post; which provision a court will apply in a given case is uncertain. For more, see the post on [Article 54 TMK](/en/publications/legislation/article-54-turkish-civil-code-assets-after-dissolution).
 
-If an association facing a dissolution case resolves to dissolve itself and transfer its assets, nothing is transferred until the case is concluded (Article 15(3) of Act No. 5253).
+If an association facing an investigation or court case aimed at its dissolution resolves to dissolve itself and transfer its assets, nothing is transferred until the investigation and the case are concluded (Article 15(3) of Act No. 5253).
 
 ## Points for readers living abroad
 
