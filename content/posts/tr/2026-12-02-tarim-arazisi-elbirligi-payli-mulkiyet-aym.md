@@ -61,7 +61,7 @@ Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmeliğin 8. maddesi, 
 
 ## Yurt dışında yaşayan mirasçılar için
 
-Almanya veya Hollanda'da yaşayan mirasçılar için Türkiye'deki bir tarlanın yıllarca elbirliği mülkiyetinde kalması sık görülür. Elbirliğinde her işlem için bütün mirasçıların birlikte hareket etmesi gerekir (TMK m. 640). Mirasçılardan biri ulaşılamaz durumdaysa ya da başka ülkede yaşıyorsa bu, işlemleri pratikte durdurur. Paylı mülkiyete geçince her mirasçının payı tapuda ayrı görünür.
+Mirasçılar farklı ülkelerde yaşıyorsa Türkiye'deki bir tarla yıllarca elbirliği mülkiyetinde kalabilir. Elbirliğinde her işlem için bütün mirasçıların birlikte hareket etmesi gerekir (TMK m. 640). Mirasçılardan biri ulaşılamaz durumdaysa ya da başka ülkede yaşıyorsa bu, işlemleri pratikte durdurur. Paylı mülkiyete geçince her mirasçının payı tapuda ayrı görünür.
 
 Dönüşüm işlemlerini Türkiye'ye gitmeden bir vekil aracılığıyla yaptırabilirsiniz. Vekâletnamede taşınmazın ada ve parsel bilgilerinin yanında paylı mülkiyete dönüştürme yetkisinin açıkça yazılması, yazarın değerlendirmesine göre, tapuda tartışmayı önler. Miras kalan taşınmazın intikali için [mirasta tapu intikali](/yayinlar/mirasta-tapu-intikali-yurt-disindan), satış yoluyla paylaşma için [ortaklığın giderilmesi davası](/yayinlar/ortakligin-giderilmesi-davasi-yurt-disindan) yazılarına, genel bilgi için [Gayrimenkul hukuku](/calisma-alanlari/gayrimenkul-hukuku) sayfasına bakabilirsiniz.
 

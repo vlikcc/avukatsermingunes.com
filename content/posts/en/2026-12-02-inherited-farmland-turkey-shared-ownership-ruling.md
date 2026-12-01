@@ -61,7 +61,7 @@ Article 8 of the Regulation on the Transfer of Ownership of Agricultural Land (T
 
 ## If you live outside Turkey
 
-Families living abroad often leave a field in Turkey in the heirs' joint ownership for years. As long as that lasts, all heirs must act together (Article 640 TMK). If one heir cannot be reached or lives in another country, nothing moves in practice. In shared ownership each heir's share is shown separately in the land register.
+When the heirs live in different countries, a field in Turkey can stay in joint ownership for years. As long as that lasts, all heirs must act together (Article 640 TMK). If one heir cannot be reached or lives in another country, nothing moves in practice. In shared ownership each heir's share is shown separately in the land register.
 
 You can have the conversion done through a representative without travelling to Turkey. In the author's assessment, a power of attorney that names the block and parcel numbers (ada, parsel) and expressly authorises conversion into shared ownership avoids questions at the land registry. On registering inherited property: [Inheriting property in Turkey](/en/publications/inheriting-property-in-turkey-title-deed); on dividing it: [Inherited property in Turkey: partition lawsuit](/en/publications/inherited-property-turkey-partition-lawsuit); in general: [Real estate law](/en/practice-areas/real-estate-law).
 

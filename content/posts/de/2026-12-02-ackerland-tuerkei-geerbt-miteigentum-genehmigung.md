@@ -61,7 +61,7 @@ Art. 8 der Verordnung über die Übertragung des Eigentums an landwirtschaftlich
 
 ## Wenn Sie in Deutschland leben
 
-Dass ein Feld in der Türkei jahrelang im Gesamteigentum der Erben bleibt, ist bei in Deutschland lebenden Familien häufig. Solange das so ist, müssen alle Erben gemeinsam handeln (Art. 640 TMK). Ist ein Erbe nicht erreichbar oder lebt er in einem anderen Land, kommt in der Praxis nichts voran. Im Miteigentum ist der Anteil jedes Erben im Grundbuch gesondert eingetragen.
+Leben die Erben in verschiedenen Ländern, kann ein Feld in der Türkei jahrelang im Gesamteigentum bleiben. Solange das so ist, müssen alle Erben gemeinsam handeln (Art. 640 TMK). Ist ein Erbe nicht erreichbar oder lebt er in einem anderen Land, kommt in der Praxis nichts voran. Im Miteigentum ist der Anteil jedes Erben im Grundbuch gesondert eingetragen.
 
 Die Umwandlung können Sie über einen Bevollmächtigten erledigen, ohne in die Türkei zu reisen. Nach Einschätzung der Autorin vermeidet es Rückfragen beim Grundbuchamt, wenn die Vollmacht neben Insel- und Parzellennummer (ada, parsel) ausdrücklich die Befugnis zur Umwandlung in Miteigentum nennt. Zum Übergang geerbter Immobilien: [Haus in der Türkei geerbt](/de/publikationen/haus-in-der-tuerkei-geerbt-umschreiben); zur Auflösung der Erbengemeinschaft: [Erbengemeinschaft in der Türkei auflösen](/de/publikationen/erbengemeinschaft-tuerkei-aufloesen); allgemein: [Immobilienrecht](/de/rechtsgebiete/immobilienrecht).
 
