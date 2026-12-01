@@ -1,6 +1,6 @@
 ---
 title: Article 96 TMK – Forming a federation in Turkey
-description: Article 96 Turkish Civil Code: how many associations does a federation need in Turkey? Founding notice, documents, legal personality and what if fewer than five remain.
+description: Article 96 Turkish Civil Code: how many associations does a federation need in Turkey? Founding notice, documents, legal personality, fewer than five.
 date: 2026-12-02
 slug: article-96-tmk-federation-associations-turkey
 pair: 2026-12-02-tmk-96

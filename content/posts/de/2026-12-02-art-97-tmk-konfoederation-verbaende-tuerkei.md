@@ -1,6 +1,6 @@
 ---
 title: Art. 97 TMK – Konföderation von Föderationen
-description: Art. 97 türkisches ZGB: Wie viele Föderationen braucht eine Konföderation in der Türkei? Unterlagen, Rechtsfähigkeit, Rolle der Vereine und weniger als drei Mitglieder.
+description: Art. 97 türkisches ZGB: Wie viele Föderationen braucht eine Konföderation in der Türkei? Unterlagen, Rechtsfähigkeit, Rolle der Vereine, Mitgliederzahl.
 date: 2026-12-02
 slug: art-97-tmk-konfoederation-verbaende-tuerkei
 pair: 2026-12-02-tmk-97

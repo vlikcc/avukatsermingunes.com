@@ -1,6 +1,6 @@
 ---
 title: Artikel 97 TMK – Confederatie van federaties in Turkije
-description: Artikel 97 Turks Burgerlijk Wetboek: hoeveel federaties zijn nodig voor een confederatie in Turkije? Stukken, rechtspersoonlijkheid, rol van verenigingen en minder dan drie leden.
+description: Artikel 97 Turks Burgerlijk Wetboek: hoeveel federaties zijn nodig voor een confederatie in Turkije? Stukken, rechtspersoonlijkheid, rol van verenigingen.
 date: 2026-12-02
 slug: artikel-97-tmk-confederatie-turkije
 pair: 2026-12-02-tmk-97

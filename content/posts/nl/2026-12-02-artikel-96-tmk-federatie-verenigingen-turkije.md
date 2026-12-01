@@ -1,6 +1,6 @@
 ---
 title: Artikel 96 TMK – Federatie van verenigingen in Turkije
-description: Artikel 96 Turks Burgerlijk Wetboek: hoeveel verenigingen zijn nodig voor een federatie in Turkije? Oprichtingsmelding, stukken, rechtspersoonlijkheid en minder dan vijf leden.
+description: Artikel 96 Turks Burgerlijk Wetboek: hoeveel verenigingen heeft een federatie in Turkije nodig? Oprichtingsmelding, stukken, rechtspersoonlijkheid.
 date: 2026-12-02
 slug: artikel-96-tmk-federatie-verenigingen-turkije
 pair: 2026-12-02-tmk-96

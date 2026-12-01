@@ -1,6 +1,6 @@
 ---
 title: TMK Madde 98 Federasyon Genel Kurulunda Temsil
-description: TMK 98. madde: dernek federasyon genel kurulunda kaç temsilciyle temsil edilir, temsilcileri kim seçer, federasyon ve konfederasyonlara hangi hükümler uygulanır?
+description: TMK 98. madde: dernek federasyon genel kurulunda kaç temsilciyle temsil edilir, temsilcileri kim seçer, federasyonlara hangi hükümler uygulanır?
 date: 2026-12-02
 slug: tmk-madde-98-federasyon-genel-kurulu-temsil
 pair: 2026-12-02-tmk-98

@@ -1,6 +1,6 @@
 ---
 title: Article 97 TMK – Forming a confederation in Turkey
-description: Article 97 Turkish Civil Code: how many federations does a confederation need in Turkey? Documents, legal personality, where associations fit, fewer than three members.
+description: Article 97 Turkish Civil Code: how many federations does a confederation in Turkey need? Documents, legal personality, the role of associations.
 date: 2026-12-02
 slug: article-97-tmk-confederation-turkey
 pair: 2026-12-02-tmk-97
