@@ -1,5 +1,5 @@
 ---
-title: Art. 104 TMK – Stiftung Türkei: Register und Bekanntmachung
+title: Art. 104 TMK – Stiftung Türkei: Register, Bekanntmachung
 description: Art. 104 türkisches ZGB: In welche Register wird eine Stiftung in der Türkei eingetragen, wie läuft die Bekanntmachung im Amtsblatt, welches Gericht ist zuständig?
 date: 2026-12-04
 slug: art-104-tmk-stiftung-tuerkei-register-bekanntmachung
@@ -37,7 +37,7 @@ Türkischer Originaltext:
 >
 > Tescil ve ilân Cumhurbaşkanınca çıkarılan yönetmelik hükümlerine göre yapılır.
 
-Im letzten Absatz hieß es ursprünglich „Verordnung des Ministerrats“ (tüzük); die Gesetzesvertretende Verordnung (KHK) Nr. 700 vom 2.7.2018 (Art. 139) ersetzte das durch „vom Staatspräsidenten erlassene Verordnung“. Sonst ist die Vorschrift unverändert. Stand Dezember 2026 taucht Art. 104 in der Änderungstabelle des TMK nicht auf; letztes Gesetz in der Tabelle ist Nr. 7589 (in Kraft seit 31.10.2026).
+Im letzten Absatz hieß es ursprünglich „Verordnung des Ministerrats“ (tüzük); die Rechtsverordnung mit Gesetzeskraft (KHK) Nr. 700 vom 2.7.2018 (Art. 139) ersetzte das durch „vom Staatspräsidenten erlassene Verordnung“. Sonst ist die Vorschrift unverändert. Stand Dezember 2026 taucht Art. 104 in der Änderungstabelle des TMK nicht auf; letztes Gesetz in der Tabelle ist Nr. 7589 (in Kraft seit 31.10.2026).
 
 ## Gesetzesbegründung
 
