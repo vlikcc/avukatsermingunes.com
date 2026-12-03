@@ -1,6 +1,6 @@
 ---
 title: Çifte vatandaşlık bildirimi: zorunlu mu, yapılmazsa ne olur?
-description: Alman veya Hollanda vatandaşlığı alınca Türk vatandaşlığı kendiliğinden düşmez. Çifte vatandaşlık bildirimi nasıl yapılır, hangi belgeler gerekir, yapılmazsa ne olur?
+description: Alman veya Hollanda vatandaşlığı alınca Türk vatandaşlığı düşmez. Çifte vatandaşlık bildirimi nasıl yapılır, hangi belgeler gerekir, yapılmazsa ne olur?
 date: 2026-12-04
 slug: cifte-vatandaslik-bildirimi-zorunlu-mu
 pair: 2026-12-04-cifte-vatandaslik-bildirimi
@@ -27,7 +27,7 @@ Kanun bu durumu “çok vatandaşlık” olarak adlandırır ve Türk vatandaş�
 
 **12 Haziran 2009’dan itibaren:** 5901 sayılı Kanun bu tarihte Resmî Gazete’de yayımlanıp yürürlüğe girdi (m. 48) ve 403 sayılı eski Türk Vatandaşlığı Kanununu yürürlükten kaldırdı (m. 47). Yeni Kanunda yabancı vatandaşlık kazanmak için izin alınmasını öngören bir hüküm yoktur. Bugün izin almadan yabancı vatandaşlık kazanmanın Türk hukukunda bir yaptırımı bulunmamaktadır.
 
-**2009’dan önce:** Eski 403 sayılı Kanunda başka bir devletin vatandaşlığını kazanmak isteyen kişiye İçişleri Bakanlığınca izin belgesi verilebiliyordu (403 m. 22/3). Kanunun 25. maddesinin (a) bendi, “İzin almaksızın kendi istekleri ile yabancı bir Devlet vatandaşlığını kazananlar” hakkında Bakanlar Kuruluna vatandaşlığı kaybettirme kararı verme yetkisi tanıyordu. Kayıp kendiliğinden gerçekleşmezdi; maddenin ifadesi “karar verebilir” şeklindeydi. Hakkınızda böyle bir karar verilip verilmediğini nüfus kaydınızdan öğrenebilirsiniz.
+**2009’dan önce:** Eski 403 sayılı Kanunda başka bir devletin vatandaşlığını kazanmak isteyen kişiye İçişleri Bakanlığınca izin belgesi verilebiliyordu (403 m. 22/3). Kanunun 25. maddesinin (a) bendi, “İzin almaksızın kendi istekleri ile yabancı bir Devlet vatandaşlığını kazananlar” hakkında Bakanlar Kuruluna vatandaşlığı kaybettirme kararı verme yetkisi tanıyordu. Kayıp kendiliğinden gerçekleşmezdi; maddenin ifadesi “karar verebilir” şeklindeydi. Bu yüzden asıl soru, hakkınızda bir kaybettirme kararı verilip verilmediğidir. Bunu nüfus kaydınızın güncel durumuyla birlikte konsolosluktan öğrenebilirsiniz.
 
 Eski Kanunun m. 25/a hükmüyle vatandaşlığı kaybettirilenler bugün başvururlarsa, millî güvenlik bakımından engel bulunmamak kaydıyla, Türkiye’de ikamet şartı aranmadan Bakanlık kararıyla yeniden Türk vatandaşlığına alınabilir (5901 m. 43/1). Geri dönüş yollarını [Türk vatandaşlığına geri dönmek](/yayinlar/turk-vatandasligina-geri-donmek-yeniden-kazanma) yazısında anlattım.
 
@@ -58,7 +58,7 @@ Yönetmelikte yazılı olan sonuç şudur:
 
 > (6) Çok vatandaşlığa sahip olduğu halde bu yolda bildirimde bulunmayan Türk vatandaşlarının diğer devlet vatandaşlığı ile yapmış oldukları nüfus olayları, nüfus kayıtlarına işlenmez.
 
-Uygulamadaki karşılığı şudur: Almanya’da Alman vatandaşı olarak evlendiyseniz, çocuğunuz doğduysa ya da boşandıysanız ve bunları Türk kayıtlarına geçirmek istiyorsanız, önce çok vatandaşlık bildirimini yapmanız gerekir. Bildirim yapılmadan Türk nüfus kaydınız eski bilgileri göstermeye devam eder. Bu durum Türkiye’de mirasçılık belgesi, tapu ya da boşanmanın tanınması gibi işlemlerde sorun çıkarabilir.
+Uygulamadaki karşılığı şudur: Almanya’da Alman vatandaşı olarak evlendiyseniz, çocuğunuz doğduysa ya da boşandıysanız ve bunları Türk kayıtlarına geçirmek istiyorsanız, önce çok vatandaşlık bildirimini yapmanız gerekir. Bildirim yapılmadan Türk nüfus kaydınız eski bilgileri göstermeye devam eder. Türkiye’de nüfus kaydına dayanan bir işlemde, örneğin mirasçılık belgesi alırken, kayıt ile gerçek durum arasındaki bu fark ortaya çıkar.
 
 İkinci bir sorun kimlik bilgilerinin farklı olmasıdır. Yabancı belgedeki bilgiler aile kütüğündekilerle uyuşmazsa vatandaşlık işlemleri yapılmaz. Bu durumda aynı kişi olduğunuzu gösteren bir Türk mahkemesi tespit kararıyla talebiniz yeniden değerlendirilir (Yönetmelik m. 83/4, m. 85).
 
@@ -74,15 +74,15 @@ Yabancı vatandaşlığınızı sonradan kaybederseniz bunu da aynı yerlere yaz
 
 Çıkma izninde ise Türk vatandaşlığından ayrılırsınız. Bakanlık izni, ergin ve ayırt etme gücüne sahip olan, yabancı vatandaşlığı kazanmış ya da kazanacağına ilişkin inandırıcı belirtiler bulunan, suç veya askerlik nedeniyle aranmayan ve hakkında mali ya da cezai tahdit bulunmayan kişiye verebilir (m. 25). Çıkma izin belgesi iki yıl geçerlidir; bu sürede yabancı vatandaşlığın kazanıldığı belgelenmezse belge geçersiz hâle gelir (m. 26/2). Vatandaşlık, çıkma belgesinin imza karşılığı teslimiyle kaybedilir ve nüfus kaydı kapatılır (m. 27/1).
 
-Doğumla Türk vatandaşı olup çıkma izniyle ayrılanlar Mavi Kart alabilir. Mavi Kartın sağladığı hakları ve istisnaları [Mavi Kart nedir?](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) yazısında ayrıntılı anlattım. Burada yalnızca şunu not edeyim: Mavi Kart vatandaşlık değildir. Seçme ve seçilme hakkını da askerlik yükümlülüğünü de ortadan kaldırır (m. 28/2).
+Doğumla Türk vatandaşı olup çıkma izniyle ayrılanlar Mavi Kart alabilir. Mavi Kartın sağladığı hakları ve istisnaları [Mavi Kart nedir?](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) yazısında ayrıntılı anlattım. Burada yalnızca şunu not edeyim: Mavi Kart vatandaşlık değildir ve sahibinin seçme ve seçilme hakkı da askerlik yükümlülüğü de yoktur (m. 28/2).
 
 ## Almanya ve Hollanda: iki vatandaşlık her iki ülkede de mümkün mü?
 
 Türk hukuku çifte vatandaşlığa izin verir. Yabancı vatandaşlığı aldığınızda Türk vatandaşlığını bırakmanız gerekip gerekmediğini ise Almanya ya da Hollanda hukuku belirler. Bu konuda yalnızca resmî kaynaklardaki genel çerçeveyi aktarıyorum.
 
-**Almanya.** Federal İçişleri Bakanlığının açıklamasına göre yeni vatandaşlık düzenlemesi 27 Haziran 2024’te yürürlüğe girdi ve vatandaşlığa alınmada çok vatandaşlığa genel olarak izin verilmeye başlandı. Güncel Staatsangehörigkeitsgesetz (StAG) metninde yabancı vatandaşlık kazanılınca Alman vatandaşlığının kaybını düzenleyen § 25 “weggefallen”, yani kaldırılmış olarak görünür. Bu nedenle Almanya’da bugün vatandaşlığa geçen Türk vatandaşının çıkma izni almasına gerek yoktur. Doğru adım, konsoloslukta çok vatandaşlık bildirimini yapmaktır. Somut durumunuz için Almanya’daki vatandaşlık makamına (Staatsangehörigkeitsbehörde) ya da orada yetkili bir avukata başvurun.
+**Almanya.** Federal İçişleri Bakanlığının açıklamasına göre yeni vatandaşlık düzenlemesi 27 Haziran 2024’te yürürlüğe girdi ve vatandaşlığa alınmada çok vatandaşlığa genel olarak izin verilmeye başlandı. Güncel Staatsangehörigkeitsgesetz (StAG) metninde yabancı vatandaşlık kazanılınca Alman vatandaşlığının kaybını düzenleyen § 25 “weggefallen”, yani kaldırılmış olarak görünür. Genel çerçevede bu, Almanya’da bugün vatandaşlığa geçen Türk vatandaşının Türk vatandaşlığından çıkmak zorunda olmadığı anlamına gelir. Türk vatandaşlığını koruyan kişinin Türk tarafında yapacağı işlem çok vatandaşlık bildirimidir. Somut durumunuz için Almanya’daki vatandaşlık makamına (Staatsangehörigkeitsbehörde) ya da orada yetkili bir avukata başvurun.
 
-**Hollanda.** IND’nin açıklamasına göre 18 yaşında veya daha büyükken Hollanda vatandaşlığına geçen kişi kural olarak önceki vatandaşlığından vazgeçmek zorundadır. IND bazı istisnalar sayar; örneğin vatandaşlık kararı imzalandığı tarihte bir Hollanda vatandaşıyla evli olmak ya da kayıtlı partner olmak ve Hollanda Krallığında doğmuş olup orada yaşamak. Vazgeçmeniz gerekiyorsa Türk tarafında yolunuz m. 25’teki çıkma iznidir. Bir istisnadan yararlanıp Türk vatandaşlığınızı koruyorsanız, yapmanız gereken m. 44’e göre bildirimdir. Hangi istisnanın size uygulanacağını IND’ye ya da Hollanda’da yetkili bir avukata sormalısınız.
+**Hollanda.** IND’nin açıklamasına göre 18 yaşında veya daha büyükken Hollanda vatandaşlığına geçen kişi kural olarak önceki vatandaşlığından vazgeçmek zorundadır. IND bazı istisnalar sayar; örneğin vatandaşlık kararının (Koninklijk Besluit) imzalandığı tarihte bir Hollanda vatandaşıyla evli olmak ya da kayıtlı partner olmak ve Hollanda Krallığında doğmuş olup orada yaşamak. Vazgeçmeniz gerekiyorsa Türk tarafında yolunuz m. 25’teki çıkma iznidir. Bir istisnadan yararlanıp Türk vatandaşlığınızı koruyorsanız, yapmanız gereken m. 44’e göre bildirimdir. Hangi istisnanın size uygulanacağını IND’ye ya da Hollanda’da yetkili bir avukata sormalısınız.
 
 ## Sık sorulan sorular
 
