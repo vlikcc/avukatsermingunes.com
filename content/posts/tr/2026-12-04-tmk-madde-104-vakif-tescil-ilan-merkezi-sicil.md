@@ -1,6 +1,6 @@
 ---
 title: TMK Madde 104 Vakfın Tescili ve Resmî Gazete İlanı
-description: TMK 104: vakıf hangi sicile tescil edilir, merkezî sicil ve Resmî Gazete ilanı nasıl yapılır, tescil başvurusu hangi mahkemeye? 2013 Tüzüğüyle birlikte.
+description: TMK 104: Vakıf hangi sicile tescil edilir, merkezî sicil kaydı ve Resmî Gazete ilanı nasıl yapılır, başvuru hangi mahkemeye? 2013 Tüzüğüyle birlikte.
 date: 2026-12-04
 slug: tmk-madde-104-vakif-tescil-ilan-merkezi-sicil
 pair: 2026-12-04-tmk-104

@@ -11,7 +11,7 @@ draft: true
 
 Hakaret suçunun cezası üç aydan iki yıla kadar hapis veya adli para cezasıdır (5237 sayılı Türk Ceza Kanunu, TCK m. 125/1). WhatsApp mesajı, sesli mesaj ya da sosyal medya üzerinden doğrudan size yöneltilen hakarette de aynı ceza uygulanır; kural olarak şikâyete bağlıdır ve şikâyet süresi altı aydır. Aralık 2025'ten beri hakarette uzlaştırma yoktur; kamu görevlisine görevinden dolayı işlenen hakaret dışında ön ödeme uygulanır.
 
-Bu yazı belirli bir olay ya da kişi hakkında değildir. Aralık 2026 başı itibarıyla yürürlükteki metinlere göre kanunun çerçevesini anlatır. Kaynak olarak mevzuat.gov.tr'deki güncel TCK ve Ceza Muhakemesi Kanunu (5271 sayılı CMK) metinlerini kullandım; ikisinin de değişiklik tablosundaki son kanun 7593 sayılı Kanundur (yürürlük 18/8/2026) ve bu kanun hakaret hükümlerine dokunmamıştır.
+Bu yazı belirli bir olay ya da kişi hakkında değildir; Aralık 2026 başı itibarıyla yürürlükteki metinlere dayanır. mevzuat.gov.tr'deki TCK ve Ceza Muhakemesi Kanunu (5271 sayılı CMK) metinlerinin değişiklik tablosundaki son kanun 7593 sayılı Kanundur (yürürlük 18/8/2026); bu kanun hakaret hükümlerine dokunmamıştır.
 
 ## TCK m. 125: hakaret suçunun kanun metni
 
@@ -21,9 +21,11 @@ Maddenin ilk iki fıkrası:
 >
 > (2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
 
+Metindeki “(...)” işareti, 5377 sayılı Kanunla çıkarılan “ya da yakıştırmalarda bulunmak” ibaresinin yeridir.
+
 Kanunda iki ayrı fiil vardır: birine onur kırıcı somut bir fiil veya olgu isnat etmek ya da sövmek. Üçüncü fıkraya göre hakaret kamu görevlisine görevinden dolayı, kişinin dini, siyasi, sosyal veya felsefi inanç, düşünce ve kanaatleri nedeniyle ya da mensup olduğu dine göre kutsal sayılan değerlerden bahisle işlenirse cezanın alt sınırı bir yıldan az olamaz. Hakaret alenen işlenirse ceza altıda bir oranında artırılır (m. 125/4).
 
-Mağdurun adı açıkça yazılmamış olsa bile, sözün kime yöneldiği konusunda duraksanmayacak bir durum varsa hakaret o kişiye yapılmış sayılır (m. 126). Haksız bir fiile tepki olarak ya da karşılıklı hakarette ceza üçte birine kadar indirilebilir veya hiç ceza verilmeyebilir (m. 129). Mahkemede veya idari makamlarda yapılan başvuru ve savunmalardaki somut isnatlar, gerçek ve somut vakıalara dayanıp uyuşmazlıkla bağlantılıysa cezalandırılmaz (m. 128).
+Adınız açıkça yazılmasa bile sözün size yöneldiğinde duraksanmayacak bir durum varsa hakaret size yapılmış sayılır (m. 126). Haksız bir fiile tepki olarak ya da karşılıklı hakarette ceza üçte birine kadar indirilebilir veya hiç verilmeyebilir (m. 129).
 
 ## WhatsApp ve sosyal medyada hakaret
 
@@ -66,17 +68,17 @@ Sonuç olarak kamu görevlisine görevinden dolayı hakaret dışındaki bütün
 
 Hakaret davasına **asliye ceza mahkemesi** bakar. Ağır ceza mahkemesinin görevi, 5235 sayılı Kanun m. 12'de sayılan suçlar ve on yıldan fazla hapis cezası gerektiren suçlarla sınırlıdır; geri kalan davalar asliye ceza mahkemesinindir (m. 11). Yetkili mahkeme kural olarak suçun işlendiği yer mahkemesidir (CMK m. 12/1). Bilişim sistemlerinin araç olarak kullanıldığı suçlarda mağdurun yerleşim yeri mahkemesi de yetkilidir (m. 12/6). Bir WhatsApp mesajının bu kapsama girip girmediğini kanun ayrıca belirtmez; bunu yorum olarak, kesin kural gibi değil, aktarıyorum.
 
-Hakaret, seri muhakeme usulünün uygulandığı suçlar arasında sayılmamıştır (CMK m. 250/1). Basit yargılama usulü ise üst sınırı iki yıl veya daha az hapis ya da adli para cezası gerektiren suçlarda asliye ceza mahkemesinin takdiriyle uygulanabilir (m. 251/1); m. 125/1'deki ceza bu sınırın içindedir.
+Hakaret seri muhakeme usulünün uygulandığı suçlar arasında yoktur (CMK m. 250/1). Basit yargılama usulü, üst sınırı iki yıl veya daha az hapis ya da adli para cezası gerektiren suçlarda mahkemenin takdiriyle uygulanabilir (m. 251/1); m. 125/1'deki ceza bu sınırın içindedir.
 
-Mahkûmiyet hâlinde hükmün açıklanmasının geri bırakılması (HAGB), erteleme veya seçenek yaptırımlar gündeme gelebilir. Bunların şartları CMK m. 231 ile TCK m. 50 ve 51'dedir; CMK m. 231, 7589 sayılı Kanunla (12. Yargı Paketi) 31/7/2026'dan itibaren yeniden düzenlenmiştir. Bu yazıda bu konularda somut bir sonuç söylemiyorum.
+Hükmün açıklanmasının geri bırakılması (HAGB), erteleme ve seçenek yaptırımların şartları CMK m. 231 ile TCK m. 50 ve 51'dedir; CMK m. 231, 7589 sayılı Kanunla (12. Yargı Paketi) 31/7/2026'dan itibaren yeniden düzenlenmiştir. Bu konularda somut bir sonuç söylemiyorum.
 
 ## Yurt dışında yaşıyorsanız: hakaret yurt dışından şikâyet
 
-Almanya'da veya Hollanda'da yaşayan okur için durum, failin hakareti nerede yaptığına göre değişir.
+Burada belirleyici olan, failin hakareti nerede yaptığıdır.
 
 **Fail Türkiye'deyse.** Fiil kısmen veya tamamen Türkiye'de işlenmişse suç Türkiye'de işlenmiş sayılır ve Türk kanunları uygulanır (TCK m. 8/1). Sizin yurt dışında olmanız bunu değiştirmez. Şikâyeti Türkiye'deki Cumhuriyet başsavcılığına yazılı olarak yapabilirsiniz (CMK m. 158/1, 158/5). Altı aylık ve iki yıllık süreler sizin için de aynıdır.
 
-**Fail de yurt dışındaysa.** Türk vatandaşının yabancı ülkede işlediği suçları TCK m. 11, yabancının işlediklerini m. 12 düzenler. Ancak TCK m. 14'e göre bu hâllerde suçun kanun maddesinde hapis cezası ile adli para cezası seçimlik olarak öngörülmüşse soruşturma veya kovuşturma açılmaz. M. 125/1'deki ceza “hapis veya adlî para cezası” olduğundan, yurt dışında işlenen hakaret için Türkiye'de kovuşturma bu hükme takılır. Hakaret, m. 13'te sayılan ve nerede işlenirse işlensin Türk kanunlarının uygulandığı suçlar arasında da değildir. CMK m. 158/3 yurt dışında işlenip Türkiye'de takibi gereken suçlar için elçilik ve konsolosluklara şikâyet imkânı tanır; hakaret bakımından bu yol m. 14 nedeniyle çoğu durumda sonuç vermez.
+**Fail de yurt dışındaysa.** Türk vatandaşının yabancı ülkede işlediği suçları TCK m. 11, yabancının işlediklerini m. 12 düzenler. Ancak TCK m. 14'e göre bu hâllerde suçun kanun maddesinde hapis cezası ile adli para cezası seçimlik olarak öngörülmüşse soruşturma veya kovuşturma açılmaz. M. 125/1'deki ceza “hapis veya adlî para cezası” olduğundan, yurt dışında işlenen hakaret için Türkiye'de kovuşturma bu hükme takılır. Hakaret, yurt dışında işlense de Türk kanunlarının uygulandığı m. 13'teki suçlar arasında değildir. CMK m. 158/3'teki elçilik ve konsolosluğa şikâyet yolu da yurt dışında işlenip Türkiye'de takibi gereken suçlar içindir; hakarette m. 14 nedeniyle çoğu zaman sonuç vermez.
 
 Bu noktada da cevabı kesin olmayan iki soru var: Yurt dışından gönderilip Türkiye'de okunan bir mesajda suçun m. 8/1 anlamında Türkiye'de “işlenmiş” sayılıp sayılmayacağı ve alt sınırın bir yıl olduğu m. 125/3 hâllerinde m. 14'ün nasıl uygulanacağı. Bu konular tartışmalıdır. Kanunda açık hüküm yoktur, bağlayıcı bir karar doğrulayamadım ve mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
@@ -91,10 +93,6 @@ Bu dava şahıs varlığına ilişkin olduğundan asliye hukuk mahkemesinde aç�
 Hukuk hâkimi kusur ve zarar konusunda ceza hâkiminin değerlendirmesiyle ve beraat kararıyla bağlı değildir (TBK m. 74). Şikâyetten vazgeçerken şahsi haklarınızdan da vazgeçtiğinizi açıklarsanız tazminat davası açamazsınız (TCK m. 73/7). Yurt dışında bulunan biriyle ilgili kişilik hakkı davalarında hangi ülkenin hukukunun uygulanacağı için [MÖHUK m. 35](/yayinlar/mevzuat/mohuk-madde-35-kisilik-haklari-internet), kişilik hakkı ihlalinin genel çerçevesi için [TMK m. 24](/yayinlar/mevzuat/tmk-madde-24-kisilik-hakkina-saldiri) yazısına bakabilirsiniz.
 
 ## Sık sorulan sorular
-
-### Hakaret suçunun cezası nedir?
-
-Üç aydan iki yıla kadar hapis veya adli para cezasıdır (TCK m. 125/1). M. 125/3'teki hâllerde alt sınır bir yıldan az olamaz; alenen işlenirse ceza altıda bir artırılır (m. 125/4).
 
 ### WhatsApp'tan hakaret suç mu?
 
