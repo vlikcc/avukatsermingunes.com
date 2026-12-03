@@ -63,7 +63,7 @@ Article 108 TMK preserves the rights of the founder's heirs and creditors to sue
 
 ## Practical points for people living abroad
 
-The estate of a Turkish citizen is governed by Turkish law, and Turkish law always applies to immovable property in Turkey, whatever the deceased's nationality (Article 20(1) of the Private International Law Act No. 5718, MÖHUK). Acquisition of the estate is governed by the law of the country where the estate is located (Article 20(2) MÖHUK). If a Turkish citizen living in Germany or the UK left a flat in Turkey to a foundation to be created under their will, Article 105 TMK therefore decides when the flat passes and how it is registered.
+The estate of a Turkish citizen is governed by Turkish law, and Turkish law always applies to immovable property in Turkey, whatever the deceased's nationality (Article 20(1) of the Private International Law Act No. 5718, MÖHUK). Acquisition of the estate is governed by the law of the country where the estate is located (Article 20(2) MÖHUK). If a Turkish citizen living in Germany left a flat in Turkey to a foundation to be created under their will, Article 105 TMK therefore decides when the flat passes and how it is registered.
 
 For the heirs, the third paragraph means that the dedicated flat stays available to creditors for the deceased's debts, while the foundation's other assets do not. The heirs' own liability is not affected. If you suspect the estate is insolvent, you can renounce it within three months (Articles 605 and 606 TMK) or ask within one month for an official inventory (resmî defter) (Article 619 TMK). How to renounce from abroad is explained in the [article on renouncing an inheritance](/en/publications/renouncing-inheritance-in-turkey). If the dedication infringes your reserved share (saklı pay), the remedy is a reduction action (tenkis) (Articles 560 and 571 TMK); a gift to a foundation of public benefit (kamuya yararlı vakıf) is reduced last (Article 570(2) TMK). See the [article on the reduction claim](/en/publications/forced-heirship-turkey-reduction-claim-time-limit).
 
@@ -81,7 +81,7 @@ The court that orders the foundation's registration notifies the land registry, 
 
 ### At what age can you set up a foundation by will?
 
-A will requires capacity of discernment and completion of the fifteenth year of age (Article 502 TMK). An inheritance contract requires capacity of discernment, majority and not being under guardianship-based restriction (kısıtlı) (Article 503 TMK).
+A will requires capacity of discernment and completion of the fifteenth year of age (Article 502 TMK). An inheritance contract requires capacity of discernment, majority and not being subject to a restriction order (kısıtlı) (Article 503 TMK).
 
 ## Sources
 
