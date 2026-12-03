@@ -1,6 +1,6 @@
 ---
 title: TMK Madde 105 Vakfa Malların Geçişi ve Sorumluluk
-description: TMK 105: vakfa ayrılan mallar ne zaman vakfa geçer, taşınmaz tapuya nasıl tescil edilir, vasiyetle kurulan vakıf mirasbırakanın borçlarından ne ölçüde sorumludur.
+description: TMK 105: vakfa ayrılan mallar ne zaman vakfa geçer, taşınmaz tapuya nasıl tescil edilir, vasiyetle kurulan vakıf mirasbırakanın borcundan ne kadar sorumludur.
 date: 2026-12-04
 slug: tmk-madde-105-vakif-mal-gecisi-borc-sorumlulugu
 pair: 2026-12-04-tmk-105

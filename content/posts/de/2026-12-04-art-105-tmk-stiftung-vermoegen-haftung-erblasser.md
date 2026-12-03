@@ -1,6 +1,6 @@
 ---
 title: Art. 105 TMK – Stiftung Türkei: Vermögen und Haftung
-description: Art. 105 türkisches ZGB: wann das Stiftungsvermögen übergeht, wie Grundstücke ins Grundbuch kommen und wie eine Stiftung von Todes wegen für Nachlassschulden haftet.
+description: Art. 105 türkisches ZGB: wann Vermögen auf die Stiftung übergeht, wie Grundstücke ins Grundbuch kommen und wie eine Stiftung per Testament für Schulden haftet.
 date: 2026-12-04
 slug: art-105-tmk-stiftung-vermoegen-haftung-erblasser
 pair: 2026-12-04-tmk-105

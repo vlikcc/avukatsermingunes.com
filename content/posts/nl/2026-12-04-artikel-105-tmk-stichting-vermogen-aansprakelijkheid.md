@@ -1,6 +1,6 @@
 ---
 title: Artikel 105 TMK – Stichting Turkije: vermogen en schulden
-description: Artikel 105 Turks BW: wanneer het vermogen op de stichting overgaat, hoe grond op haar naam komt en hoe een bij testament opgerichte stichting aansprakelijk is voor schulden.
+description: Artikel 105 Turks BW: wanneer vermogen op de stichting overgaat, hoe grond op haar naam komt en of een bij testament opgerichte stichting voor schulden instaat.
 date: 2026-12-04
 slug: artikel-105-tmk-stichting-vermogen-aansprakelijkheid
 pair: 2026-12-04-tmk-105

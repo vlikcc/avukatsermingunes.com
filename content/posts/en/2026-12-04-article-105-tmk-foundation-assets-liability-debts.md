@@ -1,6 +1,6 @@
 ---
 title: Article 105 TMK – Foundation assets and liability for debts
-description: Article 105 Turkish Civil Code: when assets pass to a foundation, how land is registered in its name and how a foundation set up by will is liable for the deceased's debts.
+description: Article 105 Turkish Civil Code: when assets pass to a foundation, how land is registered in its name and how far a foundation set up by will answers for debts.
 date: 2026-12-04
 slug: article-105-tmk-foundation-assets-liability-debts
 pair: 2026-12-04-tmk-105

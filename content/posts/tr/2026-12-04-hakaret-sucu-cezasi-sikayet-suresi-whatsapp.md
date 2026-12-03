@@ -29,7 +29,7 @@ Adınız açıkça yazılmasa bile sözün size yöneldiğinde duraksanmayacak b
 
 ## WhatsApp ve sosyal medyada hakaret
 
-Kanunda “WhatsApp” ya da “sosyal medya” kelimeleri geçmez. Uygulanacak fıkrayı mesajın kime ve nasıl gönderildiği belirler:
+Kanunda “WhatsApp” ya da “sosyal medya” geçmez; uygulanacak fıkrayı mesajın kime ve nasıl gönderildiği belirler:
 
 - **Doğrudan size gönderilen mesaj** (WhatsApp yazısı, sesli mesaj, video): m. 125/2'deki “mağduru muhatap alan sesli, yazılı veya görüntülü bir ileti” budur; ceza birinci fıkradakiyle aynıdır.
 - **Sizin bulunmadığınız bir grupta veya sizin görmediğiniz bir yazışmada hakaret:** “gıyapta hakaret” sayılır ve cezalandırılması için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir (m. 125/1, son cümle).
@@ -60,13 +60,13 @@ Hayır. CMK m. 253/3'e göre bugün hakaret suçunda (madde 125) uzlaştırma yo
 
 Sonuç olarak kamu görevlisine görevinden dolayı hakaret dışındaki bütün hakaretlerde ön ödeme uygulanır. Ön ödemede Cumhuriyet savcılığı faile ödeyeceği miktarı tebliğ eder; fail bu miktarı soruşturma giderleriyle birlikte on gün içinde öderse kamu davası açılmaz (m. 75/1). Fail on gün içinde isterse bu miktar birer ay arayla üç eşit taksitte ödenebilir. Ön ödeme kapsamındaki suç beş yıl içinde tekrar işlenirse aynı suçtan ön ödeme uygulanmaz (m. 75/6, son cümle). Ön ödemeyle kamu davasının açılmaması, kişisel hakkın istenmesini etkilemez (m. 75/5); manevi tazminat yolu açık kalır.
 
-Ödenecek tutarı vermiyorum. M. 75/1 hapis cezasının alt sınırına göre gün başına yüz Türk lirası üzerinden bir hesap öngörür; m. 125'teki ceza ise hapis ile adli para cezası arasında seçimliktir. Bu durumda hangi hesabın uygulanacağı kanunda açıkça yazmaz ve tutarı savcılık belirler.
+Tutar vermiyorum: m. 75/1 hapis cezasının alt sınırı için gün başına yüz Türk lirası öngörür, m. 125'teki ceza ise hapis ile adli para cezası arasında seçimliktir. Hangi hesabın uygulanacağı kanunda açıkça yazmaz; tutarı savcılık tebliğ eder.
 
 7571 sayılı Kanunun yürürlüğe girdiği 25/12/2025 itibarıyla uzlaşma sağlanmış dosyalar eski hükümlere göre sonuçlandırılır (CMK geçici m. 8).
 
 ## Hangi mahkeme bakar? Seri muhakeme ve basit yargılama
 
-Hakaret davasına **asliye ceza mahkemesi** bakar. Ağır ceza mahkemesinin görevi, 5235 sayılı Kanun m. 12'de sayılan suçlar ve on yıldan fazla hapis cezası gerektiren suçlarla sınırlıdır; geri kalan davalar asliye ceza mahkemesinindir (m. 11). Yetkili mahkeme kural olarak suçun işlendiği yer mahkemesidir (CMK m. 12/1). Bilişim sistemlerinin araç olarak kullanıldığı suçlarda mağdurun yerleşim yeri mahkemesi de yetkilidir (m. 12/6). Bir WhatsApp mesajının bu kapsama girip girmediğini kanun ayrıca belirtmez; bunu yorum olarak, kesin kural gibi değil, aktarıyorum.
+Hakaret davasına **asliye ceza mahkemesi** bakar. Ağır ceza mahkemesinin görevi, 5235 sayılı Kanun m. 12'de sayılan suçlar ve on yıldan fazla hapis cezası gerektiren suçlarla sınırlıdır; geri kalan davalar asliye ceza mahkemesinindir (m. 11). Yetkili mahkeme kural olarak suçun işlendiği yer mahkemesidir (CMK m. 12/1). Bilişim sistemlerinin araç olarak kullanıldığı suçlarda mağdurun yerleşim yeri mahkemesi de yetkilidir (m. 12/6). Kanun, WhatsApp gibi mesajlaşma uygulamalarının bu kapsamda olup olmadığını ayrıca belirtmez; yetki tartışılırsa bunu mahkeme değerlendirir.
 
 Hakaret seri muhakeme usulünün uygulandığı suçlar arasında yoktur (CMK m. 250/1). Basit yargılama usulü, üst sınırı iki yıl veya daha az hapis ya da adli para cezası gerektiren suçlarda mahkemenin takdiriyle uygulanabilir (m. 251/1); m. 125/1'deki ceza bu sınırın içindedir.
 
@@ -82,11 +82,11 @@ Burada belirleyici olan, failin hakareti nerede yaptığıdır.
 
 Bu noktada da cevabı kesin olmayan iki soru var: Yurt dışından gönderilip Türkiye'de okunan bir mesajda suçun m. 8/1 anlamında Türkiye'de “işlenmiş” sayılıp sayılmayacağı ve alt sınırın bir yıl olduğu m. 125/3 hâllerinde m. 14'ün nasıl uygulanacağı. Bu konular tartışmalıdır. Kanunda açık hüküm yoktur, bağlayıcı bir karar doğrulayamadım ve mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-Hakaret Almanya'da veya Hollanda'da işlendiyse orada da suç oluşturabilir ve oranın polisine veya savcılığına başvurulabilir. Bunun şartları Alman veya Hollanda hukukuna tabidir; bu konuda o ülkede yetkili bir avukata danışmanız gerekir.
+Almanya'da veya Hollanda'da polise ya da savcılığa başvurmanın şartları o ülkenin hukukuna tabidir; bunun için orada yetkili bir avukata danışmanız gerekir.
 
 ## Hakaret davası ve manevi tazminat ayrımı
 
-Ceza davası failin cezalandırılmasıyla ilgilidir; uğradığınız manevi zarar için para ancak hukuk davasında istenir. Kişilik hakkı zedelenen kişi manevi tazminat adı altında bir miktar para isteyebilir; hâkim bunun yerine veya yanında saldırıyı kınayan bir karar verip yayımlanmasına da hükmedebilir (6098 sayılı Türk Borçlar Kanunu, TBK m. 58).
+Ceza davası failin cezalandırılmasıyla ilgilidir; manevi zararınız için tazminatı ayrı bir hukuk davasında istersiniz. Kişilik hakkı zedelenen kişi manevi tazminat adı altında bir miktar para isteyebilir; hâkim bunun yerine veya yanında saldırıyı kınayan bir karar verip yayımlanmasına da hükmedebilir (6098 sayılı Türk Borçlar Kanunu, TBK m. 58).
 
 Bu dava şahıs varlığına ilişkin olduğundan asliye hukuk mahkemesinde açılır (6100 sayılı HMK m. 2/1). Haksız fiilin işlendiği yer, zararın meydana geldiği yer veya zarar görenin yerleşim yeri mahkemesi yetkilidir (HMK m. 16). Zamanaşımı, zararı ve tazminat yükümlüsünü öğrenmeden itibaren iki yıl, her hâlde fiilden itibaren on yıldır; fiil ceza kanunlarında daha uzun zamanaşımı öngörülen bir suçsa o süre uygulanır (TBK m. 72/1).
 
