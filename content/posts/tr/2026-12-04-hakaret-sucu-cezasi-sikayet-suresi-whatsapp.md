@@ -9,7 +9,7 @@ publish_at: 2026-12-04T08:00:00+03:00
 draft: true
 ---
 
-Hakaret suçunun cezası üç aydan iki yıla kadar hapis veya adli para cezasıdır (5237 sayılı Türk Ceza Kanunu, TCK m. 125/1). WhatsApp mesajı, sesli mesaj ya da sosyal medya üzerinden doğrudan size yöneltilen hakarette de aynı ceza uygulanır; kural olarak şikâyete bağlıdır, şikâyet süresi altı aydır ve Aralık 2025'ten beri hakarette uzlaştırma yoktur, ön ödeme vardır.
+Hakaret suçunun cezası üç aydan iki yıla kadar hapis veya adli para cezasıdır (5237 sayılı Türk Ceza Kanunu, TCK m. 125/1). WhatsApp mesajı, sesli mesaj ya da sosyal medya üzerinden doğrudan size yöneltilen hakarette de aynı ceza uygulanır; kural olarak şikâyete bağlıdır ve şikâyet süresi altı aydır. Aralık 2025'ten beri hakarette uzlaştırma yoktur; kamu görevlisine görevinden dolayı işlenen hakaret dışında ön ödeme uygulanır.
 
 Bu yazı belirli bir olay ya da kişi hakkında değildir. Aralık 2026 başı itibarıyla yürürlükteki metinlere göre kanunun çerçevesini anlatır. Kaynak olarak mevzuat.gov.tr'deki güncel TCK ve Ceza Muhakemesi Kanunu (5271 sayılı CMK) metinlerini kullandım; ikisinin de değişiklik tablosundaki son kanun 7593 sayılı Kanundur (yürürlük 18/8/2026) ve bu kanun hakaret hükümlerine dokunmamıştır.
 
@@ -53,7 +53,7 @@ Dava zamanaşımı ayrıca işler. Hakaretin cezasının üst sınırı iki yıl
 
 Hayır. CMK m. 253/3'e göre bugün hakaret suçunda (madde 125) uzlaştırma yoluna gidilemez. Bu kural iki adımda geldi:
 
-1. 7531 sayılı Kanun (yürürlük 14/11/2024) uzlaştırmayı önce yalnız m. 125/2'deki hakaret, yani mağduru muhatap alan iletiyle işlenen hakaret için kaldırdı ve hakareti ön ödeme kapsamına aldı.
+1. 7531 sayılı Kanun (yürürlük 14/11/2024) uzlaştırmayı önce yalnız m. 125/2'deki hakaret, yani mağduru muhatap alan iletiyle işlenen hakaret için kaldırdı ve TCK m. 75/6'daki ön ödeme listesine bir hakaret alt bendi ekledi.
 2. 7571 sayılı Kanun (11. Yargı Paketi, Resmî Gazete 25/12/2025, aynı gün yürürlükte) uzlaştırma yasağını m. 125'in tamamına genişletti. TCK m. 75/6-a-2 de bugün “Hakaret (üçüncü fıkranın (a) bendi hariç, madde 125)” şeklindedir.
 
 Sonuç olarak kamu görevlisine görevinden dolayı hakaret dışındaki bütün hakaretlerde ön ödeme uygulanır. Ön ödemede Cumhuriyet savcılığı faile ödeyeceği miktarı tebliğ eder; fail bu miktarı soruşturma giderleriyle birlikte on gün içinde öderse kamu davası açılmaz (m. 75/1). Fail on gün içinde isterse bu miktar birer ay arayla üç eşit taksitte ödenebilir. Ön ödeme kapsamındaki suç beş yıl içinde tekrar işlenirse aynı suçtan ön ödeme uygulanmaz (m. 75/6, son cümle). Ön ödemeyle kamu davasının açılmaması, kişisel hakkın istenmesini etkilemez (m. 75/5); manevi tazminat yolu açık kalır.
@@ -88,7 +88,7 @@ Ceza davası failin cezalandırılmasıyla ilgilidir; uğradığınız manevi za
 
 Bu dava şahıs varlığına ilişkin olduğundan asliye hukuk mahkemesinde açılır (6100 sayılı HMK m. 2/1). Haksız fiilin işlendiği yer, zararın meydana geldiği yer veya zarar görenin yerleşim yeri mahkemesi yetkilidir (HMK m. 16). Zamanaşımı, zararı ve tazminat yükümlüsünü öğrenmeden itibaren iki yıl, her hâlde fiilden itibaren on yıldır; fiil ceza kanunlarında daha uzun zamanaşımı öngörülen bir suçsa o süre uygulanır (TBK m. 72/1).
 
-Ceza davasının sonucunu beklemek zorunda değilsiniz. Ancak şikâyetten vazgeçerken şahsi haklarınızdan da vazgeçtiğinizi açıklarsanız tazminat davası açamazsınız (TCK m. 73/7). Yurt dışında bulunan biriyle ilgili kişilik hakkı davalarında hangi ülkenin hukukunun uygulanacağı için [MÖHUK m. 35](/yayinlar/mevzuat/mohuk-madde-35-kisilik-haklari-internet), kişilik hakkı ihlalinin genel çerçevesi için [TMK m. 24](/yayinlar/mevzuat/tmk-madde-24-kisilik-hakkina-saldiri) yazısına bakabilirsiniz.
+Hukuk hâkimi kusur ve zarar konusunda ceza hâkiminin değerlendirmesiyle ve beraat kararıyla bağlı değildir (TBK m. 74). Şikâyetten vazgeçerken şahsi haklarınızdan da vazgeçtiğinizi açıklarsanız tazminat davası açamazsınız (TCK m. 73/7). Yurt dışında bulunan biriyle ilgili kişilik hakkı davalarında hangi ülkenin hukukunun uygulanacağı için [MÖHUK m. 35](/yayinlar/mevzuat/mohuk-madde-35-kisilik-haklari-internet), kişilik hakkı ihlalinin genel çerçevesi için [TMK m. 24](/yayinlar/mevzuat/tmk-madde-24-kisilik-hakkina-saldiri) yazısına bakabilirsiniz.
 
 ## Sık sorulan sorular
 
@@ -117,7 +117,7 @@ Fail Türkiye'de hakaret ettiyse Türk kanunları uygulanır ve Türkiye'deki sa
 - [5237 sayılı Türk Ceza Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5) (m. 8, 11–14, 66, 73, 75, 125–131)
 - [5271 sayılı Ceza Muhakemesi Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5) (m. 12, 158, 217, 231, 250, 251, 253, geçici m. 7 ve 8)
 - [5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5235&MevzuatTur=1&MevzuatTertip=5) (m. 11, 12)
-- [6098 sayılı Türk Borçlar Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5) (m. 58, 72)
+- [6098 sayılı Türk Borçlar Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5) (m. 58, 72, 74)
 - [6100 sayılı Hukuk Muhakemeleri Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5) (m. 2, 16)
 - [7571 sayılı Kanun – Resmî Gazete, 25/12/2025, sayı 33118](https://www.resmigazete.gov.tr/eskiler/2025/12/20251225-33.htm)
 

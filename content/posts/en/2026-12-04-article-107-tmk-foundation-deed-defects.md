@@ -1,6 +1,6 @@
 ---
 title: Article 107 TMK – Defects in a foundation deed
-description: Article 107 Turkish Civil Code: which defects in a foundation deed block registration, which the court has completed, and what happens if assets left by will fall short.
+description: Article 107 Turkish Civil Code: which foundation deed defects block registration, which the court completes, and what if assets left by will fall short.
 date: 2026-12-04
 slug: article-107-tmk-foundation-deed-defects
 pair: 2026-12-04-tmk-107

@@ -1,6 +1,6 @@
 ---
 title: Artikel 107 TMK – Gebreken in de stichtingsakte
-description: Artikel 107 Turks BW: welke gebreken in de stichtingsakte registratie blokkeren, welke de rechter laat aanvullen en wat geldt als bij testament nagelaten vermogen tekortschiet.
+description: Artikel 107 Turks BW: welke gebreken in de stichtingsakte registratie blokkeren, welke de rechter aanvult en wat als nagelaten vermogen tekortschiet.
 date: 2026-12-04
 slug: artikel-107-tmk-stichtingsakte-gebreken
 pair: 2026-12-04-tmk-107

@@ -1,6 +1,6 @@
 ---
 title: Art. 107 TMK – Mängel der Stiftungsurkunde in der Türkei
-description: Art. 107 türkisches ZGB: welche Mängel der Stiftungsurkunde die Eintragung verhindern, welche das Gericht ergänzt und was bei zu geringem Vermögen per Testament gilt.
+description: Art. 107 türkisches ZGB: welche Mängel der Stiftungsurkunde die Eintragung verhindern, welche das Gericht ergänzt und was gilt, wenn Testamentsvermögen fehlt.
 date: 2026-12-04
 slug: art-107-tmk-stiftungsurkunde-maengel-tuerkei
 pair: 2026-12-04-tmk-107
