@@ -1,6 +1,6 @@
 ---
 title: Article 104 TMK – Foundation Register and Publication
-description: Article 104 Turkish Civil Code: which registers a foundation in Turkey is entered in, how the Official Gazette notice works and which court handles the application.
+description: Article 104 Turkish Civil Code: the registers a foundation in Turkey is entered in, how the Official Gazette notice works and which court handles the application.
 date: 2026-12-04
 slug: article-104-tmk-foundation-register-turkey-publication
 pair: 2026-12-04-tmk-104

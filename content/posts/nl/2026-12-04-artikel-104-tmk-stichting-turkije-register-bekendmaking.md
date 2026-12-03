@@ -1,6 +1,6 @@
 ---
-title: Artikel 104 TMK – Stichting Turkije: register en bekendmaking
-description: Artikel 104 Turks BW: in welke registers een stichting in Turkije wordt ingeschreven, hoe de bekendmaking in de Staatscourant werkt en welke rechter bevoegd is.
+title: Artikel 104 TMK – Stichting Turkije: register, bekendmaking
+description: Artikel 104 Turks BW: in welke registers een stichting in Turkije komt, hoe de bekendmaking in de Resmî Gazete verloopt en welke rechter bevoegd is.
 date: 2026-12-04
 slug: artikel-104-tmk-stichting-turkije-register-bekendmaking
 pair: 2026-12-04-tmk-104
