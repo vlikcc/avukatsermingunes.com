@@ -1,6 +1,6 @@
 ---
 title: Art. 104 TMK – Stiftung Türkei: Register, Bekanntmachung
-description: Art. 104 türkisches ZGB: In welche Register eine Stiftung in der Türkei eingetragen wird, wie die Bekanntmachung im Amtsblatt läuft und welches Gericht zuständig ist.
+description: Art. 104 türkisches ZGB: In welche Register eine Stiftung in der Türkei kommt, wie die Bekanntmachung im Amtsblatt läuft und welches Gericht zuständig ist.
 date: 2026-12-04
 slug: art-104-tmk-stiftung-tuerkei-register-bekanntmachung
 pair: 2026-12-04-tmk-104
