@@ -1,6 +1,6 @@
 ---
 title: Dual citizenship Turkey: notifying the Turkish consulate
-description: Becoming German or Dutch does not end Turkish citizenship. How to notify the Turkish consulate of dual citizenship, documents needed and what happens if you do not.
+description: Becoming German or Dutch does not end Turkish citizenship. How to notify the Turkish consulate of dual citizenship, the documents and what if you do not.
 date: 2026-12-04
 slug: dual-citizenship-turkey-notification
 pair: 2026-12-04-cifte-vatandaslik-bildirimi
