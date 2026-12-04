@@ -91,7 +91,7 @@ For managers who had resigned before the claim was filed, the Chamber held that 
 
 **Yargıtay 8. Hukuk Dairesi (8th Civil Chamber), E. 2024/1928, K. 2025/4510, T. 04.06.2025**
 
-In a case seeking registration of an amendment to a foundation deed, the Chamber required the amendment to be drawn up by a notary and the court to decide under Articles 112–113 TMK and Article 14 of the Foundations Regulation (Vakıflar Yönetmeliği) after obtaining the General Directorate's opinion. An amendment that does not contradict the founder's will and benefits the foundation must be registered.
+In a case seeking registration of an amendment to a foundation deed, the Chamber required the amendment to be drawn up by a notary and the court to decide under Articles 112–113 TMK and Article 14 of the Foundations Regulation (Vakıflar Yönetmeliği) after obtaining the General Directorate's opinion. It found that the amendment in question did not contradict the founder's will and benefited the foundation, and it set aside the first-instance decision.
 
 ## Frequently asked questions
 

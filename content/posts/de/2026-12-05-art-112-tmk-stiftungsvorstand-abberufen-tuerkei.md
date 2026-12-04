@@ -91,7 +91,7 @@ Auch bei Verwaltern, die vor Klageerhebung zurückgetreten waren, ist nach der K
 
 **Yargıtay 8. Hukuk Dairesi (8. Zivilkammer), E. 2024/1928, K. 2025/4510, T. 04.06.2025**
 
-In einem Verfahren auf Eintragung einer Änderung der Stiftungsurkunde verlangte die Kammer eine notarielle Beurkundung der Änderung und eine Entscheidung nach Art. 112–113 TMK und Art. 14 der Stiftungsverordnung (Vakıflar Yönetmeliği) nach Stellungnahme der Generaldirektion. Eine Änderung, die dem Stifterwillen nicht widerspricht und der Stiftung nützt, ist einzutragen.
+In einem Verfahren auf Eintragung einer Änderung der Stiftungsurkunde verlangte die Kammer eine notarielle Beurkundung der Änderung und eine Entscheidung nach Art. 112–113 TMK und Art. 14 der Stiftungsverordnung (Vakıflar Yönetmeliği) nach Stellungnahme der Generaldirektion. Sie stellte fest, dass die konkrete Änderung dem Stifterwillen nicht widerspricht und der Stiftung nützt, und hob die Entscheidung des erstinstanzlichen Gerichts auf.
 
 ## Häufige Fragen
 

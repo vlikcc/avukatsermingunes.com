@@ -91,7 +91,7 @@ Ook bij bestuurders die vóór de dagvaarding waren afgetreden, moet volgens de 
 
 **Yargıtay 8. Hukuk Dairesi (8e civiele kamer), E. 2024/1928, K. 2025/4510, T. 04.06.2025**
 
-In een zaak over de inschrijving van een wijziging van de stichtingsakte eiste de kamer dat de wijziging notarieel werd opgesteld en dat de rechter op grond van de artikelen 112–113 TMK en artikel 14 van het Stichtingenreglement (Vakıflar Yönetmeliği) zou beslissen na de zienswijze van het Directoraat-Generaal. Een wijziging die niet ingaat tegen de wil van de oprichter en de stichting ten goede komt, moet worden ingeschreven.
+In een zaak over de inschrijving van een wijziging van de stichtingsakte eiste de kamer dat de wijziging notarieel werd opgesteld en dat de rechter op grond van de artikelen 112–113 TMK en artikel 14 van het Stichtingenreglement (Vakıflar Yönetmeliği) zou beslissen na de zienswijze van het Directoraat-Generaal. Zij oordeelde dat de concrete wijziging niet inging tegen de wil van de oprichter en de stichting ten goede kwam, en vernietigde de beslissing van de rechter in eerste aanleg.
 
 ## Veelgestelde vragen
 

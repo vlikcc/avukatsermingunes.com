@@ -77,7 +77,7 @@ Dava açılmadan önce istifa eden yöneticiler hakkında Daire, m. 10'daki beş
 
 **Yargıtay 8. Hukuk Dairesi, E. 2024/1928, K. 2025/4510, T. 04.06.2025**
 
-Vakıf senedi değişikliğinin tescili istemine ilişkin dosyada Daire, değişikliğin noterde düzenleme şeklinde yapılması gerektiğini ve mahkemenin TMK m. 112-113 ile Vakıflar Yönetmeliği m. 14 uyarınca Vakıflar Genel Müdürlüğünün görüşünü alarak karar vermesi gerektiğini belirtti. Kurucu iradeye aykırı olmayan ve vakfın yararına olan değişikliğin tescili gerektiğine hükmetti.
+Vakıf senedi değişikliğinin tescili istemine ilişkin dosyada Daire, değişikliğin noterde düzenleme şeklinde yapılması gerektiğini ve mahkemenin TMK m. 112-113 ile Vakıflar Yönetmeliği m. 14 uyarınca Vakıflar Genel Müdürlüğünün görüşünü alarak karar vermesi gerektiğini belirtti. Somut olaydaki değişikliğin kurucu iradeye aykırı olmadığını ve vakfın yararına olduğunu belirterek ilk derece mahkemesinin kararını bozdu.
 
 ## Sık sorulan sorular
 
