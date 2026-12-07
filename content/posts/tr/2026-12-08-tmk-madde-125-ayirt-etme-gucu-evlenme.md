@@ -33,7 +33,7 @@ Başvuruda her eş, evlenmeye engel hastalığı bulunmadığını gösteren sa�
 
 Memur başvuruyu ve belgeleri inceler. Evleneceklerden biri evlenmeye ehil değilse başvuruyu reddeder ve bunu yazıyla bildirir (TMK m. 137). Evlenme koşullarının bulunmadığı sonradan anlaşılırsa töreni yapamaz (m. 140). Tören sırasında memur her birine ayrı ayrı evlenmek isteyip istemediğini sorar; evlenme, olumlu sözlü cevabın verildiği anda kurulur (m. 142). Vekâletle evlenme yapılamaz (Yönetmelik m. 27). Ret kararına karşı mahkemeye başvurulabilir (TMK m. 138).
 
-İlgililer evlenme gününden önceki günün mesai bitimine kadar, evleneceklerin evlenmeye ehil olmadığını ileri sürerek yazılı itiraz edebilir; itiraza belge eklenmesi gerekir (Yönetmelik m. 24). Cumhuriyet savcısı mutlak butlan sebeplerinden birine dayanarak evlenme yapılıncaya kadar itiraz edebilir (Yönetmelik m. 25).
+İlgililer, evlenme gününden önceki günün mesai bitimine kadar evleneceklerin evlenmeye ehil olmadığını ileri sürerek yazılı itiraz edebilir; evlenme günü yapılan itiraz kabul edilmez. Memur itirazı taraflara bildirir ve on gün içinde cevap ister. İtiraz eden on gün içinde evlenmenin men'i davası açıldığını ve evlenmenin durdurulduğunu gösteren bir mahkeme kararı getirirse işlemler dava sonuna kadar durur (Yönetmelik m. 24). Cumhuriyet savcısı mutlak butlan sebeplerinden birine dayanarak evlenme yapılıncaya kadar itiraz edebilir (Yönetmelik m. 25).
 
 ### Kurala aykırı evliliğin sonucu ve dava süreleri
 
@@ -48,7 +48,7 @@ Her iki hâlde de evlilik hâkim kararına kadar geçerli bir evliliğin bütün
 Evlenme ehliyeti ve şartları, her tarafın evlenme anındaki millî hukukuna tabidir (5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun, MÖHUK m. 13/1). Türk vatandaşı için bu TMK'dır; Türk vatandaşlığının yanında Alman veya Hollanda vatandaşlığı da olan kişi için de Türk hukuku esas alınır (MÖHUK m. 4/1-b). Ayrıntı: [MÖHUK Madde 13](/yayinlar/mevzuat/mohuk-madde-13-evlilik-ve-genel-hukumleri).
 
 - **Yurt dışında yapılan evlilik.** Türk vatandaşlarının yabancı makam önünde yaptığı evlilik, TMK'ya uygun olmak ve butlan sebebi bulunmamak kaydıyla geçerlidir (5490 sayılı Nüfus Hizmetleri Kanunu m. 24/1). Sürekli ayırt etme gücü yokluğu bir mutlak butlan sebebidir. Yine de evliliği ancak mahkeme kararı sona erdirir (TMK m. 156). Tescil için: [Yurt dışında yapılan evlilik tescili](/yayinlar/yurt-disinda-yapilan-evlilik-tescili).
-- **Bakım altındaki yakın.** Almanya'da ya da Hollanda'da bakıma muhtaç bir Türk vatandaşı yakınınız Türkiye'de evlenecekse aile itirazını ancak Yönetmelik m. 24'teki süre içinde ve belgeyle yapabilir. Yabancı bir mahkemenin koyduğu bakım veya vesayet tedbirinin Türk hukukunda m. 127 anlamında kısıtlılık sayılıp sayılmayacağı kanunda açıkça düzenlenmemiştir; bkz. [MÖHUK Madde 10](/yayinlar/mevzuat/mohuk-madde-10-vesayet-kisitlilik-kayyimlik). Yazarın değerlendirmesine göre m. 125 bundan bağımsız uygulanır, çünkü fiilen ayırt etme gücü olmayan kişi kısıtlı olmasa da evlenemez.
+- **Bakım altındaki yakın.** Almanya'da ya da Hollanda'da bakıma muhtaç bir Türk vatandaşı yakınınız Türkiye'de evlenecekse aile itirazı evlendirme memurluğuna, Yönetmelik m. 24'teki süre içinde yazılı olarak yapılır; nikâh gerçekleştikten sonra yol butlan davasıdır. Yabancı bir mahkemenin koyduğu bakım veya vesayet tedbirinin Türk hukukunda m. 127 anlamında kısıtlılık sayılıp sayılmayacağı kanunda açıkça düzenlenmemiştir; bkz. [MÖHUK Madde 10](/yayinlar/mevzuat/mohuk-madde-10-vesayet-kisitlilik-kayyimlik). Yazarın değerlendirmesine göre m. 125 bundan bağımsız uygulanır, çünkü fiilen ayırt etme gücü olmayan kişi kısıtlı olmasa da evlenemez.
 - **Türkiye'de dava.** Davalı yurt dışında oturuyorsa Türk vatandaşlarının kişi hâllerine ilişkin davalarda MÖHUK m. 41'deki yedek yetki kuralına bakılır (son çarede Ankara, İstanbul veya İzmir).
 
 Almanya'da da fiil ehliyeti olmayan (geschäftsunfähig) kişi evlenemez (§ 1304 BGB). Alman veya Hollanda makamlarının önündeki evlilikte o ülkenin hangi hukuku uygulayacağı sorusu için o ülkede yetkili bir avukata başvurun.
@@ -57,7 +57,7 @@ Almanya'da da fiil ehliyeti olmayan (geschäftsunfähig) kişi evlenemez (§ 130
 
 **Yargıtay 2. Hukuk Dairesi, E. 2023/9032, K. 2024/3594, T. 16.05.2024**
 
-Mirasçılar, kanser tanısı konan babalarının evlenirken bilincinin yerinde olmadığını ileri sürerek m. 145/2'ye dayanmıştı. Adli Tıp Kurumu raporu evlenme tarihinde ayırt etme gücünü kaldıran bir durum bulmadı; nikâhtan birkaç gün önce alınan hekim raporları ve aynı günlerde yapılan tapu ve vekâletname işlemleri de dikkate alındı. Bölge adliye mahkemesi, aksi ispatlanmadıkça kişinin iradesine üstünlük tanınması gerektiğini belirterek davayı reddetti; Daire kararı onadı.
+Mirasçılar, kanser tanısı konan babalarının evlenirken bilincinin yerinde olmadığını ileri sürerek m. 145/2'ye dayanmıştı. Adli Tıp Kurumu raporu evlenme tarihinde ayırt etme gücünü kaldıran bir durum bulmadı; nikâhtan birkaç gün önce alınan hekim raporları ve evlenmeden kısa süre önce yapılan tapu devri ile vekâletname işlemleri de dikkate alındı. İlk derece mahkemesi davayı reddetti; bölge adliye mahkemesi de aksi ispatlanmadıkça kişinin iradesine üstünlük tanınması gerektiğini belirterek istinaf başvurusunu reddetti. Daire kararı onadı.
 
 **Yargıtay 2. Hukuk Dairesi, E. 2023/7502, K. 2024/3219, T. 07.05.2024**
 
@@ -80,7 +80,7 @@ Evlenme sırasında sürekli bir sebeple ayırt etme gücünden yoksun olduğu i
 ## Kaynaklar
 
 - [4721 sayılı Türk Medenî Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5)
-- [Evlendirme Yönetmeliği – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=859747&MevzuatTur=21&MevzuatTertip=5)
+- [Evlendirme Yönetmeliği (85/9747 sayılı BKK eki) – UYAP Mevzuat](https://mevzuat.adalet.gov.tr/)
 - [5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5)
 - [5490 sayılı Nüfus Hizmetleri Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTertip=5)
 - [§ 1304 BGB – gesetze-im-internet.de](https://www.gesetze-im-internet.de/bgb/__1304.html)
