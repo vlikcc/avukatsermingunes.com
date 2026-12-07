@@ -29,7 +29,7 @@ Soruşturma evresinde kararı Cumhuriyet savcısının istemi üzerine sulh ceza
 
 Yasak, mahkemece veya hâkimce konulduğunda kişinin kimlik bilgileri ve yasağın sebebi polise bildirilir. Polis de bunu hudut kapısı bulunan emniyet müdürlüklerine, kişinin nüfusa kayıtlı olduğu il emniyet müdürlüğüne ve Emniyet Genel Müdürlüğüne iletir (Pasaport K. m. 22/2-3). Bu yüzden yasak pasaport kontrolünde görünür ve çıkışınız engellenir (m. 22/4).
 
-“Yurt dışı çıkış yasağı sorgulama” diye aranan hizmetle ilgili bilmeniz gereken şu: 7/12/2026 tarihinde e-Devlet Kapısında (turkiye.gov.tr) Emniyet Genel Müdürlüğü ve Adalet Bakanlığı hizmetleri arasında bu adla bir hizmet bulamadım. Mevcut hizmetler şunlar:
+İnternette “e-Devlet yurt dışı çıkış yasağı sorgulama” diye bir hizmet sıkça aranıyor. 7/12/2026 tarihinde e-Devlet Kapısında (turkiye.gov.tr) Emniyet Genel Müdürlüğü ve Adalet Bakanlığı hizmetleri arasında bu adla bir hizmet bulamadım. Konuya en yakın iki hizmet şunlar:
 
 - **Yurda Giriş/Çıkış Belge Sorgulama** (Emniyet Genel Müdürlüğü): Hizmet sayfasındaki açıklamaya göre yurda giriş ve çıkış kayıtlarınızı gösterir. Çıkış yasağını gösterdiğine dair bir açıklama yok.
 - **Dava Dosyası Sorgulama** (Adalet Bakanlığı): Açıklamaya göre UYAP’ta kayıtlı davalarınızın bilgilerini ve dosya içeriklerini gösterir. UYAP Vatandaş Portal girişi de e-Devlet üzerinden yapılır.
