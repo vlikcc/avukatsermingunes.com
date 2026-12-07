@@ -44,7 +44,7 @@ Evlenmeden önce mal rejimi sözleşmesi yapılacaksa küçük bunun için de ya
 
 Kimin yasal temsilci olduğunu velayet kuralları belirler:
 
-- Ana baba evliyse velayeti birlikte kullanırlar (TMK m. 336/1). Yönetmelik yalnız iki istisna sayar: ana babadan biri ölmüşse sağ olanın, boşanmada velayet kendisine verilmişse o tarafın imzası yeterlidir (m. 20/4). Bunun dışında evlendirme memurluğu iki imzayı arar.
+- Ana baba evliyse velayeti birlikte kullanırlar (TMK m. 336/1). Yönetmelik yalnız iki istisna sayar: ana babadan biri ölmüşse sağ olanın, boşanmada velayet kendisine verilmişse o tarafın imzası yeterlidir (m. 20/4). Buradan, diğer durumlarda iki imzanın arandığı sonucu çıkar.
 - Boşanmada velayet çocuğun bırakıldığı taraftadır (TMK m. 336/3); izni o verir.
 - Ortak hayata son verilmiş ya da ayrılık kararı verilmişse hâkim velayeti eşlerden birine verebilir (m. 336/2). Yönetmelik bu durumu ayrıca saymaz. Gerekçedeki ilkeye göre velayet kendisine verilen kişi tek başına yasal temsilcidir; benim değerlendirmem, onun izninin yeterli olduğu yönündedir.
 - Ana baba evli değilse velayet anaya aittir (TMK m. 337/1).

@@ -54,7 +54,7 @@ If a marital property agreement is to be signed before the wedding, the minor ne
 
 Who the legal representative is depends on custody:
 
-- Married parents exercise custody jointly (Article 336(1) TMK). The Regulation names only two exceptions: if one parent has died, the surviving parent's signature is enough; after divorce, the signature of the parent who was given custody is enough (Article 20(4)). Otherwise the registry office asks for both signatures.
+- Married parents exercise custody jointly (Article 336(1) TMK). The Regulation names only two exceptions: if one parent has died, the surviving parent's signature is enough; after divorce, the signature of the parent who was given custody is enough (Article 20(4)). It follows that in all other cases both signatures are required.
 - After divorce, custody belongs to the parent the child was placed with (Article 336(3) TMK), and that parent gives consent.
 - If the parents have separated or a judicial separation has been ordered, the judge may give custody to one of them (Article 336(2) TMK). The Regulation does not mention this case. Following the principle in the legislative reasoning, that parent is then the sole legal representative; in the author's view, that parent's consent is enough.
 - If the parents are not married, custody belongs to the mother (Article 337(1) TMK).

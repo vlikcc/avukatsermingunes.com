@@ -54,7 +54,7 @@ Soll vor der Heirat ein Ehevertrag über den Güterstand geschlossen werden, bra
 
 Wer gesetzlicher Vertreter ist, ergibt sich aus dem Sorgerecht:
 
-- Verheiratete Eltern üben die elterliche Sorge gemeinsam aus (Art. 336 Abs. 1 TMK). Die Verordnung nennt nur zwei Ausnahmen: Ist ein Elternteil gestorben, genügt die Unterschrift des anderen; nach der Scheidung genügt die Unterschrift dessen, dem das Sorgerecht übertragen wurde (Art. 20 Abs. 4). Sonst verlangt das Standesamt beide Unterschriften.
+- Verheiratete Eltern üben die elterliche Sorge gemeinsam aus (Art. 336 Abs. 1 TMK). Die Verordnung nennt nur zwei Ausnahmen: Ist ein Elternteil gestorben, genügt die Unterschrift des anderen; nach der Scheidung genügt die Unterschrift dessen, dem das Sorgerecht übertragen wurde (Art. 20 Abs. 4). Daraus folgt, dass in allen anderen Fällen beide Unterschriften verlangt werden.
 - Nach der Scheidung steht die Sorge dem Elternteil zu, dem das Kind zugewiesen wurde (Art. 336 Abs. 3 TMK); er erteilt die Zustimmung.
 - Leben die Eltern getrennt oder ist eine gerichtliche Trennung ausgesprochen, kann das Gericht die Sorge einem Elternteil übertragen (Art. 336 Abs. 2 TMK). Die Verordnung erwähnt diesen Fall nicht. Nach dem Grundsatz der Gesetzesbegründung ist dann dieser Elternteil allein gesetzlicher Vertreter; nach Einschätzung der Autorin genügt seine Zustimmung.
 - Sind die Eltern nicht verheiratet, steht die Sorge der Mutter zu (Art. 337 Abs. 1 TMK).
