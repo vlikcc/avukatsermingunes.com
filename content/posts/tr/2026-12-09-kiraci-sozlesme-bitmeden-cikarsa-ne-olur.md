@@ -23,7 +23,7 @@ Madde metni şöyledir:
 
 Buradan üç sonuç çıkar. Kiracı sözleşmenin sonuna kadar kalan bütün kiraları otomatik olarak ödemez; sorumluluğu makul süreyle sınırlıdır. Ev sahibi evi boş bırakıp bütün süreyi isteyemez; evi başka biçimde kullanarak elde ettiği ya da kasten kaçındığı yararı kiradan düşmek zorundadır. Kiracı da anahtarı bırakıp gitmekle borçtan kurtulmaz.
 
-Kira borcunun hangi tarihe kadar işlediği de tartışma konusu olur. Yargıtay'a göre evi boşaltmak yetmez, anahtarın ev sahibine teslimi gerekir; tahliye tarihi çekişmeliyse bunu ispat yükü kiracıdadır. Ev sahibi anahtarı almaktan kaçınırsa kiracı mahkemeden tevdi yeri belirlenmesini isteyebilir ya da anahtarı notere veya icra dosyasına teslim edebilir.
+Kira borcunun hangi tarihe kadar işlediği de sık tartışılır. Aşağıdaki kararda Yargıtay'a göre evi boşaltmak yetmez, anahtarın ev sahibine teslimi gerekir; tahliye tarihi çekişmeliyse bunu ispat yükü kiracıdadır. Ev sahibi anahtarı almaktan kaçınırsa kiracı mahkemeden tevdi yeri belirlenmesini isteyebilir ya da anahtarı notere veya icra dosyasına teslim edebilir.
 
 **Yargıtay 3. Hukuk Dairesi, E. 2023/2972, K. 2023/3825, T. 19.12.2023.** Anahtarın emlakçıya bırakılması usulüne uygun teslim sayılmadı. Ancak ev sahibi evde tadilat için fiyat aldığından, evin o tarihte fiilen onun hâkimiyetine geçtiği ve tahliyenin o gün gerçekleştiği kabul edildi. Karar, Adalet Bakanlığının kanun yararına temyizi üzerine sonuca etkili olmamak üzere verilmiştir.
 

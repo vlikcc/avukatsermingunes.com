@@ -47,7 +47,7 @@ Dairenin değeri azami teminatı aşıyorsa, aşan kısım için sigorta şirket
 
 ## Tapu satışında zorunlu deprem sigortası: 5 Eylül 2026’dan beri yeni kural
 
-Eski metinde poliçe, taşınmaz satılınca yeni malikle devam ediyordu. 5/9/2026’dan beri yürürlükte olan C.4 maddesi bunu ikiye ayırdı:
+Eski metinde poliçe, taşınmaz satılınca yeni malikle devam ediyor, yeni malik devir zeyilnamesini tapu müdürlüğüne ibraz ediyordu. 5/9/2026’dan beri yürürlükte olan C.4 maddesi bunu ikiye ayırdı:
 
 - **Satış ve muadili işlemler.** Poliçe, tapudaki tescil tarihinde sona erer. Sigorta ettiren veya önceki malik başvurursa, işlemeyen günlerin ödenmiş primi sigorta ettirene geri verilir. Tapu müdürlüğü, yeni malike ait bir zorunlu deprem sigortası sözleşmesi olup olmadığını kontrol eder.
 - **Diğer hâller.** Sözleşme yeni menfaat sahibiyle devam eder. Yeni menfaat sahibi değişikliği, sözleşmenin varlığını öğrendiği tarihten itibaren on beş gün içinde poliçeye aracılık eden sigorta şirketine bildirir; şirket veya acentesi 24 saat içinde menfaat değişikliği zeyli içeren poliçeyi verir.
@@ -73,6 +73,8 @@ Sigorta sözleşmesinden doğan talepler, sözleşmenin sona ermesinden itibaren
 **Taşınmazı vekil aracılığıyla satarken.** Satışta artık alıcının kendi poliçesi aranır; satıcı tarafında yapılacak iş, tescilden sonra kalan günlerin prim iadesini istemektir. Vekâletname ve tapu işlemleri için [yurt dışından tapu satışı](/yayinlar/yurt-disindan-tapu-satisi-vekalet-harc) yazısına bakabilirsiniz.
 
 **Hasar ihbarı.** İhbar DASK’a veya poliçeyi düzenleyen şirkete yapılır; DASK’ın ALO DASK 125 çağrı merkezi de ihbar kanalları arasındadır. Bunun için poliçe veya kimlik numarası, hasarlı konutun açık adresi ve telefon numarası yeterlidir.
+
+Almanya’da ya da Hollanda’da yaptırdığınız bir konut veya ev eşyası sigortasının Türkiye’deki daireyi kapsayıp kapsamadığı o sözleşmeye ve o ülkenin hukukuna bağlıdır; bu konuda sigortacınıza ya da o ülkede yetkili bir kuruma başvurmanız gerekir.
 
 ## Sık sorulan sorular
 
