@@ -1,6 +1,6 @@
 ---
 title: TMK Madde 133 Akıl Hastalığı ve Evlenme
-description: TMK 133: akıl hastalığı olan kişi, tıbbi sakınca yoksa resmî sağlık kurulu raporuyla evlenebilir. Rapor, itiraz, butlan ve yurt dışı.
+description: TMK 133: akıl hastalığı olan kişi, tıbbi sakınca yoksa resmî sağlık kurulu raporuyla evlenebilir. Rapor, itiraz, butlan ve yurt dışında yaşayanlar.
 date: 2026-12-09
 slug: tmk-madde-133-akil-hastaligi-evlenme
 pair: 2026-12-09-tmk-133
