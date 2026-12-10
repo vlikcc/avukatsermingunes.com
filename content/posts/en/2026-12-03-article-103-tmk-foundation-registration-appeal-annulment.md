@@ -51,15 +51,15 @@ This point is contested. The law does not say expressly whether the one-month pe
 
 The 8th Civil Chamber applied one month to a cassation appeal against a regional court judgment on the registration of a new foundation. In a case on registering an amendment to a foundation's charter, however, it upheld by majority the dismissal of an istinaf appeal filed after two weeks (references below).
 
-The author's assessment: relying on the one-month period and letting two weeks pass puts the appeal at risk. Check the time limit stated in the judgment and, where possible, file both the istinaf and the temyiz petition within two weeks.
+In my assessment, relying on the one-month period and letting two weeks pass puts the appeal at risk. Check the time limit stated in the judgment and, where possible, file both the istinaf and the temyiz petition within two weeks.
 
 On its wording, the right of appeal belongs only to the applicant and the General Directorate. The founder's heirs and creditors are not mentioned there; their routes are the annulment action and Article 108 TMK.
 
 ### Annulment action: who, on what grounds, by when
 
-The General Directorate or "interested persons" (ilgililer) may sue. The law does not define the term. That persons whose legal position is directly affected by the foundation, in particular the founder's heirs, fall within it is the author's assessment.
+The General Directorate or "interested persons" (ilgililer) may sue. The law does not define the term. In my assessment, persons whose legal position is directly affected by the foundation, in particular the founder's heirs, fall within it.
 
-The ground is a circumstance that prevents the foundation from being established. Besides the grounds named in the reasoning (lack of capacity; defects of consent such as mistake, fraud or duress), the law itself sets requirements: the prohibited purposes in Article 101 TMK, the form in Article 102 TMK (an official deed or a disposition upon death), and, where a representative acts, a notarised authority stating the purpose and the assets and rights to be dedicated. That these requirements also count as obstacles in an annulment action is the author's assessment; the Court of Cassation dealt with such defects at the registration stage in the decisions below.
+The ground is a circumstance that prevents the foundation from being established. Besides the grounds named in the reasoning (lack of capacity; defects of consent such as mistake, fraud or duress), the law itself sets requirements: the prohibited purposes in Article 101 TMK, the form in Article 102 TMK (an official deed or a disposition upon death), and, where a representative acts, a notarised authority stating the purpose and the assets and rights to be dedicated. I believe these requirements also count as obstacles in an annulment action; the Court of Cassation dealt with such defects at the registration stage in the decisions below.
 
 Article 103 TMK sets no time limit for the annulment action, and neither does the Foundations Law No. 5737 or the Foundations Regulation. Actions brought by heirs under Article 108 TMK have their own time limits (below).
 

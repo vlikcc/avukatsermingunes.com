@@ -104,7 +104,7 @@ Tijd onder gerechtelijk toezicht gaat in beginsel niet van de straf af. Bij huis
 
 ## Als u in Nederland woont
 
-De CMK bevat geen regel die wonen in het buitenland op zichzelf tot grond voor hechtenis maakt; vluchtgevaar moet volgens art. 100 lid 2 onder a op “concrete feiten” berusten. Of een woonplaats in het buitenland zo’n feit is, regelt de wet niet uitdrukkelijk. Naar het oordeel van de auteur moet dat in elke zaak worden gewogen samen met de houding van de betrokkene in de procedure, bijvoorbeeld of hij zelf naar het verhoor en de zitting is gekomen; ook de hierboven besproken uitspraak van het Grondwettelijk Hof gaf aan die houding gewicht.
+De CMK bevat geen regel die wonen in het buitenland op zichzelf tot grond voor hechtenis maakt; vluchtgevaar moet volgens art. 100 lid 2 onder a op “concrete feiten” berusten. Of een woonplaats in het buitenland zo’n feit is, regelt de wet niet uitdrukkelijk. Naar mijn oordeel moet dat in elke zaak worden gewogen samen met de houding van de betrokkene in de procedure, bijvoorbeeld of hij zelf naar het verhoor en de zitting is gekomen; ook de hierboven besproken uitspraak van het Grondwettelijk Hof gaf aan die houding gewicht.
 
 Een van de verplichtingen die in plaats van hechtenis kunnen worden opgelegd, is een **uitreisverbod** (art. 109 lid 3 onder a). U kunt dan pas naar Nederland terug als het verbod is opgeheven. Tegen beslissingen over gerechtelijk toezicht staat bezwaar open (art. 111 lid 2).
 

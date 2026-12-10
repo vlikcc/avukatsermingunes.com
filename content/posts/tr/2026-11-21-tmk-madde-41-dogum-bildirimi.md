@@ -39,7 +39,7 @@ Doğum kaydının sonradan değişmesi (tanıma, babalık hükmü, evlat edinme,
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
-Yurt dışındaki doğum bildirimi, yabancı makamdan alınmış resmî belge veya raporun dış temsilciliğe verilmesiyle yapılır. Bizzat gidilemiyorsa bu belge, çocuğa konulan adı gösteren dilekçe ve ana-babanın kimlik bilgilerini gösteren belgelerle birlikte temsilciliğe gönderilebilir (5490 m. 15/6). Altmış günlük süre geçtiyse kayıt yine yapılır; doğum tarihinin nasıl belirleneceği m. 16'ya göre olur. Yazarın değerlendirmesine göre yabancı makamın düzenlediği doğum belgesi m. 16'daki "doğuma ait resmî belge" sayılır ve yaş tespitine gerek bırakmaz. Ayrıntılar ve vatandaşlıkla ilişkisi: [yurt dışında doğan çocuğun nüfusa kaydı](/yayinlar/yurt-disinda-dogan-cocugun-nufusa-kaydi).
+Yurt dışındaki doğum bildirimi, yabancı makamdan alınmış resmî belge veya raporun dış temsilciliğe verilmesiyle yapılır. Bizzat gidilemiyorsa bu belge, çocuğa konulan adı gösteren dilekçe ve ana-babanın kimlik bilgilerini gösteren belgelerle birlikte temsilciliğe gönderilebilir (5490 m. 15/6). Altmış günlük süre geçtiyse kayıt yine yapılır; doğum tarihinin nasıl belirleneceği m. 16'ya göre olur. Değerlendirmeme göre yabancı makamın düzenlediği doğum belgesi m. 16'daki "doğuma ait resmî belge" sayılır ve yaş tespitine gerek bırakmaz. Ayrıntılar ve vatandaşlıkla ilişkisi: [yurt dışında doğan çocuğun nüfusa kaydı](/yayinlar/yurt-disinda-dogan-cocugun-nufusa-kaydi).
 
 ## Sık sorulan sorular
 

@@ -49,7 +49,7 @@ Dit punt is omstreden. De wet eist dat alle leden meedoen, maar niet uitdrukkeli
 
 ### Geen vervanging van de gewone vergadering
 
-De vereniging moet haar gewone algemene vergadering houden op het tijdstip uit de statuten en ten minste eens per drie jaar ([artikel 74 TMK](/nl/publicaties/wetgeving/artikel-74-tmk-gewone-algemene-ledenvergadering)). Een besluit op grond van artikel 76 vervult die plicht niet. Wordt de gewone vergadering twee keer achter elkaar niet gehouden, dan eindigt de vereniging van rechtswege (art. 87 lid 1 onder 5 TMK). Omdat ook deze besluiten besluiten van de algemene vergadering zijn, staat naar het oordeel van de auteur bij strijd met wet of statuten de vernietigingsvordering van artikel 83 ertegen open; de wet heeft daarover geen aparte regel.
+De vereniging moet haar gewone algemene vergadering houden op het tijdstip uit de statuten en ten minste eens per drie jaar ([artikel 74 TMK](/nl/publicaties/wetgeving/artikel-74-tmk-gewone-algemene-ledenvergadering)). Een besluit op grond van artikel 76 vervult die plicht niet. Wordt de gewone vergadering twee keer achter elkaar niet gehouden, dan eindigt de vereniging van rechtswege (art. 87 lid 1 onder 5 TMK). Omdat ook deze besluiten besluiten van de algemene vergadering zijn, staat naar mijn oordeel bij strijd met wet of statuten de vernietigingsvordering van artikel 83 ertegen open; de wet heeft daarover geen aparte regel.
 
 ## Waar Turken in het buitenland op moeten letten
 

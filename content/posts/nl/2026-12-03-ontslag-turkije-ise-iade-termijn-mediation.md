@@ -43,7 +43,7 @@ Een zaak zonder voorafgaande mediation wordt niet-ontvankelijk verklaard. Die be
 
 Spreken de partijen in de mediation herplaatsing af, dan moeten de datum van werkhervatting, het bedrag van het loon over de periode zonder werk en het bedrag van de vergoeding bij niet-herplaatsing worden vastgelegd. Ontbreekt een van die punten, dan geldt er geen akkoord (wet nr. 4857, art. 21 lid 7). U kunt zelf of via uw advocaat deelnemen (wet nr. 7036, art. 3 lid 18). Wie zonder geldige reden wegblijft van de eerste bijeenkomst, draagt de helft van de proceskosten die de tegenpartij zou moeten betalen, ook als hij de zaak wint (art. 3 lid 12).
 
-De wet kent geen verlenging van de termijn van een maand en die van twee weken. Wie ze mist, loopt een groot risico dat de vordering tot herplaatsing wordt afgewezen; niet tot de laatste dag wachten is de inschatting van de auteur.
+De wet kent geen verlenging van de termijn van een maand en die van twee weken. Wie ze mist, loopt een groot risico dat de vordering tot herplaatsing wordt afgewezen; mijn advies is niet tot de laatste dag te wachten.
 
 ## De procedure, bewijslast en hoger beroep
 
@@ -66,7 +66,7 @@ Of bruto of netto wordt gerekend en welke betalingen onder “loon en andere aan
 
 ## Als u naar het buitenland bent verhuisd of op een buitenlandse bouwplaats werkte
 
-Bent u in Turkije ontslagen en daarna naar Nederland of Duitsland verhuisd, dan lopen de termijnen gewoon door. De termijn van een maand begint bij ontvangst van de opzegging, waar u ook woont. Aan de mediation kunt u via uw advocaat deelnemen (wet nr. 7036, art. 3 lid 18). Voor uw zaak tegen de werkgever is de rechter in diens woonplaats bevoegd; art. 44 MÖHUK maakt daarnaast de Turkse rechter in uw eigen woonplaats of gewone verblijfplaats in Turkije bevoegd. Meer: [Artikel 44 MÖHUK](/nl/publicaties/wetgeving/artikel-44-mohuk-arbeidsgeschil-turkije). Wint u de zaak, dan loopt de termijn van tien werkdagen om u te melden ook als u in het buitenland bent; de auteur raadt aan dat schriftelijk te doen op een manier waarmee u de datum kunt bewijzen.
+Bent u in Turkije ontslagen en daarna naar Nederland of Duitsland verhuisd, dan lopen de termijnen gewoon door. De termijn van een maand begint bij ontvangst van de opzegging, waar u ook woont. Aan de mediation kunt u via uw advocaat deelnemen (wet nr. 7036, art. 3 lid 18). Voor uw zaak tegen de werkgever is de rechter in diens woonplaats bevoegd; art. 44 MÖHUK maakt daarnaast de Turkse rechter in uw eigen woonplaats of gewone verblijfplaats in Turkije bevoegd. Meer: [Artikel 44 MÖHUK](/nl/publicaties/wetgeving/artikel-44-mohuk-arbeidsgeschil-turkije). Wint u de zaak, dan loopt de termijn van tien werkdagen om u te melden ook als u in het buitenland bent; ik raad aan dat schriftelijk te doen op een manier waarmee u de datum kunt bewijzen.
 
 Werkt u voor een Turks bedrijf op een bouwplaats in het buitenland, dan is de eerste vraag welk recht op de overeenkomst van toepassing is. Partijen mogen dat kiezen, maar de minimumbescherming van de dwingende regels van het recht van de gewone werkplek blijft behouden (Turkse Wet op het internationaal privaat- en procesrecht nr. 5718, MÖHUK, art. 27 lid 1, gewijzigd bij wet nr. 7550, in werking sinds 4 juni 2025). Zonder rechtskeuze geldt het recht van de gewone werkplek; tijdelijk werk in een ander land maakt dat land niet tot de gewone werkplek (art. 27 lid 2). Meer: [Artikel 27 MÖHUK](/nl/publicaties/wetgeving/artikel-27-mohuk-arbeidsovereenkomst).
 

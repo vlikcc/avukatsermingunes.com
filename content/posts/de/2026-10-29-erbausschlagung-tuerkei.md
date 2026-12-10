@@ -15,7 +15,7 @@ Die Erbausschlagung in der Türkei (mirasın reddi) erklären Sie innerhalb von 
 
 Ausschlagen können nach Art. 605 Abs. 1 TMK gesetzliche und eingesetzte Erben. Wenn Sie ausschlagen, erwerben Sie keine Rechte am Nachlass und haften grundsätzlich auch nicht für die Schulden des Erblassers.
 
-Art. 605 Abs. 2 TMK enthält außerdem eine Vermutung: War die Zahlungsunfähigkeit des Erblassers im Zeitpunkt seines Todes offenkundig oder amtlich festgestellt, gilt die Erbschaft als ausgeschlagen. Wie das im Einzelfall geltend gemacht und bewiesen wird, hängt von den Umständen ab. Gehen Sie deshalb nicht davon aus, dass diese Folge bei jeder Überschuldung automatisch eintritt. Haben Sie Zweifel, ist eine ausdrückliche Ausschlagung innerhalb der Frist der sicherere Weg (Einschätzung der Verfasserin).
+Art. 605 Abs. 2 TMK enthält außerdem eine Vermutung: War die Zahlungsunfähigkeit des Erblassers im Zeitpunkt seines Todes offenkundig oder amtlich festgestellt, gilt die Erbschaft als ausgeschlagen. Wie das im Einzelfall geltend gemacht und bewiesen wird, hängt von den Umständen ab. Gehen Sie deshalb nicht davon aus, dass diese Folge bei jeder Überschuldung automatisch eintritt. Haben Sie Zweifel, ist eine ausdrückliche Ausschlagung innerhalb der Frist meines Erachtens der sicherere Weg.
 
 ## Frist der Erbausschlagung: drei Monate
 
@@ -66,7 +66,7 @@ Wissen Sie nicht, ob der Nachlass überschuldet ist, können Sie als ausschlagun
 
 ## Erbausschlagung von Deutschland oder den Niederlanden aus
 
-Für die Ausschlagung müssen Sie nicht unbedingt in die Türkei reisen; in Betracht kommt auch eine Erklärung über einen Bevollmächtigten. Art. 609 TMK und Art. 74 der türkischen Zivilprozessordnung Nr. 6100 (HMK) nennen keine besondere Vollmacht für die Ausschlagung. Weil die Ausschlagung Ihre Erbenstellung unmittelbar betrifft, sollten Sie die Befugnis zur Erbausschlagung trotzdem ausdrücklich in die Vollmacht aufnehmen (Einschätzung der Verfasserin). Wie Sie eine Vollmacht beim Konsulat oder bei einem deutschen Notar errichten, lesen Sie im Beitrag [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
+Für die Ausschlagung müssen Sie nicht unbedingt in die Türkei reisen; in Betracht kommt auch eine Erklärung über einen Bevollmächtigten. Art. 609 TMK und Art. 74 der türkischen Zivilprozessordnung Nr. 6100 (HMK) nennen keine besondere Vollmacht für die Ausschlagung. Weil die Ausschlagung Ihre Erbenstellung unmittelbar betrifft, empfehle ich Ihnen trotzdem, die Befugnis zur Erbausschlagung ausdrücklich in die Vollmacht aufzunehmen. Wie Sie eine Vollmacht beim Konsulat oder bei einem deutschen Notar errichten, lesen Sie im Beitrag [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
 
 **Im Wohnsitzstaat kann eine eigene Ausschlagung nötig sein.** Die Ausschlagung in der Türkei ersetzt nicht die Verfahren in Deutschland oder den Niederlanden. Nach § 1944 BGB beträgt die Ausschlagungsfrist grundsätzlich sechs Wochen; sie beträgt sechs Monate, wenn der Erblasser seinen letzten Wohnsitz nur im Ausland hatte oder sich der Erbe bei Fristbeginn im Ausland aufhält. Die Erklärung ist nach § 1945 BGB gegenüber dem Nachlassgericht abzugeben. Auch das niederländische Recht hat eigene Regeln. Diese Angaben sind nur ein allgemeiner Rahmen; für konkrete Fragen zum deutschen oder niederländischen Recht wenden Sie sich bitte an eine dort zugelassene Anwältin oder einen Anwalt, einen Notar oder das zuständige Gericht.
 
@@ -88,7 +88,7 @@ Grundsätzlich nicht: Wer nicht fristgerecht ausschlägt, erwirbt die Erbschaft 
 
 ### Gilt eine Ausschlagung in Deutschland auch für den Nachlass in der Türkei?
 
-Für die Antwort muss man türkisches und deutsches Recht zusammen betrachten, und ausdrücklich geregelt ist die Frage im Gesetz nicht. Da für Grundstücke in der Türkei türkisches Recht gilt (Art. 20 Abs. 1 MÖHUK), ist es der sicherere Weg, zusätzlich die türkischen Ausschlagungsregeln einzuhalten (Einschätzung der Verfasserin).
+Für die Antwort muss man türkisches und deutsches Recht zusammen betrachten, und ausdrücklich geregelt ist die Frage im Gesetz nicht. Da für Grundstücke in der Türkei türkisches Recht gilt (Art. 20 Abs. 1 MÖHUK), halte ich es für den sichereren Weg, zusätzlich die türkischen Ausschlagungsregeln einzuhalten.
 
 ## Quellen
 

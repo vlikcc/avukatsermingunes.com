@@ -67,7 +67,7 @@ Yabancı ülkelerde noterlik işlerini konsoloslar görür ve işlem konsolosluk
 
 ### Almanya'da veya Hollanda'da noterde yapılan belge
 
-Bu konu tartışmalıdır. Aşağıdaki değerlendirme yazarın görüşüdür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. MÖHUK m. 7 hukuki işlemlerin yapıldıkları ülkenin şekline uygun yapılabileceğini söyler; TMK m. 102/2 ve Yönetmelik m. 5 ise "noterlikçe düzenlenmiş" belge arar. Apostilli ve Türkçe çevirili bir Alman veya Hollanda noter senedinin bu şartı karşıladığı savunulabilir, ama mahkemenin bunu kabul edeceği kesin değildir. Konsolosluk yolu bu soruyu doğurmaz.
+Bu konu tartışmalıdır. Aşağıdaki değerlendirme benim görüşümdür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. MÖHUK m. 7 hukuki işlemlerin yapıldıkları ülkenin şekline uygun yapılabileceğini söyler; TMK m. 102/2 ve Yönetmelik m. 5 ise "noterlikçe düzenlenmiş" belge arar. Apostilli ve Türkçe çevirili bir Alman veya Hollanda noter senedinin bu şartı karşıladığı savunulabilir, ama mahkemenin bunu kabul edeceği kesin değildir. Konsolosluk yolu bu soruyu doğurmaz.
 
 ### Yurt dışında yapılan vasiyetnameyle vakıf
 

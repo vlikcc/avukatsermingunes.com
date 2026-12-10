@@ -35,7 +35,7 @@ Gerçek kişilerin hak ehliyeti ayrıca TMK m. 8'de düzenlenir; karşılaştır
 
 ### Amaç hak ehliyetini sınırlar mı?
 
-m. 48 sınır olarak yalnızca insana özgü nitelikleri sayar; tüzel kişinin amacından söz etmez. Buna karşılık TMK m. 90'ın gerekçesi, dernek tüzüğündeki amaç ve faaliyet konularının derneğin hak ve fiil ehliyetinin kapsamını da belirlediğini söyler. Bu konu tartışmalıdır. Amaç dışı bir işlemin hangi sonucu doğuracağı konusunda kanunda açık bir hüküm yoktur ve doktrinde farklı görüşler ileri sürülür; somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Yazarın değerlendirmesi: tüzel kişiyle önemli bir işlem yapacaksanız işlemin tüzükteki amaç ve çalışma konularıyla bağdaşıp bağdaşmadığına bakmak, sonradan çıkabilecek bu tartışmayı baştan önler.
+m. 48 sınır olarak yalnızca insana özgü nitelikleri sayar; tüzel kişinin amacından söz etmez. Buna karşılık TMK m. 90'ın gerekçesi, dernek tüzüğündeki amaç ve faaliyet konularının derneğin hak ve fiil ehliyetinin kapsamını da belirlediğini söyler. Bu konu tartışmalıdır. Amaç dışı bir işlemin hangi sonucu doğuracağı konusunda kanunda açık bir hüküm yoktur ve doktrinde farklı görüşler ileri sürülür; somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Bana göre tüzel kişiyle önemli bir işlem yapacaksanız işlemin tüzükteki amaç ve çalışma konularıyla bağdaşıp bağdaşmadığına bakmak, sonradan çıkabilecek bu tartışmayı baştan önler.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

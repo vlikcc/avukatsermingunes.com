@@ -57,9 +57,9 @@ For example, if a removal company based in Istanbul collects the goods in Düsse
 
 **Moving back to Turkey with your household goods.** A contract with a removal company for a move from Germany or the Netherlands to Turkey is a contract of carriage and falls outside Article 26 on consumer contracts (Article 26(4)). If no law was chosen, Article 29 applies: for a removal company based in Turkey, Turkish law, because the country of unloading is also Turkey; for a removal company based in Germany, German law, because the country of loading is also Germany. Customs formalities for the goods are not covered by this post.
 
-**Put the contract in writing.** If a dispute about damage or loss arises later, it will turn on who the carrier is, where its principal place of business is and whether the contract contains a choice-of-law clause. The author’s recommendation is that this information be stated clearly in the written contract and in the delivery document.
+**Put the contract in writing.** If a dispute about damage or loss arises later, it will turn on who the carrier is, where its principal place of business is and whether the contract contains a choice-of-law clause. I recommend that this information be stated clearly in the written contract and in the delivery document.
 
-**Subcontractors.** For carriage from abroad to Turkey, the company you contract with may have the carriage performed by another company. Article 29 does not say which company counts as the “carrier”. This point is debated; there is no express statutory rule on it and no binding court decision. In the author’s assessment, the company that concluded the contract with you and undertook the carriage is the one that counts.
+**Subcontractors.** For carriage from abroad to Turkey, the company you contract with may have the carriage performed by another company. Article 29 does not say which company counts as the “carrier”. This point is debated; there is no express statutory rule on it and no binding court decision. In my view, the company that concluded the contract with you and undertook the carriage is the one that counts.
 
 For other contract matters, see the [commercial and contract law](/en/practice-areas/commercial-and-contract-law) page.
 

@@ -47,7 +47,7 @@ Görüşülen konular ve alınan kararlar tutanağa yazılır; tutanağı divan 
 
 Aşağıdaki sorularda kanunda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı bulunamamıştır. Aktarılanlar görüştür; somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-- **Çekimser oy.** Kanun “toplantıya katılan üyelerin” çoğunluğunu arar. Yazarın görüşüne göre bu nedenle çekimser kalan ya da oy kullanmayan üye de tabana dahildir ve sonuç bakımından ret oyu gibi etki eder.
+- **Çekimser oy.** Kanun “toplantıya katılan üyelerin” çoğunluğunu arar. Bana göre bu nedenle çekimser kalan ya da oy kullanmayan üye de tabana dahildir ve sonuç bakımından ret oyu gibi etki eder.
 - **Tüzükte farklı oran.** Tüzük, oy kullanma ve karar alma usullerini göstermek zorundadır (5253 sayılı Kanun m. 4/1-e). Tüzüğün m. 81'deki oranlardan farklı bir oran koyup koyamayacağı kanunda açıkça düzenlenmemiştir.
 - **Toplantısız karar.** Bütün üyelerin katıldığı toplantısız veya çağrısız kararlarda m. 81'deki çoğunluğun yeterli olup olmadığı [TMK m. 76](/yayinlar/mevzuat/tmk-madde-76-dernek-toplantisiz-karar) yazısında ele alınmıştır.
 - **Oy kullanamayan üye.** M. 82 gereği oy kullanamayan üyenin tabana sayılıp sayılmayacağı [TMK m. 82](/yayinlar/mevzuat/tmk-madde-82-dernek-oy-hakkindan-yoksunluk) yazısında anlatılmıştır.

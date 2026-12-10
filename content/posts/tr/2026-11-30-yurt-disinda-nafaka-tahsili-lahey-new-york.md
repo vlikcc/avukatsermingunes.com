@@ -35,7 +35,7 @@ Türkiye 7/10/2016'da Sözleşmenin tamamını eşlere karşı nafakaya, hayatı
 
 Ücretsiz hukuki yardım konusunda da fark vardır. 21 yaşından küçük çocuğun nafakasında talep edilen devlet alacaklının başvurusuna kural olarak ücretsiz hukuki yardım sağlar (m. 15). Eski eşin başvurusunda bu yardım, alacaklının gelirine veya başvurunun esasına ilişkin bir incelemeye bağlanabilir (m. 17).
 
-**Anne-baba nafakası tartışmalıdır.** Sözleşmelerde bu ilişkiyi Türkiye ile AB arasında açıkça düzenleyen bir hüküm yoktur ve bağlayıcı bir yargı kararına rastlanmadı; aşağıdaki değerlendirme yazara aittir ve merkezi makamların ya da mahkemenin bunu benimseyeceği kesin değildir. 2007 Sözleşmesi 1956 ve 1973 sözleşmelerinin yerini yalnızca kapsamlarının örtüştüğü ölçüde aldığından (m. 48, 49), Türkiye ile Almanya ve Hollanda arasında anne-baba nafakası için 1956 New York Sözleşmesinin aracı kurum yolu ve 1973 Sözleşmesinin tanıma-tenfiz hükümleri uygulanmaya devam edebilir. Bundesamt für Justiz'in güncel ülke listesinde Türkiye karşısında yalnızca 2007 Sözleşmesi yazılıdır. Somut başvurudan önce merkezi makamla teyit edilmelidir.
+**Anne-baba nafakası tartışmalıdır.** Sözleşmelerde bu ilişkiyi Türkiye ile AB arasında açıkça düzenleyen bir hüküm yoktur ve bağlayıcı bir yargı kararına rastlanmadı; aşağıdaki değerlendirme bana aittir ve merkezi makamların ya da mahkemenin bunu benimseyeceği kesin değildir. 2007 Sözleşmesi 1956 ve 1973 sözleşmelerinin yerini yalnızca kapsamlarının örtüştüğü ölçüde aldığından (m. 48, 49), Türkiye ile Almanya ve Hollanda arasında anne-baba nafakası için 1956 New York Sözleşmesinin aracı kurum yolu ve 1973 Sözleşmesinin tanıma-tenfiz hükümleri uygulanmaya devam edebilir. Bundesamt für Justiz'in güncel ülke listesinde Türkiye karşısında yalnızca 2007 Sözleşmesi yazılıdır. Somut başvurudan önce merkezi makamla teyit edilmelidir.
 
 ## Türkiye'de verilen nafaka, borçlu Almanya veya Hollanda'da
 
@@ -83,7 +83,7 @@ Başvuru Almanya'daki yetkili Amtsgericht üzerinden Bundesamt für Justiz'e, or
 
 ### 1973 Lahey nafaka sözleşmesi hâlâ uygulanıyor mu?
 
-Türkiye, Almanya ve Hollanda arasında kapsamı 2007 Sözleşmesiyle örtüşen konularda yerini 2007 Sözleşmesi almıştır (m. 48). 2007 Sözleşmesinin bu ülkeler arasında kapsamadığı nafaka türlerinde (ör. anne-baba nafakası) 1973 Sözleşmesinin uygulanıp uygulanmayacağı yukarıda anlatıldığı gibi tartışmalıdır; yazarın görüşüne göre uygulanmaya devam edebilir.
+Türkiye, Almanya ve Hollanda arasında kapsamı 2007 Sözleşmesiyle örtüşen konularda yerini 2007 Sözleşmesi almıştır (m. 48). 2007 Sözleşmesinin bu ülkeler arasında kapsamadığı nafaka türlerinde (ör. anne-baba nafakası) 1973 Sözleşmesinin uygulanıp uygulanmayacağı yukarıda anlatıldığı gibi tartışmalıdır; kanaatimce uygulanmaya devam edebilir.
 
 ### Nafaka kararına apostil gerekir mi?
 

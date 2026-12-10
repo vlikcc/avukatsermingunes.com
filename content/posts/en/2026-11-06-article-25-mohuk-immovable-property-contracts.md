@@ -37,7 +37,7 @@ Article 24 MÖHUK, the general rule for contracts, gives priority to the law cho
 
 The article only determines the law governing the contractual obligations. The transfer of ownership and other rights in rem (aynî haklar) in the property are governed by Article 21 MÖHUK. The form of transactions concerning rights in rem in immovables is also governed by the law of the country where the property is located (Article 21(4) MÖHUK). This is where immovables depart from the general rule on the form of legal transactions (Article 7 MÖHUK). Under Turkish law, a contract aimed at transferring ownership of immovable property is valid only if it is made in official form (resmî şekil) (Article 706(1) of the Turkish Civil Code, TMK).
 
-The article does not expressly say what happens if the parties have chosen a law. This point is debated. There is no express statutory rule on it and no binding court decision. The wording of the article and the phrase “all contracts” in the reasoning suggest a connecting rule that leaves no room for the parties’ choice; this is also the author’s assessment. How a court would decide this in a specific dispute is uncertain.
+The article does not expressly say what happens if the parties have chosen a law. This point is debated. There is no express statutory rule on it and no binding court decision. The wording of the article and the phrase “all contracts” in the reasoning suggest a connecting rule that leaves no room for the parties’ choice; this is also how I read it. How a court would decide this in a specific dispute is uncertain.
 
 ## What this means if you live abroad
 
@@ -55,7 +55,7 @@ For other property matters, see the [real estate law](/en/practice-areas/real-es
 
 ### Can I agree that German law applies to the lease of my home in Turkey?
 
-Article 25 MÖHUK subjects contracts on the use of immovable property to the law of the country where the property is located and says nothing about a choice of law. Whether such a choice is valid is debated; in the author’s assessment, Turkish law applies.
+Article 25 MÖHUK subjects contracts on the use of immovable property to the law of the country where the property is located and says nothing about a choice of law. Whether such a choice is valid is debated; in my assessment, Turkish law applies.
 
 ### Is a sale contract I signed before a notary in Germany valid in Turkey?
 

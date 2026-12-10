@@ -34,7 +34,7 @@ De wet somt niet op wie het verzoek mag doen. De rechter kan ook uit eigen beweg
 
 In spoedgevallen kan de rechter al vóór de benoeming van een voogd de handelingsbekwaamheid voorlopig ontnemen en een vertegenwoordiger aanstellen (art. 420). Een onherroepelijke beperking wordt bekendgemaakt in de woonplaats en in de plaats van inschrijving in het bevolkingsregister; vóór de bekendmaking werkt zij niet tegen derden te goeder trouw (art. 410).
 
-**Als de ouder in het buitenland woont.** Dit punt is omstreden. Voor een Turkse staatsburger zonder woonplaats in Turkije bestaat geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak; naar het oordeel van de auteur wordt de bevoegdheid bepaald volgens art. 41 MÖHUK. Welk recht van toepassing is, is een aparte vraag: [Artikel 10 MÖHUK – voogdij en curatele](/nl/publicaties/wetgeving/artikel-10-mohuk-voogdij-curatele).
+**Als de ouder in het buitenland woont.** Dit punt is omstreden. Voor een Turkse staatsburger zonder woonplaats in Turkije bestaat geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak; naar mijn oordeel wordt de bevoegdheid bepaald volgens art. 41 MÖHUK. Welk recht van toepassing is, is een aparte vraag: [Artikel 10 MÖHUK – voogdij en curatele](/nl/publicaties/wetgeving/artikel-10-mohuk-voogdij-curatele).
 
 ## Wie wordt voogd?
 
@@ -50,7 +50,7 @@ Geen enkele bepaling sluit mensen uit die in het buitenland wonen; de woonplaats
 
 De voogd stelt een boedelbeschrijving op (art. 438), legt op vaste momenten verslag en rekening af aan de voogdijautoriteit (art. 464) en staat de betrokkene bij in al zijn persoonlijke zaken (art. 447). Vanuit het buitenland is dat moeilijk.
 
-Een bindende uitspraak van het Turkse Hof van Cassatie (Yargıtay) over het gewicht van een woonplaats in het buitenland bij de keuze van de voogd is niet gevonden; de volgende twee punten zijn het oordeel van de auteur. Woont een broer of zus in Turkije, dan ligt het voor de hand dat de rechter op grond van art. 414 die kiest. Wilt u toch een rol, dan kunt u met uw instemming voorstellen meerdere voogden te benoemen (art. 413 lid 2).
+Een bindende uitspraak van het Turkse Hof van Cassatie (Yargıtay) over het gewicht van een woonplaats in het buitenland bij de keuze van de voogd heb ik niet gevonden; de volgende twee punten zijn mijn eigen oordeel. Woont een broer of zus in Turkije, dan ligt het voor de hand dat de rechter op grond van art. 414 die kiest. Wilt u toch een rol, dan kunt u met uw instemming voorstellen meerdere voogden te benoemen (art. 413 lid 2).
 
 ## Handelingen waarvoor de voogd toestemming nodig heeft
 
@@ -85,7 +85,7 @@ Beperking is niet altijd nodig:
 - Een **curator (kayyım)** wordt benoemd voor bepaalde zaken of voor vermogensbeheer (art. 403 lid 2) en laat de handelingsbekwaamheid onaangetast (art. 458 lid 1). Kan een meerderjarige door ziekte of afwezigheid een dringende zaak niet zelf regelen, dan volgt een vertegenwoordigingscurator (art. 426 punt 1); kan hij zijn vermogen niet beheren zonder dat er voldoende grond voor beperking is, een beheerscurator (art. 427 punt 2).
 - Een **wettelijk adviseur (yasal danışman)** wordt benoemd als er geen voldoende grond voor beperking is, maar de betrokkene wel bescherming nodig heeft. Voor de handelingen in art. 429, zoals een procedure beginnen, onroerend goed kopen of verkopen, leningen, schenkingen en borgtocht, wordt het advies van de adviseur ingewonnen.
 
-Een volmacht van uw ouder lijkt een uitweg. Tenzij uit de overeenkomst of de aard van de zaak iets anders volgt, eindigt een lastgeving echter vanzelf wanneer de lastgever zijn handelingsbekwaamheid verliest (Turks Wetboek van Verbintenissen nr. 6098, TBK art. 513 lid 1). Naar het oordeel van de auteur vervangt een volmacht daarom na verlies van handelingsbekwaamheid de benoeming van een voogd niet.
+Een volmacht van uw ouder lijkt een uitweg. Tenzij uit de overeenkomst of de aard van de zaak iets anders volgt, eindigt een lastgeving echter vanzelf wanneer de lastgever zijn handelingsbekwaamheid verliest (Turks Wetboek van Verbintenissen nr. 6098, TBK art. 513 lid 1). Naar mijn oordeel vervangt een volmacht daarom na verlies van handelingsbekwaamheid de benoeming van een voogd niet.
 
 ## Veelgestelde vragen
 

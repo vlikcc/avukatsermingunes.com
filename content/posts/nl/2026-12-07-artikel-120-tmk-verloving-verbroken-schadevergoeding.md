@@ -53,7 +53,7 @@ Wie schade claimt, moet die bewijzen (art. 6 TMK). Volgens de Yargıtay kan de w
 
 ### Wat betekent een "redelijke" vergoeding?
 
-De wet spreekt niet van volledige vergoeding, maar van een "redelijk" bedrag. Waar de wet de rechter beoordelingsruimte laat, beslist hij naar recht en billijkheid (art. 4 TMK). De algemene bepalingen van het Turkse verbintenissenrecht gelden voor alle privaatrechtelijke verhoudingen voor zover ze passen (art. 5 TMK). Wat volgt is de beoordeling van de auteur: langs deze weg kunnen artikel 51 van het Wetboek van Verbintenissen nr. 6098 (TBK), waarin de rechter de vergoeding vooral naar de ernst van de schuld bepaalt, en artikel 52 TBK, dat vermindering toestaat als de benadeelde heeft bijgedragen aan het ontstaan of de toename van de schade, worden meegewogen. In hoeverre deze bepalingen op de vergoeding na een verbroken verloving van toepassing zijn, is in de wet niet uitdrukkelijk geregeld.
+De wet spreekt niet van volledige vergoeding, maar van een "redelijk" bedrag. Waar de wet de rechter beoordelingsruimte laat, beslist hij naar recht en billijkheid (art. 4 TMK). De algemene bepalingen van het Turkse verbintenissenrecht gelden voor alle privaatrechtelijke verhoudingen voor zover ze passen (art. 5 TMK). Wat volgt is mijn beoordeling: langs deze weg kunnen artikel 51 van het Wetboek van Verbintenissen nr. 6098 (TBK), waarin de rechter de vergoeding vooral naar de ernst van de schuld bepaalt, en artikel 52 TBK, dat vermindering toestaat als de benadeelde heeft bijgedragen aan het ontstaan of de toename van de schade, worden meegewogen. In hoeverre deze bepalingen op de vergoeding na een verbroken verloving van toepassing zijn, is in de wet niet uitdrukkelijk geregeld.
 
 ### Ouders en wie als ouder optrad
 

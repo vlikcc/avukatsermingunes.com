@@ -31,7 +31,7 @@ Gerekçeye göre madde 743 sayılı eski Kanunun 37. maddesini karşılar. Eski 
 
 Birinci fıkra iki ilişki kurar. Zarar gören ile Devlet arasında tazminat ilişkisi; Devlet ile kusurlu memur arasında rücu ilişkisi. Zarar gören kişi davasını memura karşı açmaz. Anayasa m. 129/5 de memurların yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davalarının, kendilerine rücu edilmek kaydıyla, ancak idare aleyhine açılabileceğini söyler. 657 sayılı Kanunun 13. maddesi de kişilerin kamu görevinden doğan zararları için personel aleyhine değil, kurum aleyhine dava açacağını belirtir.
 
-Maddenin metni Devletin sorumluluğunu memurun kusuruna bağlamaz; kusur rücu için aranır. Yazarın değerlendirmesi: Metne göre zarar görenin memurun kusurunu ispat etmesi gerekmez, sicilin tutulmasıyla zarar arasındaki bağı göstermesi yeterlidir. Bu konuda doğrulanmış bir yargı kararı aktarmıyorum.
+Maddenin metni Devletin sorumluluğunu memurun kusuruna bağlamaz; kusur rücu için aranır. Ben metni şöyle okuyorum: Zarar görenin memurun kusurunu ispat etmesi gerekmez, sicilin tutulmasıyla zarar arasındaki bağı göstermesi yeterlidir. Bu konuda doğrulanmış bir yargı kararı aktarmıyorum.
 
 ### "Sicilin tutulmasından doğan" zarar
 
@@ -41,11 +41,11 @@ Hatalı kaydın düzeltilmesi ayrı bir konudur. Kayıt kural olarak mahkeme kar
 
 ### Yetkili mahkeme
 
-İkinci fıkra hem tazminat hem rücu davası için "kişisel durum sicilinin tutulduğu yer mahkemesi"ni gösterir. Kanun hangi yargı kolunun ve hangi mahkemenin görevli olduğunu ayrıca söylemez. Yazarın değerlendirmesi: Hüküm, tapu sicilinden doğan sorumluluğu düzenleyen TMK m. 1007 ile aynı sistemi kurar; davanın görevli mahkemesi ve kime karşı açılacağı dava açılmadan önce somut olaya göre ayrıca belirlenmelidir. Maddede özel bir dava süresi de yoktur; hangi zamanaşımı süresinin uygulanacağını kanun metni bu maddede söylemez.
+İkinci fıkra hem tazminat hem rücu davası için "kişisel durum sicilinin tutulduğu yer mahkemesi"ni gösterir. Kanun hangi yargı kolunun ve hangi mahkemenin görevli olduğunu ayrıca söylemez. Kanaatimce hüküm, tapu sicilinden doğan sorumluluğu düzenleyen TMK m. 1007 ile aynı sistemi kurar; davanın görevli mahkemesi ve kime karşı açılacağı dava açılmadan önce somut olaya göre ayrıca belirlenmelidir. Maddede özel bir dava süresi de yoktur; hangi zamanaşımı süresinin uygulanacağını kanun metni bu maddede söylemez.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
-Yurt dışında yaşayan vatandaşın Türkiye'deki kaydı bir mahalle ya da köyün aile kütüğünde tutulur (5490 m. 7). Konsoloslukta bildirilen bir olay Türkiye'deki kütüğe yanlış işlenirse ikinci fıkradaki "sicilin tutulduğu yer" bu kaydın bulunduğu yer olarak düşünülebilir; bu da yazarın değerlendirmesidir.
+Yurt dışında yaşayan vatandaşın Türkiye'deki kaydı bir mahalle ya da köyün aile kütüğünde tutulur (5490 m. 7). Konsoloslukta bildirilen bir olay Türkiye'deki kütüğe yanlış işlenirse ikinci fıkradaki "sicilin tutulduğu yer" bu kaydın bulunduğu yer olarak düşünülebilir; bu da benim değerlendirmemdir.
 
 Uygulamada önce hatanın kaynağını belirlemek gerekir. Yabancı makamın belgesi doğru, Türk kaydı hatalıysa çoğu zaman yol maddî hata başvurusu veya düzeltme davasıdır. Zarar ancak bundan sonra, hatanın neye mal olduğu belli olduğunda konuşulur. Yaşla ilgili hatalarda düzeltme davası [yaş düzeltme davası](/yayinlar/yas-duzeltme-davasi-sartlari-yetkili-mahkeme) yazısında, kayıt örneğinin ispat gücü [TMK Madde 36](/yayinlar/mevzuat/tmk-madde-36-kisisel-durum-sicili) yazısında anlatıldı.
 

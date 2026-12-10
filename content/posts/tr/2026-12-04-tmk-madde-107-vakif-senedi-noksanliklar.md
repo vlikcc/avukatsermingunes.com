@@ -45,9 +45,9 @@ Denetim makamı Vakıflar Genel Müdürlüğüdür. 5737 sayılı Vakıflar Kanu
 
 Üçüncü fıkra yalnız ölüme bağlı tasarrufla kurulan vakıflar içindir. Mirasbırakan artık hayatta olmadığından senedi kendisi düzeltemez. Bu yüzden kanun şu çözümü getirir: ayrılan mal ve haklar amacın gerçekleşmesine yetmiyorsa hâkim, denetim makamının görüşünü aldıktan sonra bunları benzer amaçlı bir vakfa özgüler. Vasiyetname başka bir şey öngörüyorsa bu kural uygulanmaz.
 
-Kanun "yeterli" ölçütünü tanımlamaz. 5737 sayılı Kanunun 5. maddesinin 2. fıkrasına göre yeni vakıfların kuruluşunda amaçlarına göre özgülenecek asgarî mal varlığını her yıl Vakıflar Meclisi belirler. Bu asgarî tutarın TMK m. 107/3'teki yeterlilik değerlendirmesinde tek başına ölçü olup olmadığı kanunda açıkça düzenlenmemiştir. Bu yazı için yapılan araştırmada konuya ilişkin bağlayıcı bir yargı kararı incelenemedi. Yazarın değerlendirmesi şudur: Asgarî tutar alt sınırdır; yeterliliği mahkeme ayrıca vakfın amacına göre değerlendirir. Somut bir uyuşmazlıkta mahkemenin hangi yaklaşımı benimseyeceği kesin değildir.
+Kanun "yeterli" ölçütünü tanımlamaz. 5737 sayılı Kanunun 5. maddesinin 2. fıkrasına göre yeni vakıfların kuruluşunda amaçlarına göre özgülenecek asgarî mal varlığını her yıl Vakıflar Meclisi belirler. Bu asgarî tutarın TMK m. 107/3'teki yeterlilik değerlendirmesinde tek başına ölçü olup olmadığı kanunda açıkça düzenlenmemiştir. Bu yazı için yapılan araştırmada konuya ilişkin bağlayıcı bir yargı kararı incelenemedi. Benim değerlendirmem şu: Asgarî tutar alt sınırdır; yeterliliği mahkeme ayrıca vakfın amacına göre değerlendirir. Somut bir uyuşmazlıkta mahkemenin hangi yaklaşımı benimseyeceği kesin değildir.
 
-Vakfedenin "aksine irade açıklaması" varsa, mallar benzer amaçlı vakfa geçmez. Bu durumda ne olacağını TMK m. 107 ayrıca söylemez. Vasiyetnamede açıklanan çözümün (ör. malların belirli bir kişiye ya da kuruma kalması) uygulanacağı yazarın değerlendirmesidir.
+Vakfedenin "aksine irade açıklaması" varsa, mallar benzer amaçlı vakfa geçmez. Bu durumda ne olacağını TMK m. 107 ayrıca söylemez. Vasiyetnamede açıklanan çözümün (ör. malların belirli bir kişiye ya da kuruma kalması) uygulanacağını düşünüyorum.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

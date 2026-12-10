@@ -68,7 +68,7 @@ The basis was rewritten by Law No. 7566 of 4 December 2025 and, since 19 Decembe
 
 The President may raise the rate up to double and lower it to one tenth (Schedule I/20(a)). As of November 2026, the current text in UYAP Mevzuat shows 20 per mille. The registry's service charge (döner sermaye) is separate and set each year; ask the land registry office for the amount.
 
-Who pays the title deed fee? Under the law, the fee on a sale is charged to each party separately. In practice the parties sometimes split it differently. In the author's assessment, such a private arrangement does not change the fact that the law makes both parties liable for the fee.
+Who pays the title deed fee? Under the law, the fee on a sale is charged to each party separately. In practice the parties sometimes split it differently. In my view, such a private arrangement does not change the fact that the law makes both parties liable for the fee.
 
 ## What to check before the sale
 
@@ -93,7 +93,7 @@ Seller and buyer each pay 20 per mille, that is 2 percent each, 4 percent in tot
 
 ### How can I stop my attorney-in-fact from selling?
 
-You can revoke the power of attorney at any time (Article 512 TBK). A revocation received by the land registry is entered in the revocation register with the date, hour and minute (Article 77 of the Land Registry Regulation), and registry units check for a revocation before the signing (Article 7(2) of the regulation). In the author's assessment, having the revocation drawn up at the consulate and also notifying the attorney-in-fact makes sure it reaches both the land registry and the attorney-in-fact.
+You can revoke the power of attorney at any time (Article 512 TBK). A revocation received by the land registry is entered in the revocation register with the date, hour and minute (Article 77 of the Land Registry Regulation), and registry units check for a revocation before the signing (Article 7(2) of the regulation). I believe having the revocation drawn up at the consulate and also notifying the attorney-in-fact makes sure it reaches both the land registry and the attorney-in-fact.
 
 ## Sources
 

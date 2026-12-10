@@ -61,7 +61,7 @@ Ohne ausdrückliche Ermächtigung darf der Bevollmächtigte nach Art. 74 HMK unt
 
 Welche Rechte höchstpersönlich sind, zählt das Gesetz nicht auf. Nach meiner Einschätzung gehören Scheidungs- und Abstammungsverfahren dazu; lassen Sie die Verfahrensart deshalb ausdrücklich in die Vollmacht schreiben.
 
-Kann eine Vollmacht vom deutschen Notar für einen Prozess verwendet werden? Diese Frage ist umstritten. Das Folgende ist die Auffassung der Autorin; eine ausdrückliche gesetzliche Regelung und eine verbindliche Gerichtsentscheidung dazu gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen. Art. 76 HMK spricht vom „Notar“ und erwähnt ausländische Notare nicht. Da eine apostillierte ausländische Notarurkunde nach dem Übereinkommen eine öffentliche Urkunde ist, lässt sich vertreten, dass sie mit türkischer Übersetzung diese Anforderung erfüllt. Bei einer Prozessvollmacht vom Konsulat stellt sich die Frage gar nicht.
+Kann eine Vollmacht vom deutschen Notar für einen Prozess verwendet werden? Diese Frage ist umstritten. Das Folgende ist meine eigene Auffassung; eine ausdrückliche gesetzliche Regelung und eine verbindliche Gerichtsentscheidung dazu gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen. Art. 76 HMK spricht vom „Notar“ und erwähnt ausländische Notare nicht. Da eine apostillierte ausländische Notarurkunde nach dem Übereinkommen eine öffentliche Urkunde ist, lässt sich vertreten, dass sie mit türkischer Übersetzung diese Anforderung erfüllt. Bei einer Prozessvollmacht vom Konsulat stellt sich die Frage gar nicht.
 
 ## Wie lange gilt die Vollmacht, wann erlischt sie?
 

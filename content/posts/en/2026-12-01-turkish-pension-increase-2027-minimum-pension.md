@@ -72,7 +72,7 @@ The statute is clear that the 23,552 TL floor does not apply to these partial pe
 
 Under Article 9 of Law No. 3201, a partial pension paid under an agreement is converted into a full pension from the first day of the month after you have bought back your periods abroad (borçlanma) and paid the debt in full. The debt is based on the number of days sufficient for a full pension shown in the foreign institution's record of service. Conditions and cost: [Turkish pension: buying back years abroad (borçlanma)](/en/publications/turkish-pension-buy-back-years-abroad).
 
-The author's assessment: a pension converted in this way is no longer a "partial pension granted under an agreement" and therefore falls outside the exception in Additional Article 19, so the floor applies to it. The statute does not say this expressly; it follows from reading the two provisions together. Whether buying back is worth it depends on your own figures.
+In my assessment, a pension converted in this way is no longer a "partial pension granted under an agreement" and therefore falls outside the exception in Additional Article 19, so the floor applies to it. The statute does not say this expressly; it follows from reading the two provisions together. Whether buying back is worth it depends on your own figures.
 
 ## Has the retirement age changed?
 

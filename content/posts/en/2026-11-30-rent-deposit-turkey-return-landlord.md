@@ -17,7 +17,7 @@ This is the position as of November 2026. According to the current text on mevzu
 
 The tenant only owes a deposit if the lease says so. For homes and roofed business premises it **may not exceed three months' rent** (Article 342(1) TBK). These special rules do not apply to property that by its nature is for temporary use and is let for six months or less, such as a holiday flat for one season (Article 339 TBK).
 
-Article 342 does not say what happens if a larger deposit was taken. In the author's assessment only the excess is void, the rest of the lease stands (Article 27(2) TBK), and the tenant can ask for the excess back.
+Article 342 does not say what happens if a larger deposit was taken. In my view only the excess is void, the rest of the lease stands (Article 27(2) TBK), and the tenant can ask for the excess back.
 
 ## Does the deposit have to go into a bank account?
 
@@ -62,7 +62,7 @@ One duty of the landlord is often overlooked. On handover he must inspect the pr
 
 **Enforcement without a judgment.** The tenant can also start proceedings at the enforcement office without a judgment (ilamsız takip). If the landlord objects to the payment order within seven days, the proceedings stop (Article 62 of the Enforcement and Bankruptcy Law No. 2004, İİK). The tenant can then sue to set the objection aside within one year of being served with it (itirazın iptali, Article 67 İİK).
 
-Article 18/B HUAK requires mediation "before a claim is brought". In the author's assessment it is therefore not required to start enforcement proceedings, but it is required before a claim under Article 67 İİK. Whether an application to the enforcement court to lift the objection (Article 68 İİK) is subject to mandatory mediation could not be confirmed by a Court of Cassation decision for this article.
+Article 18/B HUAK requires mediation "before a claim is brought". I therefore think it is not required to start enforcement proceedings, but it is required before a claim under Article 67 İİK. Whether an application to the enforcement court to lift the objection (Article 68 İİK) is subject to mandatory mediation could not be confirmed by a Court of Cassation decision for this article.
 
 ## The flat is sold: who returns the deposit?
 
@@ -74,11 +74,11 @@ If you sell a let flat, record in writing that the deposit was handed over to th
 
 ## Notes for landlords and tenants living abroad
 
-If you let your flat in Turkey, the calendar matters. If the deposit is at a bank, the three months run from the end of the lease (Article 342(3) TBK). Mediation is not mentioned there. Under Article 18/A(15) HUAK, time limits for losing a right do not run during mediation, but the law does not say whether the period in Article 342(3) is one of them. In the author's assessment it is safer to start enforcement proceedings before the three months expire and notify the bank.
+If you let your flat in Turkey, the calendar matters. If the deposit is at a bank, the three months run from the end of the lease (Article 342(3) TBK). Mediation is not mentioned there. Under Article 18/A(15) HUAK, time limits for losing a right do not run during mediation, but the law does not say whether the period in Article 342(3) is one of them. In my assessment it is safer to start enforcement proceedings before the three months expire and notify the bank.
 
 If you cannot be in Turkey for the handover, appoint someone in advance to take the flat back for you, draw up a handover record, take photographs and notify the tenant of defects immediately in writing (Article 335 TBK). You can take part in mediation in person or through your lawyer (Article 15(6) HUAK); the mediator informs you personally as well (Article 18/A(7)).
 
-This article assumes that Turkish law applies. Without a choice of law, Article 24(4) MÖHUK generally points to the law of the habitual residence of the party providing the characteristic performance, unless the circumstances as a whole show a closer connection with another law. This point is disputed: where the landlord lives in Germany or the Netherlands, there is neither an express statutory rule nor a binding court decision verified for this article on which law governs a lease of a flat in Turkey. The author recommends stating in the lease that Turkish law applies ([Article 24 MÖHUK](/en/publications/legislation/article-24-mohuk-choice-of-law-contracts)). Restrictions on deposits agreed in foreign currency are outside the scope of this article.
+This article assumes that Turkish law applies. Without a choice of law, Article 24(4) MÖHUK generally points to the law of the habitual residence of the party providing the characteristic performance, unless the circumstances as a whole show a closer connection with another law. This point is disputed: where the landlord lives in Germany or the Netherlands, there is neither an express statutory rule nor a binding court decision verified for this article on which law governs a lease of a flat in Turkey. I recommend stating in the lease that Turkish law applies ([Article 24 MÖHUK](/en/publications/legislation/article-24-mohuk-choice-of-law-contracts)). Restrictions on deposits agreed in foreign currency are outside the scope of this article.
 
 On unpaid rent and eviction: [tenant not paying rent](/en/publications/tenant-not-paying-rent-turkey-eviction) and [eviction undertaking](/en/publications/how-to-evict-a-tenant-in-turkey-undertaking).
 

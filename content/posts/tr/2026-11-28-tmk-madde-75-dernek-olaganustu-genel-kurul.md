@@ -37,7 +37,7 @@ Kanun başvurunun yazılı olmasını arar, başka bir şekil öngörmez. Başvu
 
 İkinci fıkra için bir üyenin başvurusu yeterlidir; beşte bir oranı aranmaz. Hâkim, genel kurulu toplantıya çağırmak üzere üç üyeyi görevlendirir. Görevlendirilen üyeler, Yönetmelik m. 15 uyarınca toplantı yerinde kimlik kontrolü ve toplantının açılması gibi bu maddede yönetim kuruluna verilen işleri yürütür. Aynı yol, yönetim kurulu üye sayısı boşalmalarla tamsayının yarısının altına düştüğünde ve genel kurul bir ay içinde çağrılmadığında da açıktır (TMK m. 84/2).
 
-Görevli mahkeme, kanunun açık ifadesi gereği sulh hukuk mahkemesidir. Bu iş HMK m. 382/2'deki çekişmesiz yargı işleri listesinde ayrıca sayılmamıştır ve yetkili yer için bu işe özgü bir hüküm yoktur; başvurudan önce bu noktanın somut olay için kontrol edilmesi gerekir. Yazarın değerlendirmesine göre yönetim kurulunun “çağırmadığı” an, Yönetmelikteki otuz günlük sürenin geçmesiyle belirlenebilir; kanunda bu konuda açık bir süre yoktur.
+Görevli mahkeme, kanunun açık ifadesi gereği sulh hukuk mahkemesidir. Bu iş HMK m. 382/2'deki çekişmesiz yargı işleri listesinde ayrıca sayılmamıştır ve yetkili yer için bu işe özgü bir hüküm yoktur; başvurudan önce bu noktanın somut olay için kontrol edilmesi gerekir. Bana göre yönetim kurulunun “çağırmadığı” an, Yönetmelikteki otuz günlük sürenin geçmesiyle belirlenebilir; kanunda bu konuda açık bir süre yoktur.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

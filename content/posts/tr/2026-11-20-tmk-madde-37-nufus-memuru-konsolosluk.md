@@ -45,7 +45,7 @@ Maddedeki ikinci görev, kayıtlardan örnek vermektir. Nüfus kayıt örneğini
 
 TMK m. 37/2 temsilciliklere nüfus memurluğu yetkisi "verilebilir" der. 5490 sayılı Kanun ise dış temsilcilikleri doğrudan nüfus hizmetlerini yürüten makamlar arasında sayar (m. 4/1) ve onlara aşağıda sayılan bildirim ve tescil görevlerini verir. Bakanlık, dış temsilciliklere dayanak belgelerini elektronik ortamda gönderme ya da tescil yetkisi verebilir (Ek m. 2/1). Dışişleri Bakanlığının talebi hâlinde büyükelçiliklerin konsolosluk şubeleri ile başkonsolosluklarda nüfus ve vatandaşlık işlemleri için nüfus personeli de görevlendirilebilir (Ek m. 2/2).
 
-Yazarın değerlendirmesi: Konsoloslukta yapılan nüfus işlemlerinin bugünkü ayrıntılı dayanağı 5490 sayılı Kanundur; TMK m. 37/2 bu yetkinin Medenî Kanundaki genel çerçevesidir. Hangi temsilciliğin hangi işlemi yaptığını başvurmadan önce o temsilcilikten öğrenmeniz gerekir.
+Benim okumam şu: Konsoloslukta yapılan nüfus işlemlerinin bugünkü ayrıntılı dayanağı 5490 sayılı Kanundur; TMK m. 37/2 bu yetkinin Medenî Kanundaki genel çerçevesidir. Hangi temsilciliğin hangi işlemi yaptığını başvurmadan önce o temsilcilikten öğrenmeniz gerekir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

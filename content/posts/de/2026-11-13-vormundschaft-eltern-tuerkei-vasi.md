@@ -34,7 +34,7 @@ Wer die Beschränkung beantragen darf, zählt das Gesetz nicht einzeln auf. Das 
 
 In dringenden Fällen kann das Gericht schon vor der Bestellung des Vormunds die Handlungsfähigkeit vorläufig entziehen und einen Vertreter bestellen (Art. 420). Die rechtskräftige Beschränkung wird am Wohnsitz und am Ort der Personenstandsregistrierung bekannt gemacht; gutgläubigen Dritten gegenüber wirkt sie erst ab der Bekanntmachung (Art. 410).
 
-**Wenn die Eltern im Ausland wohnen.** Diese Frage ist umstritten. Für einen türkischen Staatsangehörigen ohne Wohnsitz in der Türkei gibt es weder eine ausdrückliche gesetzliche Regelung noch eine bindende Gerichtsentscheidung; nach Einschätzung der Autorin richtet sich die Zuständigkeit nach Art. 41 MÖHUK. Welches Recht anzuwenden ist: [Art. 10 MÖHUK – Vormundschaft und Betreuung](/de/publikationen/gesetze/art-10-mohuk-vormundschaft-betreuung).
+**Wenn die Eltern im Ausland wohnen.** Diese Frage ist umstritten. Für einen türkischen Staatsangehörigen ohne Wohnsitz in der Türkei gibt es weder eine ausdrückliche gesetzliche Regelung noch eine bindende Gerichtsentscheidung; nach meiner Auffassung richtet sich die Zuständigkeit nach Art. 41 MÖHUK. Welches Recht anzuwenden ist: [Art. 10 MÖHUK – Vormundschaft und Betreuung](/de/publikationen/gesetze/art-10-mohuk-vormundschaft-betreuung).
 
 ## Wer wird Vormund?
 
@@ -50,7 +50,7 @@ Kein Gesetz schließt Personen mit Wohnsitz im Ausland aus; unter den Hinderungs
 
 Der Vormund erstellt ein Vermögensverzeichnis (Art. 438), legt der Vormundschaftsbehörde regelmäßig Bericht und Rechnung (Art. 464) und steht dem Betroffenen in allen persönlichen Angelegenheiten bei (Art. 447). Aus dem Ausland ist das schwer zu leisten.
 
-Eine bindende Entscheidung des Kassationshofs (Yargıtay) dazu, welches Gewicht der Wohnsitz im Ausland bei der Auswahl hat, war nicht auffindbar; die beiden folgenden Hinweise sind eine Einschätzung der Autorin. Lebt ein Geschwisterteil in der Türkei, ist zu erwarten, dass das Gericht nach Art. 414 eher ihn wählt. Möchten Sie trotzdem mitwirken, kann dem Gericht mit Ihrer Zustimmung die Bestellung mehrerer Vormünder (Art. 413 Abs. 2) vorgeschlagen werden.
+Eine bindende Entscheidung des Kassationshofs (Yargıtay) dazu, welches Gewicht der Wohnsitz im Ausland bei der Auswahl hat, war nicht auffindbar; die beiden folgenden Hinweise geben meine eigene Einschätzung wieder. Lebt ein Geschwisterteil in der Türkei, ist zu erwarten, dass das Gericht nach Art. 414 eher ihn wählt. Möchten Sie trotzdem mitwirken, kann dem Gericht mit Ihrer Zustimmung die Bestellung mehrerer Vormünder (Art. 413 Abs. 2) vorgeschlagen werden.
 
 ## Welche Geschäfte die Genehmigung des Gerichts brauchen
 
@@ -85,7 +85,7 @@ Nicht immer ist eine Beschränkung nötig:
 - **Pfleger (kayyım)** werden für einzelne Geschäfte oder die Vermögensverwaltung bestellt (Art. 403 Abs. 2); die Handlungsfähigkeit bleibt unberührt (Art. 458 Abs. 1). Kann ein Volljähriger wegen Krankheit oder Abwesenheit ein dringendes Geschäft nicht selbst erledigen, wird ein Vertretungspfleger bestellt (Art. 426 Nr. 1); kann er sein Vermögen nicht verwalten, ohne dass ein Grund für die Beschränkung vorliegt, ein Verwaltungspfleger (Art. 427 Nr. 2).
 - **Gesetzlicher Beirat (yasal danışman)** wird bestellt, wenn für eine Beschränkung kein ausreichender Grund besteht, die Person aber Schutz braucht. Bei den in Art. 429 genannten Geschäften, etwa Klageerhebung, Grundstückskauf und -verkauf, Darlehen, Schenkung und Bürgschaft, ist seine Stellungnahme einzuholen.
 
-Eine Vollmacht Ihrer Eltern scheint ein Ausweg zu sein. Soweit sich aus dem Vertrag oder der Natur des Geschäfts nichts anderes ergibt, erlischt der Auftrag aber mit dem Verlust der Handlungsfähigkeit des Vollmachtgebers (türkisches Obligationengesetz Nr. 6098, TBK Art. 513 Abs. 1). Nach Einschätzung der Autorin ersetzt eine Vollmacht deshalb nach Eintritt der Geschäftsunfähigkeit die Bestellung eines Vormunds nicht.
+Eine Vollmacht Ihrer Eltern scheint ein Ausweg zu sein. Soweit sich aus dem Vertrag oder der Natur des Geschäfts nichts anderes ergibt, erlischt der Auftrag aber mit dem Verlust der Handlungsfähigkeit des Vollmachtgebers (türkisches Obligationengesetz Nr. 6098, TBK Art. 513 Abs. 1). Meines Erachtens ersetzt eine Vollmacht deshalb nach Eintritt der Geschäftsunfähigkeit die Bestellung eines Vormunds nicht.
 
 ## Häufige Fragen
 

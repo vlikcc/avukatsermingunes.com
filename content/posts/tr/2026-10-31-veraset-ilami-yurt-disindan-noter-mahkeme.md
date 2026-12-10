@@ -52,7 +52,7 @@ Mirasçılık belgesi verilmesi bir çekişmesiz yargı işidir (HMK m. 382/2-c-
 
 **Yetkili mahkeme.** HMK m. 384’e göre, kanunda aksine hüküm yoksa talepte bulunan kişinin veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir. Mirasçılardan biri Türkiye’de oturuyorsa başvuru orada yapılabilir.
 
-Bütün mirasçılar yurt dışında oturuyorsa hangi mahkemenin yetkili olduğu kanunda açıkça düzenlenmemiştir. MÖHUK m. 43 mirasa ilişkin davalar için ölenin Türkiye’deki son yerleşim yeri mahkemesini, o yoksa terekeye dahil malların bulunduğu yer mahkemesini gösterir; bu kuralın bir dava olmayan mirasçılık belgesi talebine de uygulanıp uygulanmayacağı tartışmalıdır. Bu, yazarın değerlendirmesidir; somut başvuruda mahkemenin yetki konusunda nasıl karar vereceği kesin değildir.
+Bütün mirasçılar yurt dışında oturuyorsa hangi mahkemenin yetkili olduğu kanunda açıkça düzenlenmemiştir. MÖHUK m. 43 mirasa ilişkin davalar için ölenin Türkiye’deki son yerleşim yeri mahkemesini, o yoksa terekeye dahil malların bulunduğu yer mahkemesini gösterir; bu kuralın bir dava olmayan mirasçılık belgesi talebine de uygulanıp uygulanmayacağı bana göre tartışmalıdır; somut başvuruda mahkemenin yetki konusunda nasıl karar vereceği kesin değildir.
 
 **Vekille başvuru.** Türkiye’ye gelmeden başvurmak için Türkiye’deki bir avukata vekâletname verebilirsiniz. Vekâletnamenin Almanya’da nasıl düzenleneceği için [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname) yazısına bakabilirsiniz.
 
@@ -60,7 +60,7 @@ Bütün mirasçılar yurt dışında oturuyorsa hangi mahkemenin yetkili olduğu
 
 ## Almanya’da alınan Erbschein Türkiye’de kullanılabilir mi?
 
-Almanya’da mirasçılık belgesini (Erbschein) Nachlassgericht verir (BGB § 2353). Bu belgenin Türkiye’de, örneğin tapuda, doğrudan kullanılıp kullanılamayacağı ya da önce tanınması gerekip gerekmediği bu yazının kapsamı dışındadır. MÖHUK m. 50 vd. yabancı mahkeme ilamlarının tenfizini ve tanınmasını düzenler; çekişmesiz yargıda verilen bir mirasçılık belgesinin bu kapsamda olup olmadığı tartışmalıdır ve kanunda bu konuda açık bir hüküm yoktur. Yazarın değerlendirmesine göre Türkiye’deki bir işlem için Türk mirasçılık belgesi almak daha öngörülebilir bir yoldur. Almanya’da veya Hollanda’da hangi belgenin nasıl alınacağı o ülkenin hukukuna tabidir; bu konuda orada yetkili bir avukata ya da kuruma başvurmanız gerekir.
+Almanya’da mirasçılık belgesini (Erbschein) Nachlassgericht verir (BGB § 2353). Bu belgenin Türkiye’de, örneğin tapuda, doğrudan kullanılıp kullanılamayacağı ya da önce tanınması gerekip gerekmediği bu yazının kapsamı dışındadır. MÖHUK m. 50 vd. yabancı mahkeme ilamlarının tenfizini ve tanınmasını düzenler; çekişmesiz yargıda verilen bir mirasçılık belgesinin bu kapsamda olup olmadığı tartışmalıdır ve kanunda bu konuda açık bir hüküm yoktur. Bana göre Türkiye’deki bir işlem için Türk mirasçılık belgesi almak daha öngörülebilir bir yoldur. Almanya’da veya Hollanda’da hangi belgenin nasıl alınacağı o ülkenin hukukuna tabidir; bu konuda orada yetkili bir avukata ya da kuruma başvurmanız gerekir.
 
 Mirası reddetmeyi düşünüyorsanız ret süresi üç aydır ve yasal mirasçılar için kural olarak mirasbırakanın ölümünü öğrenmekle başlar (TMK m. 606); ayrıntılar [Türkiye’de mirasın reddi](/yayinlar/turkiyede-mirasin-reddi-yurt-disindan) yazısında. Genel bilgi için [Miras hukuku](/calisma-alanlari/miras-hukuku) sayfasına bakabilirsiniz.
 

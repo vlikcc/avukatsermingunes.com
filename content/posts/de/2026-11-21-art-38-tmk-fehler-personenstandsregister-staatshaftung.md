@@ -41,7 +41,7 @@ Nach der Begründung entspricht die Vorschrift Art. 37 des früheren Zivilgesetz
 
 Absatz 1 schafft zwei Rechtsbeziehungen: Schadensersatz zwischen Geschädigtem und Staat, Rückgriff zwischen Staat und Beamtem. Den Beamten selbst verklagen Sie nicht. Auch Art. 129 Abs. 5 der türkischen Verfassung bestimmt, dass Schadensersatzklagen wegen schuldhafter Amtshandlungen nur gegen die Verwaltung erhoben werden können, vorbehaltlich des Rückgriffs. Art. 13 des Beamtengesetzes Nr. 657 sagt dasselbe: Geklagt wird gegen die Behörde, nicht gegen das Personal.
 
-Der Wortlaut knüpft die Haftung des Staates nicht an ein Verschulden des Beamten; das Verschulden spielt nur für den Rückgriff eine Rolle. Einschätzung der Verfasserin: Nach dem Wortlaut muss der Geschädigte kein Verschulden des Beamten beweisen, sondern den Zusammenhang zwischen Registerführung und Schaden. Eine überprüfte Gerichtsentscheidung dazu führe ich nicht an.
+Der Wortlaut knüpft die Haftung des Staates nicht an ein Verschulden des Beamten; das Verschulden spielt nur für den Rückgriff eine Rolle. So lese ich die Vorschrift: Nach dem Wortlaut muss der Geschädigte kein Verschulden des Beamten beweisen, sondern den Zusammenhang zwischen Registerführung und Schaden. Eine überprüfte Gerichtsentscheidung dazu führe ich nicht an.
 
 ### Schäden „aus der Führung des Registers“
 
@@ -51,11 +51,11 @@ Die Berichtigung des Eintrags ist eine eigene Frage. Grundsätzlich braucht es e
 
 ### Zuständiges Gericht
 
-Absatz 2 nennt für beide Klagen das Gericht des Ortes, an dem das Register geführt wird. Welcher Gerichtszweig und welches Gericht sachlich zuständig ist, sagt die Vorschrift nicht. Einschätzung der Verfasserin: Art. 38 folgt demselben System wie Art. 1007 TMK zur Grundbuchhaftung; welches Gericht sachlich zuständig ist und gegen wen die Klage zu richten ist, sollte vor Klageerhebung für den konkreten Fall geklärt werden. Eine besondere Klagefrist enthält Art. 38 nicht; welche Verjährung gilt, ergibt sich aus dieser Vorschrift nicht.
+Absatz 2 nennt für beide Klagen das Gericht des Ortes, an dem das Register geführt wird. Welcher Gerichtszweig und welches Gericht sachlich zuständig ist, sagt die Vorschrift nicht. Meines Erachtens folgt Art. 38 demselben System wie Art. 1007 TMK zur Grundbuchhaftung; welches Gericht sachlich zuständig ist und gegen wen die Klage zu richten ist, sollte vor Klageerhebung für den konkreten Fall geklärt werden. Eine besondere Klagefrist enthält Art. 38 nicht; welche Verjährung gilt, ergibt sich aus dieser Vorschrift nicht.
 
 ## Wichtig für Türkinnen und Türken im Ausland
 
-Auch wer in Deutschland lebt, ist in der Türkei im Familienregister (aile kütüğü) eines bestimmten Stadtviertels oder Dorfes eingetragen (Gesetz Nr. 5490, Art. 7). Wird ein beim Konsulat gemeldetes Ereignis dort falsch eingetragen, liegt es nahe, als „Ort der Registerführung“ den Ort dieses Eintrags anzusehen; auch das ist eine Einschätzung der Verfasserin.
+Auch wer in Deutschland lebt, ist in der Türkei im Familienregister (aile kütüğü) eines bestimmten Stadtviertels oder Dorfes eingetragen (Gesetz Nr. 5490, Art. 7). Wird ein beim Konsulat gemeldetes Ereignis dort falsch eingetragen, liegt es nahe, als „Ort der Registerführung“ den Ort dieses Eintrags anzusehen; auch das ist meine Einschätzung.
 
 Zuerst sollte man klären, woher der Fehler stammt. Ist die deutsche Urkunde richtig und der türkische Eintrag falsch, geht es meist um eine Korrektur beim Standesamt oder eine Berichtigungsklage. Über Schadensersatz lässt sich erst danach sinnvoll sprechen. Zur Berichtigung des Geburtsdatums siehe [Geburtsdatum in der Türkei ändern](/de/publikationen/tuerkei-geburtsdatum-aendern-klage), zur Beweiskraft des Registerauszugs [Art. 36 TMK](/de/publikationen/gesetze/art-36-tmk-personenstandsregister-tuerkei).
 

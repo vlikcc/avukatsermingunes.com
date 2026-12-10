@@ -43,11 +43,11 @@ Yasal temsilci, velayet altındaki küçük için ana ve babadır; evlilik süre
 
 Ehliyetin genel hükümleriyle ilişkisine bakmak gerekir. Ayırt etme gücüne sahip küçükler ve kısıtlılar, kişiye sıkı sıkıya bağlı hakları kullanırken yasal temsilcinin rızasına ihtiyaç duymaz (m. 16/1). Nişanlanma için ise m. 118/2 rızayı açıkça arar. Ayırt etme gücü hiç bulunmayan kişinin fiilleri hukuki sonuç doğurmaz (m. 15); böyle biri nişanlanamaz.
 
-Rıza yoksa kanun "küçüğü veya kısıtlıyı bağlamaz" der. Lafız yalnızca korunan tarafı anar. Rıza gösterilmeden yapılan nişanlanmanın, onay verilinceye kadar askıda kaldığı ve ergin tarafın bu arada vaadinden dönüp dönemeyeceği kanunda açıkça düzenlenmemiştir. Bu yazarın değerlendirmesidir ve tartışmaya açıktır: gerekçe icazete imkân tanıdığından, onay verilirse nişan baştan itibaren geçerli sayılır; onay reddedilirse küçük bağlı olmaz.
+Rıza yoksa kanun "küçüğü veya kısıtlıyı bağlamaz" der. Lafız yalnızca korunan tarafı anar. Rıza gösterilmeden yapılan nişanlanmanın, onay verilinceye kadar askıda kaldığı ve ergin tarafın bu arada vaadinden dönüp dönemeyeceği kanunda açıkça düzenlenmemiştir. Bu konudaki değerlendirmem tartışmaya açıktır: gerekçe icazete imkân tanıdığından, onay verilirse nişan baştan itibaren geçerli sayılır; onay reddedilirse küçük bağlı olmaz.
 
 ### Nişanlanma yaşı
 
-TMK'da ayrı bir nişanlanma yaşı yoktur. Evlenme yaşı ise on yedidir; hâkim olağanüstü durumlarda ve pek önemli bir sebeple on altı yaşını doldurmuş kişinin evlenmesine izin verebilir (m. 124). Evlenme yaşına gelmemiş bir çocuğun yasal temsilcisinin rızasıyla nişanlanabilip nişanlanamayacağı kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır; kanunda açık bir hüküm ve bu yazıda aktarılabilecek bağlayıcı bir yargı kararı yoktur. Yazarın değerlendirmesine göre, m. 119 nedeniyle nişan zaten evlenmeye zorlamadığından, böyle bir nişan çocuğa evlenme yükümlülüğü getirmez ve evlenme için m. 124–126'daki şartların ayrıca gerçekleşmesi gerekir.
+TMK'da ayrı bir nişanlanma yaşı yoktur. Evlenme yaşı ise on yedidir; hâkim olağanüstü durumlarda ve pek önemli bir sebeple on altı yaşını doldurmuş kişinin evlenmesine izin verebilir (m. 124). Evlenme yaşına gelmemiş bir çocuğun yasal temsilcisinin rızasıyla nişanlanabilip nişanlanamayacağı kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır; kanunda açık bir hüküm ve bu yazıda aktarılabilecek bağlayıcı bir yargı kararı yoktur. Değerlendirmeme göre, m. 119 nedeniyle nişan zaten evlenmeye zorlamadığından, böyle bir nişan çocuğa evlenme yükümlülüğü getirmez ve evlenme için m. 124–126'daki şartların ayrıca gerçekleşmesi gerekir.
 
 ### Sonraki maddelerle ilişkisi
 
@@ -63,7 +63,7 @@ Bundan Almanya'da ya da Hollanda'da yaşayan aileler için şu sonuçlar çıkar
 - Millî hukukuna göre ehliyetsiz olan kişinin işlemin yapıldığı ülke hukukuna göre ehilse işlemle bağlı olacağı kuralı aile hukuku işlemlerine uygulanmaz (MÖHUK m. 9/2). Almanya'daki bir nişan bu kuralla Türk hukukunun yaş ve rıza şartlarının dışına çıkmaz.
 - Taraflardan biri yalnızca Alman veya Hollanda vatandaşıysa onun nişanlanma ehliyeti kendi millî hukukuna göre belirlenir (m. 12/1).
 
-Kanunun açıkça çözmediği iki nokta vardır; aşağıdakiler yazarın değerlendirmesidir. Birincisi, yasal temsilci rızasının m. 12/1'deki "ehliyet ve şartlar" kapsamında mı, m. 12/2'deki "hükümler" kapsamında mı nitelendirileceğidir; rıza nişanın kurulmasına ilişkin olduğundan birinci fıkraya girdiğini düşünüyorum. İkincisi şekildir: m. 12 şekilden söz etmez; hukuki işlemlerin şekline ilişkin genel kural m. 7'dir. Türk hukuku nişanlanma için şekil aramadığından bu sorunun Türk vatandaşları için pratik bir sonucu çoğu zaman olmaz.
+Kanunun açıkça çözmediği iki nokta vardır; aşağıda bunlara ilişkin kendi değerlendirmemi yazıyorum. Birincisi, yasal temsilci rızasının m. 12/1'deki "ehliyet ve şartlar" kapsamında mı, m. 12/2'deki "hükümler" kapsamında mı nitelendirileceğidir; rıza nişanın kurulmasına ilişkin olduğundan birinci fıkraya girdiğini düşünüyorum. İkincisi şekildir: m. 12 şekilden söz etmez; hukuki işlemlerin şekline ilişkin genel kural m. 7'dir. Türk hukuku nişanlanma için şekil aramadığından bu sorunun Türk vatandaşları için pratik bir sonucu çoğu zaman olmaz.
 
 Bu açıklamalar Türk mahkemesinin bakış açısıdır. Bir uyuşmazlık Almanya'da veya Hollanda'da görülürse o ülkenin mahkemesi kendi kanunlar ihtilâfı kurallarını uygular. Alman veya Hollanda hukukunun nişanlanmaya ilişkin hükümleri için o ülkede yetkili bir avukata başvurmanız gerekir.
 

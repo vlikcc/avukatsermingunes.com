@@ -23,17 +23,17 @@ Kanun “aldatma” kelimesini kullanmaz; özel boşanma sebebi olarak “zina�
 - **TMK m. 166/1'de** kanun belirli bir süre öngörmez. Davacı, evlilik birliğinin ortak hayatı sürdürmeleri kendilerinden beklenemeyecek derecede temelinden sarsıldığını ispat eder. Davacının kusuru daha ağırsa davalının itiraz hakkı vardır (TMK m. 166/2).
 - **Mal paylaşımında** kanun yalnızca “zina veya hayata kast nedeniyle boşanma hâlinde” hâkime kusurlu eşin artık değerdeki payını hakkaniyete uygun olarak azaltma ya da kaldırma yetkisi verir (TMK m. 236/2; paylaşmalı mal ayrılığında m. 252). Mal paylaşımının genel kurallarını [boşanmada mal paylaşımı](/yayinlar/bosanmada-mal-paylasimi-edinilmis-mallar) yazısında bulabilirsiniz.
 
-> Bu konu tartışmalıdır. Davanın yalnız TMK m. 166/1'e göre kabul edildiği, ama aldatma olaylarının da kusur olarak belirlendiği bir dosyada m. 236/2'nin uygulanıp uygulanamayacağı kanunda açıkça düzenlenmemiştir. Metin “zina … nedeniyle boşanma”dan söz ettiği için bu indirimden yararlanmak isteyen eşin davayı m. 161'e de dayandırmasının daha güvenli olduğu yazarın değerlendirmesidir; bu konuda bağlayıcı bir yargı kararı aktarılmamıştır.
+> Bu konu tartışmalıdır. Davanın yalnız TMK m. 166/1'e göre kabul edildiği, ama aldatma olaylarının da kusur olarak belirlendiği bir dosyada m. 236/2'nin uygulanıp uygulanamayacağı kanunda açıkça düzenlenmemiştir. Metin “zina … nedeniyle boşanma”dan söz ettiği için bu indirimden yararlanmak isteyen eşin davayı m. 161'e de dayandırmasının daha güvenli olduğunu düşünüyorum; ancak bu konuda bağlayıcı bir yargı kararı aktaramıyorum.
 
 ## Zina nedeniyle boşanma davası süresi ve af
 
 Dava hakkı, “boşanma sebebini öğrenmesinden başlayarak altı ay ve her hâlde zina eyleminin üzerinden beş yıl geçmekle” düşer (TMK m. 161/2). Bu süreler zamanaşımı değil, hak düşürücü süredir; hangisi önce dolarsa dava hakkı sona erer.
 
-**Altı ay**, aldatmayı öğrendiğiniz gün başlar. Şüphe duymak ile öğrenmek aynı şey değildir. Ne zaman öğrendiğinizi davalı eş tartışabileceğinden, öğrenme tarihini gösteren bilgi ve belgeleri baştan ayırmanızda yarar vardır. **Beş yıl**, zina eyleminin gerçekleştiği tarihten işler; olayı hiç öğrenmemiş olsanız da bu süre dolunca m. 161'e dayanılamaz. Birbirini izleyen birden çok eylem varsa her eylem için süre ayrıca hesaplanır; bu, kanundaki “zina eyleminin üzerinden” ifadesine dayanan yazarın değerlendirmesidir.
+**Altı ay**, aldatmayı öğrendiğiniz gün başlar. Şüphe duymak ile öğrenmek aynı şey değildir. Ne zaman öğrendiğinizi davalı eş tartışabileceğinden, öğrenme tarihini gösteren bilgi ve belgeleri baştan ayırmanızda yarar vardır. **Beş yıl**, zina eyleminin gerçekleştiği tarihten işler; olayı hiç öğrenmemiş olsanız da bu süre dolunca m. 161'e dayanılamaz. Birbirini izleyen birden çok eylem varsa her eylem için süre ayrıca hesaplanır; bu sonuca kanundaki “zina eyleminin üzerinden” ifadesinden hareketle ulaşıyorum.
 
 “Affeden tarafın dava hakkı yoktur.” (TMK m. 161/3). Affın nasıl olacağını kanun belirlemez; açık bir beyanla olabileceği gibi davranışlardan da çıkarılabilir. Aldatmayı öğrendikten sonra ortak hayatı sürdürmenin tek başına af sayılıp sayılmayacağı somut olayın koşullarına göre değerlendirilir; kanunda bu konuda bir ölçü yoktur.
 
-Altı ay veya beş yıl geçtiyse ya da af varsa aynı olayların m. 166/1 davasında evliliğin sarsıldığını gösteren olgular olarak ileri sürülüp sürülemeyeceği de kanunda açıkça düzenlenmemiştir. Bunun mümkün olduğu yazarın değerlendirmesidir; bu konuda doğrulanmış bir Yargıtay kararı aktarılmamıştır.
+Altı ay veya beş yıl geçtiyse ya da af varsa aynı olayların m. 166/1 davasında evliliğin sarsıldığını gösteren olgular olarak ileri sürülüp sürülemeyeceği de kanunda açıkça düzenlenmemiştir. Ben bunun mümkün olduğunu düşünüyorum; ancak bu konuda doğrulanmış bir Yargıtay kararına dayanamıyorum.
 
 ## Aldatmanın ispatı: hukuka aykırı delil yasağı
 
@@ -55,7 +55,7 @@ Aldatan eşin birlikte olduğu üçüncü kişiden tazminat istenip istenemeyece
 
 Kanun velayetin kime bırakılacağını boşanma sebebine ya da kusura bağlamaz. Mahkeme, boşanmaya karar verirken olanak bulundukça ana ve babayı dinler ve ana babanın haklarını, çocukla kişisel ilişkilerini düzenler (TMK m. 182/1). Kişisel ilişkinin düzenlenmesinde çocuğun özellikle sağlık, eğitim ve ahlâk bakımından yararları esas tutulur (TMK m. 182/3).
 
-Aldatmanın kendisi velayetin kaybı için kanunda sayılmış bir sebep değildir. Yazarın değerlendirmesine göre önemli olan, olayın çocuğun bakımına ve gelişimine somut bir etkisi olup olmadığıdır; bunu mahkeme her dosyada ayrıca inceler. Velayetin kime verildiğinde dikkate alınan ölçütleri [boşanmada velayet](/yayinlar/bosanmada-velayet-kime-verilir) yazısında anlattım.
+Aldatmanın kendisi velayetin kaybı için kanunda sayılmış bir sebep değildir. Bana göre önemli olan, olayın çocuğun bakımına ve gelişimine somut bir etkisi olup olmadığıdır; bunu mahkeme her dosyada ayrıca inceler. Velayetin kime verildiğinde dikkate alınan ölçütleri [boşanmada velayet](/yayinlar/bosanmada-velayet-kime-verilir) yazısında anlattım.
 
 ## Yurt dışında yaşıyorsanız: yetkili mahkeme ve uygulanacak hukuk
 

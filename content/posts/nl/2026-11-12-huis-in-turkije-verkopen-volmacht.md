@@ -68,7 +68,7 @@ De grondslag is herschreven bij wet nr. 7566 van 4 december 2025 en is sinds 19 
 
 De president mag het tarief verhogen tot het dubbele en verlagen tot een tiende (tarief I/20-a). Per november 2026 vermeldt de actuele tekst in UYAP Mevzuat 20 promille. De vergoeding van het kadaster (döner sermaye) komt daar los bij en wordt jaarlijks vastgesteld; vraag het bedrag op bij het kadasterkantoor.
 
-Wie betaalt de tapu-heffing? Volgens de wet wordt de heffing bij verkoop van beide partijen afzonderlijk geheven. In de praktijk verdelen partijen de kosten soms anders. Naar het oordeel van de auteur verandert zo'n onderlinge afspraak niets aan het feit dat de wet beide partijen tot betaling verplicht.
+Wie betaalt de tapu-heffing? Volgens de wet wordt de heffing bij verkoop van beide partijen afzonderlijk geheven. In de praktijk verdelen partijen de kosten soms anders. Naar mijn oordeel verandert zo'n onderlinge afspraak niets aan het feit dat de wet beide partijen tot betaling verplicht.
 
 ## Wat u vóór de verkoop moet nagaan
 
@@ -93,7 +93,7 @@ Verkoper en koper betalen elk 20 promille, dus elk 2 procent, samen 4 procent. D
 
 ### Hoe voorkom ik dat mijn gevolmachtigde verkoopt?
 
-U kunt de volmacht altijd intrekken (artikel 512 TBK). Een intrekking die bij het kadaster binnenkomt, wordt met datum, uur en minuut in het register van intrekkingen ingeschreven (artikel 77 Kadasterreglement), en de kadastereenheden controleren vóór de ondertekening of er een intrekking is (artikel 7 lid 2 van de regeling). Naar het oordeel van de auteur zorgt u er zo voor dat de intrekking zowel het kadaster als de gevolmachtigde bereikt: laat haar bij het consulaat opmaken en stel ook de gevolmachtigde ervan op de hoogte.
+U kunt de volmacht altijd intrekken (artikel 512 TBK). Een intrekking die bij het kadaster binnenkomt, wordt met datum, uur en minuut in het register van intrekkingen ingeschreven (artikel 77 Kadasterreglement), en de kadastereenheden controleren vóór de ondertekening of er een intrekking is (artikel 7 lid 2 van de regeling). Naar mijn oordeel zorgt u er zo voor dat de intrekking zowel het kadaster als de gevolmachtigde bereikt: laat haar bij het consulaat opmaken en stel ook de gevolmachtigde ervan op de hoogte.
 
 ## Bronnen
 

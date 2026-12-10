@@ -65,9 +65,9 @@ If the German judgment contains no custody ruling, there is no custody part to r
 
 Joint custody also matters in child abduction cases. A foreign court had ordered joint custody and given the right to determine the child's residence to the mother alone; the mother then moved to Turkey with the child. The Court of Cassation found no wrongful removal or retention in the circumstances of that case (**Yargıtay 2nd Civil Chamber, E. 2018/7114, K. 2018/13831, 29.11.2018**). See also [the Hague Convention and child abduction to Turkey](/en/publications/hague-convention-child-abduction-turkey).
 
-## The author's assessment
+## My assessment
 
-This section is neither statute nor settled case law; it is the author's assessment. On the judgments cited here, joint custody stands on the firmest ground where the parents agree; judgment 2017/13800 also stresses that the parents did not dispute it. If you are seeking joint custody, the protocol should state clearly where the child will live, how contact with the other parent works, who pays support, and which decisions (school, health, travel abroad) are taken jointly. For other topics, see [family law](/en/practice-areas/family-law).
+This section is neither statute nor settled case law; it is my own assessment. On the judgments cited here, joint custody stands on the firmest ground where the parents agree; judgment 2017/13800 also stresses that the parents did not dispute it. If you are seeking joint custody, the protocol should state clearly where the child will live, how contact with the other parent works, who pays support, and which decisions (school, health, travel abroad) are taken jointly. For other topics, see [family law](/en/practice-areas/family-law).
 
 ## Frequently asked questions
 

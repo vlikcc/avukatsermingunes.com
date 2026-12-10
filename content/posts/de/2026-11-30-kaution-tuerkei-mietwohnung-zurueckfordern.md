@@ -17,7 +17,7 @@ Stand: November 2026. Nach dem aktuellen Text auf mevzuat.gov.tr sind Art. 334, 
 
 Eine Kaution schuldet der Mieter nur, wenn sie im Vertrag vereinbart ist. Bei Wohnraum und überdachten Geschäftsräumen darf sie **drei Monatsmieten nicht übersteigen** (Art. 342 Abs. 1 TBK). Für Objekte, die ihrer Art nach nur vorübergehend genutzt und für höchstens sechs Monate vermietet werden, etwa eine Ferienwohnung für eine Saison, gelten diese Sondervorschriften nicht (Art. 339 TBK).
 
-Was mit einer höheren Kaution geschieht, regelt Art. 342 nicht ausdrücklich. Nach Einschätzung der Autorin ist nur der überschießende Teil unwirksam, der übrige Vertrag bleibt bestehen (Art. 27 Abs. 2 TBK), und der Mieter kann diesen Teil zurückverlangen.
+Was mit einer höheren Kaution geschieht, regelt Art. 342 nicht ausdrücklich. Meines Erachtens ist nur der überschießende Teil unwirksam, der übrige Vertrag bleibt bestehen (Art. 27 Abs. 2 TBK), und der Mieter kann diesen Teil zurückverlangen.
 
 ## Muss die Kaution auf ein Bankkonto?
 
@@ -62,7 +62,7 @@ Eine Pflicht des Vermieters wird oft übersehen. Er muss die Wohnung bei der Rü
 
 **Vollstreckung ohne Urteil.** Der Mieter kann beim Vollstreckungsamt auch ein Vollstreckungsverfahren ohne Titel (ilamsız takip) einleiten. Widerspricht der Vermieter dem Zahlungsbefehl binnen sieben Tagen, wird das Verfahren gestoppt (Art. 62 des Vollstreckungs- und Konkursgesetzes Nr. 2004, İİK). Der Mieter kann dann innerhalb eines Jahres ab Zustellung des Widerspruchs auf Aufhebung des Widerspruchs klagen (itirazın iptali, Art. 67 İİK).
 
-Art. 18/B HUAK verlangt die Mediation „vor Erhebung der Klage“. Nach Einschätzung der Autorin ist sie für die Einleitung der Vollstreckung daher nicht nötig, wohl aber vor der Klage nach Art. 67 İİK. Ob der Antrag auf Beseitigung des Widerspruchs beim Vollstreckungsgericht (Art. 68 İİK) unter die Pflichtschlichtung fällt, konnte für diesen Beitrag nicht anhand einer Entscheidung des Kassationshofs geklärt werden.
+Art. 18/B HUAK verlangt die Mediation „vor Erhebung der Klage“. Nach meiner Einschätzung ist sie für die Einleitung der Vollstreckung daher nicht nötig, wohl aber vor der Klage nach Art. 67 İİK. Ob der Antrag auf Beseitigung des Widerspruchs beim Vollstreckungsgericht (Art. 68 İİK) unter die Pflichtschlichtung fällt, konnte für diesen Beitrag nicht anhand einer Entscheidung des Kassationshofs geklärt werden.
 
 ## Der Vermieter wechselt: wer zahlt die Kaution zurück?
 
@@ -74,11 +74,11 @@ Verkaufen Sie eine vermietete Wohnung, halten Sie die Übergabe der Kaution an d
 
 ## Hinweise für Vermieter und Mieter, die im Ausland leben
 
-Wenn Sie Ihre Wohnung in der Türkei vermietet haben, kommt es auf den Kalender an. Liegt die Kaution bei der Bank, läuft die Dreimonatsfrist ab Vertragsende (Art. 342 Abs. 3 TBK). Die Mediation ist dort nicht genannt. Nach Art. 18/A Abs. 15 HUAK laufen Ausschlussfristen während der Mediation nicht; ob die Frist des Art. 342 Abs. 3 dazugehört, sagt das Gesetz nicht. Nach Einschätzung der Autorin ist es sicherer, vor Ablauf der drei Monate eine Vollstreckung einzuleiten und dies der Bank mitzuteilen.
+Wenn Sie Ihre Wohnung in der Türkei vermietet haben, kommt es auf den Kalender an. Liegt die Kaution bei der Bank, läuft die Dreimonatsfrist ab Vertragsende (Art. 342 Abs. 3 TBK). Die Mediation ist dort nicht genannt. Nach Art. 18/A Abs. 15 HUAK laufen Ausschlussfristen während der Mediation nicht; ob die Frist des Art. 342 Abs. 3 dazugehört, sagt das Gesetz nicht. Ich halte es für sicherer, vor Ablauf der drei Monate eine Vollstreckung einzuleiten und dies der Bank mitzuteilen.
 
 Können Sie bei der Rückgabe nicht in der Türkei sein, bestimmen Sie vorher eine Person, die die Wohnung für Sie abnimmt, ein Protokoll anfertigt, Fotos macht und dem Mieter Mängel sofort schriftlich mitteilt (Art. 335 TBK). An der Mediation können Sie persönlich oder durch Ihre Anwältin oder Ihren Anwalt teilnehmen (Art. 15 Abs. 6 HUAK); der Mediator informiert auch Sie selbst (Art. 18/A Abs. 7).
 
-Dieser Beitrag geht davon aus, dass türkisches Recht anwendbar ist. Fehlt eine Rechtswahl, stellt Art. 24 Abs. 4 MÖHUK grundsätzlich auf das Recht am gewöhnlichen Aufenthalt der Partei ab, die die charakteristische Leistung erbringt; besteht nach den gesamten Umständen eine engere Verbindung zu einem anderen Recht, gilt dieses. Diese Frage ist umstritten: Lebt der Vermieter in Deutschland oder den Niederlanden, gibt es für die Wohnung in der Türkei weder eine ausdrückliche gesetzliche Regel noch eine für diesen Beitrag geprüfte verbindliche Gerichtsentscheidung. Die Autorin empfiehlt, die Geltung türkischen Rechts im Vertrag festzuhalten ([Art. 24 MÖHUK](/de/publikationen/gesetze/art-24-mohuk-rechtswahl-vertrag)). Beschränkungen für Kautionen in Fremdwährung behandelt dieser Beitrag nicht.
+Dieser Beitrag geht davon aus, dass türkisches Recht anwendbar ist. Fehlt eine Rechtswahl, stellt Art. 24 Abs. 4 MÖHUK grundsätzlich auf das Recht am gewöhnlichen Aufenthalt der Partei ab, die die charakteristische Leistung erbringt; besteht nach den gesamten Umständen eine engere Verbindung zu einem anderen Recht, gilt dieses. Diese Frage ist umstritten: Lebt der Vermieter in Deutschland oder den Niederlanden, gibt es für die Wohnung in der Türkei weder eine ausdrückliche gesetzliche Regel noch eine für diesen Beitrag geprüfte verbindliche Gerichtsentscheidung. Ich empfehle, die Geltung türkischen Rechts im Vertrag festzuhalten ([Art. 24 MÖHUK](/de/publikationen/gesetze/art-24-mohuk-rechtswahl-vertrag)). Beschränkungen für Kautionen in Fremdwährung behandelt dieser Beitrag nicht.
 
 Zu Mietrückständen und Räumung: [Mieter zahlt keine Miete](/de/publikationen/mieter-zahlt-keine-miete-tuerkei-raeumung) und [Räumungsverpflichtung](/de/publikationen/mietvertrag-tuerkei-raeumungsverpflichtung-mieter).
 

@@ -45,7 +45,7 @@ Die Vorschrift entspricht Art. 80 und 80/A des alten Zivilgesetzbuchs, die unter
 
 Braucht man für die Änderung der Stiftungsurkunde (vakıf senedi) einen Gerichtsbeschluss? Eine allgemeine Vorschrift über „Urkundenänderungen“ enthält das TMK nicht. Es unterscheidet nach dem Gegenstand: Die nachträgliche Ergänzung von Mängeln der Urkunde fällt unter Art. 107 Abs. 2, Organisation, Verwaltung und Arbeitsweise unter Art. 112, Zweck, zweckgebundene Bedingungen und Stiftungsvermögen unter Art. 113. In allen drei Fällen entscheidet das Gericht.
 
-Viele Urkunden sehen ein „für Urkundenänderungen zuständiges Organ“ vor; auch Art. 13 der Stiftungsverordnung (Vakıflar Yönetmeliği) verwendet diesen Begriff. Bei einer Änderung nach Art. 113 ist der Beschluss dieses Organs der erste Schritt zum Antrag bei Gericht, nicht die Änderung selbst. Das folgt aus dem Wortlaut, der die Zweckänderung ausdrücklich dem Gericht zuweist, und ist eine Einschätzung der Verfasserin.
+Viele Urkunden sehen ein „für Urkundenänderungen zuständiges Organ“ vor; auch Art. 13 der Stiftungsverordnung (Vakıflar Yönetmeliği) verwendet diesen Begriff. Bei einer Änderung nach Art. 113 ist der Beschluss dieses Organs der erste Schritt zum Antrag bei Gericht, nicht die Änderung selbst. Das folgt aus dem Wortlaut, der die Zweckänderung ausdrücklich dem Gericht zuweist; so verstehe ich die Vorschrift.
 
 ### Zweckänderung ist strenger als Verwaltungsänderung
 
@@ -68,7 +68,7 @@ Nach Abs. 3 kann das Gericht bei rechtfertigenden Gründen erlauben, dass das ge
 
 Ein Grundstück, das in der Gründungsurkunde steht, braucht also die Genehmigung des Gerichts. Eine Wohnung, die die Stiftung später gekauft oder geschenkt bekommen hat, kann mit Gutachten und Organbeschluss verkauft werden. Erworbene oder getauschte Grundstücke melden die Stiftungsverwalter binnen eines Monats nach Eintragung im Grundbuch der Generaldirektion (Art. 12 Abs. 4 Stiftungsgesetz), mit dem Formular Ek-5 bei der Regionaldirektion (Art. 36 Stiftungsverordnung).
 
-Art. 113 Abs. 3 TMK gibt das Antragsrecht auch der Aufsichtsbehörde, Art. 12 Abs. 3 Stiftungsgesetz nennt nur die Stiftungsverwaltung. Wie beide Vorschriften zueinander stehen, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten; das Folgende ist die Auffassung der Verfasserin, eine verbindliche Gerichtsentscheidung dazu konnte für diesen Beitrag nicht geprüft werden. Welche Auffassung ein Gericht im Einzelfall vertritt, ist offen. Nach meiner Einschätzung regelt das Stiftungsgesetz den Antrag der Stiftung selbst und nimmt der Generaldirektion ihr Antragsrecht aus Art. 113 Abs. 3 TMK nicht.
+Art. 113 Abs. 3 TMK gibt das Antragsrecht auch der Aufsichtsbehörde, Art. 12 Abs. 3 Stiftungsgesetz nennt nur die Stiftungsverwaltung. Wie beide Vorschriften zueinander stehen, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten; das Folgende ist meine eigene Auffassung, eine verbindliche Gerichtsentscheidung dazu konnte ich nicht prüfen. Welche Auffassung ein Gericht im Einzelfall vertritt, ist offen. Nach meiner Einschätzung regelt das Stiftungsgesetz den Antrag der Stiftung selbst und nimmt der Generaldirektion ihr Antragsrecht aus Art. 113 Abs. 3 TMK nicht.
 
 Nicht zu verwechseln ist das mit der „Zweck- und Funktionsänderung“ nach Art. 14 und mit Art. 12 Abs. 2 des Stiftungsgesetzes. Diese Vorschriften geben dem Stiftungsrat (Vakıflar Meclisi) Befugnisse für die alten Stiftungsformen (mazbut, mülhak, cemaat, esnaf). Für die nach dem TMK errichteten „neuen Stiftungen“ führt der Weg zur Zweckänderung über Art. 113 TMK.
 

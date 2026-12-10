@@ -45,7 +45,7 @@ The article corresponds to Articles 80 and 80/A of the former Civil Code, which 
 
 Does changing a foundation deed (vakıf senedi) need a court order? The TMK has no general provision on "deed amendments". It sorts changes by subject: filling gaps in the deed after registration falls under Article 107(2), organisation, management and operation under Article 112, and purpose, conditions attached to it and assets under Article 113. In all three, the court decides.
 
-Many deeds name a "body authorised to amend the deed", and Article 13 of the Foundations Regulation (Vakıflar Yönetmeliği) uses the same term. For a change under Article 113, that body's resolution is the first step towards the court application, not the change itself. This follows from the wording, which expressly gives the power to change the purpose to the court, and is the author's assessment.
+Many deeds name a "body authorised to amend the deed", and Article 13 of the Foundations Regulation (Vakıflar Yönetmeliği) uses the same term. For a change under Article 113, that body's resolution is the first step towards the court application, not the change itself. I draw this from the wording, which expressly gives the power to change the purpose to the court.
 
 ### Changing the purpose is harder than changing the management
 
@@ -68,7 +68,7 @@ Under paragraph 3, the court may allow the dedicated assets to be exchanged for 
 
 So a plot of land listed in the founding deed needs the court's permission, while a flat the foundation later bought or received as a gift can be sold on a valuation report and a board resolution. Foundation managers must notify the General Directorate of property acquired or exchanged within one month of registration in the land register (Article 12(4) Foundations Law), using form Ek-5 at the regional directorate (Article 36 Foundations Regulation).
 
-Article 113(3) TMK gives the supervisory authority a right to apply as well, whereas Article 12(3) of the Foundations Law mentions only the foundation's management. How the two provisions relate is not expressly regulated. This point is disputed; what follows is the author's view, and no binding court decision on it could be reviewed for this article. It is not certain which view a court would take in a specific dispute. In my view, the Foundations Law governs the foundation's own application and does not take away the General Directorate's right to apply under Article 113(3) TMK.
+Article 113(3) TMK gives the supervisory authority a right to apply as well, whereas Article 12(3) of the Foundations Law mentions only the foundation's management. How the two provisions relate is not expressly regulated. This point is disputed; what follows is my own view, and I could not review a binding court decision on it for this article. It is not certain which view a court would take in a specific dispute. In my view, the Foundations Law governs the foundation's own application and does not take away the General Directorate's right to apply under Article 113(3) TMK.
 
 This should not be confused with the "change of purpose and function" in Article 14, or with Article 12(2), of the Foundations Law. Those provisions give powers to the Foundations Council (Vakıflar Meclisi) over the older types of foundation (mazbut, mülhak, cemaat, esnaf). For "new foundations" set up under the TMK, the route to a change of purpose is Article 113 TMK.
 

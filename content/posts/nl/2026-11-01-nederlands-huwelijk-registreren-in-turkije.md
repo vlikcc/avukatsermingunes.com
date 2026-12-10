@@ -22,7 +22,7 @@ De Turkse wet internationaal privaatrecht en procesrecht nr. 5718 (MÖHUK) split
 - Huwelijksbekwaamheid en huwelijksvoorwaarden worden voor elke partij beheerst door zijn of haar nationale recht op het moment van het huwelijk (artikel 13 lid 1 MÖHUK). Voor de Turkse echtgenoot is dat het TMK.
 - Op de vorm van het huwelijk is het recht van het land van voltrekking van toepassing (artikel 13 lid 2 MÖHUK). Een burgerlijk huwelijk bij de gemeente wordt wat de vorm betreft naar Nederlands recht beoordeeld.
 
-Naar het oordeel van de auteur moeten de woorden "in overeenstemming met het TMK" in artikel 24 van Wet nr. 5490 samen met artikel 13 MÖHUK worden gelezen: de bekwaamheid van de Turkse echtgenoot en de huwelijksbeletselen worden getoetst aan het TMK, de manier waarop het huwelijk is voltrokken aan het recht van de plaats van voltrekking. Meer over deze bepaling leest u in [Artikel 13 MÖHUK](/nl/publicaties/wetgeving/artikel-13-mohuk-huwelijk-algemene-gevolgen).
+Volgens mij moeten de woorden "in overeenstemming met het TMK" in artikel 24 van Wet nr. 5490 samen met artikel 13 MÖHUK worden gelezen: de bekwaamheid van de Turkse echtgenoot en de huwelijksbeletselen worden getoetst aan het TMK, de manier waarop het huwelijk is voltrokken aan het recht van de plaats van voltrekking. Meer over deze bepaling leest u in [Artikel 13 MÖHUK](/nl/publicaties/wetgeving/artikel-13-mohuk-huwelijk-algemene-gevolgen).
 
 Bij personen met een dubbele nationaliteit die ook Turks zijn, passen Turkse instanties Turks recht toe (artikel 4 lid 1 onder b MÖHUK). Zie ook [Artikel 4 MÖHUK](/nl/publicaties/wetgeving/artikel-4-mohuk-dubbele-nationaliteit-turkije).
 
@@ -65,10 +65,10 @@ Welke documenten de gemeente vraagt en hoe de procedure in Nederland verloopt, w
 Turkse instanties gaan bij alles wat een persoon betreft uit van het bevolkingsregister (artikel 10 van Wet nr. 5490). Zonder registratie staat u in Turkije als ongehuwd te boek. Dat speelt in deze situaties:
 
 - **Erfenis.** Overlijdt een van de echtgenoten, dan staat de langstlevende niet in het register. Is het register niet voldoende voor een verklaring van erfrecht, dan mag de notaris die niet afgeven (artikel 71/B Notariswet nr. 1512) en moet u naar het vredegerecht (sulh hukuk mahkemesi). Zie [Verklaring van erfrecht in Turkije](/nl/publicaties/verklaring-van-erfrecht-turkije).
-- **Echtscheiding.** Buitenlandse echtscheidingsuitspraken worden ingeschreven op grond van artikel 27/A van Wet nr. 5490. Naar het oordeel van de auteur moet het huwelijk zelf eerst in het register staan voordat het einde ervan kan worden ingeschreven; dat volgt uit de opbouw van de wet, niet uit een uitdrukkelijke regel.
+- **Echtscheiding.** Buitenlandse echtscheidingsuitspraken worden ingeschreven op grond van artikel 27/A van Wet nr. 5490. Naar mijn oordeel moet het huwelijk zelf eerst in het register staan voordat het einde ervan kan worden ingeschreven; dat volgt uit de opbouw van de wet, niet uit een uitdrukkelijke regel.
 - **Een nieuw huwelijk.** Trouwt iemand die in het Turkse register als ongehuwd staat opnieuw, dan is dat tweede huwelijk volgens artikel 145 lid 1 TMK absoluut nietig, omdat het eerste huwelijk nog bestaat. Een ontbrekende inschrijving maakt geen einde aan het eerste huwelijk.
 
-De huidige wettekst kent geen bestuurlijke boete voor echtgenoten die de termijn van 30 dagen missen. De boetes in artikel 68 gelden voor ambtenaren die niet op tijd melden en voor de adresmelding. Er is ook geen bepaling die een latere melding uitsluit of afhankelijk maakt van een rechterlijke uitspraak. Naar het oordeel van de auteur moet de melding ook na afloop van de termijn op grond van artikel 24 worden gedaan; vraag vooraf bij het consulaat of het dan extra documenten wil zien.
+De huidige wettekst kent geen bestuurlijke boete voor echtgenoten die de termijn van 30 dagen missen. De boetes in artikel 68 gelden voor ambtenaren die niet op tijd melden en voor de adresmelding. Er is ook geen bepaling die een latere melding uitsluit of afhankelijk maakt van een rechterlijke uitspraak. Ik denk dat de melding ook na afloop van de termijn op grond van artikel 24 moet worden gedaan; vraag vooraf bij het consulaat of het dan extra documenten wil zien.
 
 ## Na de registratie
 

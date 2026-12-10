@@ -41,7 +41,7 @@ According to the official reasoning, the article corresponds to Article 37 of th
 
 Paragraph 1 creates two relationships: compensation between you and the State, and recourse between the State and the official. You do not sue the official. Article 129(5) of the Turkish Constitution likewise says that damages claims for faults committed by officials in the exercise of their powers may only be brought against the administration, subject to recourse. Article 13 of Law No. 657 says the same: individuals sue the institution, not its staff.
 
-The wording does not make the State's liability depend on the official's fault; fault matters for recourse. In the author's assessment, the text means that you need not prove the official's fault, only the link between the keeping of the register and your loss. I do not cite a verified court decision on this point.
+The wording does not make the State's liability depend on the official's fault; fault matters for recourse. I read the text as meaning that you need not prove the official's fault, only the link between the keeping of the register and your loss. I do not cite a verified court decision on this point.
 
 ### Damage "arising from the keeping of the register"
 
@@ -51,11 +51,11 @@ Correcting the entry is a separate matter. As a rule it requires a court decisio
 
 ### Competent court
 
-Paragraph 2 names the court of the place where the register is kept for both claims. It does not say which branch of the judiciary or which court has subject-matter jurisdiction. In the author's assessment, Article 38 follows the same system as TMK Article 1007 on liability for the land register; which court has subject-matter jurisdiction and against whom the claim is directed should be determined for the specific case before filing. Article 38 sets no special time limit, and it does not say which limitation period applies.
+Paragraph 2 names the court of the place where the register is kept for both claims. It does not say which branch of the judiciary or which court has subject-matter jurisdiction. In my view, Article 38 follows the same system as TMK Article 1007 on liability for the land register; which court has subject-matter jurisdiction and against whom the claim is directed should be determined for the specific case before filing. Article 38 sets no special time limit, and it does not say which limitation period applies.
 
 ## Practical points for Turkish citizens living abroad
 
-Even if you live abroad, your Turkish record is kept in the family register (aile kütüğü) of a particular neighbourhood or village (Law No. 5490, Article 7). If an event you reported at the consulate was entered incorrectly there, the "place where the register is kept" can reasonably be read as the place of that record; this too is the author's assessment.
+Even if you live abroad, your Turkish record is kept in the family register (aile kütüğü) of a particular neighbourhood or village (Law No. 5490, Article 7). If an event you reported at the consulate was entered incorrectly there, the "place where the register is kept" can, in my assessment, reasonably be read as the place of that record.
 
 The first step is to find where the error comes from. If the foreign document is correct and the Turkish entry is wrong, the usual route is an application to the registry office or a correction case. Compensation is a question for afterwards, once the cost of the error is clear. For correcting a date of birth see [changing your date of birth in Turkey](/en/publications/change-date-of-birth-turkey-court-case); for the evidential value of the register extract see [Article 36 TMK](/en/publications/legislation/article-36-turkish-civil-code-civil-status-register).
 

@@ -43,7 +43,7 @@ A claim filed without mediation is dismissed on procedural grounds. The dismissa
 
 If the parties agree on reinstatement in mediation, they must set the start date, the amount of pay for the idle period and the amount of compensation payable if the employee is not taken back. If any of these is missing, no agreement is deemed reached (Law No. 4857, Article 21(7)). You may attend in person or through your lawyer (Law No. 7036, Article 3(18)). A party who misses the first meeting without a valid excuse is liable for half of the court costs the other side would otherwise have to pay, even if it wins the case (Article 3(12)).
 
-The Act provides no extension for the one-month and two-week periods. Missing them puts the reinstatement claim at serious risk of rejection; not leaving the application to the last day is the author's assessment.
+The Act provides no extension for the one-month and two-week periods. Missing them puts the reinstatement claim at serious risk of rejection; I would not leave the application to the last day.
 
 ## The claim, burden of proof and appeal
 
@@ -66,7 +66,7 @@ The Act does not say expressly whether gross or net wages are used or which paym
 
 ## If you have moved abroad or worked on a site abroad
 
-If you were dismissed while working in Turkey and then moved to Germany or the Netherlands, the time limits run as normal. The one-month period starts when you receive the notice, wherever you live. You may take part in mediation through your lawyer (Law No. 7036, Article 3(18)). For your claim against the employer, the court at the employer's residence is competent; Article 44 MÖHUK also gives jurisdiction to the Turkish court at your own residence or habitual residence in Turkey. More: [Article 44 MÖHUK](/en/publications/legislation/article-44-mohuk-employment-disputes-jurisdiction). If you win, the ten-working-day period to report back runs even while you are abroad; the author recommends applying in writing by a method that proves the date.
+If you were dismissed while working in Turkey and then moved to Germany or the Netherlands, the time limits run as normal. The one-month period starts when you receive the notice, wherever you live. You may take part in mediation through your lawyer (Law No. 7036, Article 3(18)). For your claim against the employer, the court at the employer's residence is competent; Article 44 MÖHUK also gives jurisdiction to the Turkish court at your own residence or habitual residence in Turkey. More: [Article 44 MÖHUK](/en/publications/legislation/article-44-mohuk-employment-disputes-jurisdiction). If you win, the ten-working-day period to report back runs even while you are abroad; I recommend applying in writing by a method that proves the date.
 
 If you work for a Turkish company on a site abroad, the first question is which law governs the contract. The parties may choose it, but the minimum protection given by the mandatory rules of the law of the habitual place of work is preserved (Private International and Procedural Law Act No. 5718, MÖHUK, Article 27(1), amended by Law No. 7550, in force since 4 June 2025). Without a choice, the law of the habitual place of work applies; working temporarily in another country does not make that country the habitual place of work (Article 27(2)). More: [Article 27 MÖHUK](/en/publications/legislation/article-27-mohuk-employment-contracts).
 

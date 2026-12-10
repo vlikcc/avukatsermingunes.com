@@ -34,7 +34,7 @@ Evde oturan kardeşin de evi kullanma hakkı vardır; soru, bu hakkı diğerleri
 
 > Bu konu tartışmalıdır. İntifadan men koşulu, kapsamı ve istisnaları kanunda açık bir hükümle düzenlenmemiştir; yargı kararlarına dayanır. Bu yazıda bu kararlar resmî veri tabanında doğrulanamadığı için karar künyesi verilmedi. Somut bir uyuşmazlıkta mahkemenin bu koşulu nasıl uygulayacağı kesin değildir.
 
-Yazarın değerlendirmesine göre intifadan meni göstermenin en açık yolu, evi kullanma ya da kullanım karşılığı isteğinizi kardeşinize yazılı bildirmek ve cevabı saklamaktır. Kilidin değiştirilmesi ya da evin kiraya verilip gelirin paylaşılmaması da önemlidir. Yalnızca yurt dışında olduğunuz için evi kullanamamış olmanız tek başına intifadan men sayılmayabilir.
+Kanaatimce intifadan meni göstermenin en açık yolu, evi kullanma ya da kullanım karşılığı isteğinizi kardeşinize yazılı bildirmek ve cevabı saklamaktır. Kilidin değiştirilmesi ya da evin kiraya verilip gelirin paylaşılmaması da önemlidir. Yalnızca yurt dışında olduğunuz için evi kullanamamış olmanız tek başına intifadan men sayılmayabilir.
 
 Kullanımı dava açmadan da düzenleyebilirsiniz. Paylı mülkiyette paydaşlar oybirliğiyle kullanma konusunda anlaşabilir (TMK m. 689); anlaşamazlarsa kullanma şeklini, gerekirse zaman veya yer itibarıyla bölerek hâkim belirler (TMK m. 693/2). Evi kiraya vermek paylı mülkiyette pay ve paydaş çoğunluğu ister (TMK m. 691/1); elbirliği mülkiyetinde yönetim işlerinde kural oybirliğidir (TMK m. 702/2).
 
@@ -42,7 +42,7 @@ Kullanımı dava açmadan da düzenleyebilirsiniz. Paylı mülkiyette paydaşlar
 
 Türkiye’de oturmuyor olmanız mirasçılık haklarınızı azaltmaz. Yurt dışından açılacak bir davada asıl soru, davayı kimin açacağıdır.
 
-Miras henüz paylaşılmadıysa ve tapuda elbirliği mülkiyeti duruyorsa mirasçılar terekeye ait haklar üzerinde birlikte tasarruf eder (TMK m. 640/2). Her mirasçı terekedeki hakların korunmasını isteyebilir ve sağlanan korumadan bütün mirasçılar yararlanır (TMK m. 640/4; ayrıca m. 702/4). Elbirliği sürerken bir mirasçının ecrimisilin yalnız kendine düşen kısmını tek başına dava edip edemeyeceği kanunda açıkça düzenlenmemiştir. Yazarın değerlendirmesine göre usulden ret riskini azaltan üç yol vardır:
+Miras henüz paylaşılmadıysa ve tapuda elbirliği mülkiyeti duruyorsa mirasçılar terekeye ait haklar üzerinde birlikte tasarruf eder (TMK m. 640/2). Her mirasçı terekedeki hakların korunmasını isteyebilir ve sağlanan korumadan bütün mirasçılar yararlanır (TMK m. 640/4; ayrıca m. 702/4). Elbirliği sürerken bir mirasçının ecrimisilin yalnız kendine düşen kısmını tek başına dava edip edemeyeceği kanunda açıkça düzenlenmemiştir. Bana göre usulden ret riskini azaltan üç yol vardır:
 
 1. Diğer mirasçılarla (oturan kardeş hariç) birlikte dava açmak,
 2. Sulh mahkemesinden miras ortaklığına temsilci atanmasını istemek (TMK m. 640/3),
@@ -63,7 +63,7 @@ Usulde iki kural önemlidir:
 - Zamanaşımı ileri sürülmedikçe hâkim bunu kendiliğinden göz önüne alamaz (TBK m. 161). Davalı kardeş zamanaşımı itirazında bulunmazsa daha eski dönem de hesaba girebilir.
 - Zamanaşımı dava açılmasıyla ya da icra takibiyle kesilir (TBK m. 154/2).
 
-Yazarın değerlendirmesine göre beklemek aleyhinizedir: Talep geriye doğru sınırlı bir dönem için kabul edildiğinden, geçen her ay en eski ayı kapsam dışına itebilir.
+Değerlendirmeme göre beklemek aleyhinizedir: Talep geriye doğru sınırlı bir dönem için kabul edildiğinden, geçen her ay en eski ayı kapsam dışına itebilir.
 
 ## Ecrimisil davasında arabuluculuk zorunlu mu?
 
@@ -74,15 +74,15 @@ HUAK m. 18/B/1, 1/9/2023’ten beri şu uyuşmazlıklarda dava açılmadan önce
 > c) 23/6/1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar.
 > ç) Komşu hakkından kaynaklanan uyuşmazlıklar.
 
-Ecrimisil bu listede sayılmaz; talep taşınmazın paylaştırılmasını değil, geçmiş kullanımın parasal karşılığını konu alır. Yazarın değerlendirmesine göre kendi başına açılan ecrimisil davası bu nedenle m. 18/B’nin metnine açıkça girmez. Bu, tartışmalı bir noktadır: Kanunda ecrimisil için açık bir hüküm yoktur ve bu yazıda bu konuda doğrulanmış bir yargı kararı incelenmedi. Kardeşler arasında bir kira sözleşmesi yapılmışsa uyuşmazlık (a) bendindeki kira ilişkisine girer ve arabuluculuk zorunludur.
+Ecrimisil bu listede sayılmaz; talep taşınmazın paylaştırılmasını değil, geçmiş kullanımın parasal karşılığını konu alır. Bence kendi başına açılan ecrimisil davası bu nedenle m. 18/B’nin metnine açıkça girmez. Bu, tartışmalı bir noktadır: Kanunda ecrimisil için açık bir hüküm yoktur ve bu yazıda bu konuda doğrulanmış bir yargı kararı incelenmedi. Kardeşler arasında bir kira sözleşmesi yapılmışsa uyuşmazlık (a) bendindeki kira ilişkisine girer ve arabuluculuk zorunludur.
 
-Arabuluculuğun dava şartı olduğu bir davada arabulucuya başvurmadan dava açılırsa dava usulden reddedilir (HUAK m. 18/A/2). Arabuluculuk, tarafların serbestçe tasarruf edebileceği uyuşmazlıklarda dava şartı olmasa da isteğe bağlı olarak kullanılabilir (HUAK m. 1/2). Yazarın değerlendirmesine göre evin paylaşılmasını da istiyorsanız ortaklığın giderilmesi için zaten zorunlu olan arabuluculuk görüşmesinde kullanım bedelini de konuşmak pratik bir yoldur.
+Arabuluculuğun dava şartı olduğu bir davada arabulucuya başvurmadan dava açılırsa dava usulden reddedilir (HUAK m. 18/A/2). Arabuluculuk, tarafların serbestçe tasarruf edebileceği uyuşmazlıklarda dava şartı olmasa da isteğe bağlı olarak kullanılabilir (HUAK m. 1/2). Kanaatimce evin paylaşılmasını da istiyorsanız ortaklığın giderilmesi için zaten zorunlu olan arabuluculuk görüşmesinde kullanım bedelini de konuşmak pratik bir yoldur.
 
 ## Görevli ve yetkili mahkeme, dava nasıl açılır?
 
 **Görevli mahkeme.** Sulh hukuk mahkemesinin görevleri HMK m. 4/1’de sayılmıştır (kira ilişkisi, paylaştırma ve ortaklığın giderilmesi, yalnız zilyetliğin korunması, kanunların sulh hukuka verdiği davalar); ecrimisil bu sayımda yoktur. Malvarlığı haklarına ilişkin davalarda, aksine düzenleme yoksa asliye hukuk mahkemesi görevlidir (HMK m. 2/1). Ecrimisil davası bu nedenle kural olarak asliye hukuk mahkemesinde açılır; taraflar arasında kira ilişkisi varsa sulh hukuk mahkemesine gider (HMK m. 4/1-a).
 
-**Yetkili mahkeme.** Genel yetkili mahkeme davalının, yani evde oturan kardeşin yerleşim yeri mahkemesidir (HMK m. 6/1). Haksız fiilden doğan davalarda haksız fiilin işlendiği yer mahkemesi de yetkilidir (HMK m. 16). Yazarın değerlendirmesine göre ecrimisil haksız fiile dayandırıldığında evin bulunduğu yer de bu kapsamda düşünülebilir; ama yetki konusunda ecrimisile özgü bir hüküm yoktur.
+**Yetkili mahkeme.** Genel yetkili mahkeme davalının, yani evde oturan kardeşin yerleşim yeri mahkemesidir (HMK m. 6/1). Haksız fiilden doğan davalarda haksız fiilin işlendiği yer mahkemesi de yetkilidir (HMK m. 16). Bana göre ecrimisil haksız fiile dayandırıldığında evin bulunduğu yer de bu kapsamda düşünülebilir; ama yetki konusunda ecrimisile özgü bir hüküm yoktur.
 
 **Belirsiz alacak davası kalktı.** Ecrimisilin tutarı dava açarken çoğu zaman tam bilinmez. HMK m. 107’deki belirsiz alacak davası 31/7/2026’dan beri yürürlükte değildir (7589 sayılı Kanun). Alacağın bir kısmını dava ederseniz talebinizi aynı davada bir defaya mahsus olmak üzere tahkikatın sonuna kadar artırabilirsiniz; artırılan kısım için de zamanaşımı dava tarihinden itibaren kesilmiş sayılır (HMK m. 109/4).
 
@@ -98,7 +98,7 @@ Kişiler arasında kanunda özel bir süre yoktur. Uygulamada dava tarihinden ge
 
 ### Ecrimisil davasında arabuluculuk zorunlu mu?
 
-HUAK m. 18/B ecrimisili adıyla saymaz. Yazarın değerlendirmesine göre kendi başına ecrimisil davası bu maddenin metnine girmez; kira sözleşmesi varsa durum farklıdır. Konu tartışmalıdır.
+HUAK m. 18/B ecrimisili adıyla saymaz. Kanaatimce kendi başına ecrimisil davası bu maddenin metnine girmez; kira sözleşmesi varsa durum farklıdır. Konu tartışmalıdır.
 
 ### Ecrimisil davası hangi mahkemede açılır?
 

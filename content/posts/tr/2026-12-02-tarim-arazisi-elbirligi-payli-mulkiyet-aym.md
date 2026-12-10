@@ -34,7 +34,7 @@ Mahkeme önce elbirliği ile paylı mülkiyetin farkını ortaya koydu. Elbirli�
 
 Anayasa Mahkemesi iptal için ayrı bir yürürlük tarihi belirlemedi. Anayasa m. 153'e göre iptal edilen hüküm, kararın Resmî Gazete'de yayımlandığı gün yürürlükten kalkar. mevzuat.gov.tr'deki 5403 sayılı Kanunun değişiklik tablosunda da yürürlük tarihi olarak **1/12/2026** yazılıdır ve iptal edilen ibare kanun metninden çıkarılmıştır.
 
-İptal kararları geriye yürümez (Anayasa m. 153). 1 Aralık 2026'dan önce verilmiş bir izin ret kararı kendiliğinden ortadan kalkmaz. Yazarın değerlendirmesine göre bu tarihten sonra yapılacak yeni bir başvuruda ve henüz karara bağlanmamış davalarda iptal edilen izin şartı artık uygulanamaz. Görülmekte olan bir davanız varsa bunu mahkemeye bildirmek yerinde olur.
+İptal kararları geriye yürümez (Anayasa m. 153). 1 Aralık 2026'dan önce verilmiş bir izin ret kararı kendiliğinden ortadan kalkmaz. Bence bu tarihten sonra yapılacak yeni bir başvuruda ve henüz karara bağlanmamış davalarda iptal edilen izin şartı artık uygulanamaz. Görülmekte olan bir davanız varsa bunu mahkemeye bildirmek yerinde olur.
 
 ## Hangi izinler devam ediyor?
 
@@ -57,13 +57,13 @@ Taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin u
 
 ### Tapuda yönetmelik sorunu
 
-Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmeliğin 8. maddesi, 8/12/2021 tarihli ve 31683 sayılı Resmî Gazete'de yayımlanan değişiklikle, elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesinde il veya ilçe tarım ve orman müdürlüğünün görüşünün alınmasını öngörmüştü. Bu hükmün kanuni dayanağı iptal edildi. Resmî Gazete'nin 25/11/2026–1/12/2026 sayılarında yönetmelikte karara uyum sağlayan bir değişiklik yayımlanmadı. Yazarın değerlendirmesine göre tapu müdürlükleri kanunda artık bulunmayan bir izni şart koşamaz; ancak idarenin uygulamayı hangi tarihte ve nasıl değiştireceği henüz belli değildir. İşlemden önce arazinin bulunduğu yerdeki tapu müdürlüğünden güncel uygulamayı sormanız yerinde olur.
+Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmeliğin 8. maddesi, 8/12/2021 tarihli ve 31683 sayılı Resmî Gazete'de yayımlanan değişiklikle, elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesinde il veya ilçe tarım ve orman müdürlüğünün görüşünün alınmasını öngörmüştü. Bu hükmün kanuni dayanağı iptal edildi. Resmî Gazete'nin 25/11/2026–1/12/2026 sayılarında yönetmelikte karara uyum sağlayan bir değişiklik yayımlanmadı. Kanaatimce tapu müdürlükleri kanunda artık bulunmayan bir izni şart koşamaz; ancak idarenin uygulamayı hangi tarihte ve nasıl değiştireceği henüz belli değildir. İşlemden önce arazinin bulunduğu yerdeki tapu müdürlüğünden güncel uygulamayı sormanız yerinde olur.
 
 ## Yurt dışında yaşayan mirasçılar için
 
 Mirasçılar farklı ülkelerde yaşıyorsa Türkiye'deki bir tarla yıllarca elbirliği mülkiyetinde kalabilir. Elbirliğinde her işlem için bütün mirasçıların birlikte hareket etmesi gerekir (TMK m. 640). Mirasçılardan biri ulaşılamaz durumdaysa ya da başka ülkede yaşıyorsa bu, işlemleri pratikte durdurur. Paylı mülkiyete geçince her mirasçının payı tapuda ayrı görünür.
 
-Dönüşüm işlemlerini Türkiye'ye gitmeden bir vekil aracılığıyla yaptırabilirsiniz. Vekâletnamede taşınmazın ada ve parsel bilgilerinin yanında paylı mülkiyete dönüştürme yetkisinin açıkça yazılması, yazarın değerlendirmesine göre, tapuda tartışmayı önler. Miras kalan taşınmazın intikali için [mirasta tapu intikali](/yayinlar/mirasta-tapu-intikali-yurt-disindan), satış yoluyla paylaşma için [ortaklığın giderilmesi davası](/yayinlar/ortakligin-giderilmesi-davasi-yurt-disindan) yazılarına, genel bilgi için [Gayrimenkul hukuku](/calisma-alanlari/gayrimenkul-hukuku) sayfasına bakabilirsiniz.
+Dönüşüm işlemlerini Türkiye'ye gitmeden bir vekil aracılığıyla yaptırabilirsiniz. Vekâletnamede taşınmazın ada ve parsel bilgilerinin yanında paylı mülkiyete dönüştürme yetkisinin açıkça yazılması, bana göre, tapuda tartışmayı önler. Miras kalan taşınmazın intikali için [mirasta tapu intikali](/yayinlar/mirasta-tapu-intikali-yurt-disindan), satış yoluyla paylaşma için [ortaklığın giderilmesi davası](/yayinlar/ortakligin-giderilmesi-davasi-yurt-disindan) yazılarına, genel bilgi için [Gayrimenkul hukuku](/calisma-alanlari/gayrimenkul-hukuku) sayfasına bakabilirsiniz.
 
 ## Sık sorulan sorular
 

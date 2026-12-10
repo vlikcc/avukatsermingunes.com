@@ -82,7 +82,7 @@ Der Lohngarantiefonds greift auch beim Konkordat: Vorzulegen sind der Beschluss 
 
 ## Gläubiger und frühere Arbeitnehmer in Deutschland
 
-Auch ein Abnehmer oder Lieferant in Deutschland oder ein früherer Arbeitnehmer, der heute in Deutschland lebt, meldet seine Forderung beim Konkursamt in der Türkei an. Für Gläubiger, die sehr weit entfernt oder im Ausland wohnen, kann die Anmeldefrist verlängert werden (Art. 219 İİK). Das Gesetz sagt nur „kann“. Nach Einschätzung der Autorin verlängert sich die Frist nicht von selbst; maßgeblich bleibt die Monatsfrist aus der Bekanntmachung.
+Auch ein Abnehmer oder Lieferant in Deutschland oder ein früherer Arbeitnehmer, der heute in Deutschland lebt, meldet seine Forderung beim Konkursamt in der Türkei an. Für Gläubiger, die sehr weit entfernt oder im Ausland wohnen, kann die Anmeldefrist verlängert werden (Art. 219 İİK). Das Gesetz sagt nur „kann“. Meines Erachtens verlängert sich die Frist nicht von selbst; maßgeblich bleibt die Monatsfrist aus der Bekanntmachung.
 
 Soll ein Anwalt in der Türkei die Anmeldung übernehmen, können Sie die Vollmacht beim türkischen Generalkonsulat erteilen; eine bei einem deutschen Notar errichtete Vollmacht braucht eine Apostille und eine Übersetzung ins Türkische. Einzelheiten: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei). Damit Beschlüsse Sie erreichen, geben Sie eine zustellungsfähige Anschrift an (Art. 223 Abs. 3).
 

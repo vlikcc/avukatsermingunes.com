@@ -77,7 +77,7 @@ Dit punt is omstreden. Voor de periode na de vernietiging bestaat geen uitdrukke
 
 **De mede-eigenaren worden het niet eens.** Een procedure tot opheffing van de mede-eigendom (ortaklığın giderilmesi) is een aparte weg; eerst moet mediation worden geprobeerd. Zie [erfenis in Turkije: huis verdelen](/nl/publicaties/erfenis-turkije-huis-verdelen). Voor verwante onderwerpen zie [vastgoedrecht](/nl/rechtsgebieden/vastgoedrecht) en de pagina [Turkije–Duitsland](/nl/turkije-duitsland).
 
-Eigendom en andere zakelijke rechten op onroerende zaken worden beheerst door het recht van het land waar de zaak zich bevindt op het moment van de rechtshandeling (art. 21 lid 1 van de Turkse wet op het internationaal privaatrecht, MÖHUK); voor een woning in Turkije is dat Turks recht. Dat ook het wettelijk voorkooprecht hieronder valt, volgt uit de plaats ervan in het TMK als beperking van de eigendom; dit is een uitleg en het oordeel van de auteur. Voor een voorkooprecht op een woning in Nederland of Duitsland kunt u terecht bij een advocaat die in dat land is toegelaten.
+Eigendom en andere zakelijke rechten op onroerende zaken worden beheerst door het recht van het land waar de zaak zich bevindt op het moment van de rechtshandeling (art. 21 lid 1 van de Turkse wet op het internationaal privaatrecht, MÖHUK); voor een woning in Turkije is dat Turks recht. Dat ook het wettelijk voorkooprecht hieronder valt, volgt uit de plaats ervan in het TMK als beperking van de eigendom; dit is mijn eigen uitleg en oordeel. Voor een voorkooprecht op een woning in Nederland of Duitsland kunt u terecht bij een advocaat die in dat land is toegelaten.
 
 ## Veelgestelde vragen
 

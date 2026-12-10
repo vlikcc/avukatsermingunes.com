@@ -49,11 +49,11 @@ De tekst omvat twee situaties: cadeaus tussen de verloofden en cadeaus van de ou
 
 Sieraden die familieleden en gasten opspelden, en cadeaus aan een lid van de andere familie in plaats van aan de verloofde, vallen buiten de tekst. Wat daarmee gebeurt, volgt niet uit artikel 122; de discussie over het goud van gasten staat in [Turkse verloving verbroken: wie houdt het goud?](/nl/publicaties/turkse-verloving-verbroken-goud-cadeaus).
 
-Wat er gebeurt als de gever overlijdt, regelt het artikel niet. Omdat erfgenamen de vorderingen van de erflater van rechtswege verkrijgen (artikel 599 TMK), gaat het recht om de cadeaus terug te vragen naar het oordeel van de auteur over op de erfgenamen.
+Wat er gebeurt als de gever overlijdt, regelt het artikel niet. Omdat erfgenamen de vorderingen van de erflater van rechtswege verkrijgen (artikel 599 TMK), gaat het recht om de cadeaus terug te vragen naar mijn oordeel over op de erfgenamen.
 
 ### "Buitengewone" cadeaus
 
-De wet definieert het begrip niet. Volgens de vaste praktijk van de 2e civiele kamer gelden alle gouden cadeaus, sieraden en juwelen (ziynet) behalve de verlovingsring (alyans) als buitengewoon. De verlovingsring is een gewoon cadeau en kan niet worden teruggevraagd. De kamer stelt ook dat gewone cadeaus en cadeaus die door dragen of gebruik slijten of opraken, niet terug hoeven. Voor andere cadeaus dan goud (een horloge, elektronica, geld) is de grens in de uitspraken niet per voorwerp besproken; naar het oordeel van de auteur hangt het af van de financiële situatie van de partijen en de waarde van het cadeau.
+De wet definieert het begrip niet. Volgens de vaste praktijk van de 2e civiele kamer gelden alle gouden cadeaus, sieraden en juwelen (ziynet) behalve de verlovingsring (alyans) als buitengewoon. De verlovingsring is een gewoon cadeau en kan niet worden teruggevraagd. De kamer stelt ook dat gewone cadeaus en cadeaus die door dragen of gebruik slijten of opraken, niet terug hoeven. Voor andere cadeaus dan goud (een horloge, elektronica, geld) is de grens in de uitspraken niet per voorwerp besproken; ik denk dat het afhangt van de financiële situatie van de partijen en de waarde van het cadeau.
 
 ### In natura, naar soort, ongerechtvaardigde verrijking
 
@@ -65,7 +65,7 @@ Het tweede lid legt een volgorde vast:
 
 Bij een uitspraak die "in natura, anders de waarde" toewees en de stap "naar soort" oversloeg, maakte de 2e civiele kamer dat tot een van de vernietigingsgronden.
 
-De verwijzing naar het verrijkingsrecht brengt nog een punt mee. Volgens artikel 79 lid 1 TBK hoeft de verrijkte niet terug te geven wat hij aantoonbaar niet meer heeft; heeft hij het niet te goeder trouw weggegeven, of moest hij bij het weggeven rekening houden met een teruggaveplicht, dan moet hij alles teruggeven (lid 2). Wie een cadeau verkoopt of uitgeeft nadat de verloving is geëindigd, moest naar het oordeel van de auteur met teruggave rekening houden en is dus voor het geheel aansprakelijk. Dit punt is omstreden: de wet bevat voor artikel 122 geen bijzondere regel en een gecontroleerde uitspraak van het Hof van Cassatie hierover is niet beschikbaar. Hoe een rechter zou beslissen, staat niet vast.
+De verwijzing naar het verrijkingsrecht brengt nog een punt mee. Volgens artikel 79 lid 1 TBK hoeft de verrijkte niet terug te geven wat hij aantoonbaar niet meer heeft; heeft hij het niet te goeder trouw weggegeven, of moest hij bij het weggeven rekening houden met een teruggaveplicht, dan moet hij alles teruggeven (lid 2). Wie een cadeau verkoopt of uitgeeft nadat de verloving is geëindigd, moest naar mijn oordeel met teruggave rekening houden en is dus voor het geheel aansprakelijk. Dit punt is omstreden: de wet bevat voor artikel 122 geen bijzondere regel en een gecontroleerde uitspraak van het Hof van Cassatie hierover is niet beschikbaar. Hoe een rechter zou beslissen, staat niet vast.
 
 ### Verjaring en bevoegde rechter
 

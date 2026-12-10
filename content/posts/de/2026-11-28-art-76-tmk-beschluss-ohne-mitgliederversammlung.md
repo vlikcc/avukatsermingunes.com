@@ -49,7 +49,7 @@ Diese Frage ist umstritten. Das Gesetz verlangt die Mitwirkung aller Mitglieder,
 
 ### Kein Ersatz für die ordentliche Versammlung
 
-Der Verein muss seine ordentliche Mitgliederversammlung zum Satzungstermin und spätestens alle drei Jahre abhalten ([Art. 74 TMK](/de/publikationen/gesetze/art-74-tmk-ordentliche-mitgliederversammlung-verein)). Ein Beschluss nach Art. 76 erfüllt diese Pflicht nicht. Fällt die ordentliche Versammlung zweimal hintereinander aus, endet der Verein von selbst (Art. 87 Abs. 1 Nr. 5 TMK). Da auch diese Beschlüsse Beschlüsse der Mitgliederversammlung sind, steht nach Einschätzung der Autorin bei Gesetzes- oder Satzungsverstößen die Anfechtung nach Art. 83 offen; eine eigene Regel dazu enthält das Gesetz nicht.
+Der Verein muss seine ordentliche Mitgliederversammlung zum Satzungstermin und spätestens alle drei Jahre abhalten ([Art. 74 TMK](/de/publikationen/gesetze/art-74-tmk-ordentliche-mitgliederversammlung-verein)). Ein Beschluss nach Art. 76 erfüllt diese Pflicht nicht. Fällt die ordentliche Versammlung zweimal hintereinander aus, endet der Verein von selbst (Art. 87 Abs. 1 Nr. 5 TMK). Da auch diese Beschlüsse Beschlüsse der Mitgliederversammlung sind, steht meines Erachtens bei Gesetzes- oder Satzungsverstößen die Anfechtung nach Art. 83 offen; eine eigene Regel dazu enthält das Gesetz nicht.
 
 ## Was im Ausland lebende Türkinnen und Türken beachten sollten
 

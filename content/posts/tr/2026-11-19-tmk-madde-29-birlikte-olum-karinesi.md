@@ -47,7 +47,7 @@ Mirasçı olabilmek için mirasbırakanın ölümü anında mirasa ehil olarak s
 
 Bir anne ile evli ve çocuklu oğlunun aynı kazada öldüğünü düşünün. Oğul anneden sonra ölmüşse, önce anneye mirasçı olur; annesinden gelen pay da oğlun terekesine girer ve oradan oğlun eşine ve çocuklarına geçer. Oğlun eşi, altsoyla birlikte mirasın dörtte birini alır (TMK m. 499/1). Oğlun annesinden önce öldüğü ya da ikisinin aynı anda ölmüş sayıldığı durumda ise oğul anneye mirasçı olamaz. Annenin mirasındaki onun payını kendi altsoyu alır (m. 495/3). Bu durumda oğlun eşi, kayınvalidesinin mirasından dolaylı yoldan da pay alamaz. Oğlun hiç çocuğu yoksa, annenin mirası annenin diğer mirasçılarına kalır.
 
-Burada bir ayrıntıya dikkat edin. TMK m. 495/3 "mirasbırakandan önce ölmüş olan çocuklar" için halefiyetten söz eder; aynı anda ölmüş sayılan çocuk için kanunda açık bir hüküm yoktur. Yazarın değerlendirmesine göre bu çocuk da mirasın açıldığı anda sağ olmadığından (m. 580/1) altsoyu halefiyet yoluyla onun yerini alır; somut bir davada mahkemenin değerlendirmesi farklı olabilir.
+Burada bir ayrıntıya dikkat edin. TMK m. 495/3 "mirasbırakandan önce ölmüş olan çocuklar" için halefiyetten söz eder; aynı anda ölmüş sayılan çocuk için kanunda açık bir hüküm yoktur. Değerlendirmeme göre bu çocuk da mirasın açıldığı anda sağ olmadığından (m. 580/1) altsoyu halefiyet yoluyla onun yerini alır; somut bir davada mahkemenin değerlendirmesi farklı olabilir.
 
 Aynı mantık vasiyet için de geçerlidir: vasiyet alacaklısı olabilmek için de mirasbırakanın ölümü anında sağ olmak gerekir (m. 581/1). Mirasbırakanla birlikte ölmüş sayılan vasiyet alacaklısı bu şartı karşılamaz.
 
@@ -55,7 +55,7 @@ Aynı mantık vasiyet için de geçerlidir: vasiyet alacaklısı olabilmek için
 
 ### Kaza yurt dışında olduysa
 
-Türk vatandaşlarının yurt dışındaki ölümleri dış temsilciliklerin bildirimiyle Türk nüfus kaydına işlenir; dış temsilcilikler olaydan haberdar oldukları tarihten itibaren on gün içinde bildirimle yükümlüdür (5490 s. Nüfus Hizmetleri Kanunu m. 31/1). Ölüm sırasına ilişkin asıl deliller ise çoğu zaman olayın olduğu ülkededir: hastane kayıtları, kurtarma ekiplerinin tutanakları, savcılık ya da polis dosyaları. Bunları Türk mahkemesinde kullanmak için yabancı resmî belgenin onayı (HMK m. 224; apostil) ve tercümesi (HMK m. 223) gerekir. Belgeleri olaydan sonra erken dönemde istemek, sonradan ulaşmaya çalışmaktan kolaydır; bu bir yazar önerisidir.
+Türk vatandaşlarının yurt dışındaki ölümleri dış temsilciliklerin bildirimiyle Türk nüfus kaydına işlenir; dış temsilcilikler olaydan haberdar oldukları tarihten itibaren on gün içinde bildirimle yükümlüdür (5490 s. Nüfus Hizmetleri Kanunu m. 31/1). Ölüm sırasına ilişkin asıl deliller ise çoğu zaman olayın olduğu ülkededir: hastane kayıtları, kurtarma ekiplerinin tutanakları, savcılık ya da polis dosyaları. Bunları Türk mahkemesinde kullanmak için yabancı resmî belgenin onayı (HMK m. 224; apostil) ve tercümesi (HMK m. 223) gerekir. Belgeleri olaydan sonra erken dönemde istemek, sonradan ulaşmaya çalışmaktan kolaydır; bu yüzden erken istemenizi öneririm.
 
 ### Hangi hukuk uygulanır
 

@@ -47,7 +47,7 @@ The law requires the application to be in writing and sets no other form. State 
 
 Under the second paragraph, an application by one member is enough; the one-fifth threshold no longer applies. The judge appoints three members to call the general assembly. Under Article 15 of the Regulation, they take over the tasks that article gives the board, such as checking identity documents at the venue and opening the meeting. The same route is open when vacancies reduce the board below half its full size and the general assembly is not called within a month (Article 84(2) TMK).
 
-By the express wording of the article, the competent court is the civil court of peace (sulh hukuk mahkemesi). This matter is not listed separately among the non-contentious matters in Article 382(2) of the Code of Civil Procedure No. 6100 (HMK), and there is no specific rule on which court has territorial jurisdiction; this should be checked for the individual case before applying. In the author's view, the point at which the board "does not call" the meeting can be measured against the thirty-day period in the Regulation; the Act itself sets no time limit.
+By the express wording of the article, the competent court is the civil court of peace (sulh hukuk mahkemesi). This matter is not listed separately among the non-contentious matters in Article 382(2) of the Code of Civil Procedure No. 6100 (HMK), and there is no specific rule on which court has territorial jurisdiction; this should be checked for the individual case before applying. I think the point at which the board "does not call" the meeting can be measured against the thirty-day period in the Regulation; the Act itself sets no time limit.
 
 ## What Turkish citizens living abroad should know
 

@@ -56,7 +56,7 @@ Nach der Meldung wird der Verein aus dem Vereinsregister (dernekler kütüğü) 
 
 ### Kann die Satzung das Auflösungsrecht beschränken?
 
-Die Frage ist umstritten. Das Folgende ist eine Auffassung; das Gesetz regelt den Punkt nicht ausdrücklich, und für diesen Beitrag wurde keine bindende Gerichtsentscheidung gefunden. Welche Auffassung ein Gericht im Einzelfall übernimmt, ist offen. Nach Auffassung der Verfasserin kann die Satzung wegen des Wortes „jederzeit“ und des Übertragungsverbots in der Begründung der Mitgliederversammlung das Auflösungsrecht weder nehmen noch einem anderen Organ zuweisen. Ob die Satzung eine höhere Mehrheit als zwei Drittel nach Art. 81 vorschreiben darf, ist im Gesetz ebenfalls nicht ausdrücklich geregelt.
+Die Frage ist umstritten. Das Folgende ist eine Auffassung; das Gesetz regelt den Punkt nicht ausdrücklich, und für diesen Beitrag wurde keine bindende Gerichtsentscheidung gefunden. Welche Auffassung ein Gericht im Einzelfall übernimmt, ist offen. Nach meiner Auffassung kann die Satzung wegen des Wortes „jederzeit“ und des Übertragungsverbots in der Begründung der Mitgliederversammlung das Auflösungsrecht weder nehmen noch einem anderen Organ zuweisen. Ob die Satzung eine höhere Mehrheit als zwei Drittel nach Art. 81 vorschreiben darf, ist im Gesetz ebenfalls nicht ausdrücklich geregelt.
 
 ## Wichtig für Mitglieder im Ausland
 

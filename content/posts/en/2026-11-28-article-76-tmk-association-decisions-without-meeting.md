@@ -49,7 +49,7 @@ This point is disputed. The law requires all members to take part, but does not 
 
 ### No substitute for the ordinary meeting
 
-The association must hold its ordinary general meeting at the time set in its statute and at least once every three years ([Article 74 TMK](/en/publications/legislation/article-74-tmk-ordinary-general-meeting-association)). A decision under Article 76 does not satisfy that duty. If the ordinary meeting fails to take place twice in a row, the association ends automatically (Article 87(1)(5) TMK). Since these decisions are still decisions of the general assembly, in the author's view the annulment action under Article 83 is open against them where they breach the law or the statute; the Act has no separate provision on this.
+The association must hold its ordinary general meeting at the time set in its statute and at least once every three years ([Article 74 TMK](/en/publications/legislation/article-74-tmk-ordinary-general-meeting-association)). A decision under Article 76 does not satisfy that duty. If the ordinary meeting fails to take place twice in a row, the association ends automatically (Article 87(1)(5) TMK). Since these decisions are still decisions of the general assembly, I believe the annulment action under Article 83 is open against them where they breach the law or the statute; the Act has no separate provision on this.
 
 ## What Turkish citizens living abroad should know
 

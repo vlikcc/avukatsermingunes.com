@@ -59,7 +59,7 @@ Erbe kann nur sein, wer beim Tod des Erblassers erbfähig am Leben ist (Art. 580
 
 Nehmen wir an, eine Mutter und ihr verheirateter Sohn, der selbst Kinder hat, sterben beim selben Unfall. Hat der Sohn die Mutter überlebt, erbt er zunächst von ihr. Ihr Anteil fällt in seinen Nachlass und geht von dort an seine Ehefrau und seine Kinder; die Ehefrau erhält neben Abkömmlingen ein Viertel (Art. 499 Nr. 1 TMK). Ist der Sohn vor der Mutter gestorben oder gelten beide als gleichzeitig verstorben, erbt er nicht von ihr. Seinen Anteil am Nachlass der Mutter erhalten seine Abkömmlinge (Art. 495 Abs. 3). Die Ehefrau des Sohnes bekommt dann auch mittelbar nichts aus dem Nachlass der Schwiegermutter. Hatte der Sohn keine Kinder, fällt der Nachlass der Mutter an ihre übrigen Erben.
 
-Art. 495 Abs. 3 TMK spricht vom Eintritt der Abkömmlinge für Kinder, die „vor dem Erblasser gestorben“ sind. Für ein Kind, das als gleichzeitig verstorben gilt, enthält das Gesetz keine ausdrückliche Regel. Nach Einschätzung der Autorin treten seine Abkömmlinge auch dann an seine Stelle, weil das Kind beim Erbfall nicht am Leben war (Art. 580 Abs. 1); ein Gericht kann das im Einzelfall anders sehen.
+Art. 495 Abs. 3 TMK spricht vom Eintritt der Abkömmlinge für Kinder, die „vor dem Erblasser gestorben“ sind. Für ein Kind, das als gleichzeitig verstorben gilt, enthält das Gesetz keine ausdrückliche Regel. Meines Erachtens treten seine Abkömmlinge auch dann an seine Stelle, weil das Kind beim Erbfall nicht am Leben war (Art. 580 Abs. 1); ein Gericht kann das im Einzelfall anders sehen.
 
 Dasselbe gilt für Vermächtnisse: Vermächtnisnehmer kann nur sein, wer beim Tod des Erblassers lebt (Art. 581 Abs. 1). Wer als gleichzeitig mit dem Erblasser verstorben gilt, erfüllt diese Voraussetzung nicht.
 
@@ -67,7 +67,7 @@ Dasselbe gilt für Vermächtnisse: Vermächtnisnehmer kann nur sein, wer beim To
 
 ### Unfall im Ausland
 
-Stirbt ein türkischer Staatsangehöriger im Ausland, wird der Tod über die Auslandsvertretung im türkischen Personenstandsregister eingetragen; die Auslandsvertretung muss den Tod binnen zehn Tagen ab Kenntnis melden (Art. 31 Abs. 1 Personenstandsgesetz Nr. 5490). Die eigentlichen Beweise für die Reihenfolge liegen aber meist im Unfallland: Krankenhausakten, Einsatzberichte, Polizei- oder Staatsanwaltschaftsakten. Damit ein türkisches Gericht ausländische öffentliche Urkunden als solche anerkennt, brauchen sie eine Beglaubigung (Art. 224 HMK; Apostille) und eine Übersetzung (Art. 223 HMK). Die Unterlagen früh nach dem Unfall anzufordern ist einfacher, als sie später zu beschaffen; das ist eine Empfehlung der Autorin.
+Stirbt ein türkischer Staatsangehöriger im Ausland, wird der Tod über die Auslandsvertretung im türkischen Personenstandsregister eingetragen; die Auslandsvertretung muss den Tod binnen zehn Tagen ab Kenntnis melden (Art. 31 Abs. 1 Personenstandsgesetz Nr. 5490). Die eigentlichen Beweise für die Reihenfolge liegen aber meist im Unfallland: Krankenhausakten, Einsatzberichte, Polizei- oder Staatsanwaltschaftsakten. Damit ein türkisches Gericht ausländische öffentliche Urkunden als solche anerkennt, brauchen sie eine Beglaubigung (Art. 224 HMK; Apostille) und eine Übersetzung (Art. 223 HMK). Ich empfehle, die Unterlagen früh nach dem Unfall anzufordern; das ist einfacher, als sie später zu beschaffen.
 
 ### Welches Recht gilt
 

@@ -55,7 +55,7 @@ In Duitsland maken echtgenoten vaak samen één testament (gemeinschaftliches Te
 
 Het Turks Burgerlijk Wetboek regelt het gemeenschappelijk testament niet. Het kent het openbare, het eigenhandige en het mondelinge testament (art. 531 TMK); voor een bindende regeling tussen twee personen voorziet het in de erfovereenkomst in de vorm van een openbaar testament (art. 545 TMK).
 
-Dit punt is omstreden. De twee mogelijkheden en de beoordeling hieronder zijn de mening van de auteur; er is geen uitdrukkelijke wettelijke regel en geen bindende rechterlijke uitspraak over. Hoe een rechter in een concreet geval beslist, is niet zeker.
+Dit punt is omstreden. De twee mogelijkheden en de beoordeling hieronder zijn mijn eigen mening; er is geen uitdrukkelijke wettelijke regel en geen bindende rechterlijke uitspraak over. Hoe een rechter in een concreet geval beslist, is niet zeker.
 
 Wordt het ontbreken van het gemeenschappelijk testament in het Turkse recht als een vormkwestie gezien, dan is een naar Duits recht geldig gemeenschappelijk testament op grond van art. 4 van het Verdrag ook in Turkije geldig. Gaat het om de inhoud, dan bepaalt het Turkse recht wat er met Turks vastgoed gebeurt. Of de langstlevende na het eerste overlijden aan het testament gebonden blijft, regelt het TMK evenmin. Mijn beoordeling: echtgenoten met vastgoed in Turkije voorkomen later geschil als zij voor dat vermogen aparte testamenten of een erfovereenkomst naar Turks recht maken.
 
@@ -65,7 +65,7 @@ In Duitsland opent het Nachlassgericht een testament dat het bewaart zodra het v
 
 De wet heeft geen regel voor een testament dat al in het buitenland is geopend, of voor een erflater met woonplaats in het buitenland.
 
-Dit punt is omstreden. De beoordeling hieronder is de mening van de auteur; er is geen uitdrukkelijke wettelijke regel en geen bindende rechterlijke uitspraak over. Hoe een rechter in een concreet geval beslist, is niet zeker.
+Dit punt is omstreden. De beoordeling hieronder is mijn eigen mening; er is geen uitdrukkelijke wettelijke regel en geen bindende rechterlijke uitspraak over. Hoe een rechter in een concreet geval beslist, is niet zeker.
 
 Mijn beoordeling: als het testament in Turkije als basis moet dienen, bijvoorbeeld voor de verklaring van art. 598 lid 2 TMK, is het voorspelbaarder om opening bij een Turks vredegerecht te vragen. Het origineel blijft bij de buitenlandse instantie, dus worden een gewaarmerkt afschrift, het proces-verbaal van opening, een apostille en een Turkse vertaling overgelegd. Voor de bevoegdheid kan de maatstaf van art. 43 MÖHUK helpen (laatste woonplaats in Turkije, anders de plaats van de goederen). Ook is onduidelijk of een Duits proces-verbaal van opening een beslissing van vrijwillige rechtspraak is die volgens art. 58 lid 2 MÖHUK moet worden erkend.
 

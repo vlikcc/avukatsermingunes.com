@@ -53,7 +53,7 @@ Den Schaden beweist, wer ihn geltend macht (Art. 6 TMK). Nach dem Yargıtay kann
 
 ### Was heißt „angemessener“ Schadensersatz?
 
-Das Gesetz spricht nicht von vollem Ersatz, sondern von einem „angemessenen“ Betrag. Wo das Gesetz Ermessen einräumt, entscheidet das Gericht nach Recht und Billigkeit (Art. 4 TMK). Die allgemeinen Vorschriften des türkischen Obligationenrechts gelten, soweit sie passen, für alle privatrechtlichen Verhältnisse (Art. 5 TMK). Das Folgende ist die Einschätzung der Autorin: Über diesen Weg können Art. 51 des Obligationengesetzbuchs Nr. 6098 (TBK), wonach sich der Ersatz vor allem nach der Schwere des Verschuldens richtet, und Art. 52 TBK, der eine Kürzung erlaubt, wenn der Geschädigte zur Entstehung oder Vergrößerung des Schadens beigetragen hat, berücksichtigt werden. Wie weit diese Vorschriften auf den Verlobungsschadensersatz anzuwenden sind, regelt das Gesetz nicht ausdrücklich.
+Das Gesetz spricht nicht von vollem Ersatz, sondern von einem „angemessenen“ Betrag. Wo das Gesetz Ermessen einräumt, entscheidet das Gericht nach Recht und Billigkeit (Art. 4 TMK). Die allgemeinen Vorschriften des türkischen Obligationenrechts gelten, soweit sie passen, für alle privatrechtlichen Verhältnisse (Art. 5 TMK). Das Folgende ist meine eigene Einschätzung: Über diesen Weg können Art. 51 des Obligationengesetzbuchs Nr. 6098 (TBK), wonach sich der Ersatz vor allem nach der Schwere des Verschuldens richtet, und Art. 52 TBK, der eine Kürzung erlaubt, wenn der Geschädigte zur Entstehung oder Vergrößerung des Schadens beigetragen hat, berücksichtigt werden. Wie weit diese Vorschriften auf den Verlobungsschadensersatz anzuwenden sind, regelt das Gesetz nicht ausdrücklich.
 
 ### Eltern und Personen an Elternstelle
 

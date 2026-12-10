@@ -30,11 +30,11 @@ De wettelijke basis is één zin: op verzoek van één erfgenaam kan de vrederec
 - De wet zegt „kan”. De rechter hoeft dus niet elk verzoek toe te wijzen; de verzoeker legt uit waarom samen optreden niet lukt.
 - De benoeming geldt „tot aan de verdeling”.
 
-De benoeming van een vertegenwoordiger staat niet apart in de lijst van zaken van vrijwillige rechtspraak (çekişmesiz yargı) in artikel 382 lid 2 HMK. Naar het oordeel van de auteur hoort ze er toch bij, omdat de rechter geen geschil over rechten beslist maar een maatregel voor de gemeenschap neemt. Dan geldt de vereenvoudigde procedure waarin de rechter zelf onderzoek doet (artikel 385 leden 1 en 2 HMK), en kunnen belanghebbenden binnen twee weken nadat zij van de beslissing kennisnamen in hoger beroep (istinaf) gaan (artikel 387 lid 1 HMK).
+De benoeming van een vertegenwoordiger staat niet apart in de lijst van zaken van vrijwillige rechtspraak (çekişmesiz yargı) in artikel 382 lid 2 HMK. Volgens mij hoort ze er toch bij, omdat de rechter geen geschil over rechten beslist maar een maatregel voor de gemeenschap neemt. Dan geldt de vereenvoudigde procedure waarin de rechter zelf onderzoek doet (artikel 385 leden 1 en 2 HMK), en kunnen belanghebbenden binnen twee weken nadat zij van de beslissing kennisnamen in hoger beroep (istinaf) gaan (artikel 387 lid 1 HMK).
 
 ### Wat in het verzoek hoort
 
-De wet regelt de inhoud van het verzoek niet. In plaats van een model volgt hier de informatie die de rechter naar het oordeel van de auteur nodig heeft:
+De wet regelt de inhoud van het verzoek niet. In plaats van een model volgt hier de informatie die de rechter naar mijn oordeel nodig heeft:
 
 1. De Turkse verklaring van erfrecht (mirasçılık belgesi, artikel 598 TMK) en de adressen van alle erfgenamen, ook in het buitenland.
 2. Waaruit de nalatenschap bestaat: kadastergegevens, bankrekeningen, huurcontracten, zaaknummers van lopende procedures.
@@ -52,7 +52,7 @@ Dit punt is omstreden. Wat volgt zijn verdedigbare opvattingen; er is geen uitdr
 - **Plaats van openvallen van de nalatenschap:** de nalatenschap valt open in de laatste woonplaats van de erflater; verdelingsvorderingen en vergelijkbare zaken worden daar behandeld (artikel 576 TMK). De benoeming van een vertegenwoordiger wordt daar niet genoemd, maar aansluiting bij die plaats is verdedigbaar.
 - **Laatste woonplaats in het buitenland:** erfrechtelijke rechtszaken worden behandeld in de laatste woonplaats van de overledene in Turkije, en als die er niet was, waar goederen van de nalatenschap liggen (artikel 43 lid 1 MÖHUK, de Turkse wet op het internationaal privaatrecht). Die bepaling gaat over rechtszaken; of ze hier geldt, is onduidelijk.
 
-Naar het oordeel van de auteur is de vrederechter in de laatste Turkse woonplaats van de erflater volgens beide lezingen bevoegd als daar ook een van de erfgenamen woont. Wonen alle erfgenamen in het buitenland, dan is de bevoegdheid onzekerder en moet die vóór het verzoek apart worden bekeken.
+Naar mijn oordeel is de vrederechter in de laatste Turkse woonplaats van de erflater volgens beide lezingen bevoegd als daar ook een van de erfgenamen woont. Wonen alle erfgenamen in het buitenland, dan is de bevoegdheid onzekerder en moet die vóór het verzoek apart worden bekeken.
 
 ## Wat mag de vertegenwoordiger?
 
@@ -60,11 +60,11 @@ De wet regelt niet welke bevoegdheden de vertegenwoordiger heeft, wie het kan wo
 
 Dit punt is omstreden. Wat volgt zijn opvattingen; er is geen uitdrukkelijke wettelijke regel over de omvang van de bevoegdheden en geen voor dit artikel gecontroleerde bindende rechterlijke uitspraak. Welke opvatting een rechter in een concreet geval volgt, staat niet vast.
 
-- **Beheer en bescherming.** De kern is het beheren en behouden van de nalatenschap: huur innen, vorderingen van de nalatenschap opvolgen, procedures voeren waarin de nalatenschap partij is. Naar het oordeel van de auteur is dat precies het doel van de benoeming.
+- **Beheer en bescherming.** De kern is het beheren en behouden van de nalatenschap: huur innen, vorderingen van de nalatenschap opvolgen, procedures voeren waarin de nalatenschap partij is. Naar mijn oordeel is dat precies het doel van de benoeming.
 - **Verkoop, hypotheek en andere beschikkingen.** Volgens de ene lezing mag de vertegenwoordiger dat ook, omdat hij in de plaats van de erfgenamen treedt. Volgens de andere moet hij de nalatenschap behouden; verkoop gaat verder en vraagt uitdrukkelijke toestemming van de rechter of instemming van de erfgenamen.
-- **Verdelingsprocedure.** Elke erfgenaam kan de verdeling hoe dan ook alleen vorderen (artikel 642 lid 1 TMK). Naar het oordeel van de auteur wordt de vertegenwoordiger benoemd om de gemeenschap tot de verdeling te besturen, niet om haar te beëindigen; of hij namens de gemeenschap verdeling kan vorderen, is omstreden.
+- **Verdelingsprocedure.** Elke erfgenaam kan de verdeling hoe dan ook alleen vorderen (artikel 642 lid 1 TMK). Volgens mij wordt de vertegenwoordiger benoemd om de gemeenschap tot de verdeling te besturen, niet om haar te beëindigen; of hij namens de gemeenschap verdeling kan vorderen, is omstreden.
 
-Een bank, het kadaster of de wederpartij leest de bevoegdheden af uit de rechterlijke beslissing. Naar het oordeel van de auteur helpt het daarom om de taken in het verzoek concreet te noemen en te vragen dat de beslissing ze ook zo vermeldt.
+Een bank, het kadaster of de wederpartij leest de bevoegdheden af uit de rechterlijke beslissing. Naar mijn oordeel helpt het daarom om de taken in het verzoek concreet te noemen en te vragen dat de beslissing ze ook zo vermeldt.
 
 ## Andere wegen zonder vertegenwoordiger
 

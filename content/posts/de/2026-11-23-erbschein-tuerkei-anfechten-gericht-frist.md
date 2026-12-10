@@ -39,7 +39,7 @@ Der Notar ermittelt die Erben anhand des türkischen Personenstandsregisters (n�
 - Eine deutsche Scheidung wurde in der Türkei nicht anerkannt und nicht eingetragen. Der frühere Ehegatte steht dann noch als Ehegatte im Register und kann im Erbschein als Erbe erscheinen.
 - Ein Kind, das nur die deutsche oder niederländische Staatsangehörigkeit hat, steht unter Umständen gar nicht im türkischen Register. Das TMK verlangt bei den gesetzlichen Erben (Art. 495 ff.) keine bestimmte Staatsangehörigkeit; auch dieses Kind ist Erbe.
 
-Wer im Erbschein fehlt, verliert dadurch nicht sein Erbrecht. Der Weg zur Berichtigung ist die Klage auf Ungültigerklärung (iptal davası). Nach Einschätzung der Autorin erleichtert es den Nachweis, die fehlenden Registereinträge vor oder während des Verfahrens nachzuholen. Zur Geburtsanzeige: [Kind beim türkischen Konsulat anmelden](/de/publikationen/kind-beim-tuerkischen-konsulat-anmelden).
+Wer im Erbschein fehlt, verliert dadurch nicht sein Erbrecht. Der Weg zur Berichtigung ist die Klage auf Ungültigerklärung (iptal davası). Meines Erachtens erleichtert es den Nachweis, die fehlenden Registereinträge vor oder während des Verfahrens nachzuholen. Zur Geburtsanzeige: [Kind beim türkischen Konsulat anmelden](/de/publikationen/kind-beim-tuerkischen-konsulat-anmelden).
 
 Ist nur der Name eines Erben falsch geschrieben, prüfen Sie zuerst, ob das Register stimmt. Ob ein reiner Schreibfehler mit der Ungültigkeitsklage oder auf anderem Weg behoben wird, hängt vom konkreten Erbschein ab; dieser Beitrag behandelt Fälle, in denen ein Erbe ganz fehlt oder ein Anteil falsch angegeben ist.
 
@@ -47,7 +47,7 @@ Ist nur der Name eines Erben falsch geschrieben, prüfen Sie zuerst, ob das Regi
 
 Art. 598 Abs. 3 TMK nennt keinen Kläger. Es gilt die allgemeine Regel, dass der Kläger ein rechtliches Interesse an der Klage haben muss (Art. 114 Abs. 1 h HMK). Dieses Interesse hat der übergangene Erbe, der Erbe mit zu kleinem Anteil und die Erben, neben denen jemand im Erbschein steht, der nicht Erbe ist.
 
-Wer zu verklagen ist, regelt das Gesetz nicht eigens. Nach Einschätzung der Autorin sollten alle Erben am Verfahren beteiligt sein, deren Stellung sich durch einen neuen Erbschein ändert. Zusammen mit der Ungültigerklärung kann ein neuer Erbschein beantragt werden; Art. 11 Abs. 3 HMK nennt beide Anträge zusammen.
+Wer zu verklagen ist, regelt das Gesetz nicht eigens. Nach meiner Auffassung sollten alle Erben am Verfahren beteiligt sein, deren Stellung sich durch einen neuen Erbschein ändert. Zusammen mit der Ungültigerklärung kann ein neuer Erbschein beantragt werden; Art. 11 Abs. 3 HMK nennt beide Anträge zusammen.
 
 ## Welches Gericht ist zuständig?
 
@@ -57,7 +57,7 @@ Art. 11 Abs. 3 HMK lautet (nichtamtliche Übersetzung): „Bei Klagen auf Ungül
 
 > Mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda, mirasçıların her birinin oturduğu yer mahkemesi de yetkilidir.
 
-Das Wort „auch“ (de) zeigt, dass neben dem Gericht am letzten Wohnsitz des Erblassers (Art. 11 Abs. 1 HMK) die Gerichte an den Wohnorten der Erben gewählt werden können. Da die Ungültigkeitsklage in der Liste von Abs. 1 nicht ausdrücklich steht, ist das eine Auslegung der Autorin.
+Das Wort „auch“ (de) zeigt, dass neben dem Gericht am letzten Wohnsitz des Erblassers (Art. 11 Abs. 1 HMK) die Gerichte an den Wohnorten der Erben gewählt werden können. Da die Ungültigkeitsklage in der Liste von Abs. 1 nicht ausdrücklich steht, ist das meine Auslegung.
 
 Lebte der Erblasser zuletzt in Deutschland oder den Niederlanden und wohnt keiner der Erben in der Türkei, führt das innerstaatliche Recht zu keinem türkischen Gericht. Dann ist nach Art. 43 MÖHUK das Gericht zuständig, in dessen Bezirk sich Nachlassgegenstände in der Türkei befinden. Mehr dazu: [Art. 43 MÖHUK](/de/publikationen/gesetze/art-43-mohuk-erbstreit-tuerkei-gericht).
 
@@ -107,7 +107,7 @@ Wie lange das Verfahren dauert, legt das Gesetz nicht fest; es hängt etwa davon
 
 Ein türkisches Gericht kann einen deutschen Erbschein nicht für ungültig erklären; seine Einziehung richtet sich nach deutschem Recht. Dafür wenden Sie sich bitte an einen in Deutschland zugelassenen Rechtsanwalt.
 
-Für die Türkei unterwirft Art. 58 Abs. 2 MÖHUK auch Entscheidungen der freiwilligen Gerichtsbarkeit (ihtilafsız kaza) den Voraussetzungen der Anerkennung (tanıma); Abs. 3 verlangt dasselbe Verfahren, wenn auf Grundlage einer ausländischen Entscheidung eine Verwaltungshandlung vorgenommen werden soll. Für Ausländer bestimmt Art. 37 des türkischen Grundbuchgesetzes (Tapu Kanunu), dass von ausländischen Stellen ausgestellte Erbscheine von türkischen Gerichten bestätigt werden müssen. Ob ein deutscher Erbschein als „Gerichtsentscheidung“ im Sinne des MÖHUK gilt, regelt das Gesetz nicht ausdrücklich; das ist umstritten. Nach Einschätzung der Autorin ist ein türkischer Erbschein für Vorgänge in der Türkei der berechenbarere Weg. Zum Anerkennungsverfahren: [Art. 58 MÖHUK](/de/publikationen/gesetze/art-58-mohuk-anerkennung-scheidung-tuerkei). Allgemeines zum Erbrecht finden Sie auf der Seite [Erbrecht](/de/rechtsgebiete/erbrecht).
+Für die Türkei unterwirft Art. 58 Abs. 2 MÖHUK auch Entscheidungen der freiwilligen Gerichtsbarkeit (ihtilafsız kaza) den Voraussetzungen der Anerkennung (tanıma); Abs. 3 verlangt dasselbe Verfahren, wenn auf Grundlage einer ausländischen Entscheidung eine Verwaltungshandlung vorgenommen werden soll. Für Ausländer bestimmt Art. 37 des türkischen Grundbuchgesetzes (Tapu Kanunu), dass von ausländischen Stellen ausgestellte Erbscheine von türkischen Gerichten bestätigt werden müssen. Ob ein deutscher Erbschein als „Gerichtsentscheidung“ im Sinne des MÖHUK gilt, regelt das Gesetz nicht ausdrücklich; das ist umstritten. Meines Erachtens ist ein türkischer Erbschein für Vorgänge in der Türkei der berechenbarere Weg. Zum Anerkennungsverfahren: [Art. 58 MÖHUK](/de/publikationen/gesetze/art-58-mohuk-anerkennung-scheidung-tuerkei). Allgemeines zum Erbrecht finden Sie auf der Seite [Erbrecht](/de/rechtsgebiete/erbrecht).
 
 ## Häufige Fragen
 
@@ -125,7 +125,7 @@ Mit einem Einspruch beim Friedensgericht (Art. 71/C Notargesetz). Eine Frist nen
 
 ### Gilt ein deutscher Erbschein in der Türkei?
 
-Nicht ohne Weiteres. Ob und wie er anerkannt wird, ist umstritten (Art. 58 MÖHUK, Art. 37 Tapu Kanunu). Für Vorgänge in der Türkei ist ein türkischer Erbschein nach Einschätzung der Autorin berechenbarer.
+Nicht ohne Weiteres. Ob und wie er anerkannt wird, ist umstritten (Art. 58 MÖHUK, Art. 37 Tapu Kanunu). Für Vorgänge in der Türkei ist ein türkischer Erbschein nach meiner Einschätzung berechenbarer.
 
 ## Quellen
 

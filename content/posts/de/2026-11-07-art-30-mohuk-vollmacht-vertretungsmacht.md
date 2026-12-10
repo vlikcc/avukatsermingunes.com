@@ -51,7 +51,7 @@ An einer Stellvertretung sind drei Personen beteiligt: der Vertretene (temsil ol
 
 **Dienstverhältnis (Abs. 3).** Arbeitet der Vertreter für den Vertretenen und hat er keine eigene Niederlassung, gilt das Recht der Niederlassung des Vertretenen.
 
-Der Wortlaut spricht von einer Vertretungsmacht, die aus einem Rechtsverhältnis entsteht, und die Begründung behandelt die gewillkürte Vertretung. Nach Einschätzung der Verfasserin fällt die gesetzliche Vertretung, etwa aus elterlicher Sorge (velayet) oder Vormundschaft (vesayet), nicht unter diese Vorschrift.
+Der Wortlaut spricht von einer Vertretungsmacht, die aus einem Rechtsverhältnis entsteht, und die Begründung behandelt die gewillkürte Vertretung. Nach meiner Auffassung fällt die gesetzliche Vertretung, etwa aus elterlicher Sorge (velayet) oder Vormundschaft (vesayet), nicht unter diese Vorschrift.
 
 ## Wichtige Hinweise für Türkinnen und Türken im Ausland
 

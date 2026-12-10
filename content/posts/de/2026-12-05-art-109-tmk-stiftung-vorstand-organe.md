@@ -57,7 +57,7 @@ Sieht die Urkunde einen Kontrollausschuss vor, kann dieser die interne Prüfung 
 
 ## Hinweise für in Deutschland lebende Stifter
 
-Wer in Deutschland lebt, kann dem Vorstand angehören, muss aber mit den übrigen im Ausland lebenden Mitgliedern in der Minderheit bleiben. Gesetz und Verordnung definieren „in der Türkei ansässig“ nicht; wie die Voraussetzung bei jemandem anzuwenden ist, der in beiden Ländern lebt, ergibt sich aus dem Text nicht eindeutig. Eine ungerade Mitgliederzahl mit einer Mehrheit von Personen, die in der Türkei wohnen, in der Urkunde festzulegen, erleichtert es, die Voraussetzung auch nach einem Ausscheiden einzuhalten; das ist eine Einschätzung der Verfasserin. Zum Inhalt der Urkunde: [Art. 106 TMK](/de/publikationen/gesetze/art-106-tmk-stiftungsurkunde-inhalt-tuerkei); zur persönlichen Haftung von Organmitgliedern: [Art. 50 TMK](/de/publikationen/gesetze/art-50-tmk-organhaftung-verein-tuerkei).
+Wer in Deutschland lebt, kann dem Vorstand angehören, muss aber mit den übrigen im Ausland lebenden Mitgliedern in der Minderheit bleiben. Gesetz und Verordnung definieren „in der Türkei ansässig“ nicht; wie die Voraussetzung bei jemandem anzuwenden ist, der in beiden Ländern lebt, ergibt sich aus dem Text nicht eindeutig. Ich meine, eine ungerade Mitgliederzahl mit einer Mehrheit von Personen, die in der Türkei wohnen, in der Urkunde festzulegen, erleichtert es, die Voraussetzung auch nach einem Ausscheiden einzuhalten. Zum Inhalt der Urkunde: [Art. 106 TMK](/de/publikationen/gesetze/art-106-tmk-stiftungsurkunde-inhalt-tuerkei); zur persönlichen Haftung von Organmitgliedern: [Art. 50 TMK](/de/publikationen/gesetze/art-50-tmk-organhaftung-verein-tuerkei).
 
 ## Häufige Fragen
 

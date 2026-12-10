@@ -68,7 +68,7 @@ Die Bemessungsgrundlage hat das Gesetz Nr. 7566 vom 4.12.2025 neu gefasst; seit 
 
 Der Präsident kann den Satz bis auf das Doppelte erhöhen und bis auf ein Zehntel senken (Tarif I/20-a). Nach dem Stand von November 2026 weist der aktuelle Text in UYAP Mevzuat 20 Promille aus. Die Gebühr der Grundbuchverwaltung (döner sermaye) kommt hinzu und wird jährlich festgesetzt; erfragen Sie den Betrag beim Grundbuchamt.
 
-Wer zahlt die Tapu-Gebühr? Nach dem Gesetz wird sie beim Verkauf von beiden Seiten getrennt erhoben. In der Praxis teilen die Parteien die Gebühr manchmal anders auf. Nach Einschätzung der Autorin ändert eine solche interne Absprache nichts daran, dass das Gesetz beide Seiten zur Zahlung verpflichtet.
+Wer zahlt die Tapu-Gebühr? Nach dem Gesetz wird sie beim Verkauf von beiden Seiten getrennt erhoben. In der Praxis teilen die Parteien die Gebühr manchmal anders auf. Meines Erachtens ändert eine solche interne Absprache nichts daran, dass das Gesetz beide Seiten zur Zahlung verpflichtet.
 
 ## Was Sie vor dem Verkauf prüfen sollten
 
@@ -93,7 +93,7 @@ Verkäufer und Käufer zahlen je 20 Promille, also je 2 Prozent, zusammen 4 Proz
 
 ### Wie verhindere ich einen Verkauf durch meinen Bevollmächtigten?
 
-Sie können die Vollmacht jederzeit widerrufen (Art. 512 TBK). Ein beim Grundbuchamt eingehender Widerruf wird mit Datum, Uhrzeit und Minute in das Widerrufsregister eingetragen (Art. 77 Grundbuchverordnung), und die Grundbuchstellen prüfen vor der Unterschrift, ob ein Widerruf vorliegt (Art. 7 Abs. 2 der Verordnung). Einschätzung der Autorin: Wenn Sie den Widerruf beim Konsulat errichten lassen und ihn auch dem Bevollmächtigten mitteilen, erreicht er sowohl das Grundbuch als auch den Bevollmächtigten.
+Sie können die Vollmacht jederzeit widerrufen (Art. 512 TBK). Ein beim Grundbuchamt eingehender Widerruf wird mit Datum, Uhrzeit und Minute in das Widerrufsregister eingetragen (Art. 77 Grundbuchverordnung), und die Grundbuchstellen prüfen vor der Unterschrift, ob ein Widerruf vorliegt (Art. 7 Abs. 2 der Verordnung). Meine Einschätzung: Wenn Sie den Widerruf beim Konsulat errichten lassen und ihn auch dem Bevollmächtigten mitteilen, erreicht er sowohl das Grundbuch als auch den Bevollmächtigten.
 
 ## Quellen
 

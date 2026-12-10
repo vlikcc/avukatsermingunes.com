@@ -33,7 +33,7 @@ Kanunda bir gün ya da ay sayısı yoktur. "Üç aylık kira ödenir" gibi yayg�
 
 **Yargıtay 3. Hukuk Dairesi, E. 2017/8877, K. 2019/5230, T. 10.06.2019.** Konut kiracısı sözleşme bitmeden yedi ay önce çıkmıştı. Daire, kiraya verenin zararı artırmamak için evi yeniden kiralamaya gayret etmesi gerektiğini (TBK m. 112 ve 52) ve zararın tahliyeden yeniden kiralamaya kadar boş kalınan sürenin kirası olduğunu belirtti. Bilirkişinin keşifle belirlediği iki aylık makul süre yerine sözleşmedeki fesih ihbar süresini esas alan mahkeme kararını bozdu. Aynı kararda sözlü bildirim, fesih bildiriminin yazılı olma şartı (TBK m. 348) nedeniyle dikkate alınmadı.
 
-Bu kararlara göre ev yeniden daha kısa sürede kiralanırsa sorumluluk da o tarihte biter. Yazarın değerlendirmesine göre makul süre, kiracının zaten sorumlu olacağı sözleşme bitimini de aşamaz.
+Bu kararlara göre ev yeniden daha kısa sürede kiralanırsa sorumluluk da o tarihte biter. Bence makul süre, kiracının zaten sorumlu olacağı sözleşme bitimini de aşamaz.
 
 ## Sözleşmeye uygun çıkış: bildirim süreleri
 
@@ -46,7 +46,7 @@ Erken çıkışın sonuçlarından kaçınmanın yolu, çıkışı kanundaki ya 
 
 Uygulamada sık yapılan bir hata şudur: Bir yıllık sözleşmenin sonunda on beş gün önce yazılı bildirim yapılmazsa sözleşme bir yıl daha uzar ve o tarihten sonra çıkmak erken çıkış olur. Yargıtay 3. Hukuk Dairesi, E. 2017/8681, K. 2018/10302, T. 18.10.2018 kararında bildirimsiz uzayan sözleşmede yeni dönem başladıktan sonra anahtarı notere teslim eden kiracının erken tahliye ettiğini kabul etti ve makul süre kirasından sorumlu tuttu.
 
-Sözleşme kiracıya ayrıca bir erken çıkış hakkı tanıyabilir (ör. "iki ay önceden yazılı bildirimle"). Yazarın değerlendirmesine göre kiracı bu hakkı şartlarına uyarak kullanırsa m. 325'teki sözleşmeye aykırı geri verme söz konusu olmaz. Kira ilişkisini çekilmez hâle getiren önemli sebepler varsa her iki taraf da sözleşmeyi yasal bildirim süresine uyarak feshedebilir; bu durumda feshin parasal sonuçlarını hâkim belirler (TBK m. 331). Hangi durumun önemli sebep sayılacağı her olayda ayrı değerlendirilir.
+Sözleşme kiracıya ayrıca bir erken çıkış hakkı tanıyabilir (ör. "iki ay önceden yazılı bildirimle"). Kanaatimce kiracı bu hakkı şartlarına uyarak kullanırsa m. 325'teki sözleşmeye aykırı geri verme söz konusu olmaz. Kira ilişkisini çekilmez hâle getiren önemli sebepler varsa her iki taraf da sözleşmeyi yasal bildirim süresine uyarak feshedebilir; bu durumda feshin parasal sonuçlarını hâkim belirler (TBK m. 331). Hangi durumun önemli sebep sayılacağı her olayda ayrı değerlendirilir.
 
 ## Depozito ve sözleşmedeki cezai şart
 
@@ -56,7 +56,7 @@ Sözleşmelerde sık görülen "kiracı erken çıkarsa üç aylık kira ceza ö
 
 > Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özellikle, kira bedelinin zamanında ödenmemesi hâlinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.
 
-Bu konu tartışmalıdır. Aşağıda aktarılanlar bir görüştür; m. 346 erken çıkış cezasını açıkça saymaz ve bu yazı için konut kirasında bu soruyu doğrudan çözen bağlayıcı bir yargı kararı doğrulanmadı. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Yazarın görüşüne göre konut kirasında erken çıkış için öngörülen sabit bir ceza, kira bedeli ve yan gider dışında bir ödeme yükümlülüğü olduğundan m. 346'ya takılır; ev sahibi bu durumda m. 325'teki makul süre kirasını isteyebilir. Geçerli sayılan bir cezai şartı da hâkim aşırı görürse kendiliğinden indirir (TBK m. 182/3).
+Bu konu tartışmalıdır. Aşağıda aktarılanlar bir görüştür; m. 346 erken çıkış cezasını açıkça saymaz ve bu yazı için konut kirasında bu soruyu doğrudan çözen bağlayıcı bir yargı kararı doğrulanmadı. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Bana göre konut kirasında erken çıkış için öngörülen sabit bir ceza, kira bedeli ve yan gider dışında bir ödeme yükümlülüğü olduğundan m. 346'ya takılır; ev sahibi bu durumda m. 325'teki makul süre kirasını isteyebilir. Geçerli sayılan bir cezai şartı da hâkim aşırı görürse kendiliğinden indirir (TBK m. 182/3).
 
 **Yargıtay 3. Hukuk Dairesi, E. 2026/192, K. 2026/3740, T. 10.06.2026.** Bir alışveriş merkezindeki mağazanın tacir kiracısının erken tahliyesi için kararlaştırılan cezai şart geçerli sayıldı. Daire bu sonucu, m. 346'nın o tarihte kiracısı tacir olan işyeri kiralarında 6217 sayılı Kanunun geçici 2. maddesi uyarınca sekiz yıl süreyle uygulanmamasına dayandırdı. Karar konut kirasına ilişkin değildir; yalnız m. 346'nın bu tür hükümler için ölçü alındığını gösterir.
 
@@ -93,7 +93,7 @@ Ev sahibinden kabul etmesi beklenebilecek, ödeme gücü olan ve sözleşmeyi ay
 
 ### Kira sözleşmesindeki erken fesih cezai şartı geçerli mi?
 
-Konut kirasında tartışmalıdır. Yazarın görüşüne göre TBK m. 346 nedeniyle geçersizdir; bu yazı için konut kirasında bunu doğrudan çözen bağlayıcı bir yargı kararı doğrulanmadı.
+Konut kirasında tartışmalıdır. Kanaatimce TBK m. 346 nedeniyle geçersizdir; bu yazı için konut kirasında bunu doğrudan çözen bağlayıcı bir yargı kararı doğrulanmadı.
 
 ## Kaynaklar
 

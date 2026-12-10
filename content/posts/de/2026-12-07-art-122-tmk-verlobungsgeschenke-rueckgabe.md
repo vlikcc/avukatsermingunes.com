@@ -49,11 +49,11 @@ Der Wortlaut erfasst zwei Fälle: Geschenke der Verlobten untereinander und Gesc
 
 Nicht erfasst sind Schmuck, den Verwandte und Gäste anstecken, und Geschenke, die nicht an den Verlobten, sondern an ein Mitglied der anderen Familie gehen. Was mit ihnen geschieht, ergibt sich nicht aus Art. 122; die Diskussion über das Gold der Gäste finden Sie im Beitrag [Verlobung aufgelöst: Gold und Geschenke](/de/publikationen/verlobung-aufgeloest-tuerkei-gold-geschenke).
 
-Was gilt, wenn der Geber stirbt, regelt die Vorschrift nicht. Da Erben die Forderungen des Erblassers kraft Gesetzes erwerben (Art. 599 TMK), geht der Rückforderungsanspruch nach Einschätzung der Autorin auf die Erben über.
+Was gilt, wenn der Geber stirbt, regelt die Vorschrift nicht. Da Erben die Forderungen des Erblassers kraft Gesetzes erwerben (Art. 599 TMK), geht der Rückforderungsanspruch meines Erachtens auf die Erben über.
 
 ### „Außergewöhnliche“ Geschenke
 
-Das Gesetz definiert den Begriff nicht. Nach der ständigen Praxis des 2. Zivilsenats gelten alle Goldgeschenke, aller Schmuck und alle Schmuckstücke (ziynet) außer dem Verlobungsring (alyans) als außergewöhnlich. Der Verlobungsring ist ein übliches Geschenk und kann nicht zurückverlangt werden. Der Senat stellt außerdem fest, dass übliche Geschenke und Geschenke, die durch Tragen oder Gebrauch abgenutzt oder verbraucht werden, nicht zurückzugeben sind. Für andere Geschenke als Gold (Uhr, Elektronik, Geld) wurde die Grenze in den Entscheidungen nicht einzeln erörtert; nach Einschätzung der Autorin kommt es auf die wirtschaftlichen Verhältnisse der Beteiligten und den Wert des Geschenks an.
+Das Gesetz definiert den Begriff nicht. Nach der ständigen Praxis des 2. Zivilsenats gelten alle Goldgeschenke, aller Schmuck und alle Schmuckstücke (ziynet) außer dem Verlobungsring (alyans) als außergewöhnlich. Der Verlobungsring ist ein übliches Geschenk und kann nicht zurückverlangt werden. Der Senat stellt außerdem fest, dass übliche Geschenke und Geschenke, die durch Tragen oder Gebrauch abgenutzt oder verbraucht werden, nicht zurückzugeben sind. Für andere Geschenke als Gold (Uhr, Elektronik, Geld) wurde die Grenze in den Entscheidungen nicht einzeln erörtert; nach meiner Einschätzung kommt es auf die wirtschaftlichen Verhältnisse der Beteiligten und den Wert des Geschenks an.
 
 ### In Natur, der Gattung nach, Bereicherung
 
@@ -65,7 +65,7 @@ Abs. 2 legt eine Reihenfolge fest:
 
 Der 2. Zivilsenat hat bei einem Urteil, das „in Natur, sonst Wert“ tenorierte und die Stufe „der Gattung nach“ übersprang, darin einen der Aufhebungsgründe gesehen.
 
-Der Verweis auf das Bereicherungsrecht bringt eine Einzelheit mit sich. Nach Art. 79 Abs. 1 TBK muss der Bereicherte nicht herausgeben, was er nachweislich nicht mehr hat; hat er die Bereicherung nicht gutgläubig weggegeben oder musste er bei der Weggabe mit einer Rückgabepflicht rechnen, haftet er für alles (Abs. 2). Wer ein Geschenk nach dem Ende der Verlobung verkauft oder ausgibt, musste nach Einschätzung der Autorin mit der Rückgabe rechnen und haftet daher voll. Diese Frage ist umstritten; das Gesetz enthält für Art. 122 keine besondere Regel, und eine überprüfte Entscheidung des Kassationshofs dazu liegt nicht vor. Wie ein Gericht entscheiden würde, ist offen.
+Der Verweis auf das Bereicherungsrecht bringt eine Einzelheit mit sich. Nach Art. 79 Abs. 1 TBK muss der Bereicherte nicht herausgeben, was er nachweislich nicht mehr hat; hat er die Bereicherung nicht gutgläubig weggegeben oder musste er bei der Weggabe mit einer Rückgabepflicht rechnen, haftet er für alles (Abs. 2). Wer ein Geschenk nach dem Ende der Verlobung verkauft oder ausgibt, musste nach meiner Auffassung mit der Rückgabe rechnen und haftet daher voll. Diese Frage ist umstritten; das Gesetz enthält für Art. 122 keine besondere Regel, und eine überprüfte Entscheidung des Kassationshofs dazu liegt nicht vor. Wie ein Gericht entscheiden würde, ist offen.
 
 ### Verjährung und zuständiges Gericht
 

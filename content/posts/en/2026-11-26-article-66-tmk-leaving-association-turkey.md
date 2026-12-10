@@ -45,7 +45,7 @@ Article 66 reflects Article 33(2) of the Turkish Constitution: “No one may be 
 
 Article 4(1)(c) of the Associations Law No. 5253 (Dernekler Kanunu) requires the statute to set out the conditions and form of leaving. Article 66 TMK, on the other hand, makes leaving subject only to written notice.
 
-> This point is disputed. The law does not say expressly whether the statute may attach conditions other than written notice to leaving, and no binding court decision could be verified for this post. In the author's assessment, a statute provision that in practice prevents a member from leaving cannot be applied, given the rule that no one may be compelled to remain a member; this is an opinion. How a court would decide in a given case is uncertain.
+> This point is disputed. The law does not say expressly whether the statute may attach conditions other than written notice to leaving, and no binding court decision could be verified for this post. In my view, a statute provision that in practice prevents a member from leaving cannot be applied, given the rule that no one may be compelled to remain a member; this is an opinion. How a court would decide in a given case is uncertain.
 
 ### What follows from leaving
 

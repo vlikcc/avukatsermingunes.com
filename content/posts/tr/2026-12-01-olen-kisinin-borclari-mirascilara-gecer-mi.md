@@ -33,7 +33,7 @@ Krediyle birlikte bir hayat sigortası yapılmışsa, kalan borcun sigorta şirk
 
 ### Borçlar nasıl öğrenilir?
 
-Türkiye Bankalar Birliği Risk Merkezinin 16/10/2026 tarihli duyurusuna göre 15 Ekim 2026'dan beri mirasçılar, ölen kişinin Risk Merkezi raporunu e-Devlet'te "Vâris Hizmetleri" altındaki "Risk Merkezi Raporu (Mirasçısı Olduğunuz Kişi Adına)" hizmetinden ücretsiz alabiliyor (her ölen kişi için günde 1, ayda 4, yılda 24 rapor). Raporda kredi limitleri ve borçlar, kredi başvuruları, çek ve senet kayıtları gibi bilgiler yer alır. Raporda yalnız Risk Merkezine bildirim yapan kuruluşların kayıtları bulunur; bir kişiye olan borçlar, vergi borçları veya icra dosyaları için başka kaynaklara bakmak gerekir. Yalnız bilgi almak tereke işlemlerine karışmak sayılmamalıdır (yazarın değerlendirmesi).
+Türkiye Bankalar Birliği Risk Merkezinin 16/10/2026 tarihli duyurusuna göre 15 Ekim 2026'dan beri mirasçılar, ölen kişinin Risk Merkezi raporunu e-Devlet'te "Vâris Hizmetleri" altındaki "Risk Merkezi Raporu (Mirasçısı Olduğunuz Kişi Adına)" hizmetinden ücretsiz alabiliyor (her ölen kişi için günde 1, ayda 4, yılda 24 rapor). Raporda kredi limitleri ve borçlar, kredi başvuruları, çek ve senet kayıtları gibi bilgiler yer alır. Raporda yalnız Risk Merkezine bildirim yapan kuruluşların kayıtları bulunur; bir kişiye olan borçlar, vergi borçları veya icra dosyaları için başka kaynaklara bakmak gerekir. Bence yalnız bilgi almak tereke işlemlerine karışmak sayılmamalıdır.
 
 ### İcra takibi
 
@@ -45,7 +45,7 @@ Borçların mirası aştığı açıksa ya da aşmasından endişe ediyorsanız 
 
 Borç açısından üç noktayı bilmek gerekir:
 
-- Mirasbırakanın ödemeden aczi ölüm tarihinde açıkça belli veya resmen tespit edilmişse miras reddedilmiş sayılır (TMK m. 605/2). Bu karinenin uygulamada nasıl ileri sürüleceği ve ispatı kanunda düzenlenmemiştir. Şüphe varsa üç ay içinde açık ret beyanında bulunmak daha güvenli yoldur (yazarın değerlendirmesi).
+- Mirasbırakanın ödemeden aczi ölüm tarihinde açıkça belli veya resmen tespit edilmişse miras reddedilmiş sayılır (TMK m. 605/2). Bu karinenin uygulamada nasıl ileri sürüleceği ve ispatı kanunda düzenlenmemiştir. Şüphe varsa üç ay içinde açık ret beyanında bulunmanın daha güvenli olduğu kanaatindeyim.
 - Reddeden mirasçının payı, o kişi miras açıldığında sağ değilmiş gibi hak sahiplerine geçer (m. 611/1). Bir çocuğun reddi böylece kendi çocuklarını (torunları) mirasçı yapabilir. Altsoyun tamamı reddederse payları sağ kalan eşe geçer (m. 613); en yakın yasal mirasçıların tamamı reddederse miras sulh mahkemesince iflas hükümlerine göre tasfiye edilir (m. 612; İİK m. 180). Bu konu tartışmalıdır: bu hükümlerin birlikte nasıl uygulanacağı, örneğin bütün çocuklar reddettiğinde torunların ayrıca reddetmesi gerekip gerekmediği kanunda açıkça düzenlenmemiştir ve bu yazı için bağlayıcı bir yargı kararı doğrulanmamıştır. Aile içinde kimin ret beyanında bulunacağını birlikte değerlendirmek gerekir.
 - Ödemeden aciz bir mirasbırakanın mirasını reddeden mirasçı, ölümden önceki beş yıl içinde ondan aldığı ve paylaşmada geri vermekle yükümlü olacağı değer ölçüsünde alacaklılara karşı sorumludur. Olağan eğitim giderleri ve âdet üzere verilen çeyiz hariçtir; iyiniyetli mirasçı yalnız kalan zenginleşmesi ölçüsünde sorumludur (m. 618).
 

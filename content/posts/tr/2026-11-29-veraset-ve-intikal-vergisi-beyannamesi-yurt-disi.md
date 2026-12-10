@@ -31,7 +31,7 @@ Süreler ölüm tarihini izleyen günden başlar (m. 9/1):
 - Ölüm yurt dışında, mirasçı ölenin bulunduğu ülkede: dört ay.
 - Ölüm yurt dışında, mirasçı başka bir yabancı ülkede: sekiz ay.
 
-Babanız Almanya’da öldüyse ve siz de Almanya’da yaşıyorsanız süreniz **dört aydır**; yurt dışında yaşamak süreyi her durumda uzatmaz. Aynı ölümde Hollanda’daki kardeşinizin süresi sekiz, Türkiye’deki kardeşinizin süresi altı aydır. Kanun süreyi her mükellefin bulunduğu yere bağladığı için mirasçıların sürelerinin ayrı ayrı işlediği, lafızdan çıkan bir okumadır ve yazarın değerlendirmesidir. Gaiplik kararında süre, kararın ölüm siciline işlendiği tarihi izleyen bir aydır (m. 9/1-c).
+Babanız Almanya’da öldüyse ve siz de Almanya’da yaşıyorsanız süreniz **dört aydır**; yurt dışında yaşamak süreyi her durumda uzatmaz. Aynı ölümde Hollanda’daki kardeşinizin süresi sekiz, Türkiye’deki kardeşinizin süresi altı aydır. Kanun süreyi her mükellefin bulunduğu yere bağladığı için mirasçıların sürelerinin ayrı ayrı işlediği, lafızdan benim çıkardığım bir okumadır. Gaiplik kararında süre, kararın ölüm siciline işlendiği tarihi izleyen bir aydır (m. 9/1-c).
 
 ## Beyanname nereye ve nasıl verilir?
 
@@ -41,7 +41,7 @@ Yabancı ülkede bulunan mükellefler beyannamelerini Türk konsolosluklarına v
 
 Broşür beyannamenin kâğıt ortamında vergi dairesine elden ya da postayla verildiğini, mükellefler ya da vekilleri tarafından imzalanabileceğini söyler. Ölenin ikametgâhı Ankara, İstanbul ya da İzmir’deyse vergi dairesine gitmeden önce ilgili defterdarlığın internet sitesinden “veraset işlemleri” randevusu alınır.
 
-Yurt dışındaki mirasçının konsolosluk yerine Türkiye’deki bir vekil eliyle ya da postayla doğrudan vergi dairesine beyanname verip veremeyeceği kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta hangi görüşün benimseneceği kesin değildir. Yazarın görüşüne göre m. 8/2 yurt dışındaki mükellefe bir kolaylık sağlar; broşürün vekil imzasını kabul etmesi de vergi dairesine vekil eliyle verilen beyannameyi dışlamaz. Bu yolu seçecekseniz vekâletnameye beyanname verme yetkisini açıkça yazdırın ve uygulamayı önceden vergi dairesine sorun.
+Yurt dışındaki mirasçının konsolosluk yerine Türkiye’deki bir vekil eliyle ya da postayla doğrudan vergi dairesine beyanname verip veremeyeceği kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta hangi görüşün benimseneceği kesin değildir. Bence m. 8/2 yurt dışındaki mükellefe bir kolaylık sağlar; broşürün vekil imzasını kabul etmesi de vergi dairesine vekil eliyle verilen beyannameyi dışlamaz. Bu yolu seçecekseniz vekâletnameye beyanname verme yetkisini açıkça yazdırın ve uygulamayı önceden vergi dairesine sorun.
 
 ## Beyannameye eklenecek belgeler
 

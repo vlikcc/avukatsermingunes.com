@@ -34,7 +34,7 @@ The annulment rests on two grounds:
 
 The court did not set a later date. Under Article 153 of the Constitution, an annulled provision ceases to apply on the day the judgment is published in the Official Gazette. The amendment list for Law No. 5403 on mevzuat.gov.tr also gives **1 December 2026** as the date, and the annulled words have been removed from the text.
 
-Annulment judgments do not have retroactive effect (Article 153 of the Constitution). A refusal issued before 1 December 2026 does not disappear by itself. In the author's assessment, the annulled permit requirement can no longer be applied to new applications or in cases not yet decided. If you have a case pending, it makes sense to draw the court's attention to the judgment.
+Annulment judgments do not have retroactive effect (Article 153 of the Constitution). A refusal issued before 1 December 2026 does not disappear by itself. In my assessment, the annulled permit requirement can no longer be applied to new applications or in cases not yet decided. If you have a case pending, it makes sense to draw the court's attention to the judgment.
 
 ## Which permits remain?
 
@@ -57,13 +57,13 @@ For disputes over the partition of real property and the ending of co-ownership,
 
 ### An open question at the land registry
 
-Article 8 of the Regulation on the Transfer of Ownership of Agricultural Land (Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmelik), as amended in Official Gazette No. 31683 of 8 December 2021, requires the opinion of the provincial or district agriculture directorate for this conversion. Its basis in the law has now been annulled. No amendment to the regulation was published in the Official Gazette between 25 November and 1 December 2026. In the author's assessment, the land registry cannot require a permit the law no longer provides for, but when and how the administration will change its practice is not yet clear. Ask the land registry office (tapu müdürlüğü) where the land is located before you proceed.
+Article 8 of the Regulation on the Transfer of Ownership of Agricultural Land (Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmelik), as amended in Official Gazette No. 31683 of 8 December 2021, requires the opinion of the provincial or district agriculture directorate for this conversion. Its basis in the law has now been annulled. No amendment to the regulation was published in the Official Gazette between 25 November and 1 December 2026. In my view, the land registry cannot require a permit the law no longer provides for, but when and how the administration will change its practice is not yet clear. Ask the land registry office (tapu müdürlüğü) where the land is located before you proceed.
 
 ## If you live outside Turkey
 
 When the heirs live in different countries, a field in Turkey can stay in joint ownership for years. As long as that lasts, all heirs must act together (Article 640 TMK). If one heir cannot be reached or lives in another country, nothing moves in practice. In shared ownership each heir's share is shown separately in the land register.
 
-You can have the conversion done through a representative without travelling to Turkey. In the author's assessment, a power of attorney that names the block and parcel numbers (ada, parsel) and expressly authorises conversion into shared ownership avoids questions at the land registry. On registering inherited property: [Inheriting property in Turkey](/en/publications/inheriting-property-in-turkey-title-deed); on dividing it: [Inherited property in Turkey: partition lawsuit](/en/publications/inherited-property-turkey-partition-lawsuit); in general: [Real estate law](/en/practice-areas/real-estate-law).
+You can have the conversion done through a representative without travelling to Turkey. I believe a power of attorney that names the block and parcel numbers (ada, parsel) and expressly authorises conversion into shared ownership avoids questions at the land registry. On registering inherited property: [Inheriting property in Turkey](/en/publications/inheriting-property-in-turkey-title-deed); on dividing it: [Inherited property in Turkey: partition lawsuit](/en/publications/inherited-property-turkey-partition-lawsuit); in general: [Real estate law](/en/practice-areas/real-estate-law).
 
 ## Frequently asked questions
 

@@ -43,7 +43,7 @@ Nach der türkischen Zivilprozessordnung hemmen Berufung und Revision die Vollst
 
 Bei einstweiligen Anordnungen ist das anders. Das Kinderschutzgesetz nennt ausdrücklich „Urteile oder einstweilige Anordnungen“ (ilam veya tedbir kararları) als Gegenstand der Durchsetzung (Art. 41/A Gesetz Nr. 5395). Ein während des Verfahrens angeordneter Umgang wird deshalb ohne Rechtskraft durchgesetzt.
 
-Was zwischen Urteil und Rechtskraft gilt, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten: Es gibt keine ausdrückliche gesetzliche Regelung und für diesen Beitrag keine geprüfte verbindliche Gerichtsentscheidung; das Folgende ist die Einschätzung der Autorin. Um eine Lücke zu vermeiden, ist es sinnvoll zu beantragen, dass im Urteil ausdrücklich festgehalten wird, dass der vorläufig angeordnete Umgang bis zur Rechtskraft fortgilt. Wie das Gericht entscheidet, hängt vom Einzelfall ab.
+Was zwischen Urteil und Rechtskraft gilt, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten: Es gibt keine ausdrückliche gesetzliche Regelung, und eine geprüfte verbindliche Gerichtsentscheidung kann ich nicht anführen; das Folgende ist meine eigene Einschätzung. Um eine Lücke zu vermeiden, ist es sinnvoll zu beantragen, dass im Urteil ausdrücklich festgehalten wird, dass der vorläufig angeordnete Umgang bis zur Rechtskraft fortgilt. Wie das Gericht entscheidet, hängt vom Einzelfall ab.
 
 ## Durchsetzung über die Direktion für Justizunterstützung und Opferdienste
 

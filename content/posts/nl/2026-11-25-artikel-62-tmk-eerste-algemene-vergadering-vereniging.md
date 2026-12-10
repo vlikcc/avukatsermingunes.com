@@ -53,7 +53,7 @@ Voor de eerste vergadering gelden de gewone regels. Leden worden minstens vijfti
 
 ### Na de vergadering
 
-De gekozen gewone en plaatsvervangende leden van de organen worden gemeld aan de verenigingsafdeling (artikel 23 Wet nr. 5253; Besluit, artikel 17). Over de termijn verschillen de teksten: de wet noemt dertig dagen na de vergadering, artikel 17 van het Besluit sinds de wijziging van 2021 vijfenveertig dagen. Dit punt is niet beslecht; een bindende rechterlijke uitspraak wordt hier niet aangehaald. Naar het oordeel van de auteur is het veiliger van dertig dagen uit te gaan, omdat de wet boven het Besluit staat.
+De gekozen gewone en plaatsvervangende leden van de organen worden gemeld aan de verenigingsafdeling (artikel 23 Wet nr. 5253; Besluit, artikel 17). Over de termijn verschillen de teksten: de wet noemt dertig dagen na de vergadering, artikel 17 van het Besluit sinds de wijziging van 2021 vijfenveertig dagen. Dit punt is niet beslecht; een bindende rechterlijke uitspraak wordt hier niet aangehaald. Ik denk dat het veiliger is van dertig dagen uit te gaan, omdat de wet boven het Besluit staat.
 
 ### Als de termijn wordt gemist
 

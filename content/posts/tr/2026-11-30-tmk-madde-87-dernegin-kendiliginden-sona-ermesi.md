@@ -47,21 +47,21 @@ Birinci bent derneğin kendi varlık sebebine bakar: amaç gerçekleşmiş, ger�
 
 Üçüncü bent borç ödemede acze düşmeyi sayar. Kanun aczin nasıl belirleneceğini bu maddede açıklamaz.
 
-Dördüncü bentte yönetim kurulunun tüzüğe göre oluşturulması olanaksız hâle gelmiştir. Yönetim kurulu en az beş asıl ve beş yedek üyeden oluşur (TMK m. 84/1). Üye sayısı boşalmalar yüzünden tam sayının yarısının altına düşerse kanun önce bir onarım yolu gösterir: genel kurul bir ay içinde toplantıya çağrılır, çağrı yapılmazsa üyelerden birinin istemiyle sulh hâkimi üç üyeyi çağrı yapmakla görevlendirir (m. 84/2). Bu yol da sonuç vermeden “olanaksızlık” bulunup bulunmadığını kanun açıkça söylemez. Yazarın değerlendirmesine göre m. 84/2'deki yol denenmeden dördüncü bende dayanmak tartışmaya açıktır; bu bir görüştür, bu konuda bağlayıcı bir karar bu yazı için bulunamamıştır.
+Dördüncü bentte yönetim kurulunun tüzüğe göre oluşturulması olanaksız hâle gelmiştir. Yönetim kurulu en az beş asıl ve beş yedek üyeden oluşur (TMK m. 84/1). Üye sayısı boşalmalar yüzünden tam sayının yarısının altına düşerse kanun önce bir onarım yolu gösterir: genel kurul bir ay içinde toplantıya çağrılır, çağrı yapılmazsa üyelerden birinin istemiyle sulh hâkimi üç üyeyi çağrı yapmakla görevlendirir (m. 84/2). Bu yol da sonuç vermeden “olanaksızlık” bulunup bulunmadığını kanun açıkça söylemez. Kanaatimce m. 84/2'deki yol denenmeden dördüncü bende dayanmak tartışmaya açıktır; bu bir görüştür, bu konuda bağlayıcı bir karar bu yazı için bulunamamıştır.
 
 Beşinci bent olağan genel kurul toplantısının iki defa üst üste yapılamamasıdır. Olağan toplantı tüzükte belirtilen zamanda yapılır ve en geç üç yılda bir yapılması zorunludur ([TMK m. 74](/yayinlar/mevzuat/tmk-madde-74-dernek-olagan-genel-kurul)). Hangi toplantının “yapılamamış” sayılacağını, yani tüzükteki takvimin mi yoksa üç yıllık üst sınırın mı esas alınacağını kanun açıkça belirtmez.
 
 ### Sulh hâkiminden tespit
 
-Sona erme kanun gereği gerçekleşir; ikinci fıkra bunun tespitini istemeyi her ilgiliye açık tutar. Kanun “ilgili”yi tanımlamaz. Üyeler, yöneticiler ve derneğin alacaklıları ilk akla gelenlerdir; bu sayım yazarın değerlendirmesidir.
+Sona erme kanun gereği gerçekleşir; ikinci fıkra bunun tespitini istemeyi her ilgiliye açık tutar. Kanun “ilgili”yi tanımlamaz. Üyeler, yöneticiler ve derneğin alacaklıları ilk akla gelenlerdir; bu sayımı kendi değerlendirmeme göre yapıyorum.
 
-Görevli mahkeme kanunda açıkça gösterilmiştir: sulh hâkimi, yani sulh hukuk mahkemesi. HMK m. 382/2'deki çekişmesiz yargı işleri listesinde bu istem adıyla geçmez. Çekişmesiz yargı sayılırsa HMK m. 384'e göre talepte bulunanın veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir ve basit yargılama usulü uygulanır (m. 385). Bu nitelendirme tartışmalıdır; kanunda açık hüküm yoktur ve bu yazı için bağlayıcı bir karar bulunamamıştır. Derneğin yerleşim yeri, kuruluş belgesinde başka hüküm yoksa işlerinin yönetildiği yerdir (TMK m. 51); yazarın değerlendirmesine göre dernek merkezinin bulunduğu yer sulh hukuk mahkemesine başvurmak her iki yaklaşımda da yetki sorunu doğurmaz.
+Görevli mahkeme kanunda açıkça gösterilmiştir: sulh hâkimi, yani sulh hukuk mahkemesi. HMK m. 382/2'deki çekişmesiz yargı işleri listesinde bu istem adıyla geçmez. Çekişmesiz yargı sayılırsa HMK m. 384'e göre talepte bulunanın veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir ve basit yargılama usulü uygulanır (m. 385). Bu nitelendirme tartışmalıdır; kanunda açık hüküm yoktur ve bu yazı için bağlayıcı bir karar bulunamamıştır. Derneğin yerleşim yeri, kuruluş belgesinde başka hüküm yoksa işlerinin yönetildiği yerdir (TMK m. 51); bana göre dernek merkezinin bulunduğu yer sulh hukuk mahkemesine başvurmak her iki yaklaşımda da yetki sorunu doğurmaz.
 
 ### Tasfiye ve kütükten silme
 
 Sona eren derneğin kişiliği, tasfiye amacıyla sınırlı olarak devam eder (TMK m. 52). Kendiliğinden sona erdiği tespit edilen derneğin para, mal ve hakları tüzükteki esaslara göre tasfiye edilir; tasfiye ve devir tamamlanınca kaydı dernekler kütüğünden silinir (5253 sayılı Dernekler Kanunu m. 15).
 
-Dernekler Yönetmeliği m. 89/a'ya göre tasfiyeyi son yönetim kurulu üyelerinden oluşan tasfiye kurulu yapar ve işlemlere kendiliğinden sona erme hâlinin **kesinleştiği** tarihten itibaren başlanır. Kurul, mülki idare amirliğinin haklı nedenle verdiği ek süreler hariç işlemleri üç ay içinde tamamlar ve sonucu yedi gün içinde, tasfiye tutanağıyla birlikte dernek merkezinin bulunduğu yerin mülki idare amirliğine yazıyla bildirir. Defter ve belgeler beş yıl saklanır. Tüzük tasfiyeyi genel kurula bırakmış ve genel kurul karar almamış ya da toplanamamışsa, mallar mahkeme kararıyla bulunduğu ildeki amacına en yakın ve en çok üyesi olan derneğe devredilir (Kanun m. 15/1; Yönetmelik m. 89/b). Kanun ve yönetmelik “tespit edilen” ve “kesinleşen” sona ermeden söz ettiği için yazarın değerlendirmesi, tasfiyeye geçmeden önce tespit kararı almanın daha güvenli olduğudur.
+Dernekler Yönetmeliği m. 89/a'ya göre tasfiyeyi son yönetim kurulu üyelerinden oluşan tasfiye kurulu yapar ve işlemlere kendiliğinden sona erme hâlinin **kesinleştiği** tarihten itibaren başlanır. Kurul, mülki idare amirliğinin haklı nedenle verdiği ek süreler hariç işlemleri üç ay içinde tamamlar ve sonucu yedi gün içinde, tasfiye tutanağıyla birlikte dernek merkezinin bulunduğu yerin mülki idare amirliğine yazıyla bildirir. Defter ve belgeler beş yıl saklanır. Tüzük tasfiyeyi genel kurula bırakmış ve genel kurul karar almamış ya da toplanamamışsa, mallar mahkeme kararıyla bulunduğu ildeki amacına en yakın ve en çok üyesi olan derneğe devredilir (Kanun m. 15/1; Yönetmelik m. 89/b). Kanun ve yönetmelik “tespit edilen” ve “kesinleşen” sona ermeden söz ettiği için tasfiyeye geçmeden önce tespit kararı almanın daha güvenli olduğunu düşünüyorum.
 
 Genel kurul kararıyla fesih için [TMK m. 88](/yayinlar/mevzuat/tmk-madde-88-dernegin-genel-kurul-karariyla-feshi) yazısına bakabilirsiniz; amacı kanuna veya ahlâka aykırı hâle gelen derneğin mahkemece feshi m. 89'dadır.
 
@@ -77,7 +77,7 @@ Olağan genel kurul iki defa üst üste yapılamazsa dernek kendiliğinden sona 
 
 ### Derneğin kendiliğinden sona erdiğinin tespiti davası nerede açılır?
 
-Kanun sulh hâkimini gösterir (TMK m. 87/2). Yer bakımından yetki tartışmalıdır; dernek merkezinin bulunduğu yer sulh hukuk mahkemesi yazarın değerlendirmesine göre güvenli seçenektir.
+Kanun sulh hâkimini gösterir (TMK m. 87/2). Yer bakımından yetki tartışmalıdır; dernek merkezinin bulunduğu yer sulh hukuk mahkemesi değerlendirmeme göre güvenli seçenektir.
 
 ### Kendiliğinden sona eren derneğin malları ne olur?
 

@@ -22,7 +22,7 @@ Geçerlilik için kanun iki şart arar. 5490 sayılı Kanun m. 24/1’e göre yu
 - Evlenme ehliyeti ve şartları, taraflardan her birinin evlenme anındaki millî hukukuna tabidir (MÖHUK m. 13/1). Türk vatandaşı eş bakımından bu Türk hukuku, yani TMK’dır.
 - Evliliğin şekline yapıldığı ülke hukuku uygulanır (MÖHUK m. 13/2). Standesamt’ta ya da gemeente’de yapılan resmî nikâh, şekil bakımından Alman ya da Hollanda hukukuna göre değerlendirilir.
 
-5490 sayılı Kanun m. 24’teki “TMK hükümlerine uygun olmak” ifadesi, yazarın değerlendirmesine göre MÖHUK m. 13 ile birlikte okunmalıdır: Türk eşin evlenme ehliyeti ve evlenme engelleri TMK’ya göre aranır, nikâhın nasıl kıyıldığı ise yapıldığı ülkenin hukukuna bırakılır. Maddenin ayrıntılı açıklaması için [MÖHUK Madde 13](/yayinlar/mevzuat/mohuk-madde-13-evlilik-ve-genel-hukumleri) yazısına bakabilirsiniz.
+5490 sayılı Kanun m. 24’teki “TMK hükümlerine uygun olmak” ifadesi, değerlendirmeme göre MÖHUK m. 13 ile birlikte okunmalıdır: Türk eşin evlenme ehliyeti ve evlenme engelleri TMK’ya göre aranır, nikâhın nasıl kıyıldığı ise yapıldığı ülkenin hukukuna bırakılır. Maddenin ayrıntılı açıklaması için [MÖHUK Madde 13](/yayinlar/mevzuat/mohuk-madde-13-evlilik-ve-genel-hukumleri) yazısına bakabilirsiniz.
 
 Çifte vatandaşlarda, örneğin hem Türk hem Alman vatandaşı olan bir eşte, Türk makamları bakımından Türk hukuku esas alınır (MÖHUK m. 4/1-b).
 
@@ -68,7 +68,7 @@ Kurumlarda kişiyle ilgili işlemlerde nüfus kayıtları esas alınır (5490 sa
 - **Boşanma.** Yabancı boşanma kararının nüfus kütüğüne tescili 5490 sayılı Kanun m. 27/A’ya göre yapılır. Kütükte görünmeyen bir evliliğin sona erdiğini kayda işlemek için önce evliliğin kendisinin tescil edilmesi gerekecektir; bu, kanunun yapısından çıkan bir değerlendirmedir. Tanıma ve tescil için [Almanya’da verilen boşanma kararının Türkiye’de tanınması](/yayinlar/almanya-bosanma-kararinin-turkiyede-taninmasi) yazısına bakabilirsiniz.
 - **Yeni evlilik.** Kayıtta bekâr görünen biri Türkiye’de ya da başka bir yerde yeniden evlenirse bu ikinci evlilik, ilk evlilik devam ettiği için TMK m. 145/1’e göre mutlak butlanla batıldır. Kaydın eksik olması ilk evliliği ortadan kaldırmaz.
 
-Kanunun güncel metninde, evlenmeyi otuz gün içinde bildirmeyen eşe yönelik bir idari para cezası yer almıyor. M. 68’deki cezalar bildirim görevini süresinde yapmayan kamu görevlilerine ve adres bildirimine ilişkindir. Süre geçtikten sonra yapılacak bildirimi yasaklayan ya da bunu mahkeme kararına bağlayan bir hüküm de yok. Yazarın değerlendirmesine göre süre geçmiş olsa da bildirim m. 24’e göre yapılmalıdır; geç başvuruda temsilciliğin ek belge isteyip istemeyeceğini başvurudan önce sorun.
+Kanunun güncel metninde, evlenmeyi otuz gün içinde bildirmeyen eşe yönelik bir idari para cezası yer almıyor. M. 68’deki cezalar bildirim görevini süresinde yapmayan kamu görevlilerine ve adres bildirimine ilişkindir. Süre geçtikten sonra yapılacak bildirimi yasaklayan ya da bunu mahkeme kararına bağlayan bir hüküm de yok. Bence süre geçmiş olsa da bildirim m. 24’e göre yapılmalıdır; geç başvuruda temsilciliğin ek belge isteyip istemeyeceğini başvurudan önce sorun.
 
 ## Tescilden sonra
 

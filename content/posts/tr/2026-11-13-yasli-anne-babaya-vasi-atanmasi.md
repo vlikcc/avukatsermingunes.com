@@ -34,7 +34,7 @@ Kanun, kısıtlama isteyebilecek kişileri tek tek saymaz. Mahkeme kendiliğinde
 
 Durum acilse mahkeme, vasi atamadan önce kişinin fiil ehliyetini geçici olarak kaldırıp ona bir temsilci atayabilir (m. 420). Kısıtlama kararı kesinleşince kısıtlının yerleşim yerinde ve nüfusa kayıtlı olduğu yerde ilân edilir; ilândan önce iyiniyetli üçüncü kişileri etkilemez (m. 410).
 
-**Anne baba yurt dışında yaşıyorsa.** Bu konu tartışmalıdır. Yerleşim yeri Türkiye’de olmayan bir Türk vatandaşı için kanunda bu duruma özgü açık bir hüküm ve bağlayıcı bir yargı kararı yoktur; yazarın değerlendirmesine göre yetki MÖHUK m. 41 çerçevesinde belirlenir. Hangi hukukun uygulanacağı için: [MÖHUK Madde 10 Vesâyet, Kısıtlılık ve Kayyımlık](/yayinlar/mevzuat/mohuk-madde-10-vesayet-kisitlilik-kayyimlik).
+**Anne baba yurt dışında yaşıyorsa.** Bu konu tartışmalıdır. Yerleşim yeri Türkiye’de olmayan bir Türk vatandaşı için kanunda bu duruma özgü açık bir hüküm ve bağlayıcı bir yargı kararı yoktur; kanaatimce yetki MÖHUK m. 41 çerçevesinde belirlenir. Hangi hukukun uygulanacağı için: [MÖHUK Madde 10 Vesâyet, Kısıtlılık ve Kayyımlık](/yayinlar/mevzuat/mohuk-madde-10-vesayet-kisitlilik-kayyimlik).
 
 ## Vasi olarak kim atanır?
 
@@ -50,7 +50,7 @@ Kanunda yurt dışında oturmayı vasiliğe engel sayan bir hüküm yoktur; m. 4
 
 Vasi, malvarlığının defterini tutar (m. 438), vesayet makamına belli dönemlerde rapor ve hesap verir (m. 464) ve kısıtlının bütün kişisel işlerinde ona yardım eder (m. 447). Bunları yurt dışından yürütmek zordur.
 
-Yurt dışında oturmanın vasi seçimindeki ağırlığı konusunda bağlayıcı bir Yargıtay kararı bulunamadı; şu iki not yazarın değerlendirmesidir. Türkiye’de yaşayan bir kardeş varsa mahkemenin m. 414’e dayanarak onu tercih etmesi beklenebilir. Siz de görev almak istiyorsanız, rızanızla birden çok vasinin atanması (m. 413/2) mahkemeye önerilebilir.
+Yurt dışında oturmanın vasi seçimindeki ağırlığı konusunda bağlayıcı bir Yargıtay kararı bulunamadı; şu iki not kendi değerlendirmemdir. Türkiye’de yaşayan bir kardeş varsa mahkemenin m. 414’e dayanarak onu tercih etmesi beklenebilir. Siz de görev almak istiyorsanız, rızanızla birden çok vasinin atanması (m. 413/2) mahkemeye önerilebilir.
 
 ## Vasinin izin alması gereken işler
 
@@ -81,7 +81,7 @@ Her durumda kısıtlama gerekmez:
 - **Kayyım** belli işleri görmek veya malvarlığını yönetmek için atanır (m. 403/2) ve kişinin fiil ehliyetini etkilemez (m. 458/1). Ergin bir kişi hastalığı ya da başka yerde bulunması yüzünden ivedi bir işini göremiyorsa temsil kayyımı (m. 426/1), malvarlığını yönetemiyor ama kısıtlama için yeterli sebep yoksa yönetim kayyımı (m. 427/2) atanır.
 - **Yasal danışman**, kısıtlama için yeterli sebep olmadığı hâlde korunma gerektiğinde atanır. Dava açma, taşınmaz alım satımı, ödünç, bağışlama ve kefalet gibi m. 429’da sayılan işlerde yasal danışmanın görüşü alınır.
 
-Anne babanızın size verdiği vekâletname de bir çözüm gibi görünebilir. Ancak sözleşmeden veya işin niteliğinden aksi anlaşılmadıkça vekâlet, vekâlet verenin ehliyetini kaybetmesiyle kendiliğinden sona erer (6098 sayılı TBK m. 513/1). Yazarın değerlendirmesine göre vekâletname bu yüzden ehliyet kaybından sonra vasi atanmasının yerini tutmaz.
+Anne babanızın size verdiği vekâletname de bir çözüm gibi görünebilir. Ancak sözleşmeden veya işin niteliğinden aksi anlaşılmadıkça vekâlet, vekâlet verenin ehliyetini kaybetmesiyle kendiliğinden sona erer (6098 sayılı TBK m. 513/1). Bana göre vekâletname bu yüzden ehliyet kaybından sonra vasi atanmasının yerini tutmaz.
 
 ## Sık sorulan sorular
 

@@ -47,15 +47,15 @@ De statuten beslissen, maar mogen niet onder vijf gewone en vijf plaatsvervangen
 
 ### Als minder dan de helft overblijft
 
-Zolang plaatsvervangers doorschuiven, daalt het aantal leden niet. Naar het oordeel van de auteur is lid 2 pas van toepassing als ook de plaatsvervangers op zijn en minder dan de helft van het statutaire aantal zetels bezet is. Bij een bestuur van vijf leden is dat het geval als er nog twee over zijn, bij zeven leden als er nog drie over zijn.
+Zolang plaatsvervangers doorschuiven, daalt het aantal leden niet. Naar mijn oordeel is lid 2 pas van toepassing als ook de plaatsvervangers op zijn en minder dan de helft van het statutaire aantal zetels bezet is. Bij een bestuur van vijf leden is dat het geval als er nog twee over zijn, bij zeven leden als er nog drie over zijn.
 
-De overgebleven bestuursleden of de controlecommissie mogen de vergadering bijeenroepen. De wet zegt niet wanneer de termijn van een maand begint; volgens de auteur is dat de dag waarop het aantal onder de helft zakte. De algemene vergadering vult daarna de vacatures in. De oproepingstermijn (art. 77), het quorum (art. 78) en de meerderheid (art. 81) gelden ook voor deze vergadering.
+De overgebleven bestuursleden of de controlecommissie mogen de vergadering bijeenroepen. De wet zegt niet wanneer de termijn van een maand begint; volgens mij is dat de dag waarop het aantal onder de helft zakte. De algemene vergadering vult daarna de vacatures in. De oproepingstermijn (art. 77), het quorum (art. 78) en de meerderheid (art. 81) gelden ook voor deze vergadering.
 
 ### Aanwijzing door de vrederechter
 
 Komt er binnen een maand geen oproeping, dan volstaat het verzoek van één lid. De rechter wijst drie leden aan om de algemene vergadering bijeen te roepen; dezelfde weg bestaat als het bestuur geen buitengewone vergadering bijeenroept ([artikel 75 TMK](/nl/publicaties/wetgeving/artikel-75-tmk-buitengewone-algemene-ledenvergadering)). Bevoegd is volgens de tekst het vredegerecht in burgerlijke zaken (sulh hukuk mahkemesi); ook art. 383 van het Wetboek van Burgerlijke Rechtsvordering nr. 6100 (HMK) wijst zaken van vrijwillige rechtspraak aan dat gerecht toe.
 
-In de lijst van art. 382 lid 2 HMK staat deze zaak niet. Dit punt is omstreden: de wet bevat er geen uitdrukkelijke procedureregel voor en voor dit artikel is geen bindende rechterlijke uitspraak gevonden. Naar het oordeel van de auteur gaat het, gelet op de criteria van art. 382 lid 1 HMK, om een zaak van vrijwillige rechtspraak (çekişmesiz yargı). Volgt men dat, dan is het gerecht van de woonplaats van de verzoeker of van een van de betrokkenen bevoegd (art. 384), gelden de vereenvoudigde procedure en het onderzoeksbeginsel (art. 385), en staat binnen twee weken na kennisname hoger beroep (istinaf) open (art. 387). Of een rechter in een concreet geval deze opvatting volgt, is niet zeker.
+In de lijst van art. 382 lid 2 HMK staat deze zaak niet. Dit punt is omstreden: de wet bevat er geen uitdrukkelijke procedureregel voor en voor dit artikel is geen bindende rechterlijke uitspraak gevonden. Gelet op de criteria van art. 382 lid 1 HMK gaat het naar mijn oordeel om een zaak van vrijwillige rechtspraak (çekişmesiz yargı). Volgt men dat, dan is het gerecht van de woonplaats van de verzoeker of van een van de betrokkenen bevoegd (art. 384), gelden de vereenvoudigde procedure en het onderzoeksbeginsel (art. 385), en staat binnen twee weken na kennisname hoger beroep (istinaf) open (art. 387). Of een rechter in een concreet geval deze opvatting volgt, is niet zeker.
 
 ### Als er helemaal geen bestuur meer te vormen is
 
@@ -63,7 +63,7 @@ Wordt het onmogelijk het bestuur volgens de statuten samen te stellen, dan eindi
 
 ### Melding aan de overheid
 
-Volgens art. 23 van Wet nr. 5253 gelden voor wijzigingen in de organen dezelfde meldingsregels als voor de uitslag van de algemene vergadering. Art. 92 van het Verenigingenbesluit (Dernekler Yönetmeliği) schrijft voor dat wijzigingen buiten een algemene vergadering om, zoals het doorschuiven van een plaatsvervanger, binnen 45 dagen met formulier Ek-25 aan de bestuurlijke autoriteit van het district (mülki idare amirliği) worden gemeld. Omdat art. 23 van de wet zelf een termijn van dertig dagen noemt, is melden binnen dertig dagen naar het oordeel van de auteur de voorzichtigere weg.
+Volgens art. 23 van Wet nr. 5253 gelden voor wijzigingen in de organen dezelfde meldingsregels als voor de uitslag van de algemene vergadering. Art. 92 van het Verenigingenbesluit (Dernekler Yönetmeliği) schrijft voor dat wijzigingen buiten een algemene vergadering om, zoals het doorschuiven van een plaatsvervanger, binnen 45 dagen met formulier Ek-25 aan de bestuurlijke autoriteit van het district (mülki idare amirliği) worden gemeld. Omdat art. 23 van de wet zelf een termijn van dertig dagen noemt, is melden binnen dertig dagen naar mijn oordeel de voorzichtigere weg.
 
 ## Aandachtspunten voor bestuursleden in het buitenland
 

@@ -70,7 +70,7 @@ Paragraph 2 allows a wide range of assets: an entire estate, income already earn
 
 The Constitutional Court (Anayasa Mahkemesi) unanimously annulled the sentence "Vakıflarda üyelik olmaz" by its decision of 17/4/2008, E. 2005/14, K. 2008/92. The decision was published in the Official Gazette (Resmî Gazete) of 28/6/2008, No. 26920, and does not postpone its effect. The 13th Civil Court of First Instance of Ankara and the 1st Civil Court of First Instance of Gaziantep had referred the question: one case concerned a rejected application to join a foundation, the other a change to a foundation deed that provided for members. The Court relied on the last paragraph of Article 33 of the Constitution, which applies the rules on freedom of association to foundations as well. Although associations and foundations are built differently, the Court held that everyone has the freedom to join foundations, and a rule that removes that freedom entirely breaches Articles 2, 13 and 33 of the Constitution.
 
-Today the TMK neither prohibits membership in foundations nor regulates it. In the author's view, a foundation does not become an association because its deed provides for members: it still rests on the dedicated assets, and members have only the rights the deed gives them.
+Today the TMK neither prohibits membership in foundations nor regulates it. In my view, a foundation does not become an association because its deed provides for members: it still rests on the dedicated assets, and members have only the rights the deed gives them.
 
 ### Limits on the purpose
 
@@ -84,7 +84,7 @@ The last paragraph bars foundations whose purpose conflicts with the fundamental
 
 **Blue Card (Mavi Kart) holders** are in a different position. Under Article 28(1) of the Turkish Citizenship Act No. 5901, people who were Turkish by birth and gave up citizenship with permission, and their descendants up to the third degree, keep the rights of Turkish citizens except where the article says otherwise; provisions on national security and public order are reserved. The exceptions are voting and standing for election, duty-free import of vehicles and household goods, military service (Article 28(2)) and tenured civil service posts (Article 28(3)). Setting up a foundation is not among them.
 
-This point is disputed. What follows is a view; there is no express statutory rule on Blue Card holders setting up foundations and no binding court decision. Which view a court would adopt in a given case is uncertain. In the author's view, Article 28(1) lets Blue Card holders set up foundations as Turkish citizens do, and the reciprocity requirement of Article 5(4) of Act No. 5737 does not apply to them. Showing the card is enough to exercise these rights (Article 28(7) of Act No. 5901). For more, see the [article on the Blue Card](/en/publications/blue-card-turkey-mavi-kart-rights).
+This point is disputed. What follows is a view; there is no express statutory rule on Blue Card holders setting up foundations and no binding court decision. Which view a court would adopt in a given case is uncertain. In my view, Article 28(1) lets Blue Card holders set up foundations as Turkish citizens do, and the reciprocity requirement of Article 5(4) of Act No. 5737 does not apply to them. Showing the card is enough to exercise these rights (Article 28(7) of Act No. 5901). For more, see the [article on the Blue Card](/en/publications/blue-card-turkey-mavi-kart-rights).
 
 A representative can sign the official deed for you, so you do not have to travel. The power of attorney must then be drawn up by a notary and state the foundation's purpose and the property and rights to be dedicated (Article 102(2) TMK); a general power of attorney is not enough. How to make a power of attorney at a consulate is explained in the [article on powers of attorney from abroad](/en/publications/power-of-attorney-for-turkey-from-abroad). If you create the foundation by will, your heirs and creditors keep their rights of action under the rules on gifts and dispositions on death (Article 108); here the subject overlaps with [inheritance law](/en/practice-areas/inheritance-law). For German or Dutch foundation or tax law, please consult a lawyer admitted in that country or the competent authority.
 
@@ -104,7 +104,7 @@ For 2026 the minimum endowment for new foundations is 5,000,000 TL (Foundations 
 
 ### Can foreigners set up a foundation in Turkey?
 
-Yes, on the basis of legal and actual reciprocity (Article 5(4) of Act No. 5737). That Blue Card holders are not subject to this condition is the author's view.
+Yes, on the basis of legal and actual reciprocity (Article 5(4) of Act No. 5737). In my view, Blue Card holders are not subject to this condition.
 
 ## Sources
 

@@ -45,7 +45,7 @@ Het artikel komt overeen met artikel 81/B van het vroegere Burgerlijk Wetboek. V
 
 Het Burgerlijk Wetboek geeft wie een zaak lang als eigenaar bezit onder voorwaarden de eigendom: bij grond na tien jaar (gewone verjaring, artikel 712 TMK) of twintig jaar (buitengewone verjaring, artikel 713 TMK), bij roerende zaken na vijf jaar (artikel 777 TMK). Voor goederen van een stichting gelden deze regels niet. Ook wie een aangrenzend perceel van een stichting meer dan twintig jaar ongestoord en onafgebroken gebruikt, kan op grond van artikel 713 niet vragen om inschrijving op zijn naam.
 
-De wet spreekt van „de bepalingen over verkrijging door bezit” en maakt geen onderscheid tussen die bepalingen. Dat het verbod alle drie omvat, is daarom de beoordeling van de auteur.
+De wet spreekt van „de bepalingen over verkrijging door bezit” en maakt geen onderscheid tussen die bepalingen. Dat het verbod alle drie omvat, is daarom mijn beoordeling.
 
 Dezelfde zin staat letterlijk in artikel 23 van de Stichtingenwet nr. 5737 (Vakıflar Kanunu). Daar omvat het begrip „stichtingen” de mazbut-, mülhak-, gemeenschaps- en gildestichtingen en de nieuwe stichtingen die onder het Burgerlijk Wetboek zijn opgericht (artikel 3 wet nr. 5737). Ook de grond van mazbut-stichtingen die het Directoraat-Generaal voor Stichtingen (Vakıflar Genel Müdürlüğü) beheert, in de volksmond „vakıf arazisi”, valt er dus onder. Voor hayrat-onroerend goed, dat kosteloos aan het publiek ter beschikking staat (artikel 3 wet nr. 5737), bepaalt artikel 15 van de wet bovendien dat het niet vatbaar is voor beslag of verpanding en dat voor eigendom en erfdienstbaarheden geen verkrijgende verjaring loopt.
 

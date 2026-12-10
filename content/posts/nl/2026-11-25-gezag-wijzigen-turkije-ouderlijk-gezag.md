@@ -31,7 +31,7 @@ Een paar situaties regelt de wet apart:
 - **Omgangsregeling niet nagekomen.** Houdt de ouder met gezag zich niet aan de omgangsregeling, dan kan het gezag worden gewijzigd, mits dat niet tegen het belang van het kind ingaat. De rechter wijst de ouders daar in zijn uitspraak op (art. 182 lid 2 en 324 lid 3 TMK).
 - **Ontneming van het gezag.** Leveren andere beschermingsmaatregelen niets op en kan een ouder het gezag niet uitoefenen, bijvoorbeeld door onervarenheid, ziekte of afwezigheid, of verwaarloost hij zijn plichten tegenover het kind ernstig, dan ontneemt de rechter het gezag (art. 348 TMK). Veranderen de omstandigheden, dan worden de maatregelen aangepast; is de reden vervallen, dan krijgt de ouder het gezag terug (art. 351 TMK).
 
-Beoordeling van de auteur: feiten die al in de echtscheidingsprocedure zijn besproken, dragen zonder nieuwe ontwikkeling weinig gewicht. Laat in uw verzoek concreet zien wanneer het nieuwe feit is ontstaan en wat het voor het leven van het kind betekent.
+Mijn inschatting: feiten die al in de echtscheidingsprocedure zijn besproken, dragen zonder nieuwe ontwikkeling weinig gewicht. Laat in uw verzoek concreet zien wanneer het nieuwe feit is ontstaan en wat het voor het leven van het kind betekent.
 
 ## Wie kan om wijziging van het gezag vragen?
 

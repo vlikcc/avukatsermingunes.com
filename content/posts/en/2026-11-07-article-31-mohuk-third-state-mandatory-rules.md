@@ -40,7 +40,7 @@ What an overriding mandatory rule is, and the fact that Turkish rules of this ki
 - The contract is closely connected with that state.
 - The court weighs the rule’s purpose, nature, content and consequences and decides whether to give it effect.
 
-The law does not define “third state”, nor does it say what “giving effect” can mean apart from applying the rule directly. Both points are disputed; there is no express statutory rule and no binding court decision on them. In the author’s assessment, a third state is a state other than the one whose law governs the contract and other than Turkey.
+The law does not define “third state”, nor does it say what “giving effect” can mean apart from applying the rule directly. Both points are disputed; there is no express statutory rule and no binding court decision on them. I read a third state as a state other than the one whose law governs the contract and other than Turkey.
 
 Article 31 says effect “may be given”, whereas Article 6 says the Turkish rule “applies”.
 

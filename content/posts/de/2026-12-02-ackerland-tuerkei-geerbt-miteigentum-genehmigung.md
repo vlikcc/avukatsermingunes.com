@@ -34,7 +34,7 @@ Die Aufhebung stützt sich auf zwei Gründe:
 
 Einen späteren Zeitpunkt hat das Gericht nicht bestimmt. Nach Art. 153 der Verfassung tritt eine aufgehobene Vorschrift mit der Veröffentlichung der Entscheidung im Amtsblatt außer Kraft. Auch die Änderungsliste zum Gesetz Nr. 5403 auf mevzuat.gov.tr nennt als Datum den **1.12.2026**, und die aufgehobenen Worte sind aus dem Gesetzestext entfernt.
 
-Aufhebungsentscheidungen wirken nicht zurück (Art. 153 der Verfassung). Eine vor dem 1.12.2026 erteilte Ablehnung entfällt also nicht von selbst. Nach Einschätzung der Autorin kann die aufgehobene Genehmigungspflicht bei neuen Anträgen und in noch nicht entschiedenen Verfahren nicht mehr angewandt werden. Läuft bereits ein Verfahren, sollte das Gericht auf die Entscheidung hingewiesen werden.
+Aufhebungsentscheidungen wirken nicht zurück (Art. 153 der Verfassung). Eine vor dem 1.12.2026 erteilte Ablehnung entfällt also nicht von selbst. Meines Erachtens kann die aufgehobene Genehmigungspflicht bei neuen Anträgen und in noch nicht entschiedenen Verfahren nicht mehr angewandt werden. Läuft bereits ein Verfahren, sollte das Gericht auf die Entscheidung hingewiesen werden.
 
 ## Welche Genehmigungen bleiben?
 
@@ -57,13 +57,13 @@ Bei Streitigkeiten über die Teilung von Grundstücken und die Aufhebung von Gem
 
 ### Offene Frage beim Grundbuchamt
 
-Art. 8 der Verordnung über die Übertragung des Eigentums an landwirtschaftlichen Flächen (Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmelik) sieht seit einer Änderung im Amtsblatt Nr. 31683 vom 8.12.2021 vor, dass bei dieser Umwandlung die Stellungnahme der Landwirtschaftsdirektion der Provinz oder des Landkreises eingeholt wird. Die gesetzliche Grundlage dafür ist nun aufgehoben. In den Amtsblättern vom 25.11. bis 1.12.2026 wurde keine Anpassung der Verordnung veröffentlicht. Nach Einschätzung der Autorin darf das Grundbuchamt keine Genehmigung verlangen, die das Gesetz nicht mehr vorsieht; wann und wie die Verwaltung ihre Praxis umstellt, ist aber noch offen. Fragen Sie vorher beim zuständigen Grundbuchamt (tapu müdürlüğü) nach.
+Art. 8 der Verordnung über die Übertragung des Eigentums an landwirtschaftlichen Flächen (Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmelik) sieht seit einer Änderung im Amtsblatt Nr. 31683 vom 8.12.2021 vor, dass bei dieser Umwandlung die Stellungnahme der Landwirtschaftsdirektion der Provinz oder des Landkreises eingeholt wird. Die gesetzliche Grundlage dafür ist nun aufgehoben. In den Amtsblättern vom 25.11. bis 1.12.2026 wurde keine Anpassung der Verordnung veröffentlicht. Nach meiner Auffassung darf das Grundbuchamt keine Genehmigung verlangen, die das Gesetz nicht mehr vorsieht; wann und wie die Verwaltung ihre Praxis umstellt, ist aber noch offen. Fragen Sie vorher beim zuständigen Grundbuchamt (tapu müdürlüğü) nach.
 
 ## Wenn Sie in Deutschland leben
 
 Leben die Erben in verschiedenen Ländern, kann ein Feld in der Türkei jahrelang im Gesamteigentum bleiben. Solange das so ist, müssen alle Erben gemeinsam handeln (Art. 640 TMK). Ist ein Erbe nicht erreichbar oder lebt er in einem anderen Land, kommt in der Praxis nichts voran. Im Miteigentum ist der Anteil jedes Erben im Grundbuch gesondert eingetragen.
 
-Die Umwandlung können Sie über einen Bevollmächtigten erledigen, ohne in die Türkei zu reisen. Nach Einschätzung der Autorin vermeidet es Rückfragen beim Grundbuchamt, wenn die Vollmacht neben Insel- und Parzellennummer (ada, parsel) ausdrücklich die Befugnis zur Umwandlung in Miteigentum nennt. Zum Übergang geerbter Immobilien: [Haus in der Türkei geerbt](/de/publikationen/haus-in-der-tuerkei-geerbt-umschreiben); zur Auflösung der Erbengemeinschaft: [Erbengemeinschaft in der Türkei auflösen](/de/publikationen/erbengemeinschaft-tuerkei-aufloesen); allgemein: [Immobilienrecht](/de/rechtsgebiete/immobilienrecht).
+Die Umwandlung können Sie über einen Bevollmächtigten erledigen, ohne in die Türkei zu reisen. Nach meiner Einschätzung vermeidet es Rückfragen beim Grundbuchamt, wenn die Vollmacht neben Insel- und Parzellennummer (ada, parsel) ausdrücklich die Befugnis zur Umwandlung in Miteigentum nennt. Zum Übergang geerbter Immobilien: [Haus in der Türkei geerbt](/de/publikationen/haus-in-der-tuerkei-geerbt-umschreiben); zur Auflösung der Erbengemeinschaft: [Erbengemeinschaft in der Türkei auflösen](/de/publikationen/erbengemeinschaft-tuerkei-aufloesen); allgemein: [Immobilienrecht](/de/rechtsgebiete/immobilienrecht).
 
 ## Häufige Fragen
 

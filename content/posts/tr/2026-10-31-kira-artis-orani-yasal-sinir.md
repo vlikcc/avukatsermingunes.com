@@ -61,7 +61,7 @@ Davaya bakan mahkeme sulh hukuk mahkemesidir (6100 sayılı HMK m. 4/1-a). Dava 
 
 Kanun “bir önceki kira yılı” der, ama bunun için hangi ayın TÜİK verisine bakılacağını gün olarak belirtmez.
 
-Bu konu tartışmalıdır. Aşağıdaki değerlendirme kanun metninden çıkan bir yorumdur; kanunda bu konuda açık bir hüküm bulunmamaktadır ve bu yazı için bağlayıcı bir yargı kararı doğrulanmamıştır. Yazarın değerlendirmesine göre, yeni kira döneminin başladığı tarihte açıklanmış en son TÜFE bülteninde yer alan on iki aylık ortalama değişim oranı, “bir önceki kira yılı”na en yakın veridir. Somut bir uyuşmazlıkta mahkemenin hangi ayın verisini esas alacağı kesin değildir.
+Bu konu tartışmalıdır. Aşağıdaki değerlendirme kanun metninden çıkan bir yorumdur; kanunda bu konuda açık bir hüküm bulunmamaktadır ve bu yazı için bağlayıcı bir yargı kararı doğrulanmamıştır. Kanaatimce, yeni kira döneminin başladığı tarihte açıklanmış en son TÜFE bülteninde yer alan on iki aylık ortalama değişim oranı, “bir önceki kira yılı”na en yakın veridir. Somut bir uyuşmazlıkta mahkemenin hangi ayın verisini esas alacağı kesin değildir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

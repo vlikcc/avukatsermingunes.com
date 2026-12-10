@@ -61,7 +61,7 @@ If it considers it necessary, the audit committee can have an extraordinary gene
 
 The report gives the general assembly what it needs to supervise the other organs and, for just cause, remove them (Article 80(2) TMK).
 
-The law does not expressly forbid one person from sitting on both the board and the audit committee. In the author's view, having someone audit the accounts of a body they belong to is incompatible with the purpose of Article 86 TMK and Article 9 of Law No. 5253. No binding decision on the point was found for this article.
+The law does not expressly forbid one person from sitting on both the board and the audit committee. In my view, having someone audit the accounts of a body they belong to is incompatible with the purpose of Article 86 TMK and Article 9 of Law No. 5253. No binding decision on the point was found for this article.
 
 Audit committee members may be paid; for chairs and members who are not public servants, the general assembly sets pay and allowances (Article 13(2) of Law No. 5253).
 

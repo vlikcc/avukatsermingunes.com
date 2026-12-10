@@ -50,7 +50,7 @@ Ook de verbetering van de afstamming (bijvoorbeeld na een geslaagde ontkenning v
 - **Adoptie in het buitenland:** Een adoptie voor buitenlandse instanties is in Turkije geldig als zij wat de wezenlijke voorwaarden betreft aan het Turkse recht voldoet (artikel 30 lid 1). Om onherroepelijke buitenlandse rechterlijke of bestuurlijke adoptiebeslissingen in Turkije uit te voeren, is wel een beslissing tot erkenning of tenuitvoerlegging (tanıma, tenfiz) van een Turkse rechter nodig (artikel 30 lid 2).
 - **Buitenlandse uitspraken:** In het buitenland gegeven uitspraken over vaderschap, ontkenning van vaderschap of adoptie worden in de regel pas na erkenning in Turkije ingeschreven; ook een bestuurshandeling in Turkije op basis van een buitenlands vonnis volgt de erkenningsprocedure (MÖHUK artikel 58 lid 3).
 
-Naar het oordeel van de auteur kan het samenspel van artikel 30 lid 1 en lid 2, dus wanneer een buitenlandse adoptie direct kan worden ingeschreven en wanneer eerst erkenning nodig is, afhangen van het concrete document en de praktijk van de vertegenwoordiging; vraag dat daar na voordat u een aanvraag doet.
+Volgens mij kan het samenspel van artikel 30 lid 1 en lid 2, dus wanneer een buitenlandse adoptie direct kan worden ingeschreven en wanneer eerst erkenning nodig is, afhangen van het concrete document en de praktijk van de vertegenwoordiging; vraag dat daar na voordat u een aanvraag doet.
 
 ## Veelgestelde vragen
 

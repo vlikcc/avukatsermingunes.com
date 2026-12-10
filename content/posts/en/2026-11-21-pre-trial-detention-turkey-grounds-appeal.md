@@ -104,7 +104,7 @@ Time spent under judicial control is in principle not deducted from the sentence
 
 ## If you live in Germany or the Netherlands
 
-The CMK has no rule making residence abroad a ground for detention in itself; flight risk must rest on “concrete facts” under Article 100(2)(a). Whether residence abroad counts as such a fact is not expressly regulated. In the author’s assessment, this has to be weighed in each case together with how the person has acted in the proceedings, for example whether they came to their interview and hearing on their own; the Constitutional Court judgment above also gave weight to that conduct.
+The CMK has no rule making residence abroad a ground for detention in itself; flight risk must rest on “concrete facts” under Article 100(2)(a). Whether residence abroad counts as such a fact is not expressly regulated. In my view, this has to be weighed in each case together with how the person has acted in the proceedings, for example whether they came to their interview and hearing on their own; the Constitutional Court judgment above also gave weight to that conduct.
 
 One of the judicial control obligations that can be imposed instead of detention is a **travel ban** (Article 109(3)(a)). You then cannot return to Germany or the Netherlands until it is lifted. An objection lies against decisions on judicial control (Article 111(2)).
 

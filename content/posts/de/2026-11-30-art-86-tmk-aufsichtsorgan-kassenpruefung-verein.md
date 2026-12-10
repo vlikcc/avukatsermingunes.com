@@ -61,7 +61,7 @@ Hält das Aufsichtsorgan es für nötig, kann es eine außerordentliche Mitglied
 
 Der Bericht ist die Grundlage, auf der die Mitgliederversammlung die übrigen Organe überwacht und sie aus wichtigem Grund abberufen kann (Art. 80 Abs. 2 TMK).
 
-Das Gesetz verbietet nicht ausdrücklich, gleichzeitig im Vorstand und im Aufsichtsorgan zu sitzen. Nach Einschätzung der Verfasserin ist es mit dem Zweck von Art. 86 TMK und Art. 9 Gesetz Nr. 5253 nicht vereinbar, dass jemand die Rechnungen eines Gremiums prüft, dem er selbst angehört. Eine verbindliche Entscheidung dazu wurde für diesen Beitrag nicht gefunden.
+Das Gesetz verbietet nicht ausdrücklich, gleichzeitig im Vorstand und im Aufsichtsorgan zu sitzen. Meines Erachtens ist es mit dem Zweck von Art. 86 TMK und Art. 9 Gesetz Nr. 5253 nicht vereinbar, dass jemand die Rechnungen eines Gremiums prüft, dem er selbst angehört. Eine verbindliche Entscheidung dazu wurde für diesen Beitrag nicht gefunden.
 
 Mitglieder des Aufsichtsorgans können eine Vergütung erhalten; für Vorsitzende und Mitglieder, die keine Beamten sind, legt die Mitgliederversammlung Vergütung und Zulagen fest (Art. 13 Abs. 2 Gesetz Nr. 5253).
 

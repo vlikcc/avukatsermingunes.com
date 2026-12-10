@@ -45,7 +45,7 @@ The article corresponds to Article 81/B of the former Civil Code. According to t
 
 The Civil Code gives ownership, under certain conditions, to someone who has held property as if they owned it for a long time: for land, ten years in ordinary adverse possession (Article 712 TMK) or twenty years in extraordinary adverse possession (Article 713 TMK); for movables, five years (Article 777 TMK). None of this applies to foundation property. A neighbour who has used a foundation's plot undisturbed and without interruption for more than twenty years still cannot ask for it to be registered in their name under Article 713.
 
-The law refers to "the provisions on acquisition through possession" without distinguishing between them. That the ban covers all three provisions is therefore the author's assessment.
+The law refers to "the provisions on acquisition through possession" without distinguishing between them. In my assessment, the ban therefore covers all three provisions.
 
 The same sentence appears word for word in Article 23 of the Foundations Law No. 5737 (Vakıflar Kanunu). There, "foundations" covers the mazbut, mülhak, community and guild foundations as well as the new foundations set up under the Civil Code (Article 3 of Law No. 5737). Land of mazbut foundations managed by the General Directorate of Foundations (Vakıflar Genel Müdürlüğü), commonly called "vakıf arazisi", is therefore also covered. For hayrat property, which is made available to the public free of charge (Article 3 of Law No. 5737), Article 15 of the Law adds that it cannot be seized or pledged, and that adverse possession does not run for ownership or easements.
 

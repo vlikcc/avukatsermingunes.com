@@ -31,7 +31,7 @@ The Code deals with some situations separately:
 - **Contact arrangements ignored.** If the parent with custody does not comply with the contact order, custody can be changed, provided this is not against the child's interest. The court warns the parents of this in its decision (Articles 182(2) and 324(3) TMK).
 - **Removal of custody.** If other protective measures fail and a parent cannot exercise custody, for example because of inexperience, illness or absence, or grossly neglects their duties towards the child, the judge removes custody (Article 348 TMK). If circumstances change, the measures are adjusted; once the reason has gone, custody is restored (Article 351 TMK).
 
-The author's assessment: facts already argued in the divorce case carry little weight without a new development. Your application should show concretely when the new fact arose and how it affects the child's life.
+In my assessment, facts already argued in the divorce case carry little weight without a new development. Your application should show concretely when the new fact arose and how it affects the child's life.
 
 ## Who can apply to change custody?
 

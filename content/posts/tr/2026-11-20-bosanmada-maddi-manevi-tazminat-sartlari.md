@@ -81,13 +81,13 @@ Ayrı açılan tazminat davası için TMK’da özel bir yetki kuralı yoktur; g
 
 Yabancı mahkeme tazminat konusunda hiçbir karar vermediyse, Türkiye’de ayrıca TMK m. 174’e dayanan bir dava açılıp açılamayacağı kanunda açıkça düzenlenmemiştir.
 
-> Bu konu tartışmalıdır. Aşağıdakiler doktrinde ileri sürülen görüşler ve yazarın değerlendirmesidir; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+> Bu konu tartışmalıdır. Aşağıdakiler doktrinde ileri sürülen görüşler ve benim değerlendirmemdir; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 Bu tür bir davada üç soru öne çıkar:
 
-1. **Tanıma önce mi gelmeli?** Boşanma Türkiye’de ancak tanımayla hüküm doğurduğundan, yazarın değerlendirmesine göre yabancı kararın tazminat davasından önce ya da onunla birlikte tanınmasının sağlanması gerekir.
+1. **Tanıma önce mi gelmeli?** Boşanma Türkiye’de ancak tanımayla hüküm doğurduğundan, kanaatimce yabancı kararın tazminat davasından önce ya da onunla birlikte tanınmasının sağlanması gerekir.
 2. **Türk mahkemesi yetkili mi?** Milletlerarası yetki iç hukuktaki yer itibarıyla yetki kurallarına göre belirlenir (MÖHUK m. 40). Davalı eş Türkiye’de yerleşik değilse HMK m. 6’ya göre yetkili bir Türk mahkemesi bulunmayabilir. MÖHUK m. 41’deki “kişi hâllerine ilişkin davalar” kuralının böyle bir tazminat davasını kapsayıp kapsamadığı tartışmalıdır.
-3. **Bir yıl ne zaman başlar?** TMK m. 178 süreyi boşanma hükmünün kesinleşmesine bağlar. Tanınan yabancı kararın etkisi kesinleştiği andan başladığı için (MÖHUK m. 59), sürenin yabancı kararın kesinleşme tarihinden işlediği kabul edilebilir. Yazarın değerlendirmesine göre, ihtiyatlı davranmak için bir yılı yabancı kararın kesinleşme tarihinden hesaplamak gerekir; tanıma kararını beklemek süreyi kaçırmanıza yol açabilir.
+3. **Bir yıl ne zaman başlar?** TMK m. 178 süreyi boşanma hükmünün kesinleşmesine bağlar. Tanınan yabancı kararın etkisi kesinleştiği andan başladığı için (MÖHUK m. 59), sürenin yabancı kararın kesinleşme tarihinden işlediği kabul edilebilir. Bana göre, ihtiyatlı davranmak için bir yılı yabancı kararın kesinleşme tarihinden hesaplamak gerekir; tanıma kararını beklemek süreyi kaçırmanıza yol açabilir.
 
 Alman veya Hollanda mahkemeleri kendi kanunlar ihtilâfı kurallarını uygular. Orada açılan bir davada boşanma nedeniyle tazminat istenip istenemeyeceği o ülkenin hukukuna bağlıdır; bu konuda o ülkede yetkili bir avukata başvurmanız gerekir. Genel bilgi için [aile hukuku](/calisma-alanlari/aile-hukuku) sayfasına bakabilirsiniz.
 

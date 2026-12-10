@@ -61,7 +61,7 @@ Volgens artikel 74 HMK mag de gevolmachtigde zonder uitdrukkelijke bevoegdheid o
 
 De wet somt de strikt persoonlijke rechten niet op. Naar mijn beoordeling horen echtscheidings- en afstammingszaken daarbij; laat het soort zaak daarom uitdrukkelijk in de volmacht opnemen.
 
-Kan een volmacht van een Nederlandse notaris voor een rechtszaak worden gebruikt? Dit punt is omstreden. Wat volgt is de opvatting van de auteur; er is geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak over. Welk standpunt een rechter in een concreet geval inneemt, staat niet vast. Artikel 76 HMK spreekt van een "notaris" en noemt buitenlandse notarissen niet. Omdat een buitenlandse notariële akte met apostille volgens het verdrag een openbare akte is, valt te verdedigen dat zij met een Turkse vertaling aan het vereiste voldoet. Bij een procesvolmacht van het consulaat speelt de vraag niet.
+Kan een volmacht van een Nederlandse notaris voor een rechtszaak worden gebruikt? Dit punt is omstreden. Wat volgt is mijn eigen opvatting; er is geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak over. Welk standpunt een rechter in een concreet geval inneemt, staat niet vast. Artikel 76 HMK spreekt van een "notaris" en noemt buitenlandse notarissen niet. Omdat een buitenlandse notariële akte met apostille volgens het verdrag een openbare akte is, valt te verdedigen dat zij met een Turkse vertaling aan het vereiste voldoet. Bij een procesvolmacht van het consulaat speelt de vraag niet.
 
 ## Hoe lang is een volmacht geldig?
 

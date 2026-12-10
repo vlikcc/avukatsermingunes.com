@@ -35,7 +35,7 @@ Die Türkei hat am 7.10.2016 das gesamte Übereinkommen auf Ehegattenunterhalt, 
 
 Auch bei der unentgeltlichen juristischen Unterstützung gibt es einen Unterschied. Bei Anträgen des Berechtigten auf Unterhalt für ein Kind unter 21 Jahren gewährt der ersuchte Staat grundsätzlich unentgeltliche juristische Unterstützung (Art. 15). Beim Antrag des Ex-Ehegatten kann sie von einer Prüfung der Mittel oder der Erfolgsaussicht abhängig gemacht werden (Art. 17).
 
-**Der Elternunterhalt ist umstritten.** Eine Bestimmung, die dieses Verhältnis zwischen der Türkei und der EU ausdrücklich regelt, gibt es nicht, und eine verbindliche Gerichtsentscheidung wurde nicht gefunden. Die folgende Einschätzung ist die Auffassung der Verfasserin; ob Zentrale Behörden oder Gerichte ihr folgen, ist offen. Da das Übereinkommen von 2007 die älteren Übereinkommen nur ersetzt, soweit sich ihr Anwendungsbereich deckt (Art. 48, 49), können für den Elternunterhalt zwischen der Türkei und Deutschland oder den Niederlanden der Weg über die Empfangsstellen nach dem UN-Übereinkommen 1956 und die Anerkennungsregeln des Haager Übereinkommens 1973 weiter in Betracht kommen. In der aktuellen Staatenliste des Bundesamts für Justiz steht bei der Türkei nur das Haager Übereinkommen 2007. Klären Sie das vor einem Antrag mit der Zentralen Behörde.
+**Der Elternunterhalt ist umstritten.** Eine Bestimmung, die dieses Verhältnis zwischen der Türkei und der EU ausdrücklich regelt, gibt es nicht, und eine verbindliche Gerichtsentscheidung wurde nicht gefunden. Die folgende Einschätzung gibt meine eigene Auffassung wieder; ob Zentrale Behörden oder Gerichte ihr folgen, ist offen. Da das Übereinkommen von 2007 die älteren Übereinkommen nur ersetzt, soweit sich ihr Anwendungsbereich deckt (Art. 48, 49), können für den Elternunterhalt zwischen der Türkei und Deutschland oder den Niederlanden der Weg über die Empfangsstellen nach dem UN-Übereinkommen 1956 und die Anerkennungsregeln des Haager Übereinkommens 1973 weiter in Betracht kommen. In der aktuellen Staatenliste des Bundesamts für Justiz steht bei der Türkei nur das Haager Übereinkommen 2007. Klären Sie das vor einem Antrag mit der Zentralen Behörde.
 
 ## Türkischer Unterhaltstitel, Schuldner in Deutschland oder den Niederlanden
 
@@ -83,7 +83,7 @@ Der Berechtigte in der Türkei stellt den Antrag über die DİABGM; das Verfahre
 
 ### Gilt das Haager Unterhaltsübereinkommen 1973 noch?
 
-Zwischen der Türkei, Deutschland und den Niederlanden ist es durch das Übereinkommen von 2007 ersetzt, soweit sich die Anwendungsbereiche decken (Art. 48). Ob es für Unterhaltsarten weiter gilt, die das Übereinkommen von 2007 in diesem Verhältnis nicht erfasst (etwa Elternunterhalt), ist wie oben dargestellt umstritten; nach Auffassung der Verfasserin kann es weiter anwendbar sein.
+Zwischen der Türkei, Deutschland und den Niederlanden ist es durch das Übereinkommen von 2007 ersetzt, soweit sich die Anwendungsbereiche decken (Art. 48). Ob es für Unterhaltsarten weiter gilt, die das Übereinkommen von 2007 in diesem Verhältnis nicht erfasst (etwa Elternunterhalt), ist wie oben dargestellt umstritten; nach meiner Auffassung kann es weiter anwendbar sein.
 
 ### Brauche ich eine Apostille für die Unterhaltsentscheidung?
 

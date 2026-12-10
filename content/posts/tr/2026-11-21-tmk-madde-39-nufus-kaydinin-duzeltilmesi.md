@@ -59,7 +59,7 @@ En sık karşılaşılan durum, Almanya'da ya da Hollanda'da düzenlenmiş bir b
 
 5490 m. 36/1-a yerleşim yeri adresinin bulunduğu yer mahkemesini gösterir; yerleşim yeri yalnızca yurt dışında olan kişi için hangi Türk mahkemesinin yer bakımından yetkili olduğunu kanun açıkça söylemez. Bu konuda doğrulanmış bir yargı kararı aktarmıyorum; dava açılmadan önce somut durum için ayrıca değerlendirilmelidir. Yaş düzeltmede bu sorun ve emeklilik açısından sonuçlar [yaş düzeltme davası](/yayinlar/yas-duzeltme-davasi-sartlari-yetkili-mahkeme) yazısında ele alındı.
 
-Davayı Türkiye'de bir avukat aracılığıyla açtırabilirsiniz. Vekil, hangileri hakkında yetki verildiği açıklanmadıkça kişiye sıkı sıkıya bağlı haklarla ilgili davaları açamaz (HMK m. 74). Yazarın değerlendirmesi: Nüfus kaydının düzeltilmesinin bu kapsamda sayılıp sayılmayacağı tartışılabileceğinden, vekâletnamede bu davanın açıkça yazılması ihtiyatlıdır. Vekâletname için: [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname).
+Davayı Türkiye'de bir avukat aracılığıyla açtırabilirsiniz. Vekil, hangileri hakkında yetki verildiği açıklanmadıkça kişiye sıkı sıkıya bağlı haklarla ilgili davaları açamaz (HMK m. 74). Nüfus kaydının düzeltilmesinin bu kapsamda sayılıp sayılmayacağı tartışılabileceğinden, ihtiyatlı olmak için vekâletnamede bu davanın açıkça yazılmasını tavsiye ederim. Vekâletname için: [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname).
 
 ## Sık sorulan sorular
 

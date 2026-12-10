@@ -70,7 +70,7 @@ Gestiftet werden kann viel: ein ganzes Vermögen, erzielte oder absehbare Einkü
 
 Das Verfassungsgericht (Anayasa Mahkemesi) hat den Satz „Vakıflarda üyelik olmaz“ mit Entscheidung vom 17.4.2008, E. 2005/14, K. 2008/92, einstimmig aufgehoben. Die Entscheidung wurde im Amtsblatt (Resmî Gazete) vom 28.6.2008, Nr. 26920, veröffentlicht; eine Verschiebung des Inkrafttretens enthält sie nicht. Vorgelegt hatten das 13. Zivilgericht Ankara und das 1. Zivilgericht Gaziantep; es ging um einen abgelehnten Aufnahmeantrag bei einer Stiftung und um eine Satzungsänderung, die Mitglieder vorsah. Das Gericht stützte sich auf den letzten Absatz von Art. 33 der Verfassung, der die Regeln über die Vereinigungsfreiheit auch auf Stiftungen erstreckt. Auch wenn Verein und Stiftung unterschiedlich aufgebaut sind, habe jeder die Freiheit, Stiftungen beizutreten. Eine Regel, die diese Freiheit ganz beseitigt, verstoße gegen Art. 2, 13 und 33 der Verfassung.
 
-Heute verbietet das TMK die Mitgliedschaft nicht, regelt sie aber auch nicht. Nach Einschätzung der Verfasserin wird eine Stiftung auch dann nicht zum Verein, wenn ihre Urkunde Mitglieder vorsieht: Sie beruht weiter auf dem gewidmeten Vermögen, und die Rechte der Mitglieder reichen nur so weit wie die Stiftungsurkunde.
+Heute verbietet das TMK die Mitgliedschaft nicht, regelt sie aber auch nicht. Meines Erachtens wird eine Stiftung auch dann nicht zum Verein, wenn ihre Urkunde Mitglieder vorsieht: Sie beruht weiter auf dem gewidmeten Vermögen, und die Rechte der Mitglieder reichen nur so weit wie die Stiftungsurkunde.
 
 ### Grenzen des Zwecks
 
@@ -84,7 +84,7 @@ Der letzte Absatz verbietet Stiftungen, deren Zweck gegen die Grundprinzipien de
 
 **Inhaber der Blauen Karte (Mavi Kart)** stehen anders da. Nach Art. 28 Abs. 1 des Staatsangehörigkeitsgesetzes Nr. 5901 behalten Personen, die durch Geburt Türken waren und die Staatsangehörigkeit mit Genehmigung aufgegeben haben, sowie ihre Abkömmlinge bis zum dritten Grad die Rechte türkischer Staatsangehöriger, soweit der Artikel keine Ausnahme macht; Vorschriften zur nationalen Sicherheit und öffentlichen Ordnung bleiben unberührt. Ausnahmen sind das aktive und passive Wahlrecht, die zollfreie Einfuhr von Fahrzeugen und Hausrat, der Wehrdienst (Abs. 2) und Beamtenstellen (Abs. 3). Die Gründung einer Stiftung ist nicht darunter.
 
-Diese Frage ist umstritten. Das Folgende ist eine Auffassung; eine ausdrückliche gesetzliche Regelung zur Stiftungsgründung durch Inhaber der Blauen Karte und eine bindende Gerichtsentscheidung gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen. Nach Auffassung der Verfasserin können Inhaber der Blauen Karte wegen Art. 28 Abs. 1 wie türkische Staatsangehörige Stiftungen gründen, und das Gegenseitigkeitserfordernis des Art. 5 Abs. 4 Gesetz Nr. 5737 gilt für sie nicht. Für die Ausübung der Rechte genügt die Vorlage der Karte (Art. 28 Abs. 7 Gesetz Nr. 5901). Mehr dazu im [Beitrag zur Blauen Karte](/de/publikationen/blaue-karte-tuerkei-mavi-kart-rechte).
+Diese Frage ist umstritten. Das Folgende ist eine Auffassung; eine ausdrückliche gesetzliche Regelung zur Stiftungsgründung durch Inhaber der Blauen Karte und eine bindende Gerichtsentscheidung gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen. Nach meiner Auffassung können Inhaber der Blauen Karte wegen Art. 28 Abs. 1 wie türkische Staatsangehörige Stiftungen gründen, und das Gegenseitigkeitserfordernis des Art. 5 Abs. 4 Gesetz Nr. 5737 gilt für sie nicht. Für die Ausübung der Rechte genügt die Vorlage der Karte (Art. 28 Abs. 7 Gesetz Nr. 5901). Mehr dazu im [Beitrag zur Blauen Karte](/de/publikationen/blaue-karte-tuerkei-mavi-kart-rechte).
 
 Die öffentliche Urkunde kann auch ein Vertreter errichten, ohne dass Sie in die Türkei reisen. Die Vollmacht muss dann notariell errichtet sein und den Stiftungszweck sowie die zu widmenden Vermögenswerte und Rechte nennen (Art. 102 Abs. 2 TMK); eine Generalvollmacht genügt nicht. Wie Sie eine Vollmacht im Konsulat errichten, lesen Sie im [Beitrag zur Vollmacht für die Türkei](/de/publikationen/vollmacht-tuerkei-konsulat-apostille). Wird die Stiftung durch Testament errichtet, bleiben die Klagerechte der Erben und Gläubiger nach den Regeln über Schenkungen und Verfügungen von Todes wegen unberührt (Art. 108); hier berührt das Thema das [Erbrecht](/de/rechtsgebiete/erbrecht). Fragen des deutschen Stiftungs- oder Steuerrechts klären Sie bitte mit einer in Deutschland zugelassenen Anwältin oder einem Anwalt oder der zuständigen Behörde.
 
@@ -104,7 +104,7 @@ Für 2026 beträgt das Mindestvermögen neuer Stiftungen 5.000.000 TL (Beschluss
 
 ### Können Deutsche in der Türkei eine Stiftung gründen?
 
-Ja, auf der Grundlage rechtlicher und tatsächlicher Gegenseitigkeit (Art. 5 Abs. 4 Gesetz Nr. 5737). Dass Inhaber der Blauen Karte dieser Bedingung nicht unterliegen, ist eine Auffassung der Verfasserin.
+Ja, auf der Grundlage rechtlicher und tatsächlicher Gegenseitigkeit (Art. 5 Abs. 4 Gesetz Nr. 5737). Dass Inhaber der Blauen Karte dieser Bedingung nicht unterliegen, ist meine Auffassung.
 
 ## Quellen
 

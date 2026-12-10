@@ -61,7 +61,7 @@ Vindt de commissie het nodig, dan kan zij een buitengewone algemene vergadering 
 
 Met het verslag kan de algemene vergadering toezicht houden op de andere organen en hen om gegronde redenen ontslaan (artikel 80 lid 2 TMK).
 
-De wet verbiedt niet uitdrukkelijk dat iemand tegelijk in het bestuur en in de controlecommissie zit. Naar het oordeel van de auteur past het niet bij het doel van artikel 86 TMK en artikel 9 wet nr. 5253 dat iemand de rekeningen controleert van een orgaan waarvan hij zelf deel uitmaakt. Een bindende uitspraak hierover is voor dit artikel niet gevonden.
+De wet verbiedt niet uitdrukkelijk dat iemand tegelijk in het bestuur en in de controlecommissie zit. Naar mijn mening past het niet bij het doel van artikel 86 TMK en artikel 9 wet nr. 5253 dat iemand de rekeningen controleert van een orgaan waarvan hij zelf deel uitmaakt. Een bindende uitspraak hierover is voor dit artikel niet gevonden.
 
 Leden van de controlecommissie mogen een vergoeding krijgen; voor voorzitters en leden die geen ambtenaar zijn, stelt de algemene vergadering vergoeding en toelagen vast (artikel 13 lid 2 wet nr. 5253).
 

@@ -43,11 +43,11 @@ Bei der Gründung einer Föderation ermächtigt der Vereinsvorstand die Gründer
 
 ### Was das Gesetz offenlässt
 
-Die Frage ist umstritten. Das Folgende ist die Einschätzung der Verfasserin; das Gesetz enthält zu diesen Punkten keine ausdrückliche Regelung, und eine bindende Gerichtsentscheidung gibt es nicht. Welche Auffassung ein Gericht im Einzelfall übernimmt, ist offen.
+Die Frage ist umstritten. Das Folgende ist meine eigene Einschätzung; das Gesetz enthält zu diesen Punkten keine ausdrückliche Regelung, und eine bindende Gerichtsentscheidung gibt es nicht. Welche Auffassung ein Gericht im Einzelfall übernimmt, ist offen.
 
-- Das Gesetz sagt „mindestens drei“ und nennt keine Obergrenze. Ob die Zahl der Vertreter mit der Mitgliederzahl steigt, regelt es nicht; nach Auffassung der Verfasserin kann das die Satzung der Föderation festlegen.
+- Das Gesetz sagt „mindestens drei“ und nennt keine Obergrenze. Ob die Zahl der Vertreter mit der Mitgliederzahl steigt, regelt es nicht; meines Erachtens kann das die Satzung der Föderation festlegen.
 - Das Gesetz nennt die Vertreter „Mitglieder“. Daraus lässt sich ableiten, dass sie aus den Mitgliedern des vertretenen Vereins gewählt werden; auch das ist eine Auslegung.
-- Nach Art. 6 des Vereinsgesetzes Nr. 5253 (Dernekler Kanunu) stimmt für eine juristische Person als Vereinsmitglied ihr Vorstandsvorsitzender oder eine von ihr bestimmte Person ab. Nach Auffassung der Verfasserin gilt für die Vertretung in der Versammlung einer Dachorganisation die Sondervorschrift des Art. 98 TMK; Art. 6 betrifft Fälle, in denen eine juristische Person unmittelbar Mitglied eines Vereins ist.
+- Nach Art. 6 des Vereinsgesetzes Nr. 5253 (Dernekler Kanunu) stimmt für eine juristische Person als Vereinsmitglied ihr Vorstandsvorsitzender oder eine von ihr bestimmte Person ab. Nach meiner Auffassung gilt für die Vertretung in der Versammlung einer Dachorganisation die Sondervorschrift des Art. 98 TMK; Art. 6 betrifft Fälle, in denen eine juristische Person unmittelbar Mitglied eines Vereins ist.
 
 ### „Sonstige Fragen“: Vereinsrecht und Sonderregeln
 

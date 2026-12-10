@@ -39,13 +39,13 @@ De toelichting noemt deze verplichtingen de „immateriële verplichtingen” va
 
 ### Verplichtingen naast de contributie
 
-De wet verdeelt de verplichtingen van leden over twee artikelen: de contributie in artikel 70, de rest in artikel 71. Het begrip „orde van de vereniging” (dernek düzeni) definieert de wet niet; naar het oordeel van de auteur omvat het de wet, de statuten en de besluiten die de organen in overeenstemming daarmee nemen. Loyaliteit is een ruimere maatstaf voor het gedrag tegenover de vereniging. Lid 2 noemt de duidelijkste vorm ervan: geen gedrag dat het doel van de vereniging bemoeilijkt of verhindert.
+De wet verdeelt de verplichtingen van leden over twee artikelen: de contributie in artikel 70, de rest in artikel 71. Het begrip „orde van de vereniging” (dernek düzeni) definieert de wet niet; naar mijn oordeel omvat het de wet, de statuten en de besluiten die de organen in overeenstemming daarmee nemen. Loyaliteit is een ruimere maatstaf voor het gedrag tegenover de vereniging. Lid 2 noemt de duidelijkste vorm ervan: geen gedrag dat het doel van de vereniging bemoeilijkt of verhindert.
 
 ### Een grens die de wet niet trekt
 
-> Dit punt is omstreden. Wat volgt is het oordeel van de auteur; er bestaat geen uitdrukkelijke wettelijke bepaling over de reikwijdte van de loyaliteitsplicht en geen bindende rechterlijke uitspraak. Welke opvatting een rechter in een concreet geschil volgt, staat niet vast.
+> Dit punt is omstreden. Wat volgt is mijn eigen oordeel; er bestaat geen uitdrukkelijke wettelijke bepaling over de reikwijdte van de loyaliteitsplicht en geen bindende rechterlijke uitspraak. Welke opvatting een rechter in een concreet geschil volgt, staat niet vast.
 
-Welk gedrag illoyaal is, somt de wet niet op. Naar het oordeel van de auteur belet de loyaliteitsplicht een lid niet om zijn wettelijke rechten uit te oefenen. Ieder lid mag deelnemen aan de activiteiten en het bestuur (artikel 68 lid 2); wie in de algemene vergadering tegenstemt, een buitengewone vergadering vraagt (artikel 75) of een besluit in strijd met wet of statuten aanvecht (artikel 83), hoort niet als illoyaal te gelden. De grens ligt tussen kritiek en gedrag dat het verenigingsdoel daadwerkelijk belemmert, en hangt af van de omstandigheden.
+Welk gedrag illoyaal is, somt de wet niet op. Volgens mij belet de loyaliteitsplicht een lid niet om zijn wettelijke rechten uit te oefenen. Ieder lid mag deelnemen aan de activiteiten en het bestuur (artikel 68 lid 2); wie in de algemene vergadering tegenstemt, een buitengewone vergadering vraagt (artikel 75) of een besluit in strijd met wet of statuten aanvecht (artikel 83), hoort niet als illoyaal te gelden. De grens ligt tussen kritiek en gedrag dat het verenigingsdoel daadwerkelijk belemmert, en hangt af van de omstandigheden.
 
 ### Schending en uitsluiting
 
@@ -63,7 +63,7 @@ De wet verbiedt kritiek niet en ieder lid heeft recht op deelname aan het bestuu
 
 ### Wat houdt de plicht om de orde van de vereniging te volgen in?
 
-De wet definieert het begrip niet (artikel 71 lid 1 TMK). Naar het oordeel van de auteur gaat het om het naleven van de wet, de statuten en de besluiten die de organen in overeenstemming daarmee nemen.
+De wet definieert het begrip niet (artikel 71 lid 1 TMK). Naar mijn oordeel gaat het om het naleven van de wet, de statuten en de besluiten die de organen in overeenstemming daarmee nemen.
 
 ## Bronnen
 

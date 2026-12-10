@@ -55,7 +55,7 @@ Almanya'da eşlerin tek belgede birlikte yaptığı vasiyetname (gemeinschaftlic
 
 Türk Medeni Kanunu ise ortak vasiyetnameyi düzenlemez. Vasiyetin şekilleri resmî, el yazılı ve sözlü vasiyettir (TMK m. 531); iki kişinin bağlayıcı tasarrufu için kanunun öngördüğü yol, resmî vasiyetname şeklinde yapılan miras sözleşmesidir (TMK m. 545).
 
-Bu konu tartışmalıdır. Aşağıdaki iki olasılık ve değerlendirme yazarın görüşüdür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+Bu konu tartışmalıdır. Aşağıdaki iki olasılık ve değerlendirme benim görüşümdür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 Ortak vasiyetnamenin Türk hukukunda düzenlenmemiş olması bir şekil sorunu sayılırsa Sözleşme m. 4 gereği Alman hukukuna uygun ortak vasiyetname Türkiye'de de geçerlidir. Bunun içerikle ilgili bir sorun olduğu kabul edilirse Türkiye'deki taşınmazlar için Türk hukukuna bakılır. Eşlerden birinin ölümünden sonra diğerinin vasiyetnameyle bağlı kalıp kalmayacağını da TMK düzenlemez. Benim değerlendirmem: Türkiye'de taşınmazı olan eşler, bu mallar için ayrı ayrı vasiyetname ya da Türk hukukuna uygun bir miras sözleşmesi yaparsa sonradan çıkabilecek tartışma azalır.
 
@@ -65,7 +65,7 @@ Almanya'da Nachlassgericht, sakladığı vasiyetnameyi mirasbırakanın ölümü
 
 Kanunda yurt dışında açılmış bir vasiyetnameye ya da yerleşim yeri yurt dışında olan mirasbırakana ilişkin ayrı bir hüküm yoktur.
 
-Bu konu tartışmalıdır. Aşağıdaki değerlendirme yazarın görüşüdür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+Bu konu tartışmalıdır. Aşağıda kendi görüşümü aktarıyorum; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 Benim değerlendirmem şöyledir. Vasiyetnameye dayanarak Türkiye'de işlem yapılacaksa, örneğin TMK m. 598/2'deki belge istenecekse, vasiyetnamenin bir Türk sulh hukuk mahkemesinde açılmasını istemek daha öngörülebilir bir yoldur. Asıl belge yurt dışında kaldığından başvuruya onaylı örnek, açılış tutanağı, apostil ve Türkçe tercüme eklenir. Yetkili mahkeme için MÖHUK m. 43'teki ölçü (Türkiye'deki son yerleşim yeri, o da yoksa terekedeki malların bulunduğu yer) yol gösterebilir. Alman açılış tutanağının MÖHUK m. 58/2 anlamında tanınması gereken bir “ihtilafsız kaza kararı” olup olmadığı da açık değildir.
 

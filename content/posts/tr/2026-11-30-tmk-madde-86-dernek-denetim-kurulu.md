@@ -51,7 +51,7 @@ Denetim kurulu gerekli gördüğünde genel kurulun olağanüstü toplantıya ç
 
 Rapor, genel kurulun diğer organları denetleme ve haklı sebeple görevden alma yetkisi (TMK m. 80/2) için bilgi kaynağıdır.
 
-Kanun, aynı kişinin hem yönetim hem denetim kurulunda görev almasını açıkça yasaklamaz. Yazarın değerlendirmesi, yönetim kurulunun hesaplarını denetleyecek kişinin aynı zamanda o kurulda olmasının m. 86 ve 5253 m. 9'un amacıyla bağdaşmayacağı yönündedir; bu konuda bağlayıcı bir karar bu yazı için bulunamamıştır.
+Kanun, aynı kişinin hem yönetim hem denetim kurulunda görev almasını açıkça yasaklamaz. Kanaatimce yönetim kurulunun hesaplarını denetleyecek kişinin aynı zamanda o kurulda olması m. 86 ve 5253 m. 9'un amacıyla bağdaşmaz; bu konuda bağlayıcı bir karar bu yazı için bulunamamıştır.
 
 Denetim kurulu üyelerine ücret verilebilir; kamu görevlisi olmayan başkan ve üyeler için ücret ve ödenekleri genel kurul belirler (5253 m. 13/2).
 

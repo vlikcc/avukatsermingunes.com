@@ -46,7 +46,7 @@ Sıra burada önemlidir. Federasyona katılma kararını her derneğin kendi gen
 
 Federasyon, belgeler mülki amire verildiği anda tüzel kişidir; izin beklenmez. İnceleme sonradan yapılır ve bunda derneklere ilişkin hükümler uygulanır (Dernekler Yönetmeliği m. 11; TMK m. 60). Federasyon, merkezinin bulunduğu ilin il müdürlüğünce dernekler kütüğüne kaydedilir. Tüzüğü incelemeden geçmemiş ya da tebligata rağmen eksikliklerini gidermemiş bir dernek federasyona kurucu olamaz (Yönetmelik m. 11/2).
 
-Kanun "kuruluş amaçları aynı" olmanın ölçütünü vermez. İnceleme tüzük üzerinden yapıldığı için kurucu derneklerin tüzüklerindeki amaç hükümlerinin birbiriyle örtüşmesi gerektiği, yazarın değerlendirmesidir.
+Kanun "kuruluş amaçları aynı" olmanın ölçütünü vermez. İnceleme tüzük üzerinden yapıldığı için kurucu derneklerin tüzüklerindeki amaç hükümlerinin birbiriyle örtüşmesi gerektiğini düşünüyorum.
 
 ### Beş dernek şartı kuruluştan sonra da aranır
 

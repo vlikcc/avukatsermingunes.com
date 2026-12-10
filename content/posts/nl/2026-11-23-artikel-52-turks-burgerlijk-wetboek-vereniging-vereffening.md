@@ -53,7 +53,7 @@ Hoe de algemene toewijzingsregel van artikel 54 TMK (dichtstbijzijnde publieke i
 
 ### Procespartij zijn
 
-Wie rechtsbevoegd is, kan ook procespartij zijn (art. 50 Wetboek van Burgerlijke Rechtsvordering nr. 6100, HMK). Omdat artikel 52 TMK de rechtsbevoegdheid tijdens de vereffening in stand houdt, kan een vereniging of stichting in vereffening partij zijn in een procedure, binnen de grenzen van het vereffeningsdoel. Dit is een beoordeling van de auteur op basis van beide bepalingen samen.
+Wie rechtsbevoegd is, kan ook procespartij zijn (art. 50 Wetboek van Burgerlijke Rechtsvordering nr. 6100, HMK). Omdat artikel 52 TMK de rechtsbevoegdheid tijdens de vereffening in stand houdt, kan een vereniging of stichting in vereffening partij zijn in een procedure, binnen de grenzen van het vereffeningsdoel. Dit is mijn beoordeling op basis van beide bepalingen samen.
 
 ## Aandachtspunten voor wie in het buitenland woont
 

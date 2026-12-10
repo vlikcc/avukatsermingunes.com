@@ -51,15 +51,15 @@ Diese Frage ist umstritten. Das Gesetz sagt nicht ausdrücklich, ob die Monatsfr
 
 Der 8. Zivilsenat hat bei der Gründungseintragung für die Revision gegen das Urteil des Regionalgerichts einen Monat angewandt. Bei der Eintragung einer Satzungsänderung hat er dagegen mehrheitlich bestätigt, dass eine nach zwei Wochen eingelegte Berufung verspätet war (Aktenzeichen unten).
 
-Einschätzung der Verfasserin: Wer sich auf die Monatsfrist verlässt und zwei Wochen verstreichen lässt, riskiert den Verlust des Rechtsmittels. Prüfen Sie die im Urteil angegebene Frist und reichen Sie Berufung und Revision möglichst binnen zwei Wochen ein.
+Meine Einschätzung: Wer sich auf die Monatsfrist verlässt und zwei Wochen verstreichen lässt, riskiert den Verlust des Rechtsmittels. Prüfen Sie die im Urteil angegebene Frist und reichen Sie Berufung und Revision möglichst binnen zwei Wochen ein.
 
 Das Rechtsmittel steht nach dem Wortlaut nur dem Antragsteller und der Generaldirektion zu. Erben und Gläubiger des Stifters sind dort nicht genannt; ihnen bleiben die Aufhebungsklage und Art. 108 TMK.
 
 ### Aufhebungsklage: wer, aus welchem Grund, bis wann
 
-Klagen können die Generaldirektion oder die „Beteiligten“ (ilgililer). Das Gesetz definiert den Begriff nicht. Dass Personen, deren Rechtsstellung durch die Gründung unmittelbar berührt wird, vor allem die Erben des Stifters, dazugehören, ist eine Einschätzung der Verfasserin.
+Klagen können die Generaldirektion oder die „Beteiligten“ (ilgililer). Das Gesetz definiert den Begriff nicht. Dass Personen, deren Rechtsstellung durch die Gründung unmittelbar berührt wird, vor allem die Erben des Stifters, dazugehören, ist meine Einschätzung.
 
-Klagegrund ist ein Umstand, der der Errichtung entgegensteht. Neben den in der Begründung genannten Gründen (fehlende Handlungsfähigkeit, Willensmängel wie Irrtum, Täuschung, Drohung) ergeben sich Hindernisse aus dem Gesetz selbst: verbotene Zwecke nach Art. 101 TMK, die Form nach Art. 102 TMK (öffentliche Urkunde oder Verfügung von Todes wegen) und bei Gründung durch einen Vertreter eine notariell errichtete Vollmacht, die Zweck sowie gewidmete Vermögenswerte und Rechte nennt. Dass diese Voraussetzungen auch im Aufhebungsprozess Hindernisse sind, ist eine Einschätzung der Verfasserin; der Kassationshof hat diese Mängel in den Entscheidungen unten im Eintragungsverfahren behandelt.
+Klagegrund ist ein Umstand, der der Errichtung entgegensteht. Neben den in der Begründung genannten Gründen (fehlende Handlungsfähigkeit, Willensmängel wie Irrtum, Täuschung, Drohung) ergeben sich Hindernisse aus dem Gesetz selbst: verbotene Zwecke nach Art. 101 TMK, die Form nach Art. 102 TMK (öffentliche Urkunde oder Verfügung von Todes wegen) und bei Gründung durch einen Vertreter eine notariell errichtete Vollmacht, die Zweck sowie gewidmete Vermögenswerte und Rechte nennt. Ich halte diese Voraussetzungen auch im Aufhebungsprozess für Hindernisse; der Kassationshof hat diese Mängel in den Entscheidungen unten im Eintragungsverfahren behandelt.
 
 Art. 103 TMK nennt für die Aufhebungsklage keine Frist. Auch das Stiftungsgesetz Nr. 5737 und die Stiftungsverordnung enthalten keine. Für Klagen der Erben über Art. 108 TMK gelten eigene Fristen (unten).
 

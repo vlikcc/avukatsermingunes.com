@@ -55,7 +55,7 @@ Hüküm, kararın verildiği ülkedeki Türk temsilciliğine yapılan başvurula
 
 Boşanmadan sonra ortak velayet TMK’da düzenlenmemiştir; Yargıtay ise bunu kamu düzenine açıkça aykırı saymaz. Ayrıntılar [ortak velayet](/yayinlar/ortak-velayet-mumkun-mu-sartlari-yargitay) yazısındadır. NVİ’nin ve konsolosluğun açıklamaları boşanmadan sonra ortak velayet hâlinde pasaport muvafakatini ayrıca düzenlemez.
 
-Bu bölüm yazarın değerlendirmesidir; resmî bir açıklamaya ya da yargı kararına dayanmaz. Ortak velayette iki ebeveyn de yasal temsilci olduğundan (TMK m. 342), evli ebeveynlerde olduğu gibi ikisinin de muvafakatinin isteneceğini düşünüyorum. Almanya’da boşanılmış ve kararda velayet hakkında hüküm yoksa durum daha da belirsizdir. Başvurudan önce konsolosluğa kararı gösterip hangi muvafakatin isteneceğini sorun.
+Bu bölümde kendi değerlendirmemi yazıyorum; resmî bir açıklamaya ya da yargı kararına dayanmıyor. Ortak velayette iki ebeveyn de yasal temsilci olduğundan (TMK m. 342), evli ebeveynlerde olduğu gibi ikisinin de muvafakatinin isteneceğini düşünüyorum. Almanya’da boşanılmış ve kararda velayet hakkında hüküm yoksa durum daha da belirsizdir. Başvurudan önce konsolosluğa kararı gösterip hangi muvafakatin isteneceğini sorun.
 
 ## Velayeti olmayan ebeveyn pasaporta itiraz edebilir mi?
 

@@ -37,13 +37,13 @@ Nişanlanma evlenme vaadiyle kurulur (TMK m. 118). Sözleşmeden doğan bir borc
 
 İkinci fıkra aynı sonucu parasal baskı için sağlar. Evlenmekten vazgeçen tarafın para ödeyeceği önceden kararlaştırılmışsa, bu bedel adına cayma tazminatı, ceza şartı ya da halk arasında başka bir ad konmuş olması sonucu değiştirmez; alacaklı taraf bunu mahkemeden isteyemez. Lafız anlaşmayı hükümsüz saymaz, yalnızca dava edilmesini yasaklar; bedel ödenmişse ödeyen onu geri isteyemez. Zamanaşımına uğramış bir borcun ifasında da benzer bir sonuç vardır (TBK m. 78/2).
 
-Madde kimin söz verdiğine bakmaz; yalnızca ödemenin "evlenmeden kaçınma hâli için" öngörülmüş olmasını arar. Aşağıdaki iki nokta kanunda açıkça düzenlenmemiştir ve yazarın değerlendirmesidir: anlaşmayı anne babalar yapmışsa da sonuç aynıdır; notere onaylatılmış bir "nişan sözleşmesi" ya da bu amaçla imzalatılmış bir senet de borcun kaynağını değiştirmez.
+Madde kimin söz verdiğine bakmaz; yalnızca ödemenin "evlenmeden kaçınma hâli için" öngörülmüş olmasını arar. Aşağıdaki iki nokta kanunda açıkça düzenlenmemiştir; bunlar benim değerlendirmemdir: anlaşmayı anne babalar yapmışsa da sonuç aynıdır; notere onaylatılmış bir "nişan sözleşmesi" ya da bu amaçla imzalatılmış bir senet de borcun kaynağını değiştirmez.
 
 ### Türk Borçlar Kanunundaki ceza koşulu ile ilişkisi
 
 TMK m. 5'e göre Borçlar Kanununun genel nitelikli hükümleri, uygun düştüğü ölçüde bütün özel hukuk ilişkilerine uygulanır. TBK m. 179'a göre bir sözleşmenin hiç veya gereği gibi ifa edilmemesi için ceza kararlaştırılmışsa alacaklı borcun ya da cezanın ifasını isteyebilir; m. 180'e göre alacaklı hiç zarara uğramamış olsa bile ceza ödenir. TBK m. 178'de ise cayma parası düzenlenir: veren cayarsa verdiğini bırakır, alan cayarsa iki katını geri verir.
 
-TMK m. 119/2 bu genel kuralları nişan için değiştiren özel hükümdür: evlenmeden kaçınma için kararlaştırılan cezanın ifası, TBK m. 179 ve 180'e rağmen istenemez. Yazarın değerlendirmesine göre bu, TBK m. 178'e dayanarak "iki katını" istemeyi de kapsar, çünkü o da evlenmeden kaçınmaya bağlanmış bir yaptırımdır. Ödenen paranın sebepsiz zenginleşme hükümleriyle (TBK m. 77 vd.) geri istenmesini de m. 119/2'nin ikinci yarısı engeller.
+TMK m. 119/2 bu genel kuralları nişan için değiştiren özel hükümdür: evlenmeden kaçınma için kararlaştırılan cezanın ifası, TBK m. 179 ve 180'e rağmen istenemez. Bence bu, TBK m. 178'e dayanarak "iki katını" istemeyi de kapsar, çünkü o da evlenmeden kaçınmaya bağlanmış bir yaptırımdır. Ödenen paranın sebepsiz zenginleşme hükümleriyle (TBK m. 77 vd.) geri istenmesini de m. 119/2'nin ikinci yarısı engeller.
 
 ### TMK m. 120–122 talepleriyle farkı
 
@@ -59,7 +59,7 @@ Kanunda açıkça düzenlenmemiş bir durum da vardır: cayma tazminatı gönül
 
 ### Başlık parası, mehir, söz kesmede verilen para
 
-TMK'da başlık parası ya da mehir geçmez; bunların m. 119 ile ilişkisi kanundan ancak dolaylı olarak çıkar. Aşağıdakiler yazarın değerlendirmesidir; somut uyuşmazlıkta mahkemenin nasıl nitelendireceği kesin değildir:
+TMK'da başlık parası ya da mehir geçmez; bunların m. 119 ile ilişkisi kanundan ancak dolaylı olarak çıkar. Aşağıdakiler kendi değerlendirmemdir; somut uyuşmazlıkta mahkemenin nasıl nitelendireceği kesin değildir:
 
 - Bir ödeme ancak evlenmekten vazgeçen tarafa yaptırım olarak öngörülmüşse m. 119/2 kapsamına girer. "Nişanı kim bozarsa şu kadar para ya da mehir öder" gibi bir anlaşma bu niteliktedir.
 - Nişanlıların birbirine ya da anne babaların diğer nişanlıya verdiği altın ve para ceza değil, hediyedir; alışılmışın dışındaysa m. 122'ye göre geri istenebilir.

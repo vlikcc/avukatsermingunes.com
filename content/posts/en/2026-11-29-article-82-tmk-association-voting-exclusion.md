@@ -58,7 +58,7 @@ On the following questions the law has no express rule, and no binding court dec
 - Whether a member barred from voting counts among the “members attending” under [Article 81 TMK](/en/publications/legislation/article-81-tmk-association-general-assembly-majority).
 - Whether a decision can be annulled even if the barred vote did not change the result.
 - Whether the bar applies by analogy to siblings or in-laws.
-- Transactions between the association and a member that is itself a legal entity. In the author's view, the legal entity is the “member of the association”, so paragraph 1 applies directly; paragraph 2 extends the bar to decisions concerning the representative personally and their relatives.
+- Transactions between the association and a member that is itself a legal entity. In my view, the legal entity is the “member of the association”, so paragraph 1 applies directly; paragraph 2 extends the bar to decisions concerning the representative personally and their relatives.
 
 ## Points for members living abroad
 

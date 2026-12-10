@@ -44,7 +44,7 @@ Tapu Sicili Tüzüğü m. 18/4'e göre istem vekâleten yapılıyorsa vekilden, 
 
 İçerik de en az şekil kadar önemlidir. Vekil, özel olarak yetkili kılınmadıkça taşınmazı devredemez ve bir hakla sınırlandıramaz; bağışlama yapamaz, kefil olamaz, dava açamaz (6098 sayılı TBK m. 504/3). "Genel vekâletname" diye verilen ama bu işleri tek tek saymayan bir belge, bu işlemler için yetmez.
 
-Konsoloslukta düzenleme şeklinde yapılan vekâletname Tüzüğün aradığı şartı doğrudan karşılar. Yabancı noterde yapılmış vekâletnamenin tapuda hangi şartlarla kabul edildiğini Tapu ve Kadastro Genel Müdürlüğünün idari düzenlemeleri belirler. Bu düzenlemenin resmî metnine bu yazı için ulaşamadığımdan ayrıntısını yazmıyorum. Yazarın değerlendirmesi: Tapu işi için vekâlet verecekseniz konsolosluk yolu daha az soru doğurur. Yabancı noter vekâletnamesi kullanacaksanız işlemden önce ilgili tapu müdürlüğüne ya da Alo 181'e sorun. Tapu işlemlerinde vekâletnamenin tarihine bağlı bir kısıtlama da vardır; onu [tapu satışı yazısında](/yayinlar/yurt-disindan-tapu-satisi-vekalet-harc) anlattım.
+Konsoloslukta düzenleme şeklinde yapılan vekâletname Tüzüğün aradığı şartı doğrudan karşılar. Yabancı noterde yapılmış vekâletnamenin tapuda hangi şartlarla kabul edildiğini Tapu ve Kadastro Genel Müdürlüğünün idari düzenlemeleri belirler. Bu düzenlemenin resmî metnine bu yazı için ulaşamadığımdan ayrıntısını yazmıyorum. Bence tapu işi için vekâlet verecekseniz konsolosluk yolu daha az soru doğurur. Yabancı noter vekâletnamesi kullanacaksanız işlemden önce ilgili tapu müdürlüğüne ya da Alo 181'e sorun. Tapu işlemlerinde vekâletnamenin tarihine bağlı bir kısıtlama da vardır; onu [tapu satışı yazısında](/yayinlar/yurt-disindan-tapu-satisi-vekalet-harc) anlattım.
 
 ## Dava vekâletnamesi ve HMK m. 74'teki özel yetki
 
@@ -59,9 +59,9 @@ HMK m. 74'e göre vekâletnamede açıkça yetki verilmemişse vekil şunları y
 - yargılamanın iadesi yoluna gitmek, hâkimlerin fiilleri sebebiyle Devlet aleyhine tazminat davası açmak,
 - hangileri için yetki verildiği açıklanmadıkça kişiye sıkı sıkıya bağlı haklarla ilgili davaları açmak ve takip etmek.
 
-Kanun kişiye sıkı sıkıya bağlı hakları saymaz. Yazarın değerlendirmesine göre boşanma ve soybağı davaları bu gruptadır; bu yüzden böyle bir dava için vekâletnameye dava türünü açıkça yazdırın.
+Kanun kişiye sıkı sıkıya bağlı hakları saymaz. Bence boşanma ve soybağı davaları bu gruptadır; bu yüzden böyle bir dava için vekâletnameye dava türünü açıkça yazdırın.
 
-Dava için yabancı noterde yapılmış vekâletname kullanılabilir mi? Bu konu tartışmalıdır. Aşağıdaki değerlendirme yazarın görüşüdür; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. HMK m. 76 "noter" der ve yabancı noterden söz etmez. Apostilli yabancı noter senedi Sözleşme gereği resmî belge olduğundan, Türkçe çevirisiyle birlikte bu şartı karşıladığını savunmak mümkündür. Konsoloslukta verilen dava vekâletnamesinde ise böyle bir soru hiç doğmaz.
+Dava için yabancı noterde yapılmış vekâletname kullanılabilir mi? Bu konu tartışmalıdır. Aşağıdaki değerlendirme bana aittir; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. HMK m. 76 "noter" der ve yabancı noterden söz etmez. Apostilli yabancı noter senedi Sözleşme gereği resmî belge olduğundan, Türkçe çevirisiyle birlikte bu şartı karşıladığını savunmak mümkündür. Konsoloslukta verilen dava vekâletnamesinde ise böyle bir soru hiç doğmaz.
 
 ## Vekâletname ne kadar geçerli, ne zaman sona erer?
 

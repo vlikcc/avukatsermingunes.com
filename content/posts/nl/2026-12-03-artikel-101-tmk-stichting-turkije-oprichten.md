@@ -70,7 +70,7 @@ Het tweede lid laat veel ruimte: een heel vermogen, verworven of te verwachten i
 
 Het Grondwettelijk Hof (Anayasa Mahkemesi) heeft de zin "Vakıflarda üyelik olmaz" bij beslissing van 17/4/2008, E. 2005/14, K. 2008/92, unaniem vernietigd. De beslissing is gepubliceerd in de Resmî Gazete (Staatsblad) van 28/6/2008, nr. 26920, en stelt de werking niet uit. De vraag was voorgelegd door de 13e civiele rechtbank van Ankara en de 1e civiele rechtbank van Gaziantep: de ene zaak ging over een afgewezen verzoek om lid te worden van een stichting, de andere over een wijziging van de stichtingsakte die leden mogelijk maakte. Het Hof steunde op het laatste lid van artikel 33 van de Grondwet, dat de regels over de vrijheid van vereniging ook op stichtingen toepast. Ook al zijn vereniging en stichting verschillend opgebouwd, iedereen heeft volgens het Hof de vrijheid om zich bij een stichting aan te sluiten. Een regel die die vrijheid volledig wegneemt, is in strijd met de artikelen 2, 13 en 33 van de Grondwet.
 
-Het TMK verbiedt leden van een stichting nu niet, maar regelt het ook niet. Naar het oordeel van de auteur wordt een stichting geen vereniging doordat haar akte leden kent: zij blijft rusten op het ingebrachte vermogen, en leden hebben alleen de rechten die de akte hun geeft.
+Het TMK verbiedt leden van een stichting nu niet, maar regelt het ook niet. Naar mijn oordeel wordt een stichting geen vereniging doordat haar akte leden kent: zij blijft rusten op het ingebrachte vermogen, en leden hebben alleen de rechten die de akte hun geeft.
 
 ### Grenzen aan het doel
 
@@ -84,7 +84,7 @@ Het laatste lid verbiedt stichtingen met een doel dat in strijd is met de grondb
 
 **Houders van de Blauwe Kaart (Mavi Kart)** bevinden zich in een andere positie. Volgens artikel 28 lid 1 van de Turkse Nationaliteitswet nr. 5901 behouden personen die door geboorte Turks waren en met toestemming afstand hebben gedaan van de Turkse nationaliteit, en hun afstammelingen tot de derde graad, de rechten van Turkse staatsburgers, behalve waar het artikel een uitzondering maakt; bepalingen over nationale veiligheid en openbare orde blijven gelden. De uitzonderingen zijn het actief en passief kiesrecht, de belastingvrije invoer van voertuigen en huisraad, de militaire dienstplicht (lid 2) en vaste ambtelijke functies (lid 3). Het oprichten van een stichting hoort daar niet bij.
 
-Over dit punt bestaat discussie. Wat volgt is een opvatting; er is geen uitdrukkelijke wettelijke regel over het oprichten van een stichting door houders van de Blauwe Kaart en geen bindende rechterlijke uitspraak. Welke opvatting een rechter in een concreet geval volgt, staat niet vast. Naar het oordeel van de auteur kunnen houders van de Blauwe Kaart op grond van artikel 28 lid 1 net als Turkse staatsburgers een stichting oprichten, en geldt de wederkerigheidseis van artikel 5 lid 4 Wet nr. 5737 niet voor hen. Voor het uitoefenen van deze rechten volstaat het tonen van de kaart (artikel 28 lid 7 Wet nr. 5901). Meer hierover in het [artikel over de Blauwe Kaart](/nl/publicaties/blauwe-kaart-turkije-mavi-kart-rechten).
+Over dit punt bestaat discussie. Wat volgt is een opvatting; er is geen uitdrukkelijke wettelijke regel over het oprichten van een stichting door houders van de Blauwe Kaart en geen bindende rechterlijke uitspraak. Welke opvatting een rechter in een concreet geval volgt, staat niet vast. Volgens mij kunnen houders van de Blauwe Kaart op grond van artikel 28 lid 1 net als Turkse staatsburgers een stichting oprichten, en geldt de wederkerigheidseis van artikel 5 lid 4 Wet nr. 5737 niet voor hen. Voor het uitoefenen van deze rechten volstaat het tonen van de kaart (artikel 28 lid 7 Wet nr. 5901). Meer hierover in het [artikel over de Blauwe Kaart](/nl/publicaties/blauwe-kaart-turkije-mavi-kart-rechten).
 
 Een vertegenwoordiger kan de officiële akte voor u laten opmaken, zodat u niet naar Turkije hoeft te reizen. De volmacht moet dan notarieel zijn opgemaakt en het doel van de stichting en de in te brengen goederen en rechten vermelden (artikel 102 lid 2 TMK); een algemene volmacht volstaat niet. Hoe u een volmacht bij het consulaat laat opmaken, leest u in het [artikel over de volmacht voor Turkije](/nl/publicaties/volmacht-turkije-consulaat-apostille). Richt u de stichting op bij testament, dan behouden uw erfgenamen en schuldeisers hun vorderingsrechten volgens de regels over schenkingen en uiterste wilsbeschikkingen (artikel 108); hier raakt het onderwerp aan het [erfrecht](/nl/rechtsgebieden/erfrecht). Voor vragen over het Nederlandse stichtings- of belastingrecht kunt u terecht bij een in Nederland bevoegde advocaat of de bevoegde instantie.
 
@@ -104,7 +104,7 @@ Voor 2026 is het minimumvermogen van nieuwe stichtingen 5.000.000 TL (besluit va
 
 ### Kunnen Nederlanders in Turkije een stichting oprichten?
 
-Ja, op basis van juridische en feitelijke wederkerigheid (artikel 5 lid 4 Wet nr. 5737). Dat houders van de Blauwe Kaart niet aan deze voorwaarde zijn gebonden, is een opvatting van de auteur.
+Ja, op basis van juridische en feitelijke wederkerigheid (artikel 5 lid 4 Wet nr. 5737). Dat houders van de Blauwe Kaart niet aan deze voorwaarde zijn gebonden, is mijn opvatting.
 
 ## Bronnen
 

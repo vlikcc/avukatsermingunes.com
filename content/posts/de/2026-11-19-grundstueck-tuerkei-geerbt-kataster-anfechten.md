@@ -79,7 +79,7 @@ Daraus folgt:
 
 Zwei Ausnahmen nennt das Gesetz. Bei Grundstücken mit einem Stiftungsvermerk über icareteyn oder mukataa gilt Art. 12 Abs. 3 nicht (Zusatzartikel 1 Abs. 2). Für die Berichtigung von Mess-, Abgrenzungs- und Rechenfehlern nach Art. 41 gilt die Zehnjahresfrist ebenfalls nicht (Art. 41 letzter Absatz). Nach dem durch Gesetz Nr. 7579 geänderten Art. 41 Abs. 1 wird eine solche Berichtigung den Eigentümern zugestellt; wird nicht innerhalb von dreißig Tagen beim Friedensgericht (sulh hukuk mahkemesi) geklagt, wird sie bestandskräftig.
 
-Ob nach Ablauf der zehn Jahre die Staatshaftung in Betracht kommt, ist eine eigene Frage. Art. 1007 des türkischen Zivilgesetzbuchs Nr. 4721 (TMK) macht den Staat für alle Schäden aus der Führung des Grundbuchs haftbar; unter welchen Voraussetzungen ein Verlust durch eine Katasterfeststellung darunter fällt, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten, und dieser Beitrag stützt sich dazu auf keine überprüfte Gerichtsentscheidung. Nach Einschätzung der Autorin ist das in jedem Fall gesondert zu prüfen; wie ein Gericht entscheidet, ist offen.
+Ob nach Ablauf der zehn Jahre die Staatshaftung in Betracht kommt, ist eine eigene Frage. Art. 1007 des türkischen Zivilgesetzbuchs Nr. 4721 (TMK) macht den Staat für alle Schäden aus der Führung des Grundbuchs haftbar; unter welchen Voraussetzungen ein Verlust durch eine Katasterfeststellung darunter fällt, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten, und dieser Beitrag stützt sich dazu auf keine überprüfte Gerichtsentscheidung. Ich meine, dass das in jedem Fall gesondert zu prüfen ist; wie ein Gericht entscheidet, ist offen.
 
 ## Art. 713 TMK: Grundstücke außerhalb des Katasters
 

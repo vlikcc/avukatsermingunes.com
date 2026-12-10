@@ -31,7 +31,7 @@ TMK m. 114'e göre rapor, vakfın bir önceki yıla ait malvarlığı durumunu v
 
 5737 sayılı Kanun aynı konuyu daha ayrıntılı düzenler. Vakıf yönetimi her takvim yılının ilk altı ayı içinde Genel Müdürlüğe bir beyanname verir. Beyannamede yönetici veya yönetim kurulu üyelerinin listesi, bir önceki yılın faaliyet raporları, bütçe ve bilanço, taşınmazlar, mali tablolar ve bu tabloların uygun araçlarla yayınlandığına dair belge bulunur. Varsa işletme ve iştiraklerin mali tabloları da eklenir (m. 32). Vakıflar Yönetmeliğine göre beyanname Ek-2'deki formla ve elektronik ortamda gönderilir (m. 34/1).
 
-Üç aylık rapor süresi ile altı aylık beyanname süresinin ilişkisini açıkça düzenleyen bir hüküm yoktur. [TMK m. 111 yazısında](/yayinlar/mevzuat/tmk-madde-111-vakiflarin-denetimi) belirtildiği gibi, beyanname bakımından sonraki tarihli ve vakıflara özgü 5737 sayılı Kanunun esas alınması yazarın değerlendirmesidir. Bu konuda bağlayıcı bir yargı kararı bulunamamıştır. TMK m. 114 yürürlükten kaldırılmadığı için yine yazarın değerlendirmesine göre en temkinli yol, faaliyet raporunu ve mali tabloları mart sonuna kadar hazırlayıp beyannameyi altı aylık süre içinde vermektir.
+Üç aylık rapor süresi ile altı aylık beyanname süresinin ilişkisini açıkça düzenleyen bir hüküm yoktur. [TMK m. 111 yazısında](/yayinlar/mevzuat/tmk-madde-111-vakiflarin-denetimi) belirtildiği gibi, beyanname bakımından sonraki tarihli ve vakıflara özgü 5737 sayılı Kanunun esas alınmasından yanayım. Bu konuda bağlayıcı bir yargı kararı bulunamamıştır. TMK m. 114 yürürlükten kaldırılmadığı için yine bana göre en temkinli yol, faaliyet raporunu ve mali tabloları mart sonuna kadar hazırlayıp beyannameyi altı aylık süre içinde vermektir.
 
 ### Uygun araçlarla yayım
 

@@ -104,7 +104,7 @@ Die Zeit unter gerichtlicher Kontrolle wird grundsätzlich nicht auf die Strafe 
 
 ## Was gilt für Personen mit Wohnsitz in Deutschland?
 
-Die CMK enthält keine Vorschrift, nach der ein Wohnsitz im Ausland für sich allein ein Haftgrund ist; Fluchtgefahr muss sich nach Art. 100 Abs. 2 Buchst. a auf „konkrete Tatsachen“ stützen. Ob ein Wohnsitz im Ausland eine solche Tatsache ist, regelt das Gesetz nicht ausdrücklich. Nach Einschätzung der Autorin ist das in jedem Verfahren zusammen mit dem Verhalten der Person im Verfahren zu beurteilen (etwa ob sie selbst zur Vernehmung und zur Verhandlung erschienen ist); auch das oben genannte AYM-Urteil hat diesem Verhalten Gewicht beigemessen.
+Die CMK enthält keine Vorschrift, nach der ein Wohnsitz im Ausland für sich allein ein Haftgrund ist; Fluchtgefahr muss sich nach Art. 100 Abs. 2 Buchst. a auf „konkrete Tatsachen“ stützen. Ob ein Wohnsitz im Ausland eine solche Tatsache ist, regelt das Gesetz nicht ausdrücklich. Meines Erachtens ist das in jedem Verfahren zusammen mit dem Verhalten der Person im Verfahren zu beurteilen (etwa ob sie selbst zur Vernehmung und zur Verhandlung erschienen ist); auch das oben genannte AYM-Urteil hat diesem Verhalten Gewicht beigemessen.
 
 Eine der Auflagen, die statt Haft angeordnet werden können, ist das **Ausreiseverbot** (Art. 109 Abs. 3 Buchst. a). Dann ist die Rückkehr nach Deutschland erst nach Aufhebung des Verbots möglich. Gegen Entscheidungen über die gerichtliche Kontrolle ist die Beschwerde zulässig (Art. 111 Abs. 2).
 

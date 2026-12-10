@@ -32,11 +32,11 @@ Bu cümleden şu sonuçlar doğrudan çıkar:
 - Kanun “atayabilir” der. Mahkemenin her başvuruda atama yapma yükümlülüğü yoktur; başvuranın, birlikte hareketin neden mümkün olmadığını açıklaması beklenir.
 - Atama “paylaşmaya kadar” geçerlidir. Miras paylaşıldığında temsilcinin görevinin dayanağı da kalmaz.
 
-Temsilci atanması, HMK m. 382/2’de sayılan çekişmesiz yargı işleri arasında ayrıca anılmaz. Yazarın değerlendirmesine göre bu iş, mahkemenin bir hak uyuşmazlığını karara bağlamadığı ve ortaklığın işleyişi için önlem aldığı bir iş olduğundan çekişmesiz yargı niteliğindedir. Bu kabul edilirse basit yargılama usulü ve resen araştırma ilkesi uygulanır (HMK m. 385/1-2); karara karşı hukuki yararı olan ilgililer kararı öğrendikleri tarihten itibaren iki hafta içinde istinafa başvurabilir (HMK m. 387/1).
+Temsilci atanması, HMK m. 382/2’de sayılan çekişmesiz yargı işleri arasında ayrıca anılmaz. Bence bu iş, mahkemenin bir hak uyuşmazlığını karara bağlamadığı ve ortaklığın işleyişi için önlem aldığı bir iş olduğundan çekişmesiz yargı niteliğindedir. Bu kabul edilirse basit yargılama usulü ve resen araştırma ilkesi uygulanır (HMK m. 385/1-2); karara karşı hukuki yararı olan ilgililer kararı öğrendikleri tarihten itibaren iki hafta içinde istinafa başvurabilir (HMK m. 387/1).
 
 ### Başvuruda neler bulunmalı?
 
-Kanun başvurunun içeriğini ayrıca düzenlemez. Hazır bir dilekçe örneği yerine mahkemenin karar vermek için ihtiyaç duyacağı bilgileri sıralıyorum (yazarın önerisi):
+Kanun başvurunun içeriğini ayrıca düzenlemez. Hazır bir dilekçe örneği yerine, mahkemenin karar vermek için ihtiyaç duyacağı bilgileri kendi önerim olarak sıralıyorum:
 
 1. Mirasçılık belgesi (TMK m. 598) ve bütün mirasçıların açık adresleri; yurt dışındaki mirasçıların yabancı adresleri de.
 2. Terekede neler olduğu: taşınmazların tapu bilgileri, banka hesapları, kira sözleşmeleri, süren dava veya icra dosyalarının numaraları.
@@ -54,7 +54,7 @@ Bu konu tartışmalıdır. Aşağıda aktarılanlar ileri sürülebilecek görü
 - **Mirasın açıldığı yer:** Miras, mirasbırakanın yerleşim yerinde açılır; mirasın paylaştırılması gibi davalar o yer mahkemesinde görülür (TMK m. 576). Temsilci atanması bu maddede sayılmaz, ama terekeyle doğrudan ilgili olduğu için bu yerle ilişkilendiren bir okuma mümkündür.
 - **Mirasbırakanın son yerleşim yeri yurt dışındaysa:** Mirasa ilişkin davalar ölenin Türkiye’deki son yerleşim yeri mahkemesinde, bu yer Türkiye’de değilse terekeye dahil malların bulunduğu yer mahkemesinde görülür (MÖHUK m. 43/1). Bu hüküm davalar içindir; çekişmesiz işe uygulanıp uygulanmayacağı açık değildir.
 
-Yazarın değerlendirmesi: Mirasbırakanın Türkiye’deki son yerleşim yerinde Türkiye’de oturan bir mirasçı da varsa, oradaki sulh hukuk mahkemesi her iki okumaya göre de yetkilidir. Bütün mirasçılar yurt dışındaysa yetki sorusu daha belirsizdir ve başvurudan önce ayrıca değerlendirilmelidir.
+Bence mirasbırakanın Türkiye’deki son yerleşim yerinde Türkiye’de oturan bir mirasçı da varsa, oradaki sulh hukuk mahkemesi her iki okumaya göre de yetkilidir. Bütün mirasçılar yurt dışındaysa yetki sorusu daha belirsizdir ve başvurudan önce ayrıca değerlendirilmelidir.
 
 ## Temsilci neleri yapabilir?
 
@@ -62,11 +62,11 @@ Kanun, temsilcinin yetkilerini, kimin temsilci olabileceğini, ücretini ve nas�
 
 Bu konu tartışmalıdır. Aşağıda aktarılanlar görüştür; kanunda temsilcinin yetkilerinin kapsamına ilişkin açık bir hüküm ve bu yazı kapsamında doğrulanmış bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-- **Yönetim ve koruma işleri.** Temsilcinin görevinin özünü terekenin yönetimi ve korunması oluşturur: kira bedellerinin tahsili, terekeye ait alacakların takibi, terekenin taraf olduğu dava ve icra dosyalarının yürütülmesi. Yazarın değerlendirmesine göre atamanın amacı zaten budur.
+- **Yönetim ve koruma işleri.** Temsilcinin görevinin özünü terekenin yönetimi ve korunması oluşturur: kira bedellerinin tahsili, terekeye ait alacakların takibi, terekenin taraf olduğu dava ve icra dosyalarının yürütülmesi. Kanaatimce atamanın amacı zaten budur.
 - **Satış, ipotek gibi tasarruf işlemleri.** Bir okumaya göre temsilci, mirasçıların yerine geçtiği için bunları da yapabilir. Diğer okumaya göre temsilcinin görevi terekeyi korumaktır; malın elden çıkarılması bu amacı aşar ve mahkemenin ayrıca açık izin vermesi ya da mirasçıların rızası gerekir.
-- **Ortaklığın giderilmesi davası.** Her mirasçı zaten tek başına mirasın paylaşılmasını isteyebilir (TMK m. 642/1). Yazarın değerlendirmesine göre temsilci ortaklığı sona erdirmek için değil, paylaşmaya kadar sürdürmek için atanır; temsilcinin miras ortaklığı adına paylaşma davası açabilip açamayacağı tartışmalıdır.
+- **Ortaklığın giderilmesi davası.** Her mirasçı zaten tek başına mirasın paylaşılmasını isteyebilir (TMK m. 642/1). Bana göre temsilci ortaklığı sona erdirmek için değil, paylaşmaya kadar sürdürmek için atanır; temsilcinin miras ortaklığı adına paylaşma davası açabilip açamayacağı tartışmalıdır.
 
-Yazarın değerlendirmesi: Banka, tapu müdürlüğü ya da karşı taraf temsilcinin yetkisini mahkeme kararından okuyacaktır. Bu yüzden başvuruda temsilcinin hangi işleri yapacağının somut olarak yazılması ve kararda da bu şekilde belirtilmesinin istenmesi, sonradan doğabilecek tereddütleri azaltır.
+Benim değerlendirmem şu: Banka, tapu müdürlüğü ya da karşı taraf temsilcinin yetkisini mahkeme kararından okuyacaktır. Bu yüzden başvuruda temsilcinin hangi işleri yapacağının somut olarak yazılması ve kararda da bu şekilde belirtilmesinin istenmesi, sonradan doğabilecek tereddütleri azaltır.
 
 ## Temsilci atanmasına alternatif yollar
 

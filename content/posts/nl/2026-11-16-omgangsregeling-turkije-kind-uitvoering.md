@@ -43,7 +43,7 @@ Volgens het Turkse Wetboek van Burgerlijke Rechtsvordering schorten hoger beroep
 
 Voor voorlopige maatregelen ligt dat anders. De Kinderbeschermingswet noemt uitdrukkelijk „vonnissen of voorlopige maatregelen” (ilam veya tedbir kararları) als beslissingen die de directie uitvoert (art. 41/A, wet nr. 5395). Omgang die tijdens de procedure is bepaald, wordt daarom uitgevoerd zonder te wachten tot de zaak onherroepelijk is.
 
-Wat er geldt tussen het vonnis en het moment waarop het onherroepelijk wordt, regelt de wet niet uitdrukkelijk. Dit punt is omstreden: er is geen uitdrukkelijke wettelijke bepaling en voor dit artikel geen gecontroleerde bindende rechterlijke uitspraak; wat volgt is de opvatting van de auteur. Om een gat te voorkomen is het verstandig te vragen dat in het vonnis uitdrukkelijk staat dat de voorlopige omgang doorloopt tot het vonnis onherroepelijk is. Hoe de rechter beslist, hangt van de zaak af.
+Wat er geldt tussen het vonnis en het moment waarop het onherroepelijk wordt, regelt de wet niet uitdrukkelijk. Dit punt is omstreden: er is geen uitdrukkelijke wettelijke bepaling en voor dit artikel geen gecontroleerde bindende rechterlijke uitspraak; wat volgt is mijn eigen opvatting. Om een gat te voorkomen is het verstandig te vragen dat in het vonnis uitdrukkelijk staat dat de voorlopige omgang doorloopt tot het vonnis onherroepelijk is. Hoe de rechter beslist, hangt van de zaak af.
 
 ## Uitvoering via de directie voor justitiële ondersteuning en slachtofferhulp
 

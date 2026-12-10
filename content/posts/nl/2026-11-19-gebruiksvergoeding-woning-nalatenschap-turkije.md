@@ -34,7 +34,7 @@ Ook de broer of zus in het huis mag het gebruiken. De vraag is of die de anderen
 
 > Dit punt is omstreden. De voorwaarde van uitsluiting, de reikwijdte en de uitzonderingen zijn niet uitdrukkelijk in de wet geregeld; ze berusten op rechterlijke uitspraken. Die uitspraken konden voor dit artikel niet in een officiële databank worden gecontroleerd, daarom worden geen vindplaatsen genoemd. Hoe een rechter de voorwaarde in een concreet geval toepast, is niet zeker.
 
-Naar het oordeel van de auteur toont u uitsluiting het duidelijkst aan door uw broer of zus schriftelijk te laten weten dat u het huis wilt gebruiken of een vergoeding wilt, en het antwoord te bewaren. Een vervangen slot of verhuur zonder dat de huur wordt gedeeld telt ook mee. Alleen het feit dat u in het buitenland woonde en het huis daardoor niet gebruikte, is op zichzelf mogelijk niet genoeg.
+Volgens mij toont u uitsluiting het duidelijkst aan door uw broer of zus schriftelijk te laten weten dat u het huis wilt gebruiken of een vergoeding wilt, en het antwoord te bewaren. Een vervangen slot of verhuur zonder dat de huur wordt gedeeld telt ook mee. Alleen het feit dat u in het buitenland woonde en het huis daardoor niet gebruikte, is op zichzelf mogelijk niet genoeg.
 
 Het gebruik kunt u ook zonder rechter regelen. Mede-eigenaren kunnen het gebruik unaniem afspreken (art. 689 TMK); lukt dat niet, dan bepaalt de rechter de wijze van gebruik, eventueel verdeeld naar tijd of ruimte (art. 693 lid 2 TMK). Verhuur vraagt bij mede-eigendom een meerderheid van aandelen en van mede-eigenaren (art. 691 lid 1 TMK); bij gemeenschappelijke eigendom geldt voor beheer unanimiteit (art. 702 lid 2 TMK).
 
@@ -42,7 +42,7 @@ Het gebruik kunt u ook zonder rechter regelen. Mede-eigenaren kunnen het gebruik
 
 Dat u niet in Turkije woont, doet niets af aan uw rechten als erfgenaam. Bij een procedure vanuit het buitenland is de eigenlijke vraag wie de vordering instelt.
 
-Is de nalatenschap nog niet verdeeld en staat in het kadaster (tapu) nog gemeenschappelijke eigendom, dan beschikken de erfgenamen samen over de rechten van de nalatenschap (art. 640 lid 2 TMK). Elke erfgenaam kan bescherming van die rechten vragen, en alle erfgenamen profiteren daarvan (art. 640 lid 4 TMK; ook art. 702 lid 4). Of één erfgenaam tijdens de gemeenschappelijke eigendom alleen zijn eigen deel van de ecrimisil kan vorderen, regelt de wet niet uitdrukkelijk. Naar het oordeel van de auteur zijn er drie manieren om het risico van niet-ontvankelijkheid te verkleinen:
+Is de nalatenschap nog niet verdeeld en staat in het kadaster (tapu) nog gemeenschappelijke eigendom, dan beschikken de erfgenamen samen over de rechten van de nalatenschap (art. 640 lid 2 TMK). Elke erfgenaam kan bescherming van die rechten vragen, en alle erfgenamen profiteren daarvan (art. 640 lid 4 TMK; ook art. 702 lid 4). Of één erfgenaam tijdens de gemeenschappelijke eigendom alleen zijn eigen deel van de ecrimisil kan vorderen, regelt de wet niet uitdrukkelijk. Ik zie drie manieren om het risico van niet-ontvankelijkheid te verkleinen:
 
 1. samen met de andere erfgenamen (behalve de broer of zus in het huis) procederen,
 2. de kantonrechter (sulh mahkemesi) vragen een vertegenwoordiger voor de erfgemeenschap te benoemen (art. 640 lid 3 TMK),
@@ -63,7 +63,7 @@ Twee procedureregels:
 - De rechter past verjaring niet ambtshalve toe (art. 161 TBK). Beroept uw broer of zus zich er niet op, dan kan ook een oudere periode meetellen.
 - De verjaring wordt gestuit door het instellen van een vordering of een executieprocedure (art. 154 lid 2 TBK).
 
-Naar het oordeel van de auteur werkt afwachten tegen u: omdat de vordering maar over een beperkte periode terug wordt toegewezen, kan elke maand die verstrijkt de oudste maand laten vervallen.
+Naar mijn oordeel werkt afwachten tegen u: omdat de vordering maar over een beperkte periode terug wordt toegewezen, kan elke maand die verstrijkt de oudste maand laten vervallen.
 
 ## Is bemiddeling verplicht bij ecrimisil?
 
@@ -76,15 +76,15 @@ Sinds 1 september 2023 maakt art. 18/B lid 1 van Wet nr. 6325 op de bemiddeling 
 
 Niet-officiële vertaling: a) geschillen uit huur, behalve ontruiming zonder vonnis volgens Wet nr. 2004 op executie en faillissement; b) geschillen over de verdeling van roerende en onroerende zaken en de opheffing van de gemeenschap; c) geschillen uit Appartementsrechtwet nr. 634; ç) geschillen uit burenrecht.
 
-Ecrimisil staat niet in deze lijst; de vordering gaat over betaling voor gebruik in het verleden, niet over verdeling van het huis. Naar het oordeel van de auteur valt een losse ecrimisil-vordering daarom niet duidelijk onder de tekst van art. 18/B. Dat is omstreden: een uitdrukkelijke regeling ontbreekt en voor dit artikel is geen gecontroleerde uitspraak hierover bekeken. Hebben de broers en zussen een huurovereenkomst gesloten, dan gaat het om een huurgeschil onder a) en is bemiddeling verplicht.
+Ecrimisil staat niet in deze lijst; de vordering gaat over betaling voor gebruik in het verleden, niet over verdeling van het huis. Naar mijn oordeel valt een losse ecrimisil-vordering daarom niet duidelijk onder de tekst van art. 18/B. Dat is omstreden: een uitdrukkelijke regeling ontbreekt en voor dit artikel is geen gecontroleerde uitspraak hierover bekeken. Hebben de broers en zussen een huurovereenkomst gesloten, dan gaat het om een huurgeschil onder a) en is bemiddeling verplicht.
 
-Is bemiddeling een voorwaarde en wordt toch zonder geprocedeerd, dan wordt de vordering niet-ontvankelijk verklaard (art. 18/A lid 2 HUAK). Vrijwillige bemiddeling is altijd mogelijk bij geschillen waarover partijen vrij kunnen beschikken (art. 1 lid 2 HUAK). Wilt u ook de verdeling van het huis, dan is het naar het oordeel van de auteur praktisch om de gebruiksvergoeding mee te nemen in de bemiddeling die voor verdeling toch al verplicht is.
+Is bemiddeling een voorwaarde en wordt toch zonder geprocedeerd, dan wordt de vordering niet-ontvankelijk verklaard (art. 18/A lid 2 HUAK). Vrijwillige bemiddeling is altijd mogelijk bij geschillen waarover partijen vrij kunnen beschikken (art. 1 lid 2 HUAK). Wilt u ook de verdeling van het huis, dan is het volgens mij praktisch om de gebruiksvergoeding mee te nemen in de bemiddeling die voor verdeling toch al verplicht is.
 
 ## Bevoegde rechter en procedure
 
 **Absolute bevoegdheid.** De zaken van de vrederechter (sulh hukuk mahkemesi) staan in art. 4 lid 1 HMK (huur, verdeling en opheffing van de gemeenschap, uitsluitend bezitsbescherming, zaken die de wet toewijst); ecrimisil hoort daar niet bij. Voor vorderingen over vermogensrechten is, tenzij anders bepaald, de rechtbank van eerste aanleg (asliye hukuk mahkemesi) bevoegd (art. 2 lid 1 HMK). Een ecrimisil-vordering hoort daar dus in de regel thuis; bestaat er tussen partijen een huurrelatie, dan is de vrederechter bevoegd (art. 4 lid 1 sub a HMK).
 
-**Relatieve bevoegdheid.** Algemeen bevoegd is de rechter van de woonplaats van de gedaagde, dus van de broer of zus in het huis (art. 6 lid 1 HMK). Bij onrechtmatige daad is ook de rechter van de plaats van de daad bevoegd (art. 16 HMK). Naar het oordeel van de auteur kan bij een op onrechtmatige daad gebaseerde vordering ook de plaats van het huis in aanmerking komen; een eigen bevoegdheidsregel voor ecrimisil bestaat echter niet.
+**Relatieve bevoegdheid.** Algemeen bevoegd is de rechter van de woonplaats van de gedaagde, dus van de broer of zus in het huis (art. 6 lid 1 HMK). Bij onrechtmatige daad is ook de rechter van de plaats van de daad bevoegd (art. 16 HMK). Naar mijn oordeel kan bij een op onrechtmatige daad gebaseerde vordering ook de plaats van het huis in aanmerking komen; een eigen bevoegdheidsregel voor ecrimisil bestaat echter niet.
 
 **Geen vordering met onbepaald bedrag meer.** Het bedrag van de gebruiksvergoeding staat bij het instellen van de vordering vaak niet precies vast. De vordering met onbepaald bedrag van art. 107 HMK bestaat sinds 31 juli 2026 niet meer (Wet nr. 7589). Vordert u een deel, dan kunt u dat in dezelfde procedure één keer verhogen tot het einde van de bewijsfase; voor het verhoogde deel geldt de verjaring als gestuit vanaf de datum van de vordering (art. 109 lid 4 HMK).
 
@@ -100,7 +100,7 @@ Tussen particulieren is er geen eigen wettelijke termijn. In de praktijk wordt v
 
 ### Is bemiddeling verplicht vóór de procedure?
 
-Art. 18/B HUAK noemt ecrimisil niet. Naar het oordeel van de auteur valt een losse ecrimisil-vordering niet onder de tekst; bij een huurovereenkomst ligt dat anders. Het punt is omstreden.
+Art. 18/B HUAK noemt ecrimisil niet. Ik lees de tekst zo dat een losse ecrimisil-vordering er niet onder valt; bij een huurovereenkomst ligt dat anders. Het punt is omstreden.
 
 ### Welke rechter is bevoegd?
 

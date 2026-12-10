@@ -57,7 +57,7 @@ Türk vatandaşıysanız, ister yalnız Türk ister çifte vatandaş olun, m. 93
 
 Türk vatandaşlığından çıkıp Mavi Kart aldıysanız durum farklıdır. Hukuken yabancısınız (6458 sayılı Kanun m. 3/1-ü). Öte yandan 5901 sayılı Türk Vatandaşlığı Kanunu m. 28/1, doğumla Türk vatandaşı olup çıkma izniyle vatandaşlığı kaybedenlerin ve üçüncü dereceye kadar altsoylarının, maddedeki istisnalar dışında Türk vatandaşlarına tanınan haklardan aynen yararlanmaya devam edeceğini söyler; millî güvenliğe ve kamu düzenine ilişkin hükümler saklıdır. İstisnalar seçme ve seçilme, muafen araç veya ev eşyası ithal etme, askerlik (m. 28/2) ve kadrolu kamu görevidir (m. 28/3). Dernek kurma ve derneğe üye olma bunlar arasında yoktur. Bu kişiler ikamet izninden de muaftır (6458 sayılı Kanun m. 20/1-f) ve m. 28'in sağladığı hakları kullanırken Mavi Kartı göstermeleri yeterlidir (5901 sayılı Kanun m. 28/7).
 
-Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda Mavi Kart sahibinin dernek kurmasına ilişkin açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Yazarın değerlendirmesine göre m. 28/1 karşısında Mavi Kart sahibi, Türk vatandaşı gibi m. 57 ve m. 64'e göre dernek kurabilir ve üye olabilir; m. 93'teki yerleşme hakkı şartı ona uygulanmaz. Kuruluş bildiriminde yerleşme hakkı belgesi yerine Mavi Kartın sunulmasının yeterli olması gerektiği de m. 28/7'ye dayanan bir görüştür; Dernekler Yönetmeliği Mavi Kart sahiplerini ayrıca anmaz. İdarenin farklı belge istemesi ihtimaline karşı kuruluştan önce dernekler biriminin uygulamasını sormanız yararlı olur. Mavi Kartın kapsamı için [Mavi Kart yazısına](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) bakabilirsiniz.
+Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda Mavi Kart sahibinin dernek kurmasına ilişkin açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Değerlendirmeme göre m. 28/1 karşısında Mavi Kart sahibi, Türk vatandaşı gibi m. 57 ve m. 64'e göre dernek kurabilir ve üye olabilir; m. 93'teki yerleşme hakkı şartı ona uygulanmaz. Kuruluş bildiriminde yerleşme hakkı belgesi yerine Mavi Kartın sunulmasının yeterli olması gerektiği de m. 28/7'ye dayanan bir görüştür; Dernekler Yönetmeliği Mavi Kart sahiplerini ayrıca anmaz. İdarenin farklı belge istemesi ihtimaline karşı kuruluştan önce dernekler biriminin uygulamasını sormanız yararlı olur. Mavi Kartın kapsamı için [Mavi Kart yazısına](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) bakabilirsiniz.
 
 Dernek kurma hakkının genel kuralı için [TMK m. 57 yazısı](/yayinlar/mevzuat/tmk-madde-57-dernek-kurma-hakki), üyelik başvurusu için [TMK m. 64 yazısı](/yayinlar/mevzuat/tmk-madde-64-dernek-uyelik-kosullari).
 
@@ -73,7 +73,7 @@ Aynı şartla olabilir. Onursal üyelik için Türkiye'de yerleşme hakkı aranm
 
 ### Mavi Kart sahibi dernek kurabilir mi?
 
-5901 sayılı Kanun m. 28'deki istisnalar arasında dernek kurma yoktur. Mavi Kart sahibinin yerleşme hakkı şartına bağlı olmadığı ise kanunda açıkça yazmaz; yazarın görüşüdür.
+5901 sayılı Kanun m. 28'deki istisnalar arasında dernek kurma yoktur. Mavi Kart sahibinin yerleşme hakkı şartına bağlı olmadığı ise kanunda açıkça yazmaz; bu benim görüşüm.
 
 ## Kaynaklar
 

@@ -49,7 +49,7 @@ Later changes to the birth entry (recognition, a paternity judgment, adoption, e
 
 ## Practical points for Turkish citizens living abroad
 
-Abroad, a birth is reported by handing the official certificate or report issued by the foreign authority to the Turkish mission. If you cannot go in person, you may send that document to the mission with a signed request stating the child's given name and documents showing the parents' identity (Law No. 5490, Article 15(6)). If the sixty days have passed, the child is still registered; the date of birth is then set under Article 16. In the author's assessment, the foreign birth certificate counts as an "official birth document" under Article 16, so no age determination is needed. More detail, including nationality: [birth registration for a child born abroad](/en/publications/birth-registration-turkey-child-born-abroad).
+Abroad, a birth is reported by handing the official certificate or report issued by the foreign authority to the Turkish mission. If you cannot go in person, you may send that document to the mission with a signed request stating the child's given name and documents showing the parents' identity (Law No. 5490, Article 15(6)). If the sixty days have passed, the child is still registered; the date of birth is then set under Article 16. In my view, the foreign birth certificate counts as an "official birth document" under Article 16, so no age determination is needed. More detail, including nationality: [birth registration for a child born abroad](/en/publications/birth-registration-turkey-child-born-abroad).
 
 ## Frequently asked questions
 

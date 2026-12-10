@@ -51,7 +51,7 @@ Bij vertegenwoordiging zijn drie personen betrokken: de vertegenwoordigde (temsi
 
 **Dienstbetrekking (lid 3).** Werkt de vertegenwoordiger voor de vertegenwoordigde en heeft hij geen zelfstandige vestiging, dan geldt het recht van de vestiging van de vertegenwoordigde.
 
-De tekst spreekt van bevoegdheid die uit een rechtsverhouding voortvloeit, en de toelichting gaat over vrijwillige vertegenwoordiging. Naar het oordeel van de auteur valt wettelijke vertegenwoordiging, zoals die van ouders op grond van het gezag (velayet) of van een voogd (vesayet), niet onder dit artikel.
+De tekst spreekt van bevoegdheid die uit een rechtsverhouding voortvloeit, en de toelichting gaat over vrijwillige vertegenwoordiging. Naar mijn oordeel valt wettelijke vertegenwoordiging, zoals die van ouders op grond van het gezag (velayet) of van een voogd (vesayet), niet onder dit artikel.
 
 ## Wat dit betekent als u in het buitenland woont
 

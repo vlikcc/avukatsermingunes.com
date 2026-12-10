@@ -58,7 +58,7 @@ Zu den folgenden Fragen enthält das Gesetz keine ausdrückliche Regel, und für
 - Ob ein Mitglied ohne Stimmrecht bei den „teilnehmenden Mitgliedern“ nach [Art. 81 TMK](/de/publikationen/gesetze/art-81-tmk-mehrheit-mitgliederversammlung-verein) mitgezählt wird.
 - Ob ein Beschluss auch dann aufgehoben werden kann, wenn die verbotene Stimme das Ergebnis nicht verändert hat.
 - Ob das Verbot entsprechend für Geschwister oder Verschwägerte gilt.
-- Geschäfte zwischen dem Verein und dem Mitglied, das selbst eine juristische Person ist. Nach Auffassung der Verfasserin ist die juristische Person „Vereinsmitglied“, sodass Absatz 1 unmittelbar gilt; Absatz 2 erweitert das Verbot auf Beschlüsse, die den Vertreter selbst und seine Angehörigen betreffen.
+- Geschäfte zwischen dem Verein und dem Mitglied, das selbst eine juristische Person ist. Meines Erachtens ist die juristische Person „Vereinsmitglied“, sodass Absatz 1 unmittelbar gilt; Absatz 2 erweitert das Verbot auf Beschlüsse, die den Vertreter selbst und seine Angehörigen betreffen.
 
 ## Was Mitglieder im Ausland beachten sollten
 

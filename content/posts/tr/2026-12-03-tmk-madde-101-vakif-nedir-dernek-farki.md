@@ -54,7 +54,7 @@ Kanun bir rakam vermez. 5737 sayılı Vakıflar Kanunu m. 5/2'ye göre yeni vak�
 
 Maddenin "Vakıflarda üyelik olmaz." diyen üçüncü fıkrasını Anayasa Mahkemesi 17/4/2008 tarihli, E. 2005/14, K. 2008/92 sayılı kararıyla oybirliğiyle iptal etti. Karar 28/6/2008 tarihli ve 26920 sayılı Resmî Gazete'de yayımlandı; yürürlüğü erteleyen bir hüküm içermez. Kararı Ankara 13. ve Gaziantep 1. Asliye Hukuk Mahkemeleri, önlerindeki davalarda (bir vakfa üyelik başvurusunun reddi ve vakıf senedine üyelik hükmü eklenmesi) Anayasa Mahkemesine götürmüştü. Mahkeme, Anayasa m. 33'ün son fıkrasının dernek kurma özgürlüğüne ilişkin hükümleri vakıflara da uyguladığını, dernek ile vakfın yapısı farklı olsa bile herkesin vakıflara üye olma özgürlüğü bulunduğunu belirtti. Bu özgürlüğü tamamen kaldıran kuralı Anayasa m. 2, 13 ve 33'e aykırı buldu.
 
-Bugün TMK vakıflarda üyeliği yasaklamaz, ama düzenlemez de. Yazarın değerlendirmesine göre vakıf senedinde üyelik öngörülse bile vakıf derneğe dönüşmez; vakfın varlığı yine ayrılan malvarlığına dayanır ve üyelerin hakları senetteki hükümlerle sınırlı kalır.
+Bugün TMK vakıflarda üyeliği yasaklamaz, ama düzenlemez de. Bence vakıf senedinde üyelik öngörülse bile vakıf derneğe dönüşmez; vakfın varlığı yine ayrılan malvarlığına dayanır ve üyelerin hakları senetteki hükümlerle sınırlı kalır.
 
 ### Amaç sınırı
 
@@ -68,7 +68,7 @@ Son fıkra, Anayasanın temel ilkelerine, hukuka, ahlâka, millî birliğe ve mi
 
 **Mavi Kart sahipleri** için durum ayrıdır. 5901 sayılı Türk Vatandaşlığı Kanunu m. 28/1'e göre doğumla Türk vatandaşı olup çıkma izniyle vatandaşlığı kaybedenler ve üçüncü dereceye kadar altsoyları, maddedeki istisnalar dışında Türk vatandaşlarına tanınan haklardan aynen yararlanır; millî güvenliğe ve kamu düzenine ilişkin hükümler saklıdır. İstisnalar seçme ve seçilme, muafen araç ve ev eşyası ithali, askerlik (m. 28/2) ve kadrolu kamu görevidir (m. 28/3); vakıf kurma bunlar arasında yoktur.
 
-Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda Mavi Kart sahibinin vakıf kurmasına ilişkin açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Yazarın görüşüne göre m. 28/1 karşısında Mavi Kart sahibi Türk vatandaşı gibi vakıf kurabilir ve 5737 sayılı Kanun m. 5/4'teki karşılıklılık şartı ona uygulanmaz. Hakları kullanırken Mavi Kartın ibrazı yeterlidir (5901 sayılı Kanun m. 28/7). Mavi Kartın kapsamı için [Mavi Kart yazısına](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) bakabilirsiniz.
+Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda Mavi Kart sahibinin vakıf kurmasına ilişkin açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Kanaatimce m. 28/1 karşısında Mavi Kart sahibi Türk vatandaşı gibi vakıf kurabilir ve 5737 sayılı Kanun m. 5/4'teki karşılıklılık şartı ona uygulanmaz. Hakları kullanırken Mavi Kartın ibrazı yeterlidir (5901 sayılı Kanun m. 28/7). Mavi Kartın kapsamı için [Mavi Kart yazısına](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) bakabilirsiniz.
 
 Resmî senedi Türkiye'ye gelmeden bir temsilci aracılığıyla yaptırmak da mümkündür. Bunun için vekâletnamenin noterlikçe düzenlenmiş olması ve vakfın amacı ile ayrılacak mal ve hakları göstermesi gerekir (TMK m. 102/2); genel bir vekâletname yetmez. Konsoloslukta vekâletname için [yurt dışından vekâlet yazısına](/yayinlar/yurt-disindan-vekaletname-konsolosluk-apostil) bakabilirsiniz. Vakfı vasiyetnameyle kurmak isterseniz mirasçılarınızın ve alacaklılarınızın bağışlamaya ve ölüme bağlı tasarruflara ilişkin hükümlere göre dava hakları saklıdır (m. 108); bu yönüyle konu [miras hukuku](/calisma-alanlari/miras-hukuku) ile kesişir.
 
@@ -88,7 +88,7 @@ Kanun bir alt sınır koymaz; tek bir gerçek ya da tüzel kişi vakıf kurabili
 
 ### Yabancılar Türkiye'de vakıf kurabilir mi?
 
-Evet, hukukî ve fiilî karşılıklılık esasına göre (5737 sayılı Kanun m. 5/4). Mavi Kart sahiplerinin bu şarta tabi olmadığı yazarın görüşüdür.
+Evet, hukukî ve fiilî karşılıklılık esasına göre (5737 sayılı Kanun m. 5/4). Mavi Kart sahiplerinin bu şarta tabi olmadığını düşünüyorum.
 
 ## Kaynaklar
 

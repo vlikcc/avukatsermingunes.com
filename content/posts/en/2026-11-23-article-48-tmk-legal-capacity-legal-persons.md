@@ -43,7 +43,7 @@ The legal capacity of natural persons is governed by Article 8 TMK; for comparis
 
 ### Does the purpose limit legal capacity?
 
-Article 48 names only human characteristics as the limit, not the legal person's purpose. The reasoning to Article 90 TMK, on the other hand, says that the aims and fields of activity stated in an association's statutes also define the scope of its legal capacity and capacity to act. This point is disputed. The Code has no express rule on what happens to a transaction outside the purpose, and different views are put forward in legal writing; which view a court would follow in a given case is uncertain. The author's assessment: if you are entering into a significant transaction with a legal person, checking whether it fits the aims and activities in its statutes avoids this argument from the start.
+Article 48 names only human characteristics as the limit, not the legal person's purpose. The reasoning to Article 90 TMK, on the other hand, says that the aims and fields of activity stated in an association's statutes also define the scope of its legal capacity and capacity to act. This point is disputed. The Code has no express rule on what happens to a transaction outside the purpose, and different views are put forward in legal writing; which view a court would follow in a given case is uncertain. In my assessment, if you are entering into a significant transaction with a legal person, checking whether it fits the aims and activities in its statutes avoids this argument from the start.
 
 ## Practical points for people living abroad
 

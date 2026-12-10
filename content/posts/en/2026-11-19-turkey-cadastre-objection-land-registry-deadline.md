@@ -79,7 +79,7 @@ What follows from this:
 
 The law contains two exceptions. Art. 12(3) does not apply to parcels whose title carries a foundation annotation for icareteyn or mukataa (Additional Art. 1(2)). The ten-year period also does not apply to corrections of measurement, boundary and calculation errors under Art. 41 (Art. 41, last paragraph). Under Art. 41(1) as amended by Law No. 7579, such a correction is served on the owners and becomes final unless a claim is filed at the civil court of peace (sulh hukuk mahkemesi) within thirty days.
 
-Whether the State can be held liable after the ten years is a separate question. Art. 1007 of the Turkish Civil Code No. 4721 (TMK) makes the State liable for all damage arising from keeping the land register; the law does not expressly say when a loss caused by a cadastral determination falls under this rule. This question is disputed, and this article does not rely on a verified court decision on it. In the author's assessment it has to be examined case by case; how a court will decide is uncertain.
+Whether the State can be held liable after the ten years is a separate question. Art. 1007 of the Turkish Civil Code No. 4721 (TMK) makes the State liable for all damage arising from keeping the land register; the law does not expressly say when a loss caused by a cadastral determination falls under this rule. This question is disputed, and this article does not rely on a verified court decision on it. In my view it has to be examined case by case; how a court will decide is uncertain.
 
 ## Article 713 TMK: land outside the cadastre
 

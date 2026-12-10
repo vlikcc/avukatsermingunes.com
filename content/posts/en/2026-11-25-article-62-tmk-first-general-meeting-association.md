@@ -53,7 +53,7 @@ The first meeting follows the ordinary rules. Members are invited at least fifte
 
 ### After the meeting
 
-The elected full and substitute members of the organs are reported to the associations unit (Article 23, Act No. 5253; Regulation, Article 17). The two texts differ on the deadline: the Act says thirty days after the meeting, while Article 17 of the Regulation has said forty-five days since its 2021 amendment. This point is open; no binding court decision is cited here. In the author's assessment it is safer to work with thirty days, because the Act ranks above the Regulation.
+The elected full and substitute members of the organs are reported to the associations unit (Article 23, Act No. 5253; Regulation, Article 17). The two texts differ on the deadline: the Act says thirty days after the meeting, while Article 17 of the Regulation has said forty-five days since its 2021 amendment. This point is open; no binding court decision is cited here. I think it is safer to work with thirty days, because the Act ranks above the Regulation.
 
 ### If the deadline is missed
 

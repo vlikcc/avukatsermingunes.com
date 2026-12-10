@@ -43,7 +43,7 @@ Zorunlu organlar genel kurul, yönetim kurulu ve denetim kuruludur (TMK m. 72). 
 
 ### Toplantıdan sonra
 
-Genel kurulda seçilen asıl ve yedek üyeler dernekler birimine bildirilir (5253 sayılı Kanun m. 23; Yönetmelik m. 17). Süre konusunda iki metin farklıdır: Kanun genel kurulu izleyen otuz gün öngörür, Yönetmelik m. 17 ise 2021 değişikliğinden beri kırk beş gün der. Bu nokta tartışmaya açıktır; burada bağlayıcı bir yargı kararı aktarılmamaktadır. Yazarın değerlendirmesine göre kanun yönetmelikten önce geldiği için otuz günü esas almak daha güvenlidir.
+Genel kurulda seçilen asıl ve yedek üyeler dernekler birimine bildirilir (5253 sayılı Kanun m. 23; Yönetmelik m. 17). Süre konusunda iki metin farklıdır: Kanun genel kurulu izleyen otuz gün öngörür, Yönetmelik m. 17 ise 2021 değişikliğinden beri kırk beş gün der. Bu nokta tartışmaya açıktır; burada bağlayıcı bir yargı kararı aktarılmamaktadır. Değerlendirmeme göre kanun yönetmelikten önce geldiği için otuz günü esas almak daha güvenlidir.
 
 ### Süre kaçırılırsa
 

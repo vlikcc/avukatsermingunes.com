@@ -50,7 +50,7 @@ Auch die Berichtigung der Abstammung (etwa nach erfolgreicher Anfechtung der Vat
 - **Adoption im Ausland:** Eine vor ausländischen Behörden vorgenommene Adoption ist in der Türkei wirksam, wenn sie hinsichtlich der wesentlichen Voraussetzungen türkischem Recht entspricht (Art. 30 Abs. 1). Damit rechtskräftige ausländische Gerichts- oder Behördenentscheidungen über eine Adoption in der Türkei vollzogen werden können, braucht es aber eine Anerkennungs- oder Vollstreckbarerklärungsentscheidung (tanıma, tenfiz) eines türkischen Gerichts (Art. 30 Abs. 2).
 - **Ausländische Urteile:** Im Ausland ergangene Vaterschafts-, Anfechtungs- oder Adoptionsentscheidungen werden grundsätzlich erst nach Anerkennung in der Türkei eingetragen; auch eine Verwaltungshandlung in der Türkei auf Grundlage eines ausländischen Urteils folgt dem Anerkennungsverfahren (MÖHUK Art. 58 Abs. 3).
 
-Einschätzung der Autorin: Wie Art. 30 Abs. 1 und Abs. 2 zusammenwirken, wann also eine ausländische Adoption direkt eingetragen werden kann und wann zuerst eine Anerkennung nötig ist, kann von der konkreten Urkunde und der Praxis der Auslandsvertretung abhängen; das sollte vor der Antragstellung dort erfragt werden.
+Meine Einschätzung: Wie Art. 30 Abs. 1 und Abs. 2 zusammenwirken, wann also eine ausländische Adoption direkt eingetragen werden kann und wann zuerst eine Anerkennung nötig ist, kann von der konkreten Urkunde und der Praxis der Auslandsvertretung abhängen; das sollte vor der Antragstellung dort erfragt werden.
 
 ## Häufige Fragen
 

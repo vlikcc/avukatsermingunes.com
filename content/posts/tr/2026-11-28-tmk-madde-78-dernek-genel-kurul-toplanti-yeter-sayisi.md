@@ -43,7 +43,7 @@ Toplantı açıldıktan sonra kararlar, toplantıya katılan üyelerin salt ço�
 
 İlk toplantıda çoğunluk sağlanamazsa ikinci toplantıda çoğunluk aranmaz; metin bu kuralda tüzük değişikliği ve fesih için ayrı bir sayı öngörmez. Tek alt sınır, katılan üye sayısının yönetim ve denetim kurulları üye tam sayısının iki katından az olmamasıdır. İkinci toplantının günü, saati ve yeri ilk çağrıda yazılır; iki toplantı arasında en az yedi, en çok altmış gün olur (Yönetmelik m. 14/1). Çağrı kuralları için [TMK m. 77](/yayinlar/mevzuat/tmk-madde-77-dernek-genel-kurul-cagrisi) yazısına bakabilirsiniz.
 
-Alt sınırın hesabında yedek üyelerin sayılıp sayılmayacağı tartışmalıdır. Kanunda bu konuda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı bulunamamıştır. Yazarın görüşü, “üye tam sayısı” ifadesinin tüzükteki asıl üye sayısını anlattığı yönündedir; buna göre en az beş asıl üyeli yönetim kurulu (m. 84) ve üç asıl üyeli denetim kurulu (m. 86) bulunan bir dernekte ikinci toplantıya en az 16 üye katılmalıdır. Somut uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+Alt sınırın hesabında yedek üyelerin sayılıp sayılmayacağı tartışmalıdır. Kanunda bu konuda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı bulunamamıştır. Ben “üye tam sayısı” ifadesini tüzükteki asıl üye sayısı olarak anlıyorum; buna göre en az beş asıl üyeli yönetim kurulu (m. 84) ve üç asıl üyeli denetim kurulu (m. 86) bulunan bir dernekte ikinci toplantıya en az 16 üye katılmalıdır. Somut uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

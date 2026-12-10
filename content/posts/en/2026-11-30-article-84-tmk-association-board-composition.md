@@ -47,15 +47,15 @@ The statute decides, but it cannot go below five full and five substitute member
 
 ### When the board falls below half
 
-As long as substitutes step in, the number of members does not drop. In the author's view, paragraph 2 applies only once the substitutes are used up and fewer than half of the seats fixed in the statute remain filled. On a five-member board that point is reached when two members are left; on a seven-member board, when three are left.
+As long as substitutes step in, the number of members does not drop. In my view, paragraph 2 applies only once the substitutes are used up and fewer than half of the seats fixed in the statute remain filled. On a five-member board that point is reached when two members are left; on a seven-member board, when three are left.
 
-The remaining board members or the audit committee may call the meeting. The Act does not say when the one-month period starts; in the author's view it runs from the day the number fell below half. The general assembly then fills the vacant seats. The notice period (Article 77), quorum (Article 78) and majority rules (Article 81) apply to this meeting as well.
+The remaining board members or the audit committee may call the meeting. The Act does not say when the one-month period starts; I believe it runs from the day the number fell below half. The general assembly then fills the vacant seats. The notice period (Article 77), quorum (Article 78) and majority rules (Article 81) apply to this meeting as well.
 
 ### Appointment by the civil court of peace
 
 If no call is made within one month, a request by one member is enough. The judge appoints three members to call the general assembly; the same route exists where the board fails to call an extraordinary general meeting ([Article 75 TMK](/en/publications/legislation/article-75-tmk-extraordinary-general-meeting-association)). By the wording of the article, the competent court is the civil court of peace (sulh hukuk mahkemesi); Article 383 of the Code of Civil Procedure No. 6100 (HMK) also assigns non-contentious matters to that court.
 
-This matter is not named in the list in Article 382(2) HMK. The point is disputed: the law has no express procedural rule for it, and no binding court decision on it was found for this article. In the author's view it is a non-contentious matter (çekişmesiz yargı) under the criteria of Article 382(1) HMK. On that basis, the court where the applicant or one of the persons concerned lives has jurisdiction (Article 384), the simplified procedure and the court's own duty to investigate apply (Article 385), and an appeal (istinaf) can be lodged within two weeks of learning of the decision (Article 387). Whether a court will take this view in a given case is not certain.
+This matter is not named in the list in Article 382(2) HMK. The point is disputed: the law has no express procedural rule for it, and no binding court decision on it was found for this article. In my view it is a non-contentious matter (çekişmesiz yargı) under the criteria of Article 382(1) HMK. On that basis, the court where the applicant or one of the persons concerned lives has jurisdiction (Article 384), the simplified procedure and the court's own duty to investigate apply (Article 385), and an appeal (istinaf) can be lodged within two weeks of learning of the decision (Article 387). Whether a court will take this view in a given case is not certain.
 
 ### When no board can be formed at all
 
@@ -63,7 +63,7 @@ If it becomes impossible to form the board as the statute requires, the associat
 
 ### Notifying the authorities
 
-Under Article 23 of Act No. 5253, changes in an association's organs follow the same notification procedure as the result of a general assembly. Article 92 of the Associations Regulation (Dernekler Yönetmeliği) requires changes outside a general assembly, such as a substitute taking up a full seat, to be reported to the district governor's office (mülki idare amirliği) on form Ek-25 within 45 days. Because Article 23 of the Act itself mentions thirty days, reporting within thirty days is, in the author's view, the more cautious course.
+Under Article 23 of Act No. 5253, changes in an association's organs follow the same notification procedure as the result of a general assembly. Article 92 of the Associations Regulation (Dernekler Yönetmeliği) requires changes outside a general assembly, such as a substitute taking up a full seat, to be reported to the district governor's office (mülki idare amirliği) on form Ek-25 within 45 days. Because Article 23 of the Act itself mentions thirty days, reporting within thirty days is, in my view, the more cautious course.
 
 ## Points for board members living abroad
 

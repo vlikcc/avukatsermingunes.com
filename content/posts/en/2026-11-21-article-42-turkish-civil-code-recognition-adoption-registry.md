@@ -50,7 +50,7 @@ Correction of parentage (for example after a successful challenge to the husband
 - **Adoption abroad:** An adoption made before foreign authorities is valid in Türkiye if it complies with Turkish law as to its essential conditions (Article 30(1)). However, for final foreign judicial or administrative adoption decisions to be given effect in Türkiye, a Turkish court must issue a recognition or enforcement decision (tanıma, tenfiz) (Article 30(2)).
 - **Foreign judgments:** Paternity, disavowal or adoption decisions given abroad are, as a rule, entered in the Turkish register only after recognition in Türkiye; an administrative act in Türkiye based on a foreign judgment also follows the recognition procedure (MÖHUK Article 58(3)).
 
-In the author's assessment, how Article 30(1) and 30(2) work together, that is, when a foreign adoption can be entered directly and when recognition is needed first, may depend on the specific document and the practice of the mission; this should be checked with the mission before applying.
+In my assessment, how Article 30(1) and 30(2) work together, that is, when a foreign adoption can be entered directly and when recognition is needed first, may depend on the specific document and the practice of the mission; this should be checked with the mission before applying.
 
 ## Frequently asked questions
 

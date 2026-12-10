@@ -41,15 +41,15 @@ Bu konu tartışmalıdır. Kanun, TMK m. 103'teki bir aylık sürenin istinaf a�
 
 Yargıtay 8. Hukuk Dairesi, kuruluş tescilinde bölge adliye mahkemesi kararına karşı temyiz için bir ayı uygulamıştır. Senet değişikliğinin tescilinde ise iki haftadan sonra yapılan istinaf başvurusunun süreden reddini oy çokluğuyla onamıştır (künyeler aşağıda).
 
-Yazarın değerlendirmesi: Bir aylık süreye güvenip iki haftayı geçirmek hakkın kaybı riskini taşır. Kararda gösterilen süreye bakılmalı, istinaf ve temyiz dilekçesi mümkünse iki hafta içinde verilmelidir.
+Kanaatimce bir aylık süreye güvenip iki haftayı geçirmek hakkın kaybı riskini taşır. Kararda gösterilen süreye bakılmalı, istinaf ve temyiz dilekçesi mümkünse iki hafta içinde verilmelidir.
 
 Madde kanun yoluna gitme hakkını yalnız başvurana ve Genel Müdürlüğe tanır. Vakfedenin mirasçıları ve alacaklıları burada sayılmaz; onların yolu aşağıdaki iptal davası ve TMK m. 108'dir.
 
 ### İptal davası: kimler, hangi sebeple, ne zamana kadar
 
-Davayı Vakıflar Genel Müdürlüğü veya "ilgililer" açabilir. Kanun "ilgili"yi tanımlamaz. Vakfın kurulmasıyla hukuki durumu doğrudan etkilenen kişilerin, özellikle vakfedenin mirasçılarının, bu kapsamda sayılması gerektiği yazarın değerlendirmesidir.
+Davayı Vakıflar Genel Müdürlüğü veya "ilgililer" açabilir. Kanun "ilgili"yi tanımlamaz. Vakfın kurulmasıyla hukuki durumu doğrudan etkilenen kişilerin, özellikle vakfedenin mirasçılarının, bu kapsamda sayılması gerektiğini düşünüyorum.
 
-Dava sebebi, vakfın kurulmasını engelleyen bir durumdur. Gerekçenin saydığı ehliyetsizlik ve irade sakatlığı (yanılma, aldatma, korkutma) dışında kanunun kendisinden çıkan engeller de vardır: TMK m. 101'de yasaklanan amaçlar, TMK m. 102'deki şekil (resmî senet veya ölüme bağlı tasarruf) ve temsilciyle kuruluşta noterlikçe düzenlenmiş, vakfın amacını ve özgülenen mal ve hakları gösteren yetki belgesi. Bu şartların iptal davasında da engel sayılacağı yazarın değerlendirmesidir; Yargıtay bu eksiklikleri aşağıdaki kararlarda tescil aşamasında ele almıştır.
+Dava sebebi, vakfın kurulmasını engelleyen bir durumdur. Gerekçenin saydığı ehliyetsizlik ve irade sakatlığı (yanılma, aldatma, korkutma) dışında kanunun kendisinden çıkan engeller de vardır: TMK m. 101'de yasaklanan amaçlar, TMK m. 102'deki şekil (resmî senet veya ölüme bağlı tasarruf) ve temsilciyle kuruluşta noterlikçe düzenlenmiş, vakfın amacını ve özgülenen mal ve hakları gösteren yetki belgesi. Bu şartların iptal davasında da engel sayılacağı kanaatindeyim; Yargıtay bu eksiklikleri aşağıdaki kararlarda tescil aşamasında ele almıştır.
 
 TMK m. 103 iptal davası için süre öngörmez. Vakıflar Kanunu (5737 sayılı) ve Vakıflar Yönetmeliğinde de bir süre yoktur. Mirasçıların TMK m. 108 yoluyla açacağı davaların süreleri ayrıdır (aşağıda).
 

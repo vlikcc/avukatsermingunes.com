@@ -60,7 +60,7 @@ De volgorde doet ertoe. De algemene vergadering van elke vereniging beslist over
 
 Met de indiening van de stukken is de federatie rechtspersoon; toestemming is niet nodig. De toetsing volgt daarna, volgens de regels voor verenigingen (artikel 11 Verenigingenbesluit; artikel 60 TMK). De provinciale directie op de vestigingsplaats schrijft de federatie in het verenigingenregister (dernekler kütüğü) in. Een vereniging waarvan de statuten de toetsing niet hebben doorlopen, of die gebreken na betekening niet heeft hersteld, kan geen oprichter van een federatie zijn (artikel 11 lid 2 Verenigingenbesluit).
 
-De wet zegt niet waaraan „hetzelfde oprichtingsdoel” wordt gemeten. Omdat de toetsing op de statuten gebeurt, horen de doelbepalingen van de oprichtende verenigingen met elkaar overeen te komen; dat is een inschatting van de auteur.
+De wet zegt niet waaraan „hetzelfde oprichtingsdoel” wordt gemeten. Omdat de toetsing op de statuten gebeurt, horen de doelbepalingen van de oprichtende verenigingen met elkaar overeen te komen; dat is mijn inschatting.
 
 ### Vijf verenigingen, ook na de oprichting
 

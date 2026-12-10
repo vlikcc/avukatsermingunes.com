@@ -43,11 +43,11 @@ Maddeyi anlamak için üç soruyu sırayla sormak gerekir.
 
 **Sözleşme bir tüketici sözleşmesi mi?** Mal, hizmet veya kredi meslekî ya da ticarî olmayan bir amaçla alınmış olmalıdır. Aynı aracı işiniz için alıyorsanız madde uygulanmaz; sözleşme genel kurala (MÖHUK m. 24) tabidir.
 
-**Taraflar bir hukuk seçmiş mi?** Seçim geçerlidir, ama sınırlıdır. Tüketicinin mutad meskeni hukukunun emredici kuralları, örneğin cayma hakkı ya da ayıplı mal için tanınan haklar, seçilen hukukta daha zayıfsa tüketici bu korumadan yararlanır. Birinci fıkrada bu asgari koruma için ikinci fıkradaki bağlantı şartları ayrıca aranmaz. Bu, maddenin lafzından çıkan ve yazara ait bir okumadır; kanunda bunu ayrıca açıklayan bir hüküm yoktur ve bu konuda bağlayıcı bir yargı kararı tespit edemedim.
+**Taraflar bir hukuk seçmiş mi?** Seçim geçerlidir, ama sınırlıdır. Tüketicinin mutad meskeni hukukunun emredici kuralları, örneğin cayma hakkı ya da ayıplı mal için tanınan haklar, seçilen hukukta daha zayıfsa tüketici bu korumadan yararlanır. Birinci fıkrada bu asgari koruma için ikinci fıkradaki bağlantı şartları ayrıca aranmaz. Ben maddenin lafzını bu şekilde okuyorum; kanunda bunu ayrıca açıklayan bir hüküm yoktur ve bu konuda bağlayıcı bir yargı kararı tespit edemedim.
 
 **Seçim yoksa hangi hukuk?** Tüketicinin mutad meskeni hukuku uygulanır, ama yalnızca sözleşme o ülkeyle ikinci fıkradaki bağlantılardan birini taşıyorsa: satıcı tüketiciye o ülkede özel bir davet ya da ilanla ulaşmış ve tüketici gerekli işlemleri orada yapmış, satıcı siparişi o ülkede almış ya da satıcı tüketiciyi bir geziyle başka ülkeye götürüp orada sipariş aldırmıştır. Bu bağlantılar yoksa genel kurala (MÖHUK m. 24) dönülür.
 
-Kanun internet üzerinden yapılan satışları ayrıca anmaz. Tüketicinin bulunduğu ülkeye yönelik bir internet sitesinin “ilan” sayılıp sayılmayacağı tartışmalıdır. Kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Yazarın değerlendirmesine göre sitenin dili, para birimi ve teslimat ülkeleri gibi unsurlar, sitenin o ülkedeki tüketiciye yöneldiğini gösteriyorsa (a) bendi gerçekleşmiş sayılabilir; mahkemenin bunu nasıl değerlendireceği kesin değildir.
+Kanun internet üzerinden yapılan satışları ayrıca anmaz. Tüketicinin bulunduğu ülkeye yönelik bir internet sitesinin “ilan” sayılıp sayılmayacağı tartışmalıdır. Kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Değerlendirmeme göre sitenin dili, para birimi ve teslimat ülkeleri gibi unsurlar, sitenin o ülkedeki tüketiciye yöneldiğini gösteriyorsa (a) bendi gerçekleşmiş sayılabilir; mahkemenin bunu nasıl değerlendireceği kesin değildir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

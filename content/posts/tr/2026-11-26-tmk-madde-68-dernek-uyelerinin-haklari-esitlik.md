@@ -41,7 +41,7 @@ Eşitliğin en somut görünümü oy hakkıdır: her üyenin genel kurulda bir o
 
 > Bu konu tartışmalıdır. Aşağıda aktarılanlar doktrinde ileri sürülen görüşlerdir; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-Kanun iki soruyu açıkça cevaplamaz. Birincisi, tüzüğün sayılan sebepler dışında nesnel bir ölçüye dayanan farklılıklar (ör. öğrenci üyeler için daha düşük ödenti) öngörüp öngöremeyeceğidir. İkincisi, üyeliğin baştan belirli bir gruba (ör. bir köyden gelenlere ya da kadınlara) açık tutulmasının m. 68 ile bağdaşıp bağdaşmadığıdır. Yazarın değerlendirmesine göre m. 68/1 metni “üyeleri arasında” ayrımı yasaklar, yani üyelik kurulduktan sonraki ilişkiye bakar; kabul aşamasında ise hiçbir dernek üye kabul etmeye zorlanamaz (m. 63).
+Kanun iki soruyu açıkça cevaplamaz. Birincisi, tüzüğün sayılan sebepler dışında nesnel bir ölçüye dayanan farklılıklar (ör. öğrenci üyeler için daha düşük ödenti) öngörüp öngöremeyeceğidir. İkincisi, üyeliğin baştan belirli bir gruba (ör. bir köyden gelenlere ya da kadınlara) açık tutulmasının m. 68 ile bağdaşıp bağdaşmadığıdır. Kanaatimce m. 68/1 metni “üyeleri arasında” ayrımı yasaklar, yani üyelik kurulduktan sonraki ilişkiye bakar; kabul aşamasında ise hiçbir dernek üye kabul etmeye zorlanamaz (m. 63).
 
 ### Faaliyetlere ve yönetime katılma
 

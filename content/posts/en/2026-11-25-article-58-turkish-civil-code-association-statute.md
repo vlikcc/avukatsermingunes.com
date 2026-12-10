@@ -74,7 +74,7 @@ Where the statute is silent, the association provisions of the TMK and Law No. 5
 
 The general meeting amends the statute by a two-thirds majority of the members present (Article 81 TMK). The amendment is reported to the authority as an annex to the general meeting results notice (genel kurul sonuç bildirimi), together with the minutes, the old and new wording of the amended articles and the full new statute, each page signed by a majority of the board members (Associations Regulation, Articles 17(1) and 92(2)).
 
-The Law and the Regulation give different deadlines. Article 23(1) of Law No. 5253 sets “thirty days following the general meeting” for the results notice; Articles 17 and 92 of the Regulation have set forty-five days since the amendment of 21 October 2021. This point is disputed: there is no express provision resolving the difference and no binding court decision, and it is not certain which deadline a court would apply. In the author's assessment, filing within thirty days carries the least risk, because the Law ranks above the Regulation.
+The Law and the Regulation give different deadlines. Article 23(1) of Law No. 5253 sets “thirty days following the general meeting” for the results notice; Articles 17 and 92 of the Regulation have set forty-five days since the amendment of 21 October 2021. This point is disputed: there is no express provision resolving the difference and no binding court decision, and it is not certain which deadline a court would apply. In my assessment, filing within thirty days carries the least risk, because the Law ranks above the Regulation.
 
 ## What Turkish citizens living abroad should know
 

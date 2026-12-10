@@ -39,13 +39,13 @@ The reasoning calls these the member's "non-financial" (manevî) obligations. Be
 
 ### Duties beyond dues
 
-The Code puts members' obligations in two articles: dues in Article 70 and everything else in Article 71. It does not define "the order of the association" (dernek düzeni); in the author's view the term covers the law, the statute and the decisions the association's bodies take in line with them. Loyalty is a broader standard for how a member behaves towards the association. Paragraph 2 names its clearest form: no conduct that hinders or prevents the association's purpose.
+The Code puts members' obligations in two articles: dues in Article 70 and everything else in Article 71. It does not define "the order of the association" (dernek düzeni); I read the term as covering the law, the statute and the decisions the association's bodies take in line with them. Loyalty is a broader standard for how a member behaves towards the association. Paragraph 2 names its clearest form: no conduct that hinders or prevents the association's purpose.
 
 ### A line the Code does not draw
 
-> This point is disputed. What follows is the author's assessment; there is no express statutory provision on the scope of the duty of loyalty and no binding court decision. It is not certain which view a court would follow in a specific dispute.
+> This point is disputed. What follows is my own assessment; there is no express statutory provision on the scope of the duty of loyalty and no binding court decision. It is not certain which view a court would follow in a specific dispute.
 
-The Code does not list what counts as disloyal. In the author's view the duty of loyalty does not stop a member from using rights the law gives them. Every member may take part in the association's activities and management (Article 68(2)); voting against a proposal, asking for an extraordinary meeting (Article 75) or suing to annul a general assembly decision that breaks the law or the statute (Article 83) should not be treated as disloyalty. The line runs between criticism and conduct that actually obstructs the association's purpose, and depends on the facts.
+The Code does not list what counts as disloyal. In my view the duty of loyalty does not stop a member from using rights the law gives them. Every member may take part in the association's activities and management (Article 68(2)); voting against a proposal, asking for an extraordinary meeting (Article 75) or suing to annul a general assembly decision that breaks the law or the statute (Article 83) should not be treated as disloyalty. The line runs between criticism and conduct that actually obstructs the association's purpose, and depends on the facts.
 
 ### Breach and expulsion
 
@@ -63,7 +63,7 @@ The Code does not prohibit criticism, and every member has a right to take part 
 
 ### What does the duty to follow the association's order cover?
 
-The Code does not define it (Article 71(1) TMK). In the author's view it means complying with the law, the statute and the decisions of the association's bodies taken in line with them.
+The Code does not define it (Article 71(1) TMK). I take it to mean complying with the law, the statute and the decisions of the association's bodies taken in line with them.
 
 ## Sources
 

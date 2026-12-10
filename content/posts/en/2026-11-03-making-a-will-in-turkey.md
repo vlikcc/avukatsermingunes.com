@@ -93,7 +93,7 @@ One year from learning of the disposition, the ground for annulment and your ent
 
 ### Can I make a Turkish will at a Turkish consulate?
 
-Under Articles 191 and 193 of the Notaries Act, consuls perform notarial duties abroad; in the author's view it follows that an official will can also be made at a consulate, although no provision says so expressly. Ask your consulate about the practice.
+Under Articles 191 and 193 of the Notaries Act, consuls perform notarial duties abroad; I take it to follow that an official will can also be made at a consulate, although no provision says so expressly. Ask your consulate about the practice.
 
 ## Sources
 

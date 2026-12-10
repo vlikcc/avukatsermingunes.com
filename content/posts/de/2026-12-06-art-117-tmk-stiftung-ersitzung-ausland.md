@@ -45,7 +45,7 @@ Die Vorschrift entspricht Art. 81/B des früheren Zivilgesetzbuchs. Nach der Beg
 
 Das Zivilgesetzbuch gibt demjenigen, der eine Sache lange wie ein Eigentümer besitzt, unter bestimmten Voraussetzungen das Eigentum: bei Grundstücken nach zehn Jahren (ordentliche Ersitzung, Art. 712 TMK) oder zwanzig Jahren (außerordentliche Ersitzung, Art. 713 TMK), bei beweglichen Sachen nach fünf Jahren (Art. 777 TMK). Bei Stiftungsvermögen gelten diese Regeln nicht. Auch wer ein angrenzendes Stiftungsgrundstück mehr als zwanzig Jahre ungestört und ununterbrochen nutzt, kann nicht nach Art. 713 die Eintragung auf seinen Namen verlangen.
 
-Das Gesetz spricht von den „Vorschriften über den Erwerb durch Besitz“ und unterscheidet nicht zwischen ihnen. Dass das Verbot alle drei Vorschriften erfasst, ist deshalb die Einschätzung der Autorin.
+Das Gesetz spricht von den „Vorschriften über den Erwerb durch Besitz“ und unterscheidet nicht zwischen ihnen. Ich meine deshalb, dass das Verbot alle drei Vorschriften erfasst.
 
 Derselbe Satz steht wortgleich in Art. 23 des Stiftungsgesetzes Nr. 5737 (Vakıflar Kanunu). Dort umfasst der Begriff „Stiftungen“ die mazbut-, mülhak-, Gemeinschafts- und Handwerkerstiftungen sowie die nach dem Zivilgesetzbuch errichteten neuen Stiftungen (Art. 3 Gesetz Nr. 5737). Auch die umgangssprachlich als „vakıf arazisi“ bezeichneten Grundstücke der von der Generaldirektion für Stiftungen (Vakıflar Genel Müdürlüğü) verwalteten mazbut-Stiftungen fallen also darunter. Für hayrat-Grundstücke, die der Allgemeinheit unentgeltlich zur Verfügung stehen (Art. 3 Gesetz Nr. 5737), bestimmt Art. 15 des Gesetzes zusätzlich: Sie sind unpfändbar, können nicht verpfändet werden, und für Eigentum und Dienstbarkeiten läuft keine Ersitzung.
 

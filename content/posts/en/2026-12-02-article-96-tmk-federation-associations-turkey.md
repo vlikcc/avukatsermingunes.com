@@ -60,7 +60,7 @@ The order matters. Each association's general assembly decides to join; the boar
 
 The federation has legal personality as soon as the documents are handed in. No permission is needed. The review comes afterwards and follows the rules for associations (Regulation, Article 11; TMK Article 60). The provincial directorate at the federation's seat enters it in the register of associations (dernekler kütüğü). An association whose articles have not passed review, or which has not cured defects after being notified, cannot be a founder of a federation (Regulation, Article 11(2)).
 
-The Code does not say how "the same founding purpose" is measured. Since the review is based on the articles, the purpose clauses of the founding associations should match; this is the author's assessment.
+The Code does not say how "the same founding purpose" is measured. Since the review is based on the articles, I believe the purpose clauses of the founding associations should match.
 
 ### Five associations, also after founding
 

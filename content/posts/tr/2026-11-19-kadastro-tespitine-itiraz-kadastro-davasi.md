@@ -73,7 +73,7 @@ Bu hükümden şunlar çıkar:
 
 Kanunda iki istisna dikkat çeker. Tapu kaydında icareteyn veya mukataalı olduğuna dair vakıf şerhi bulunan taşınmazlarda m. 12/3 uygulanmaz (ek m. 1/2). Ölçü, sınırlandırma ve hesaplama hatalarının m. 41’e göre düzeltilmesinde de on yıllık süre aranmaz (m. 41, son fıkra). 7579 sayılı Kanunla değişen m. 41/1’e göre böyle bir düzeltme maliklere tebliğ edilir; tebliğden itibaren otuz gün içinde sulh hukuk mahkemesinde dava açılmazsa düzeltme kesinleşir.
 
-On yıl geçtikten sonra Devletin sorumluluğuna dayanılıp dayanılamayacağı ayrı bir sorudur. 4721 sayılı Türk Medeni Kanunu (TMK) m. 1007, tapu sicilinin tutulmasından doğan bütün zararlardan Devleti sorumlu tutar; kadastro tespitinden doğan bir kaybın bu kapsama hangi şartlarla girdiği ise kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır ve bu yazıda doğrulanmış bir yargı kararına dayanılmamıştır. Yazarın değerlendirmesine göre bu yol her dosyada ayrıca incelenmelidir; mahkemenin nasıl karar vereceği kesin değildir.
+On yıl geçtikten sonra Devletin sorumluluğuna dayanılıp dayanılamayacağı ayrı bir sorudur. 4721 sayılı Türk Medeni Kanunu (TMK) m. 1007, tapu sicilinin tutulmasından doğan bütün zararlardan Devleti sorumlu tutar; kadastro tespitinden doğan bir kaybın bu kapsama hangi şartlarla girdiği ise kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır ve bu yazıda doğrulanmış bir yargı kararına dayanılmamıştır. Bana göre bu yol her dosyada ayrıca incelenmelidir; mahkemenin nasıl karar vereceği kesin değildir.
 
 ## TMK m. 713: kadastro dışında kalan taşınmazlar
 

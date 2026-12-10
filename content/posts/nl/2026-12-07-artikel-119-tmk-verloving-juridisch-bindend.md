@@ -49,13 +49,13 @@ Een verloving ontstaat door een wederzijdse huwelijksbelofte (artikel 118 TMK). 
 
 Is afgesproken dat wie weigert te trouwen moet betalen, dan doet de naam er niet toe: afkoopsom, boete of hoe de families het ook noemden. De ander kan het bedrag niet via de rechter vorderen. De tekst verklaart de afspraak niet nietig; hij sluit alleen de vordering uit. Is er al betaald, dan krijgt de betaler het geld niet terug. Het Turkse recht kent een vergelijkbaar resultaat bij betaling van een verjaarde schuld (artikel 78 lid 2 TBK).
 
-Het artikel kijkt niet naar wie de belofte deed, alleen of de betaling bedongen was "voor het geval dat iemand weigert te trouwen". Twee punten regelt de wet niet uitdrukkelijk; wat volgt is de inschatting van de auteur: het resultaat is hetzelfde als de ouders de afspraak maakten, en een notarieel gewaarmerkt "verlovingscontract" of een daarvoor getekende schuldbekentenis (senet) verandert de grondslag van de vordering niet.
+Het artikel kijkt niet naar wie de belofte deed, alleen of de betaling bedongen was "voor het geval dat iemand weigert te trouwen". Twee punten regelt de wet niet uitdrukkelijk; wat volgt is mijn inschatting: het resultaat is hetzelfde als de ouders de afspraak maakten, en een notarieel gewaarmerkt "verlovingscontract" of een daarvoor getekende schuldbekentenis (senet) verandert de grondslag van de vordering niet.
 
 ### Verhouding tot het boetebeding in het Turkse verbintenissenrecht
 
 Volgens artikel 5 TMK gelden de algemene bepalingen van het Wetboek van Verbintenissen, voor zover passend, voor alle privaatrechtelijke verhoudingen. Is een boete bedongen voor het niet of niet behoorlijk nakomen van een overeenkomst, dan kan de schuldeiser nakoming of de boete vorderen (artikel 179 TBK); de boete is ook verschuldigd als er geen schade is (artikel 180 TBK). Artikel 178 TBK regelt het rouwgeld (cayma parası): trekt de gever zich terug, dan verliest hij het; trekt de ontvanger zich terug, dan betaalt hij het dubbele terug.
 
-Artikel 119 lid 2 TMK is de bijzondere regel voor de verloving: een boete voor de weigering te trouwen kan ondanks de artikelen 179 en 180 TBK niet worden gevorderd. Naar de inschatting van de auteur geldt dat ook voor een vordering van het "dubbele" op grond van artikel 178 TBK, omdat ook dat een sanctie op de weigering is. Terugvordering van het betaalde via de regels over ongerechtvaardigde verrijking (artikelen 77 e.v. TBK) wordt door het tweede deel van artikel 119 lid 2 uitgesloten.
+Artikel 119 lid 2 TMK is de bijzondere regel voor de verloving: een boete voor de weigering te trouwen kan ondanks de artikelen 179 en 180 TBK niet worden gevorderd. Naar mijn inschatting geldt dat ook voor een vordering van het "dubbele" op grond van artikel 178 TBK, omdat ook dat een sanctie op de weigering is. Terugvordering van het betaalde via de regels over ongerechtvaardigde verrijking (artikelen 77 e.v. TBK) wordt door het tweede deel van artikel 119 lid 2 uitgesloten.
 
 ### Verschil met de vorderingen uit de artikelen 120–122 TMK
 
@@ -67,11 +67,11 @@ Artikel 119 sluit alleen een vooraf vastgestelde boete uit. De wettelijke vorder
 
 Hier bepaalt de rechter het bedrag, niet een eerdere afspraak; de vorderingen verjaren een jaar na het einde van de verloving (artikel 123). Meer daarover: [Turkse verloving verbroken: goud en cadeaus](/nl/publicaties/turkse-verloving-verbroken-goud-cadeaus).
 
-Open blijft wat geldt als een afkoopsom vrijwillig is betaald en de betaler daarnaast aansprakelijk is op grond van artikel 120. Dit punt is omstreden; er is geen uitdrukkelijke bepaling en geen hier te noemen bindende rechterlijke uitspraak. Naar de mening van de auteur moet het al betaalde bedrag worden meegewogen bij de "passende" vergoeding.
+Open blijft wat geldt als een afkoopsom vrijwillig is betaald en de betaler daarnaast aansprakelijk is op grond van artikel 120. Dit punt is omstreden; er is geen uitdrukkelijke bepaling en geen hier te noemen bindende rechterlijke uitspraak. Naar mijn mening moet het al betaalde bedrag worden meegewogen bij de "passende" vergoeding.
 
 ### Bruidsprijs (başlık parası), mahr (mehir) en geld bij de "söz kesme"
 
-Het TMK noemt bruidsprijs en mahr niet; hun verhouding tot artikel 119 is alleen indirect uit de wet af te leiden. Het volgende is de inschatting van de auteur; hoe een rechter een betaling in een concreet geval kwalificeert, is onzeker:
+Het TMK noemt bruidsprijs en mahr niet; hun verhouding tot artikel 119 is alleen indirect uit de wet af te leiden. Het volgende is mijn inschatting; hoe een rechter een betaling in een concreet geval kwalificeert, is onzeker:
 
 - Een betaling valt alleen onder artikel 119 lid 2 als ze bedongen is als sanctie voor het afhaken, bijvoorbeeld "wie de verloving verbreekt, betaalt zoveel geld of mahr".
 - Goud en geld die de verloofden elkaar geven, of die ouders aan de andere verloofde geven, zijn geschenken en geen boete; gaan ze boven het gebruikelijke uit, dan kunnen ze op grond van artikel 122 worden teruggevraagd.
@@ -100,7 +100,7 @@ Nee. Een afkoopsom of boete voor de weigering te trouwen kan niet in rechte word
 
 ### Moet de mahr worden betaald als de verloving wordt verbroken?
 
-Het TMK regelt de mahr niet. Naar de mening van de auteur kan een mahr die als sanctie op het verbreken van de verloving is afgesproken, op grond van artikel 119 lid 2 niet worden gevorderd. Verlovingsgeschenken die boven het gebruikelijke uitgaan, kunnen op grond van artikel 122 worden teruggevraagd.
+Het TMK regelt de mahr niet. Naar mijn mening kan een mahr die als sanctie op het verbreken van de verloving is afgesproken, op grond van artikel 119 lid 2 niet worden gevorderd. Verlovingsgeschenken die boven het gebruikelijke uitgaan, kunnen op grond van artikel 122 worden teruggevraagd.
 
 ## Bronnen
 

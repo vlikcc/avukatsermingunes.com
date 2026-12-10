@@ -65,9 +65,9 @@ Bevat de buitenlandse beslissing niets over het gezag, dan valt er op dat punt o
 
 Gezamenlijk gezag speelt ook een rol bij kinderontvoering. Een buitenlandse rechter had gezamenlijk gezag bepaald en het recht om de verblijfplaats van het kind te bepalen alleen aan de moeder gegeven; de moeder verhuisde met het kind naar Turkije. Het Hof van Cassatie zag in de omstandigheden van die zaak geen ongeoorloofde overbrenging of achterhouding (**Yargıtay 2e civiele kamer, E. 2018/7114, K. 2018/13831, 29.11.2018**). Zie ook [kinderontvoering naar Turkije en het Haags Verdrag](/nl/publicaties/kinderontvoering-turkije-haags-verdrag).
 
-## Beoordeling van de auteur
+## Mijn beoordeling
 
-Dit deel is geen wettekst en geen vaste rechtspraak, maar de beoordeling van de auteur. Op basis van de hier genoemde uitspraken staat gezamenlijk gezag het sterkst als de ouders het eens zijn; ook uitspraak 2017/13800 benadrukt dat de ouders er geen geschil over hadden. Wilt u gezamenlijk gezag, leg dan in het convenant duidelijk vast waar het kind woont, hoe de omgang met de andere ouder verloopt, wie alimentatie betaalt en welke beslissingen (school, gezondheid, reizen naar het buitenland) samen worden genomen. Andere onderwerpen vindt u bij [familierecht](/nl/rechtsgebieden/familierecht).
+Dit deel is geen wettekst en geen vaste rechtspraak, maar mijn eigen beoordeling. Op basis van de hier genoemde uitspraken staat gezamenlijk gezag het sterkst als de ouders het eens zijn; ook uitspraak 2017/13800 benadrukt dat de ouders er geen geschil over hadden. Wilt u gezamenlijk gezag, leg dan in het convenant duidelijk vast waar het kind woont, hoe de omgang met de andere ouder verloopt, wie alimentatie betaalt en welke beslissingen (school, gezondheid, reizen naar het buitenland) samen worden genomen. Andere onderwerpen vindt u bij [familierecht](/nl/rechtsgebieden/familierecht).
 
 ## Veelgestelde vragen
 

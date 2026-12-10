@@ -34,7 +34,7 @@ Auch das Geschwister im Haus darf es nutzen. Die Frage ist, ob es die anderen da
 
 > Diese Frage ist umstritten. Die Voraussetzung des Nutzungsausschlusses, ihr Umfang und ihre Ausnahmen sind im Gesetz nicht ausdrücklich geregelt, sondern beruhen auf Gerichtsentscheidungen. Diese Entscheidungen konnten für diesen Beitrag nicht in einer amtlichen Datenbank überprüft werden; deshalb werden keine Aktenzeichen genannt. Wie ein Gericht die Voraussetzung im Einzelfall anwendet, ist nicht sicher.
 
-Nach Einschätzung der Autorin zeigen Sie den Ausschluss am deutlichsten, indem Sie Ihrem Geschwister schriftlich mitteilen, dass Sie das Haus nutzen oder ein Entgelt erhalten wollen, und die Antwort aufbewahren. Auch ein ausgetauschtes Schloss oder eine Vermietung ohne Teilung der Miete zählen. Dass Sie im Ausland leben und das Haus deshalb nicht genutzt haben, reicht allein möglicherweise nicht.
+Meines Erachtens zeigen Sie den Ausschluss am deutlichsten, indem Sie Ihrem Geschwister schriftlich mitteilen, dass Sie das Haus nutzen oder ein Entgelt erhalten wollen, und die Antwort aufbewahren. Auch ein ausgetauschtes Schloss oder eine Vermietung ohne Teilung der Miete zählen. Dass Sie im Ausland leben und das Haus deshalb nicht genutzt haben, reicht allein möglicherweise nicht.
 
 Die Nutzung lässt sich auch ohne Klage regeln. Miteigentümer können die Nutzung einstimmig vereinbaren (Art. 689 TMK); bei Streit legt das Gericht die Art der Nutzung fest, auch durch eine zeitliche oder räumliche Aufteilung (Art. 693 Abs. 2 TMK). Eine Vermietung erfordert beim Miteigentum die Mehrheit nach Anteilen und Köpfen (Art. 691 Abs. 1 TMK); beim Gesamthandseigentum gilt für Verwaltungshandlungen Einstimmigkeit (Art. 702 Abs. 2 TMK).
 
@@ -42,7 +42,7 @@ Die Nutzung lässt sich auch ohne Klage regeln. Miteigentümer können die Nutzu
 
 Dass Sie nicht in der Türkei wohnen, schmälert Ihre Erbenrechte nicht. Bei einer Klage aus dem Ausland ist die eigentliche Frage, wer klagt.
 
-Ist der Nachlass noch nicht geteilt und im Grundbuch (tapu) Gesamthandseigentum eingetragen, verfügen die Erben gemeinsam über die Rechte des Nachlasses (Art. 640 Abs. 2 TMK). Jeder Erbe kann den Schutz der Nachlassrechte verlangen, und der Schutz kommt allen zugute (Art. 640 Abs. 4 TMK; auch Art. 702 Abs. 4 TMK). Ob ein Erbe während der Gesamthand nur seinen Teil der Nutzungsentschädigung allein einklagen kann, regelt das Gesetz nicht ausdrücklich. Nach Einschätzung der Autorin gibt es drei Wege, das Risiko einer Abweisung aus prozessualen Gründen zu verringern:
+Ist der Nachlass noch nicht geteilt und im Grundbuch (tapu) Gesamthandseigentum eingetragen, verfügen die Erben gemeinsam über die Rechte des Nachlasses (Art. 640 Abs. 2 TMK). Jeder Erbe kann den Schutz der Nachlassrechte verlangen, und der Schutz kommt allen zugute (Art. 640 Abs. 4 TMK; auch Art. 702 Abs. 4 TMK). Ob ein Erbe während der Gesamthand nur seinen Teil der Nutzungsentschädigung allein einklagen kann, regelt das Gesetz nicht ausdrücklich. Ich sehe drei Wege, das Risiko einer Abweisung aus prozessualen Gründen zu verringern:
 
 1. gemeinsam mit den anderen Erben (ohne das Geschwister im Haus) klagen,
 2. beim Friedensgericht (sulh mahkemesi) einen Vertreter der Erbengemeinschaft bestellen lassen (Art. 640 Abs. 3 TMK),
@@ -63,7 +63,7 @@ Zwei Verfahrensregeln:
 - Das Gericht berücksichtigt die Verjährung nicht von Amts wegen (Art. 161 TBK). Erhebt das Geschwister die Einrede nicht, kann auch ein älterer Zeitraum einbezogen werden.
 - Die Verjährung wird durch Klage oder Zwangsvollstreckungsverfahren unterbrochen (Art. 154 Nr. 2 TBK).
 
-Nach Einschätzung der Autorin arbeitet Warten gegen Sie: Da der Anspruch nur für einen begrenzten Zeitraum rückwirkend anerkannt wird, kann jeder verstrichene Monat den ältesten Monat herausfallen lassen.
+Meines Erachtens arbeitet Warten gegen Sie: Da der Anspruch nur für einen begrenzten Zeitraum rückwirkend anerkannt wird, kann jeder verstrichene Monat den ältesten Monat herausfallen lassen.
 
 ## Ist Schlichtung bei ecrimisil Pflicht?
 
@@ -76,15 +76,15 @@ Art. 18/B Abs. 1 des Gesetzes Nr. 6325 über die Mediation in zivilrechtlichen S
 
 Nichtamtliche Übersetzung: a) Streitigkeiten aus Mietverhältnissen, ausgenommen die Räumung nach dem Vollstreckungsgesetz Nr. 2004 ohne Urteil; b) Streitigkeiten über die Teilung beweglicher und unbeweglicher Sachen und die Aufhebung der Gemeinschaft; c) Streitigkeiten aus dem Wohnungseigentumsgesetz Nr. 634; ç) Streitigkeiten aus dem Nachbarrecht.
 
-Ecrimisil steht nicht in dieser Liste; der Anspruch betrifft nicht die Teilung der Immobilie, sondern das Entgelt für vergangene Nutzung. Nach Einschätzung der Autorin fällt eine reine ecrimisil-Klage deshalb nicht ausdrücklich unter den Wortlaut von Art. 18/B. Das ist umstritten: Eine ausdrückliche Regelung fehlt, und für diesen Beitrag wurde dazu keine überprüfte Gerichtsentscheidung ausgewertet. Haben die Geschwister einen Mietvertrag geschlossen, ist es ein Mietstreit nach Buchstabe a, und die Schlichtung ist Pflicht.
+Ecrimisil steht nicht in dieser Liste; der Anspruch betrifft nicht die Teilung der Immobilie, sondern das Entgelt für vergangene Nutzung. Nach meiner Auffassung fällt eine reine ecrimisil-Klage deshalb nicht ausdrücklich unter den Wortlaut von Art. 18/B. Das ist umstritten: Eine ausdrückliche Regelung fehlt, und für diesen Beitrag wurde dazu keine überprüfte Gerichtsentscheidung ausgewertet. Haben die Geschwister einen Mietvertrag geschlossen, ist es ein Mietstreit nach Buchstabe a, und die Schlichtung ist Pflicht.
 
-Ist die Mediation Prozessvoraussetzung und wird ohne sie geklagt, wird die Klage als unzulässig abgewiesen (Art. 18/A Abs. 2 HUAK). Freiwillig ist Mediation bei Streitigkeiten, über die die Parteien frei verfügen können, immer möglich (Art. 1 Abs. 2 HUAK). Wollen Sie auch die Teilung des Hauses, ist es nach Einschätzung der Autorin praktisch, die Nutzungsentschädigung in der dafür ohnehin vorgeschriebenen Mediation mit anzusprechen.
+Ist die Mediation Prozessvoraussetzung und wird ohne sie geklagt, wird die Klage als unzulässig abgewiesen (Art. 18/A Abs. 2 HUAK). Freiwillig ist Mediation bei Streitigkeiten, über die die Parteien frei verfügen können, immer möglich (Art. 1 Abs. 2 HUAK). Wollen Sie auch die Teilung des Hauses, halte ich es für praktisch, die Nutzungsentschädigung in der dafür ohnehin vorgeschriebenen Mediation mit anzusprechen.
 
 ## Zuständiges Gericht und Klage
 
 **Sachliche Zuständigkeit.** Die Fälle des Friedensgerichts für Zivilsachen (sulh hukuk mahkemesi) zählt Art. 4 Abs. 1 HMK auf (Mietverhältnisse, Teilung und Aufhebung der Gemeinschaft, reiner Besitzschutz, gesetzlich zugewiesene Sachen); ecrimisil ist nicht dabei. Für vermögensrechtliche Klagen ist, soweit nichts anderes bestimmt ist, das Zivilgericht erster Instanz (asliye hukuk mahkemesi) zuständig (Art. 2 Abs. 1 HMK). Die ecrimisil-Klage gehört deshalb in der Regel dorthin; besteht zwischen den Parteien ein Mietverhältnis, ist das Friedensgericht zuständig (Art. 4 Abs. 1 Buchst. a HMK).
 
-**Örtliche Zuständigkeit.** Allgemein zuständig ist das Gericht am Wohnsitz des Beklagten, also des Geschwisters im Haus (Art. 6 Abs. 1 HMK). Bei Klagen aus unerlaubter Handlung ist auch das Gericht am Ort der Handlung zuständig (Art. 16 HMK). Nach Einschätzung der Autorin kommt bei einer auf unerlaubte Handlung gestützten Klage auch der Ort des Hauses in Betracht; eine eigene Zuständigkeitsregel für ecrimisil gibt es aber nicht.
+**Örtliche Zuständigkeit.** Allgemein zuständig ist das Gericht am Wohnsitz des Beklagten, also des Geschwisters im Haus (Art. 6 Abs. 1 HMK). Bei Klagen aus unerlaubter Handlung ist auch das Gericht am Ort der Handlung zuständig (Art. 16 HMK). Meines Erachtens kommt bei einer auf unerlaubte Handlung gestützten Klage auch der Ort des Hauses in Betracht; eine eigene Zuständigkeitsregel für ecrimisil gibt es aber nicht.
 
 **Keine unbezifferte Leistungsklage mehr.** Die Höhe der Nutzungsentschädigung steht bei Klageerhebung oft nicht genau fest. Die unbezifferte Leistungsklage nach Art. 107 HMK gilt seit dem 31.07.2026 nicht mehr (Gesetz Nr. 7589). Klagen Sie einen Teil der Forderung ein, können Sie den Antrag im selben Verfahren einmal bis zum Ende der Beweisaufnahme erhöhen; für den erhöhten Teil gilt die Verjährung ab Klageerhebung als unterbrochen (Art. 109 Abs. 4 HMK).
 
@@ -100,7 +100,7 @@ Unter Privatpersonen gibt es keine eigene gesetzliche Frist. In der Praxis werde
 
 ### Ist vor der Klage eine Schlichtung nötig?
 
-Art. 18/B HUAK nennt ecrimisil nicht. Nach Einschätzung der Autorin fällt eine reine ecrimisil-Klage nicht unter den Wortlaut; bei einem Mietvertrag ist es anders. Die Frage ist umstritten.
+Art. 18/B HUAK nennt ecrimisil nicht. Ich verstehe den Wortlaut so, dass eine reine ecrimisil-Klage nicht darunter fällt; bei einem Mietvertrag ist es anders. Die Frage ist umstritten.
 
 ### Welches Gericht ist zuständig?
 

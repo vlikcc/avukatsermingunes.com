@@ -55,7 +55,7 @@ Article 44 of Law No. 5490 lists who may obtain a registry extract (nüfus kayı
 
 Article 37(2) TMK says missions "may" be given registrar powers. Law No. 5490 lists the missions abroad directly among the bodies that carry out civil registration services (Article 4(1)) and assigns them the notification and registration tasks listed below. The Ministry may authorise missions to send supporting documents electronically or to register them themselves (Additional Article 2(1)). At the request of the Ministry of Foreign Affairs, civil registration staff may also be posted to the consular sections of embassies and to consulates-general (Additional Article 2(2)).
 
-The author's assessment: today the detailed legal basis for civil registration work at a consulate is Law No. 5490; Article 37(2) TMK provides the general framework in the Civil Code. Ask the mission itself which services it handles before you apply.
+In my assessment, today the detailed legal basis for civil registration work at a consulate is Law No. 5490; Article 37(2) TMK provides the general framework in the Civil Code. Ask the mission itself which services it handles before you apply.
 
 ## What this means in practice if you live abroad
 

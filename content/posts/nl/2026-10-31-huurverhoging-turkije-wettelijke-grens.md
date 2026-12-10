@@ -61,7 +61,7 @@ Bevoegd is het kantongerecht voor burgerlijke zaken (sulh hukuk mahkemesi, artik
 
 De wet spreekt van het "voorgaande huurjaar", maar zegt niet welk maandcijfer van TÜİK precies moet worden gebruikt.
 
-Dit punt is omstreden. Wat volgt is een uitleg van de wettekst; de wet bevat hierover geen uitdrukkelijke bepaling en voor dit artikel is geen bindende rechterlijke uitspraak gecontroleerd. Naar de opvatting van de auteur komt het twaalfmaands gemiddelde in het laatste CPI-bulletin dat vóór het begin van de nieuwe huurperiode is verschenen het dichtst bij het "voorgaande huurjaar". Welk maandcijfer een rechter in een geschil hanteert, staat niet vast.
+Dit punt is omstreden. Wat volgt is een uitleg van de wettekst; de wet bevat hierover geen uitdrukkelijke bepaling en voor dit artikel is geen bindende rechterlijke uitspraak gecontroleerd. Naar mijn opvatting komt het twaalfmaands gemiddelde in het laatste CPI-bulletin dat vóór het begin van de nieuwe huurperiode is verschenen het dichtst bij het "voorgaande huurjaar". Welk maandcijfer een rechter in een geschil hanteert, staat niet vast.
 
 ## Waar let u op als verhuurder of huurder in Nederland?
 

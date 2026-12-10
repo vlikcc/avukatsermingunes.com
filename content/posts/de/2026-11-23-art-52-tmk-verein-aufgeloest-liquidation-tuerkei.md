@@ -53,7 +53,7 @@ Wie sich die allgemeine Zuweisungsregel des Art. 54 TMK (nächstliegende öffent
 
 ### Parteifähigkeit im Prozess
 
-Wer rechtsfähig ist, ist auch parteifähig (Art. 50 Zivilprozessordnung Nr. 6100, HMK). Da Art. 52 TMK die Rechtsfähigkeit während der Liquidation erhält, kann ein Verein oder eine Stiftung in Liquidation Partei eines Prozesses sein, begrenzt durch den Liquidationszweck. Das ist eine Einschätzung der Verfasserin aus dem Zusammenspiel beider Vorschriften.
+Wer rechtsfähig ist, ist auch parteifähig (Art. 50 Zivilprozessordnung Nr. 6100, HMK). Da Art. 52 TMK die Rechtsfähigkeit während der Liquidation erhält, kann ein Verein oder eine Stiftung in Liquidation Partei eines Prozesses sein, begrenzt durch den Liquidationszweck. Diese Einschätzung leite ich aus dem Zusammenspiel beider Vorschriften ab.
 
 ## Was im Ausland lebende Türkinnen und Türken beachten sollten
 

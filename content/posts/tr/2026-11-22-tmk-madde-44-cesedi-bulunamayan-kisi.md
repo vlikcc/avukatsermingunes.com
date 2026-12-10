@@ -40,7 +40,7 @@ TMK m. 44 "o yerin en büyük mülkî amiri" der; 5490 m. 32/1 ise "müracaat ed
 
 Mülkî amirin emri son söz değildir. "Her ilgili" kişinin ölü veya sağ olduğunun mahkemece tespitini isteyebilir. Kanun ilgiliyi saymaz. Ölü kaydı düşülen kişinin aslında yaşadığını ileri süren ya da başvurusu reddedilen bir yakın bu davayı açabilir. Mülkî amir kaydı düşmezse ölümün tespitini isteyen bir mirasçı da bu yolu kullanabilir.
 
-Kanun bu davanın görevli ve yetkili mahkemesini ayrıca göstermez. Nüfus kayıtlarının düzeltilmesine ilişkin davalar yerleşim yeri adresinin bulunduğu yerdeki asliye hukuk mahkemesinde açılır (5490 m. 36/1-a); m. 36/1-c'ye göre tespit davaları kaydın iptali veya düzeltilmesi için açılacak davalara karine teşkil eder. Yazarın değerlendirmesine göre m. 44/2 davası da nüfus kaydına ilişkin bir dava olarak bu kurallara göre görülür; kanunda bu konuda açık bir hüküm yoktur. Kayıt düzeltme davasının genel çerçevesi: [TMK m. 39](/yayinlar/mevzuat/tmk-madde-39-nufus-kaydinin-duzeltilmesi).
+Kanun bu davanın görevli ve yetkili mahkemesini ayrıca göstermez. Nüfus kayıtlarının düzeltilmesine ilişkin davalar yerleşim yeri adresinin bulunduğu yerdeki asliye hukuk mahkemesinde açılır (5490 m. 36/1-a); m. 36/1-c'ye göre tespit davaları kaydın iptali veya düzeltilmesi için açılacak davalara karine teşkil eder. Kanaatimce m. 44/2 davası da nüfus kaydına ilişkin bir dava olarak bu kurallara göre görülür; kanunda bu konuda açık bir hüküm yoktur. Kayıt düzeltme davasının genel çerçevesi: [TMK m. 39](/yayinlar/mevzuat/tmk-madde-39-nufus-kaydinin-duzeltilmesi).
 
 Ölü kaydı düşülen kişi sonradan ortaya çıkarsa, kayıttaki değişiklik ilgilinin kaydının düşünceler sütununa yazılarak yapılır (TMK m. 46).
 

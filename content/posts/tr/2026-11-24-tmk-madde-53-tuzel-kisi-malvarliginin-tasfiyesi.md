@@ -43,7 +43,7 @@ Kanun ve kuruluş belgesi bir şey söylemiyorsa TMK m. 634–636 kıyasen uygul
 - Olağan tasfiye; yürüyen işlerin tamamlanmasını, borçların ödenmesini, alacakların tahsilini ve gerektiğinde malların paraya çevrilmesini kapsar (m. 635).
 - Malvarlığı borçları ödemeye yetmiyorsa tasfiye sulh mahkemesince iflâs hükümlerine göre yapılır (m. 636).
 
-Bu hükümler mirasçılar ve tereke için yazılmıştır. Kanun, bunların bir derneğe nasıl uyarlanacağını tek tek göstermez; örneğin m. 634/4'te mirasçılara tanınan şikâyet hakkının dernekte kime ait olacağı metinden çıkmaz. Bu konuda kanunda açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur; gerekçenin "kıyas yoluyla" ifadesi uyarlamayı hâkime bırakır. Bu, yazarın değerlendirmesidir ve somut bir uyuşmazlıkta mahkemenin nasıl bir uyarlama yapacağı kesin değildir.
+Bu hükümler mirasçılar ve tereke için yazılmıştır. Kanun, bunların bir derneğe nasıl uyarlanacağını tek tek göstermez; örneğin m. 634/4'te mirasçılara tanınan şikâyet hakkının dernekte kime ait olacağı metinden çıkmaz. Bu konuda kanunda açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur; gerekçenin "kıyas yoluyla" ifadesini ben uyarlamanın hâkime bırakıldığı şeklinde anlıyorum. Somut bir uyuşmazlıkta mahkemenin nasıl bir uyarlama yapacağı kesin değildir.
 
 Tasfiye sırasında kişiliğin sınırlı olarak sürmesi için [TMK m. 52 yazısına](/yayinlar/mevzuat/tmk-madde-52-tasfiye-halinde-tuzel-kisi), tasfiyeden sonra kalan malların kime geçeceği için [TMK m. 54 yazısına](/yayinlar/mevzuat/tmk-madde-54-malvarliginin-ozgulenmesi) bakabilirsiniz.
 

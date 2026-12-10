@@ -72,7 +72,7 @@ Das Gesetz sagt klar, dass die Untergrenze von 23.552 TL für diese Teilrenten n
 
 Nach Art. 9 des Gesetzes Nr. 3201 wird eine nach einem Abkommen gezahlte Teilrente ab dem Monatsersten nach vollständiger Zahlung in eine Vollrente umgewandelt, wenn Sie Ihre Auslandszeiten nachkaufen (borçlanma) und die Schuld ganz begleichen. Maßgeblich ist die für eine Vollrente ausreichende Zahl von Tagen aus der Versicherungsbescheinigung des ausländischen Trägers. Zu Voraussetzungen und Kosten: [Türkische Rente: Auslandszeiten nachkaufen (Borçlanma)](/de/publikationen/tuerkische-rente-auslandszeiten-borclanma).
 
-Einschätzung der Autorin: Eine so umgewandelte Rente ist keine „nach einem Abkommen gewährte Teilrente“ mehr und fällt damit aus der Ausnahme in Zusatzartikel 19; die Untergrenze gilt dann auch für sie. Das Gesetz sagt das nicht ausdrücklich; es ergibt sich aus dem Zusammenspiel beider Vorschriften. Ob sich der Nachkauf rechnet, ist eine Frage des Einzelfalls.
+Meine Einschätzung: Eine so umgewandelte Rente ist keine „nach einem Abkommen gewährte Teilrente“ mehr und fällt damit aus der Ausnahme in Zusatzartikel 19; die Untergrenze gilt dann auch für sie. Das Gesetz sagt das nicht ausdrücklich; es ergibt sich aus dem Zusammenspiel beider Vorschriften. Ob sich der Nachkauf rechnet, ist eine Frage des Einzelfalls.
 
 ## Hat sich das Rentenalter geändert?
 

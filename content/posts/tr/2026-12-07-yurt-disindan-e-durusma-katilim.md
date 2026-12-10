@@ -35,7 +35,7 @@ Talep şu sebeplerden biriyle gerekçe gösterilerek reddedilebilir (m. 9/2):
 - talebin hakkın kötüye kullanılması veya yargılamayı uzatma amacı taşıması,
 - e-duruşmayı zorlaştıran hukuki, fiilî veya teknik bir engel bulunması.
 
-Hastalık, yaşlılık veya engellilik sebebiyle mahkemeye gelmekte zorlanacak kişilerin talebi öncelikle kabul edilir (m. 9/3). Talep her duruşma için ayrı yapılır mı sorusuna yönetmelik doğrudan cevap vermez; m. 8 ve 9'daki süreler “duruşma günü”ne göre hesaplandığından talebin her duruşma için yenilenmesi güvenli yoldur (yazarın değerlendirmesi).
+Hastalık, yaşlılık veya engellilik sebebiyle mahkemeye gelmekte zorlanacak kişilerin talebi öncelikle kabul edilir (m. 9/3). Talep her duruşma için ayrı yapılır mı sorusuna yönetmelik doğrudan cevap vermez; m. 8 ve 9'daki süreler “duruşma günü”ne göre hesaplandığından talebin her duruşma için yenilenmesinin güvenli yol olduğunu düşünüyorum.
 
 Birden fazla avukatla takip edilen dosyada e-duruşmaya yalnız talepte bulunan ve talebi kabul edilen vekiller katılabilir (m. 13/2).
 

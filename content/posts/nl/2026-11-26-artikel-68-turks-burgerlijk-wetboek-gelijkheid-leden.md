@@ -57,7 +57,7 @@ Het duidelijkst is de gelijkheid bij het stemrecht: ieder lid heeft in de algeme
 
 > Dit punt is omstreden. Wat volgt zijn standpunten uit de rechtsleer; er is geen uitdrukkelijke wettelijke bepaling en geen bindende rechterlijke uitspraak over. Welk standpunt een rechter in een concreet geval volgt, staat niet vast.
 
-Twee vragen beantwoordt de wet niet uitdrukkelijk. Ten eerste of de statuten onderscheid mogen maken op grond van een objectief criterium dat niet in de opsomming staat, bijvoorbeeld een lagere contributie voor studenten. Ten tweede of het met artikel 68 verenigbaar is het lidmaatschap van meet af aan voor te behouden aan een bepaalde groep, zoals mensen uit één dorp of vrouwen. Naar het oordeel van de auteur verbiedt artikel 68 lid 1 naar de letter onderscheid "tussen haar leden", en ziet het dus op de verhouding na toelating; bij de toelating kan geen vereniging worden gedwongen leden aan te nemen (artikel 63).
+Twee vragen beantwoordt de wet niet uitdrukkelijk. Ten eerste of de statuten onderscheid mogen maken op grond van een objectief criterium dat niet in de opsomming staat, bijvoorbeeld een lagere contributie voor studenten. Ten tweede of het met artikel 68 verenigbaar is het lidmaatschap van meet af aan voor te behouden aan een bepaalde groep, zoals mensen uit één dorp of vrouwen. Ik lees artikel 68 lid 1 zo dat het naar de letter onderscheid "tussen haar leden" verbiedt en dus ziet op de verhouding na toelating; bij de toelating kan geen vereniging worden gedwongen leden aan te nemen (artikel 63).
 
 ### Deelname aan activiteiten en bestuur
 

@@ -47,9 +47,9 @@ Kanun tasarısının gerekçesine göre madde eski Kanunda bulunmayan yeni bir h
 
 **Ev eşyasıyla Türkiye’ye dönüş.** Almanya’dan veya Hollanda’dan Türkiye’ye taşınırken nakliyeciyle yapılan sözleşme bir taşıma sözleşmesidir ve tüketici sözleşmelerine ilişkin m. 26’nın kapsamı dışındadır (m. 26/4). Hukuk seçimi yoksa m. 29 uygulanır: Türkiye merkezli bir nakliyeci için boşaltma ülkesi de Türkiye olduğundan Türk hukuku, Almanya merkezli bir nakliyeci için yükleme ülkesi de Almanya olduğundan Alman hukuku. Eşyanın gümrük işlemleri bu yazının konusu değildir.
 
-**Sözleşmeyi yazılı yapın.** Sonradan çıkacak bir hasar ya da kayıp uyuşmazlığında taşıyıcının kim olduğu, esas işyerinin nerede bulunduğu ve sözleşmede bir hukuk seçimi kaydı olup olmadığı belirleyici olur. Yazarın önerisi, bu bilgilerin yazılı sözleşmede ve teslim belgesinde açıkça yer almasıdır.
+**Sözleşmeyi yazılı yapın.** Sonradan çıkacak bir hasar ya da kayıp uyuşmazlığında taşıyıcının kim olduğu, esas işyerinin nerede bulunduğu ve sözleşmede bir hukuk seçimi kaydı olup olmadığı belirleyici olur. Önerim, bu bilgilerin yazılı sözleşmede ve teslim belgesinde açıkça yer almasıdır.
 
-**Alt yükleniciler.** Yurt dışından Türkiye’ye taşımalarda sözleşme yaptığınız firma taşımayı başka bir firmaya yaptırabilir. M. 29 “taşıyıcı” olarak hangi firmanın esas alınacağını ayrıca söylemez. Bu konu tartışmalıdır; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Yazarın değerlendirmesine göre sözleşmeyi sizinle kuran ve taşımayı üstlenen firma esas alınır.
+**Alt yükleniciler.** Yurt dışından Türkiye’ye taşımalarda sözleşme yaptığınız firma taşımayı başka bir firmaya yaptırabilir. M. 29 “taşıyıcı” olarak hangi firmanın esas alınacağını ayrıca söylemez. Bu konu tartışmalıdır; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Bence sözleşmeyi sizinle kuran ve taşımayı üstlenen firma esas alınır.
 
 Sözleşmelerle ilgili diğer konular için [ticaret ve sözleşmeler hukuku](/calisma-alanlari/ticaret-ve-sozlesmeler-hukuku) sayfasına bakabilirsiniz.
 

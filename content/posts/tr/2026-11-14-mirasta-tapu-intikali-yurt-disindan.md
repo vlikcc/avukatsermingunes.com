@@ -30,7 +30,7 @@ Tescilden önce hak sahibi olmuş kişiler, hakkın tescili için gerekli belgel
 - **Elbirliği mülkiyeti olarak intikal** tek bir mirasçının talebiyle yapılabilir.
 - **Paylı mülkiyet olarak intikal**, yani her mirasçının payının tapuda ayrı ayrı yazılması, bütün mirasçıların bizzat ya da vekâleten talebini gerektirir.
 
-Bu bir idari uygulamadır; dayanağı olan Tapu ve Kadastro Genel Müdürlüğü düzenlemeleri bu yazıda incelenmedi. Uygulamanın Tüzük m. 17/1 ve TMK m. 640/4 (her mirasçı terekedeki hakların korunmasını isteyebilir) ile uyumlu olduğu yazarın değerlendirmesidir.
+Bu bir idari uygulamadır; dayanağı olan Tapu ve Kadastro Genel Müdürlüğü düzenlemeleri bu yazıda incelenmedi. Uygulamanın Tüzük m. 17/1 ve TMK m. 640/4 (her mirasçı terekedeki hakların korunmasını isteyebilir) ile uyumlu olduğunu düşünüyorum.
 
 Elbirliğini paylı mülkiyete çevirmek için mirasçılar yazılı bir paylaşma sözleşmesi yapabilir (TMK m. 676/2-3); tapuda bunun için tescil yetkisi içeren noter sözleşmesi ya da bütün mirasçıların istemi aranır (Tüzük m. 20/1-c). Bir mirasçı bu dönüştürmeyi sulh mahkemesinden de isteyebilir (TMK m. 644).
 
@@ -44,13 +44,13 @@ Türk vatandaşlığı da Mavi Kart’ı da olmayan mirasçılar için Tapu Kanu
 
 492 sayılı Harçlar Kanunu’na bağlı (4) sayılı tarifenin UYAP Mevzuat’taki güncel metninde, taşınmazın mirasçılar adına intikalinin tescili için ayrı bir tapu harcı kalemi yer almıyor. Tarife I/3-b, bağıştan rücu ve vasiyetin infazı harcını “intikalinde alınmamak kaydıyla” sınırlar. Berlin temsilciliğinin bilgi notu da intikalde yalnızca döner sermaye hizmet bedelini sayar.
 
-Bundan intikalde tapu harcı alınmadığı sonucunu çıkarmak yazarın okumasıdır; işlemden önce tapu müdürlüğünden teyit edin. Her yıl belirlenen döner sermaye bedelinin tutarını da oradan öğrenin. İntikalden sonra yapılacak paylaşma ya da satış ayrıca harca tabidir (tarife I/3-a ve I/20-a).
+Bundan intikalde tapu harcı alınmadığı sonucunu ben çıkarıyorum; işlemden önce tapu müdürlüğünden teyit edin. Her yıl belirlenen döner sermaye bedelinin tutarını da oradan öğrenin. İntikalden sonra yapılacak paylaşma ya da satış ayrıca harca tabidir (tarife I/3-a ve I/20-a).
 
 ## Yurt dışından tapu intikali: vekâletname
 
 Tapuda işlem yapılmasını gerektiren vekâletnameler noterde düzenleme şeklinde yapılır; yalnızca imza onayı yetmez (1512 sayılı Noterlik Kanunu m. 89). Yurt dışında bu işi Türk konsoloslukları görür (m. 191, 193). Tapu müdürlüğü vekilden, Noterlik Kanununa göre düzenlenmiş, istem konusu işi yapma yetkisini içeren ve vekâlet verenin imzasını taşıyan bir vekâletname ister (Tüzük m. 18/4).
 
-Vekâletnameye taşınmazın il, ilçe, ada ve parsel bilgilerini, intikal yetkisini ve gerekiyorsa paylı mülkiyete dönüştürme yetkisini yazdırın. Vekilin vergi beyannamesini de vermesini istiyorsanız bunu ayrıca yazdırmak, yazarın değerlendirmesine göre, tartışmayı önler. Vekâletnamenin genel kuralları için: [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname).
+Vekâletnameye taşınmazın il, ilçe, ada ve parsel bilgilerini, intikal yetkisini ve gerekiyorsa paylı mülkiyete dönüştürme yetkisini yazdırın. Vekilin vergi beyannamesini de vermesini istiyorsanız bunu ayrıca yazdırmak, bence, tartışmayı önler. Vekâletnamenin genel kuralları için: [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname).
 
 Berlin’deki tapu temsilciliğinin bilgi notu intikali de temsilciliğin yaptığı işlemler arasında sayar. Başvuru yolu için [yurt dışından tapu satışı](/yayinlar/yurt-disindan-tapu-satisi-vekalet-harc) yazısı bu notu anlatır; not tarihsiz olduğundan başvurudan önce güncel usulü temsilciliğe sorun.
 
@@ -66,7 +66,7 @@ Beyanname süreleri ölüm tarihini izleyen günden başlar (m. 9/1):
 - Ölüm yurt dışında, mirasçı ölenin bulunduğu ülkede (ör. ikisi de Almanya’da): **dört ay**.
 - Ölüm yurt dışında, mirasçı başka bir yabancı ülkede (ör. ölüm Almanya’da, mirasçı Hollanda’da): **sekiz ay**.
 
-Yurt dışında yaşadığınız için sürenin kendiliğinden uzadığını düşünmeyin: Anneniz Almanya’da öldüyse ve siz de Almanya’da yaşıyorsanız süre dört aydır. Mirasçılar farklı ülkelerde yaşıyorsa her mirasçının süresinin kendi durumuna göre hesaplanması kanunun lafzından çıkan bir okumadır; yazarın değerlendirmesidir.
+Yurt dışında yaşadığınız için sürenin kendiliğinden uzadığını düşünmeyin: Anneniz Almanya’da öldüyse ve siz de Almanya’da yaşıyorsanız süre dört aydır. Mirasçılar farklı ülkelerde yaşıyorsa her mirasçının süresinin kendi durumuna göre hesaplanması kanunun lafzından benim çıkardığım bir okumadır.
 
 Yabancı memlekette bulunan mükellefler beyannamelerini Türk konsolosluklarına verir (m. 8/2). Beyanname her mükellef için ayrı ayrı ya da müştereken verilebilir (m. 8/3). Vergiyi tarh eden vergi dairesi, ölenin ikametgâhının bulunduğu yerdedir. Ölen yurt dışında oturuyorduysa Türkiye’deki son ikametgâhı esas alınır (m. 6).
 

@@ -28,7 +28,7 @@ Buradan çıkan şartlar:
 - İhtiyaç kiraya verenin kendisine, eşine, altsoyuna (çocuk, torun), üstsoyuna (anne, baba) ya da kanunen bakmakla yükümlü olduğu diğer kişilere ait olmalıdır.
 - Kanun “istek” değil, **kullanma zorunluluğu** arar.
 
-Kanunda “zorunluluğun” tanımı yoktur. Mahkeme, ihtiyacın gerçekten bulunup bulunmadığını somut olayın koşullarına göre değerlendirir. Yazarın değerlendirmesine göre yurt dışında yaşayan bir ev sahibi için asıl soru, dönüş planının dava açıldığında somut olup olmadığıdır. Emeklilik kararı, işten ayrılma, Almanya’daki ya da Hollanda’daki kiralık evin feshi, çocuğun Türkiye’deki okula kaydı gibi belgeler bu planı gösterebilir. “Birkaç yıl sonra dönmeyi düşünüyorum” demek ise zorunluluk olarak görülmeyebilir.
+Kanunda “zorunluluğun” tanımı yoktur. Mahkeme, ihtiyacın gerçekten bulunup bulunmadığını somut olayın koşullarına göre değerlendirir. Kanaatimce yurt dışında yaşayan bir ev sahibi için asıl soru, dönüş planının dava açıldığında somut olup olmadığıdır. Emeklilik kararı, işten ayrılma, Almanya’daki ya da Hollanda’daki kiralık evin feshi, çocuğun Türkiye’deki okula kaydı gibi belgeler bu planı gösterebilir. “Birkaç yıl sonra dönmeyi düşünüyorum” demek ise zorunluluk olarak görülmeyebilir.
 
 Bu hükümler kiracı aleyhine değiştirilemez (TBK m. 354). Kira sözleşmesine “ev sahibi istediğinde kiracı çıkar” diye yazılmış bir madde bu yüzden sizi dava şartlarından kurtarmaz.
 
@@ -36,7 +36,7 @@ Bu hükümler kiracı aleyhine değiştirilemez (TBK m. 354). Kira sözleşmesin
 
 **Belirli süreli sözleşmede** dava, sözleşme süresinin sonundan başlayarak bir ay içinde açılır (TBK m. 350/1, son cümle).
 
-Sözleşme TBK m. 347 uyarınca bir yıl uzadıysa uzayan dönemin sonu da yeni bir “süre sonu” olur. Bu, kanun metninin yazar tarafından yapılan yorumudur; uzayan dönemlerin hesabını kendi sözleşmenizin başlangıç tarihine göre yapın.
+Sözleşme TBK m. 347 uyarınca bir yıl uzadıysa uzayan dönemin sonu da yeni bir “süre sonu” olur. Kanun metnini ben bu şekilde yorumluyorum; uzayan dönemlerin hesabını kendi sözleşmenizin başlangıç tarihine göre yapın.
 
 **Belirsiz süreli sözleşmede** genel hükümlerdeki fesih dönemine ve bildirim süresine göre bulunan tarihten başlayarak bir ay içinde dava açılır (TBK m. 350/1). Yerel âdet yoksa bu süreler altı aylık kira dönemi sonu ve üç aylık bildirim süresidir (TBK m. 329; dönemlerin hesabında sözleşmenin başlangıç tarihi esas alınır, m. 328).
 
@@ -49,7 +49,7 @@ Türkiye’ye dönmeden önce kiracılı bir daire satın aldıysanız kira söz
 1. **Bildirim ve altı ay.** Edinme tarihinden başlayarak bir ay içinde ihtiyacınızı kiracıya **yazılı** olarak bildirirsiniz; sözleşmeyi **altı ay sonra** açacağınız davayla sona erdirebilirsiniz (m. 351/1).
 2. **Süre sonu.** Bildirim yapmadıysanız ya da süre kaçtıysa, sözleşme süresinin bitiminden başlayarak bir ay içinde dava açabilirsiniz (m. 351/2).
 
-Kanun, altı ayın dolmasından sonra davanın hangi süre içinde açılacağını açıkça yazmaz. Bu nokta için bu yazıda bir yargı kararı incelenmedi. Yazarın değerlendirmesine göre altı ay dolduktan sonra beklemeden arabulucuya başvurmak en az riskli yoldur. Satın almada bir aylık bildirim süresi tapudaki tescil tarihinden itibaren işler; Türkiye’de değilseniz bildirimi tapu işlemiyle aynı günlerde hazırlatın.
+Kanun, altı ayın dolmasından sonra davanın hangi süre içinde açılacağını açıkça yazmaz. Bu nokta için bu yazıda bir yargı kararı incelenmedi. Bana göre altı ay dolduktan sonra beklemeden arabulucuya başvurmak en az riskli yoldur. Satın almada bir aylık bildirim süresi tapudaki tescil tarihinden itibaren işler; Türkiye’de değilseniz bildirimi tapu işlemiyle aynı günlerde hazırlatın.
 
 ## İhtiyaç nedeniyle tahliyede arabuluculuk zorunlu mu?
 
@@ -59,10 +59,10 @@ Uygulamada sırası şöyledir:
 
 - Başvuru, davaya bakacak yetkili mahkemenin bulunduğu yerdeki arabuluculuk bürosuna yapılır (m. 18/A/4).
 - Arabulucu başvuruyu görevlendirildiği tarihten itibaren üç hafta içinde sonuçlandırır; zorunlu hâllerde en fazla bir hafta uzatabilir (m. 18/A/9).
-- Büroya başvurudan son tutanağa kadar zamanaşımı durur ve hak düşürücü süre işlemez (m. 18/A/15). Yazarın değerlendirmesine göre TBK m. 350’deki bir aylık süre de bu kapsamdadır; süre içinde başvurduysanız arabuluculukta geçen günler bu süreden sayılmaz.
+- Büroya başvurudan son tutanağa kadar zamanaşımı durur ve hak düşürücü süre işlemez (m. 18/A/15). Değerlendirmeme göre TBK m. 350’deki bir aylık süre de bu kapsamdadır; süre içinde başvurduysanız arabuluculukta geçen günler bu süreden sayılmaz.
 - Anlaşma olmazsa son tutanağın aslını ya da arabulucunun onayladığı örneğini dava dilekçesine eklersiniz (m. 18/A/2).
 
-Arabulucuya ne zaman başvurulacağı ayrıca düşünülmelidir. Kanunda bu konuda açık bir hüküm yoktur. Yazarın değerlendirmesine göre başvuruyu dava açma hakkının doğduğu tarihten sonra, yani kira süresinin bitiminden sonraki bir ay içinde (yeni malikte altı ay dolduktan sonra) yapmak, erken başvuru tartışmasını önler.
+Arabulucuya ne zaman başvurulacağı ayrıca düşünülmelidir. Kanunda bu konuda açık bir hüküm yoktur. Bence başvuruyu dava açma hakkının doğduğu tarihten sonra, yani kira süresinin bitiminden sonraki bir ay içinde (yeni malikte altı ay dolduktan sonra) yapmak, erken başvuru tartışmasını önler.
 
 ## Yetkili mahkeme ve yurt dışından vekille dava
 
@@ -70,7 +70,7 @@ Kira ilişkisinden doğan bütün davalara, değerine bakılmaksızın **sulh hu
 
 Davayı açmak için Türkiye’ye gelmeniz gerekmez. Arabuluculuk görüşmelerine taraflar bizzat, kanuni temsilcileri ya da avukatları aracılığıyla katılabilir (HUAK m. 15/6). Arabulucu, avukatınız olsa bile size de bilgi verir (m. 18/A/7); güncel telefonunuzu ve e-posta adresinizi verin. Avukat, noterce düzenlenmiş ya da onaylanmış vekâletnameyi dosyaya koymak zorundadır (HMK m. 76/1). Bu vekâletnameyi Almanya’da veya Hollanda’da Türk konsolosluğunda verebilirsiniz; ayrıntılar [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname) yazısında.
 
-İhtiyacın sizin için olduğunu ve dönüş planınızın somut olduğunu dava sırasında da gösterebilmeniz gerekir. Yazarın değerlendirmesine göre bu belgeleri dava açmadan önce toplamak, yurt dışından yürütülen bir dosyada en çok zaman kazandıran adımdır.
+İhtiyacın sizin için olduğunu ve dönüş planınızın somut olduğunu dava sırasında da gösterebilmeniz gerekir. Kanaatimce bu belgeleri dava açmadan önce toplamak, yurt dışından yürütülen bir dosyada en çok zaman kazandıran adımdır.
 
 ## Tahliyeden sonra: üç yıl kiralama yasağı ve tazminat
 
@@ -96,7 +96,7 @@ Edinmeden itibaren bir ay içinde yazılı bildirim yaparsa altı ay sonra açac
 
 ### İhtiyaç nedeniyle tahliye edilen ev satılabilir mi?
 
-TBK m. 355 yalnızca üç yıl içinde başkasına kiralamayı yasaklar; satış hakkında bir hüküm yoktur. Yazarın değerlendirmesine göre dava sürerken satışa çıkarmak ise ihtiyacın gerçek olmadığı yönünde değerlendirilebilir.
+TBK m. 355 yalnızca üç yıl içinde başkasına kiralamayı yasaklar; satış hakkında bir hüküm yoktur. Bana göre dava sürerken satışa çıkarmak ise ihtiyacın gerçek olmadığı yönünde değerlendirilebilir.
 
 ## Kaynaklar
 

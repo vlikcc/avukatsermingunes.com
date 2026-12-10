@@ -41,7 +41,7 @@ Volgens de officiële toelichting komt het artikel overeen met artikel 37 van he
 
 Lid 1 legt twee verhoudingen vast: schadevergoeding tussen u en de staat, en regres tussen de staat en de ambtenaar. U dagvaardt de ambtenaar niet zelf. Ook artikel 129 lid 5 van de Turkse Grondwet bepaalt dat schadevorderingen wegens fouten van ambtenaren bij de uitoefening van hun bevoegdheden alleen tegen de overheid kunnen worden ingesteld, onder voorbehoud van regres. Artikel 13 van wet nr. 657 zegt hetzelfde: u procedeert tegen de instelling, niet tegen het personeel.
 
-De tekst maakt de aansprakelijkheid van de staat niet afhankelijk van schuld van de ambtenaar; schuld speelt alleen bij het regres een rol. Naar het oordeel van de auteur hoeft u volgens de tekst dus niet de schuld van de ambtenaar te bewijzen, wel het verband tussen het bijhouden van het register en uw schade. Een gecontroleerde rechterlijke uitspraak hierover noem ik niet.
+De tekst maakt de aansprakelijkheid van de staat niet afhankelijk van schuld van de ambtenaar; schuld speelt alleen bij het regres een rol. Ik lees de tekst zo dat u dus niet de schuld van de ambtenaar hoeft te bewijzen, wel het verband tussen het bijhouden van het register en uw schade. Een gecontroleerde rechterlijke uitspraak hierover noem ik niet.
 
 ### Schade „uit het bijhouden van het register“
 
@@ -51,11 +51,11 @@ Het verbeteren van de inschrijving is een aparte kwestie. Daarvoor is in beginse
 
 ### Bevoegde rechter
 
-Lid 2 wijst voor beide vorderingen de rechter aan van de plaats waar het register wordt bijgehouden. Welke rechtsgang en welke rechter absoluut bevoegd is, zegt het artikel niet. Naar het oordeel van de auteur volgt artikel 38 hetzelfde systeem als artikel 1007 TMK over aansprakelijkheid voor het kadaster; welke rechter bevoegd is en tegen wie de vordering moet worden ingesteld, moet vóór het procederen voor het concrete geval worden vastgesteld. Artikel 38 kent geen bijzondere termijn en zegt niet welke verjaringstermijn geldt.
+Lid 2 wijst voor beide vorderingen de rechter aan van de plaats waar het register wordt bijgehouden. Welke rechtsgang en welke rechter absoluut bevoegd is, zegt het artikel niet. Naar mijn oordeel volgt artikel 38 hetzelfde systeem als artikel 1007 TMK over aansprakelijkheid voor het kadaster; welke rechter bevoegd is en tegen wie de vordering moet worden ingesteld, moet vóór het procederen voor het concrete geval worden vastgesteld. Artikel 38 kent geen bijzondere termijn en zegt niet welke verjaringstermijn geldt.
 
 ## Praktische punten voor Turken in het buitenland
 
-Ook wie in Nederland woont, staat in Turkije ingeschreven in het familieregister (aile kütüğü) van een bepaalde wijk of een bepaald dorp (wet nr. 5490, artikel 7). Is een bij het consulaat gemelde gebeurtenis daar verkeerd ingeschreven, dan ligt het voor de hand de plaats van die inschrijving als „plaats waar het register wordt bijgehouden“ te zien; ook dat is een oordeel van de auteur.
+Ook wie in Nederland woont, staat in Turkije ingeschreven in het familieregister (aile kütüğü) van een bepaalde wijk of een bepaald dorp (wet nr. 5490, artikel 7). Is een bij het consulaat gemelde gebeurtenis daar verkeerd ingeschreven, dan ligt het voor de hand de plaats van die inschrijving als „plaats waar het register wordt bijgehouden“ te zien; ook dat is mijn eigen oordeel.
 
 Begin met de vraag waar de fout vandaan komt. Is het buitenlandse document juist en de Turkse inschrijving fout, dan gaat het meestal om een verzoek aan het bevolkingsbureau of een verbeteringszaak. Pas daarna is schadevergoeding zinvol te bespreken. Over het verbeteren van een geboortedatum: [geboortedatum wijzigen in Turkije](/nl/publicaties/geboortedatum-wijzigen-turkije-rechtszaak); over de bewijskracht van een uittreksel: [artikel 36 TMK](/nl/publicaties/wetgeving/artikel-36-turks-burgerlijk-wetboek-bevolkingsregister).
 

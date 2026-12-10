@@ -49,11 +49,11 @@ The wording covers two situations: gifts between the fiancés, and gifts from on
 
 Jewellery pinned on by relatives and guests, and gifts made to a member of the other family rather than to the fiancé, fall outside the wording. What happens to them does not follow from Article 122; the debate about guests' gold is covered in [Turkish engagement called off: who keeps the gold?](/en/publications/turkish-engagement-called-off-gold-gifts).
 
-The article does not say what happens if the giver dies. Since heirs acquire the deceased's claims by law (Article 599 TMK), in the author's view the right to claim the gifts passes to the heirs.
+The article does not say what happens if the giver dies. Since heirs acquire the deceased's claims by law (Article 599 TMK), in my view the right to claim the gifts passes to the heirs.
 
 ### "Out-of-the-ordinary" gifts
 
-The Code does not define the term. In the settled practice of the 2nd Civil Chamber, all gold, jewellery and ornaments (ziynet) other than the engagement ring (alyans) count as out of the ordinary. The engagement ring is an ordinary gift and cannot be claimed back. The Chamber also states that ordinary gifts, and gifts that wear out or are used up through wear or use, are not to be returned. For gifts other than gold (a watch, electronics, money) the decisions do not draw the line item by item; in the author's view it depends on the parties' financial circumstances and the value of the gift.
+The Code does not define the term. In the settled practice of the 2nd Civil Chamber, all gold, jewellery and ornaments (ziynet) other than the engagement ring (alyans) count as out of the ordinary. The engagement ring is an ordinary gift and cannot be claimed back. The Chamber also states that ordinary gifts, and gifts that wear out or are used up through wear or use, are not to be returned. For gifts other than gold (a watch, electronics, money) the decisions do not draw the line item by item; I think it depends on the parties' financial circumstances and the value of the gift.
 
 ### In kind, by an equivalent, unjust enrichment
 
@@ -65,7 +65,7 @@ The second paragraph sets an order:
 
 In one case the 2nd Civil Chamber made it one of its grounds for quashing a judgment that ordered return "in kind, otherwise the value" and skipped the "equivalent" step.
 
-The reference to unjust enrichment brings a further point with it. Under Article 79(1) TBK, the enriched person need not return what they prove they no longer have; if they disposed of it in bad faith, or had to reckon with having to return it when they disposed of it, they must return the whole (Article 79(2)). In the author's view, someone who sells or spends a gift after the engagement has ended had to reckon with returning it and is liable for the whole. This point is disputed: the Code has no special rule for Article 122, and no verified Court of Cassation decision on it is available. How a court would decide is uncertain.
+The reference to unjust enrichment brings a further point with it. Under Article 79(1) TBK, the enriched person need not return what they prove they no longer have; if they disposed of it in bad faith, or had to reckon with having to return it when they disposed of it, they must return the whole (Article 79(2)). In my view, someone who sells or spends a gift after the engagement has ended had to reckon with returning it and is liable for the whole. This point is disputed: the Code has no special rule for Article 122, and no verified Court of Cassation decision on it is available. How a court would decide is uncertain.
 
 ### Limitation and competent court
 

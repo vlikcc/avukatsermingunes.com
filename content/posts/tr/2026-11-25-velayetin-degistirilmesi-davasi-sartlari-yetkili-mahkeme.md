@@ -27,7 +27,7 @@ Kanun bazı durumları ayrıca düzenler:
 - **Kişisel ilişkiye uymama.** Velayet kendisine bırakılan ebeveyn kişisel ilişki düzenlemesinin gereklerini yerine getirmezse, çocuğun menfaatine aykırı olmamak kaydıyla velayet değiştirilebilir. Mahkeme bunu kararında ihtar eder (TMK m. 182/2, 324/3).
 - **Velayetin kaldırılması.** Diğer koruma önlemlerinden sonuç alınamıyorsa, ebeveyn deneyimsizlik, hastalık, başka bir yerde bulunma gibi sebeplerle velayet görevini yerine getiremiyorsa ya da çocuğa karşı yükümlülüklerini ağır biçimde savsaklıyorsa hâkim velayeti kaldırır (TMK m. 348). Durum değişirse önlemler yeni koşullara uydurulur; sebep ortadan kalkmışsa kaldırılan velayet geri verilir (TMK m. 351).
 
-Yazarın değerlendirmesi: Boşanma davasında zaten tartışılmış olgular, yeni bir gelişme eklenmeden değişiklik sebebi olarak zayıf kalır. Dilekçede olgunun ne zaman ortaya çıktığını ve çocuğun hayatını nasıl etkilediğini somut olarak gösterin.
+Boşanma davasında zaten tartışılmış olguların, yeni bir gelişme eklenmeden değişiklik sebebi olarak zayıf kalacağını düşünüyorum. Dilekçede olgunun ne zaman ortaya çıktığını ve çocuğun hayatını nasıl etkilediğini somut olarak gösterin.
 
 ## Velayetin değiştirilmesi davasını kimler açabilir?
 

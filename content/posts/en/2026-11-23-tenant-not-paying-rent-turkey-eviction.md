@@ -29,7 +29,7 @@ The Turkish text:
 >
 > Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.
 
-So you need unpaid rent or ancillary costs, a **written** notice, a period of **at least thirty days** and a warning that the lease will be terminated. The period runs from the day after the notice reaches the tenant, not from the day you send it. In the author’s assessment, a notarial notice (ihtarname) is the safest option because it records that date.
+So you need unpaid rent or ancillary costs, a **written** notice, a period of **at least thirty days** and a warning that the lease will be terminated. The period runs from the day after the notice reaches the tenant, not from the day you send it. In my view, a notarial notice (ihtarname) is the safest option because it records that date.
 
 If the tenant’s spouse has become a party to the lease by notifying you that the flat is the family home, you must send the notice with the payment deadline to the tenant and the spouse **separately** (Art. 349(3) TBK).
 
@@ -74,9 +74,9 @@ What follows from the text:
 - This route is only available by **court claim**, not through enforcement.
 - The claim must be brought within **one month** from the end of the lease year in which the notices were given (for leases under one year, from the end of the term). If you tell the tenant in writing within that month that you will sue, the time limit is extended by one lease year (Art. 353 TBK).
 
-Mediation is again required first. From the application to the mediation office until the final report, time limits that extinguish a right (hak düşürücü süre) do not run (Art. 18/A(15) HUAK); the law does not expressly say whether the one-month period is such a time limit. In the author’s assessment, the safest course is to apply for mediation within the month after the lease year ends and to file the claim promptly after the final report.
+Mediation is again required first. From the application to the mediation office until the final report, time limits that extinguish a right (hak düşürücü süre) do not run (Art. 18/A(15) HUAK); the law does not expressly say whether the one-month period is such a time limit. In my assessment, the safest course is to apply for mediation within the month after the lease year ends and to file the claim promptly after the final report.
 
-Some details are not in the statute and have been left to the case law: whether the two notices must concern rent for different months, when a notice counts as “justified”, and whether it must have reached the tenant. No Court of Cassation (Yargıtay) decision on these points was verified for this article, which is why they are not in the list above as firm rules. The author recommends sending each notice for a different month’s late rent, in a way that proves it reached the tenant.
+Some details are not in the statute and have been left to the case law: whether the two notices must concern rent for different months, when a notice counts as “justified”, and whether it must have reached the tenant. No Court of Cassation (Yargıtay) decision on these points was verified for this article, which is why they are not in the list above as firm rules. I recommend sending each notice for a different month’s late rent, in a way that proves it reached the tenant.
 
 ## What happens to the guarantor?
 
@@ -88,7 +88,7 @@ Under a valid guarantee, the guarantor is liable up to the agreed maximum (Art. 
 
 You do not need to travel to Turkey for enforcement, notices, mediation or a claim. Your lawyer in Turkey must file a power of attorney drawn up or certified by a notary (Art. 76(1) HMK); you can grant it at a Turkish consulate in Germany or the Netherlands. You can take part in mediation in person or through your lawyer (Art. 15(6) HUAK); even if you have a lawyer, the mediator also informs you directly (Art. 18/A(7)).
 
-The six-month period for setting an objection aside runs from service of the objection on you, so keep your address for service in Turkey up to date. The author recommends agreeing in the lease that rent is paid into a bank account and keeping a list of when each month’s rent arrived; for the two-notices route, that list shows which lease year you are in.
+The six-month period for setting an objection aside runs from service of the objection on you, so keep your address for service in Turkey up to date. I recommend agreeing in the lease that rent is paid into a bank account and keeping a list of when each month’s rent arrived; for the two-notices route, that list shows which lease year you are in.
 
 Other grounds for eviction are covered in separate articles: [the tenant’s written undertaking to vacate](/en/publications/how-to-evict-a-tenant-in-turkey-undertaking), [eviction for own use](/en/publications/evict-tenant-turkey-landlord-own-use) and [ending the lease after 10 years](/en/publications/tenant-after-10-years-turkey-end-lease).
 

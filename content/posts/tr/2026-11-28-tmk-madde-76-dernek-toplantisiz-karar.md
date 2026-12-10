@@ -39,7 +39,7 @@ Bu konu tartışmalıdır. Kanun bütün üyelerin katılımını arar, kararın
 
 ### Olağan toplantının yerine geçmez
 
-Dernek olağan genel kurulunu tüzükteki zamanda ve en geç üç yılda bir yapmak zorundadır ([TMK m. 74](/yayinlar/mevzuat/tmk-madde-74-dernek-olagan-genel-kurul)). Toplantısız ya da çağrısız kararla bu yükümlülük yerine getirilmiş sayılmaz. Olağan toplantının iki defa üst üste yapılamaması derneği kendiliğinden sona erdirir (TMK m. 87/1-5). Bu yolla alınan kararlar da genel kurul kararı olduğundan, kanuna veya tüzüğe aykırılık hâlinde yazarın değerlendirmesine göre m. 83'teki iptal yolu bunlar için de açıktır; kanunda bu konuda ayrı bir hüküm yoktur.
+Dernek olağan genel kurulunu tüzükteki zamanda ve en geç üç yılda bir yapmak zorundadır ([TMK m. 74](/yayinlar/mevzuat/tmk-madde-74-dernek-olagan-genel-kurul)). Toplantısız ya da çağrısız kararla bu yükümlülük yerine getirilmiş sayılmaz. Olağan toplantının iki defa üst üste yapılamaması derneği kendiliğinden sona erdirir (TMK m. 87/1-5). Bu yolla alınan kararlar da genel kurul kararı olduğundan, kanuna veya tüzüğe aykırılık hâlinde kanaatimce m. 83'teki iptal yolu bunlar için de açıktır; kanunda bu konuda ayrı bir hüküm yoktur.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

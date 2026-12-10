@@ -57,7 +57,7 @@ Die behandelten Punkte und die Beschlüsse werden in ein Protokoll (tutanak) auf
 
 Zu den folgenden Fragen enthält das Gesetz keine ausdrückliche Regel, und für diesen Beitrag wurde keine bindende Gerichtsentscheidung gefunden. Es handelt sich um Auffassungen; welche ein Gericht im Einzelfall übernimmt, ist offen.
 
-- **Enthaltungen.** Das Gesetz verlangt die Mehrheit der „teilnehmenden Mitglieder“. Nach Auffassung der Verfasserin zählen deshalb auch Mitglieder mit, die sich enthalten oder nicht abstimmen; im Ergebnis wirkt das wie eine Nein-Stimme.
+- **Enthaltungen.** Das Gesetz verlangt die Mehrheit der „teilnehmenden Mitglieder“. Nach meiner Auffassung zählen deshalb auch Mitglieder mit, die sich enthalten oder nicht abstimmen; im Ergebnis wirkt das wie eine Nein-Stimme.
 - **Abweichende Mehrheit in der Satzung.** Die Satzung muss das Abstimmungs- und Beschlussverfahren regeln (Vereinsgesetz Art. 4 Abs. 1 Buchst. e). Ob sie andere Mehrheiten als Art. 81 vorsehen darf, ist im Gesetz nicht ausdrücklich geregelt.
 - **Beschluss ohne Versammlung.** Ob bei Beschlüssen ohne Versammlung oder ohne Einladung, an denen alle Mitglieder teilnehmen, die Mehrheit nach Art. 81 genügt, behandelt der Beitrag zu [Art. 76 TMK](/de/publikationen/gesetze/art-76-tmk-beschluss-ohne-mitgliederversammlung).
 - **Mitglieder ohne Stimmrecht.** Ob ein Mitglied, das nach Art. 82 nicht abstimmen darf, mitgezählt wird, behandelt der Beitrag zu [Art. 82 TMK](/de/publikationen/gesetze/art-82-tmk-stimmrechtsausschluss-verein).

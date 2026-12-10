@@ -50,7 +50,7 @@ Article 44 TMK speaks of "the highest administrative officer of the place"; Arti
 
 The officer's order is not final. "Any interested party" may ask a court to establish whether the person is dead or alive. The law does not list who counts as interested. Examples are someone who claims the registered person is still alive, or a relative whose application was refused.
 
-The law does not say expressly which court hears this action. Actions to correct civil register entries are brought before the civil court of first instance (asliye hukuk mahkemesi) of the place of residence (Law No. 5490, Article 36(1)(a)); under Article 36(1)(c), declaratory actions create a presumption for later actions to cancel or correct the entry. In the author's assessment the action under Article 44(2) follows these rules as well; there is no express provision. On corrections in general: [Article 39 TMK](/en/publications/legislation/article-39-turkish-civil-code-correcting-civil-registry).
+The law does not say expressly which court hears this action. Actions to correct civil register entries are brought before the civil court of first instance (asliye hukuk mahkemesi) of the place of residence (Law No. 5490, Article 36(1)(a)); under Article 36(1)(c), declaratory actions create a presumption for later actions to cancel or correct the entry. In my view the action under Article 44(2) follows these rules as well; there is no express provision. On corrections in general: [Article 39 TMK](/en/publications/legislation/article-39-turkish-civil-code-correcting-civil-registry).
 
 If the person later reappears, the change is written in the remarks column of their register entry (Article 46 TMK).
 

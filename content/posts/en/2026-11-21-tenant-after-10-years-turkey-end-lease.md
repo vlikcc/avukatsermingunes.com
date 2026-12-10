@@ -41,9 +41,9 @@ There are three steps:
 
 Example: a one-year lease starts on 1 September 2015. The original term ends on 1 September 2016 and the ten-year extension period on 1 September 2026. The following extension year ends on 1 September 2027, so the notice must reach the tenant by 1 June 2027 at the latest. By then the tenant will have lived in the flat for twelve years. For a five-year lease, the same calculation gives 5 + 10 + 1 = 16 years.
 
-This is where the common question “10 or 12 years?” comes from. The calculation above is the author’s literal reading of the words “each extension year following that period”. No court decision dealing directly with this calculation was reviewed for this article. In the author’s assessment, the safest approach for a landlord is to plan around this later date: a notice given for an earlier date risks having no effect on that date.
+This is where the common question “10 or 12 years?” comes from. The calculation above is my literal reading of the words “each extension year following that period”. No court decision dealing directly with this calculation was reviewed for this article. In my view, the safest approach for a landlord is to plan around this later date: a notice given for an earlier date risks having no effect on that date.
 
-If your lease was signed before the TBK came into force on 1 July 2012, termination is still governed by the TBK (Article 1 of Law No. 6101 on the entry into force of the TBK). The two- and five-year transitional periods in its provisional Article 2 ended on 1 July 2014 and 1 July 2017. Because that provision refers to leases whose extension period had already “expired” when the TBK came into force, in the author’s assessment years before 2012 also count towards the ten.
+If your lease was signed before the TBK came into force on 1 July 2012, termination is still governed by the TBK (Article 1 of Law No. 6101 on the entry into force of the TBK). The two- and five-year transitional periods in its provisional Article 2 ended on 1 July 2014 and 1 July 2017. Because that provision refers to leases whose extension period had already “expired” when the TBK came into force, I believe years before 2012 also count towards the ten.
 
 ## Leases of indefinite duration: ten years from the start
 
@@ -53,19 +53,19 @@ Example: an open-ended lease began on 1 March 2016, so the ten years ended on 1 
 
 ## Giving notice: writing, three months, notarial notice
 
-For residential and covered commercial premises, notice of termination is valid only in **writing** (Art. 348 TBK). Oral notice does not meet this requirement; the law does not require a notary. In the author’s assessment, notice served through a Turkish notary (ihtarname) is the safest way, because it records the day the notice reached the tenant. Count the three months from receipt, not from posting.
+For residential and covered commercial premises, notice of termination is valid only in **writing** (Art. 348 TBK). Oral notice does not meet this requirement; the law does not require a notary. I think notice served through a Turkish notary (ihtarname) is the safest way, because it records the day the notice reached the tenant. Count the three months from receipt, not from posting.
 
-The law does not prescribe the content of the notice. The author recommends stating the date of the lease, that you rely on Article 347 TBK and the date on which the lease will end. If the tenant is married and the non-tenant spouse has become a party to the lease by notifying you (family home, aile konutu), you must send the notice to each spouse separately (Art. 349(3)).
+The law does not prescribe the content of the notice. I recommend stating the date of the lease, that you rely on Article 347 TBK and the date on which the lease will end. If the tenant is married and the non-tenant spouse has become a party to the lease by notifying you (family home, aile konutu), you must send the notice to each spouse separately (Art. 349(3)).
 
-Whether a late notice under a fixed-term lease takes effect at the end of the next extension year is not stated in Article 347; the rule in Article 328(2) concerns open-ended leases. This point is disputed. In the author’s assessment, if you miss the deadline, the safest course is to give fresh notice for the following year.
+Whether a late notice under a fixed-term lease takes effect at the end of the next extension year is not stated in Article 347; the rule in Article 328(2) concerns open-ended leases. This point is disputed. In my assessment, if you miss the deadline, the safest course is to give fresh notice for the following year.
 
 ## If the tenant does not leave: mediation and an eviction claim
 
 If the tenant is still in the flat after the end date, the landlord brings an eviction claim (tahliye davası). All disputes arising from a tenancy go to the civil court of peace (sulh hukuk mahkemesi) (Art. 4(1)(a) of the Code of Civil Procedure No. 6100, HMK), under the simplified procedure (Art. 316(1)(a) HMK). Applying to a mediator (arabulucu) first is a precondition for the claim (Art. 18/B(1)(a) HUAK); a claim filed without it is dismissed on procedural grounds (Art. 18/A(2)). The mediator concludes the process within three weeks of appointment, extendable by at most one week where necessary (Art. 18/A(9)).
 
-**Is there a deadline for the claim?** Unlike Articles 350 and 352 TBK, Article 347 sets no time limit for bringing the eviction claim after notice. This point is disputed: the law has no express rule, and no binding court decision on it was reviewed for this article. In the author’s assessment, tolerating the tenant’s stay for a long time and accepting rent without reservation may lead to an argument that the lease continues. The least risky course is to apply for mediation without delay after the end date.
+**Is there a deadline for the claim?** Unlike Articles 350 and 352 TBK, Article 347 sets no time limit for bringing the eviction claim after notice. This point is disputed: the law has no express rule, and no binding court decision on it was reviewed for this article. In my view, tolerating the tenant’s stay for a long time and accepting rent without reservation may lead to an argument that the lease continues. The least risky course is to apply for mediation without delay after the end date.
 
-Where the lease is in writing, the landlord can also ask the enforcement office for eviction within one month after the lease term ends (Art. 272 of the Enforcement and Bankruptcy Law No. 2004, İİK); this route is exempt from mandatory mediation (Art. 18/B(1)(a) HUAK). The law does not say expressly whether it can be based on notice under Article 347 TBK, and no decision on this was reviewed for this article. If the tenant objects within seven days, the enforcement proceedings stop (Art. 274 İİK). In the author’s assessment, mediation followed by a court claim is therefore the more predictable route.
+Where the lease is in writing, the landlord can also ask the enforcement office for eviction within one month after the lease term ends (Art. 272 of the Enforcement and Bankruptcy Law No. 2004, İİK); this route is exempt from mandatory mediation (Art. 18/B(1)(a) HUAK). The law does not say expressly whether it can be based on notice under Article 347 TBK, and no decision on this was reviewed for this article. If the tenant objects within seven days, the enforcement proceedings stop (Art. 274 İİK). I therefore consider mediation followed by a court claim the more predictable route.
 
 ## Can a tenant be evicted before the ten years are up?
 
@@ -75,7 +75,7 @@ If your real aim is a rent closer to the market, eviction is not the only option
 
 ## Landlords living abroad: practical points
 
-You do not need to travel to Turkey to give notice. You can sign the written notice yourself and send it, or your lawyer in Turkey can serve it through a notary under your power of attorney. The lawyer must file a power of attorney drawn up or certified by a notary (Art. 76(1) HMK); you can grant it at a Turkish consulate in Germany or the Netherlands. In the author’s assessment, a power of attorney that expressly covers serving the notice, taking part in mediation and bringing the eviction claim avoids later arguments.
+You do not need to travel to Turkey to give notice. You can sign the written notice yourself and send it, or your lawyer in Turkey can serve it through a notary under your power of attorney. The lawyer must file a power of attorney drawn up or certified by a notary (Art. 76(1) HMK); you can grant it at a Turkish consulate in Germany or the Netherlands. In my assessment, a power of attorney that expressly covers serving the notice, taking part in mediation and bringing the eviction claim avoids later arguments.
 
 The parties can attend mediation in person, through legal representatives or through their lawyers (Art. 15(6) HUAK). The mediator also informs you directly even if you have a lawyer (Art. 18/A(7)), so give an up-to-date phone number and e-mail address.
 

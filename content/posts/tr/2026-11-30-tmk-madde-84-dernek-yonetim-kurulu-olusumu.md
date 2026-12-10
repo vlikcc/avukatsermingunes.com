@@ -35,15 +35,15 @@ Tüzükte yazan sayı geçerlidir, ama bu sayı beş asıl ve beş yedek üyenin
 
 ### Üye sayısı yarının altına düşerse
 
-İkinci fıkra, yönetimin boşalmalarla işlemez hâle gelmesine karşı bir çıkış yolu verir. Yedek üyeler göreve geldikçe üye sayısı düşmez; yazarın değerlendirmesine göre fıkra, yedekler de tükendikten sonra kalan üye sayısı tüzükteki tamsayının yarısının altına indiğinde uygulanır. Tüzük beş üyeli bir yönetim kurulu öngörüyorsa iki üye kaldığında, yedi üyeli bir kurul öngörüyorsa üç üye kaldığında bu eşik aşılmış olur.
+İkinci fıkra, yönetimin boşalmalarla işlemez hâle gelmesine karşı bir çıkış yolu verir. Yedek üyeler göreve geldikçe üye sayısı düşmez; bana göre fıkra, yedekler de tükendikten sonra kalan üye sayısı tüzükteki tamsayının yarısının altına indiğinde uygulanır. Tüzük beş üyeli bir yönetim kurulu öngörüyorsa iki üye kaldığında, yedi üyeli bir kurul öngörüyorsa üç üye kaldığında bu eşik aşılmış olur.
 
-Çağrıyı kalan yönetim kurulu üyeleri ya da denetim kurulu yapabilir. Kanun bir aylık sürenin başlangıcını ayrıca belirtmez; yazarın değerlendirmesine göre süre, üye sayısının yarının altına düştüğü tarihte başlar. Toplanan genel kurul boş üyelikler için seçim yapar. Çağrı süresi (m. 77), toplantı yeter sayısı (m. 78) ve karar yeter sayısı (m. 81) bu toplantıda da aynen uygulanır.
+Çağrıyı kalan yönetim kurulu üyeleri ya da denetim kurulu yapabilir. Kanun bir aylık sürenin başlangıcını ayrıca belirtmez; değerlendirmeme göre süre, üye sayısının yarının altına düştüğü tarihte başlar. Toplanan genel kurul boş üyelikler için seçim yapar. Çağrı süresi (m. 77), toplantı yeter sayısı (m. 78) ve karar yeter sayısı (m. 81) bu toplantıda da aynen uygulanır.
 
 ### Sulh hâkiminin görevlendirmesi
 
 Bir ay içinde çağrı yapılmazsa tek bir üyenin istemi yeterlidir. Hâkim, genel kurulu toplantıya çağırmak üzere üç üyeyi görevlendirir; aynı yol yönetim kurulunun olağanüstü toplantıya çağırmadığı durum için de vardır ([TMK m. 75](/yayinlar/mevzuat/tmk-madde-75-dernek-olaganustu-genel-kurul)). Görevli mahkeme kanunun açık ifadesi gereği sulh hukuk mahkemesidir (HMK m. 383 de çekişmesiz yargıda görevi sulh hukuk mahkemesine verir).
 
-Bu iş, HMK m. 382/2'deki çekişmesiz yargı işleri listesinde adıyla sayılmaz. Bu konu tartışmalıdır: kanunda bu iş için açık bir usul hükmü ve bu yazı için bulunabilmiş bağlayıcı bir yargı kararı yoktur. Yazarın değerlendirmesine göre iş, HMK m. 382/1'deki ölçütler bakımından çekişmesiz yargı işi niteliğindedir. Bu kabul edilirse talepte bulunanın veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir (m. 384), basit yargılama usulü ve resen araştırma ilkesi uygulanır (m. 385) ve karara karşı öğrenmeden itibaren iki hafta içinde istinaf yoluna gidilebilir (m. 387). Mahkemenin somut olayda bu görüşü benimseyeceği kesin değildir.
+Bu iş, HMK m. 382/2'deki çekişmesiz yargı işleri listesinde adıyla sayılmaz. Bu konu tartışmalıdır: kanunda bu iş için açık bir usul hükmü ve bu yazı için bulunabilmiş bağlayıcı bir yargı kararı yoktur. Bence iş, HMK m. 382/1'deki ölçütler bakımından çekişmesiz yargı işi niteliğindedir. Bu kabul edilirse talepte bulunanın veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir (m. 384), basit yargılama usulü ve resen araştırma ilkesi uygulanır (m. 385) ve karara karşı öğrenmeden itibaren iki hafta içinde istinaf yoluna gidilebilir (m. 387). Mahkemenin somut olayda bu görüşü benimseyeceği kesin değildir.
 
 ### Yönetim kurulu hiç oluşturulamazsa
 
@@ -51,7 +51,7 @@ Yönetim kurulunun tüzük gereğince oluşturulması olanaksız hâle gelirse d
 
 ### Değişikliğin bildirilmesi
 
-5253 sayılı Kanun m. 23'e göre dernek organlarındaki değişiklikler de genel kurul sonuç bildirimi usulüne tabidir. Dernekler Yönetmeliği m. 92, genel kurul dışında organlarda meydana gelen değişikliklerin (ör. yedek üyenin asıl üyeliğe geçmesi) Ek-25 formuyla, değişikliği izleyen kırk beş gün içinde mülki idare amirliğine bildirilmesini öngörür. Kanun m. 23 metninde otuz günlük süre geçtiği için bildirimi otuz gün içinde yapmak, yazarın değerlendirmesine göre daha temkinli bir yoldur.
+5253 sayılı Kanun m. 23'e göre dernek organlarındaki değişiklikler de genel kurul sonuç bildirimi usulüne tabidir. Dernekler Yönetmeliği m. 92, genel kurul dışında organlarda meydana gelen değişikliklerin (ör. yedek üyenin asıl üyeliğe geçmesi) Ek-25 formuyla, değişikliği izleyen kırk beş gün içinde mülki idare amirliğine bildirilmesini öngörür. Kanun m. 23 metninde otuz günlük süre geçtiği için bildirimi otuz gün içinde yapmak, kanaatimce daha temkinli bir yoldur.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

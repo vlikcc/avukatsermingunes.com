@@ -45,7 +45,7 @@ Art. 66 setzt Art. 33 Abs. 2 der türkischen Verfassung um: „Niemand kann gezw
 
 Art. 4 Abs. 1 lit. c des Vereinsgesetzes Nr. 5253 (Dernekler Kanunu) verlangt, dass die Satzung die Bedingungen und Formen des Austritts regelt. Art. 66 TMK knüpft den Austritt dagegen nur an die schriftliche Erklärung.
 
-> Diese Frage ist umstritten. Ob die Satzung den Austritt an weitere Bedingungen als die schriftliche Erklärung knüpfen darf, regelt das Gesetz nicht ausdrücklich; eine verbindliche Gerichtsentscheidung konnte für diesen Beitrag nicht verifiziert werden. Nach Einschätzung der Verfasserin kann eine Satzungsbestimmung, die den Austritt praktisch verhindert, angesichts des Satzes „Niemand kann gezwungen werden, Mitglied eines Vereins zu bleiben“ nicht angewendet werden; das ist eine Meinung. Wie ein Gericht im Einzelfall entscheidet, ist offen.
+> Diese Frage ist umstritten. Ob die Satzung den Austritt an weitere Bedingungen als die schriftliche Erklärung knüpfen darf, regelt das Gesetz nicht ausdrücklich; eine verbindliche Gerichtsentscheidung konnte für diesen Beitrag nicht verifiziert werden. Eine Satzungsbestimmung, die den Austritt praktisch verhindert, kann angesichts des Satzes „Niemand kann gezwungen werden, Mitglied eines Vereins zu bleiben“ nicht angewendet werden; das ist meine Meinung. Wie ein Gericht im Einzelfall entscheidet, ist offen.
 
 ### Folgen des Austritts
 

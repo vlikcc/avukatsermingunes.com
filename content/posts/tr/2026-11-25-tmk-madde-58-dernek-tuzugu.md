@@ -60,7 +60,7 @@ Tüzükte hüküm bulunmayan konularda TMK'nın dernek hükümleri ve 5253 sayı
 
 Tüzüğü genel kurul değiştirir; karar, toplantıya katılan üyelerin üçte iki çoğunluğuyla alınır (TMK m. 81). Değişiklik genel kurul sonuç bildirimine eklenerek mülkî idare amirliğine bildirilir. Bildirime genel kurul toplantı tutanağı, değişen maddelerin eski ve yeni şekli ve her sayfası yönetim kurulu üyelerinin salt çoğunluğunca imzalanmış tüzüğün son hâli eklenir (Dernekler Yönetmeliği m. 17/1, m. 92/2).
 
-Süre konusunda kanun ile yönetmelik farklıdır. 5253 sayılı Kanun m. 23/1 genel kurul sonuç bildirimi için “genel kurulu izleyen otuz gün” der; Yönetmelik m. 17 ve 92 ise 21/10/2021 tarihli değişiklikten beri kırk beş gün öngörür. Bu konu tartışmalıdır: kanunda bu farkı çözen açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır, somut bir uyuşmazlıkta hangi sürenin esas alınacağı kesin değildir. Yazarın değerlendirmesine göre kanun yönetmelikten üstün olduğu için bildirimi otuz gün içinde yapmak en az riskli yoldur.
+Süre konusunda kanun ile yönetmelik farklıdır. 5253 sayılı Kanun m. 23/1 genel kurul sonuç bildirimi için “genel kurulu izleyen otuz gün” der; Yönetmelik m. 17 ve 92 ise 21/10/2021 tarihli değişiklikten beri kırk beş gün öngörür. Bu konu tartışmalıdır: kanunda bu farkı çözen açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır, somut bir uyuşmazlıkta hangi sürenin esas alınacağı kesin değildir. Bana göre kanun yönetmelikten üstün olduğu için bildirimi otuz gün içinde yapmak en az riskli yoldur.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

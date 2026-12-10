@@ -22,7 +22,7 @@ The Turkish Act on Private International Law and International Civil Procedure N
 - Capacity to marry and the requirements for marriage are governed, for each party, by their national law at the time of the marriage (Article 13(1) MÖHUK). For the Turkish spouse this is the TMK.
 - The form of the marriage is governed by the law of the country where it takes place (Article 13(2) MÖHUK). A civil ceremony at a Standesamt or gemeente is judged, as to form, under German or Dutch law.
 
-In the author's assessment, the words "in compliance with the TMK" in Article 24 of Law No. 5490 should be read together with Article 13 MÖHUK: the Turkish spouse's capacity and the impediments to marriage are checked under the TMK, while the way the ceremony was performed is left to the law of the place of marriage. For a closer look at the provision, see [Article 13 MÖHUK](/en/publications/legislation/article-13-mohuk-marriage-general-effects).
+In my view, the words "in compliance with the TMK" in Article 24 of Law No. 5490 should be read together with Article 13 MÖHUK: the Turkish spouse's capacity and the impediments to marriage are checked under the TMK, while the way the ceremony was performed is left to the law of the place of marriage. For a closer look at the provision, see [Article 13 MÖHUK](/en/publications/legislation/article-13-mohuk-marriage-general-effects).
 
 For dual nationals who are also Turkish citizens, Turkish authorities apply Turkish law (Article 4(1)(b) MÖHUK).
 
@@ -65,10 +65,10 @@ The documents a Standesamt or gemeente requires and the procedure there are gove
 Turkish authorities base their dealings with a person on the civil register (Article 10 of Law No. 5490). Without registration, you appear as single in Turkey. In practice this matters in the following situations:
 
 - **Inheritance.** When one spouse dies, the surviving spouse does not appear in the register. If the register is not sufficient for a certificate of inheritance, a notary cannot issue one (Article 71/B of Notaries Law No. 1512), and the matter goes to the civil court of peace. See [Certificate of inheritance in Turkey](/en/publications/certificate-of-inheritance-turkey).
-- **Divorce.** Foreign divorce judgments are entered in the register under Article 27/A of Law No. 5490. In the author's assessment, before the end of a marriage can be recorded, the marriage itself must first be in the register; this follows from the structure of the law, not from an express rule.
+- **Divorce.** Foreign divorce judgments are entered in the register under Article 27/A of Law No. 5490. I believe that before the end of a marriage can be recorded, the marriage itself must first be in the register; I draw this from the structure of the law, not from an express rule.
 - **A new marriage.** If someone listed as single in the Turkish register marries again, the second marriage is absolutely void under Article 145(1) TMK, because the first marriage still exists. A missing entry does not end the first marriage.
 
-The current text of the law contains no administrative fine for spouses who miss the 30-day deadline. The fines in Article 68 concern officials who do not report on time and address registration. Nor is there a provision barring a late report or requiring a court decision for it. In the author's assessment, the report should still be made under Article 24 after the deadline; ask the consulate beforehand whether it will want extra documents.
+The current text of the law contains no administrative fine for spouses who miss the 30-day deadline. The fines in Article 68 concern officials who do not report on time and address registration. Nor is there a provision barring a late report or requiring a court decision for it. In my assessment, the report should still be made under Article 24 after the deadline; ask the consulate beforehand whether it will want extra documents.
 
 ## After registration
 

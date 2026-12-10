@@ -35,7 +35,7 @@ Turkije heeft op 7 oktober 2016 het hele verdrag uitgebreid tot partneralimentat
 
 Ook bij kosteloze rechtsbijstand is er verschil. Bij verzoeken van de onderhoudsgerechtigde voor een kind jonger dan 21 jaar verleent de aangezochte staat in beginsel kosteloze rechtsbijstand (art. 15). Bij een verzoek van een ex-partner mag dat afhangen van een toets van de middelen of van de gegrondheid (art. 17).
 
-**Alimentatie voor ouders is een omstreden punt.** Er is geen bepaling die deze verhouding tussen Turkije en de EU uitdrukkelijk regelt, en er is geen bindende rechterlijke uitspraak gevonden. Wat volgt is de eigen opvatting van de auteur; het staat niet vast dat Centrale Autoriteiten of rechters die volgen. Omdat het verdrag van 2007 de oudere verdragen alleen vervangt voor zover hun werkingssfeer overlapt (art. 48, 49), kunnen voor ouderalimentatie tussen Turkije en Nederland of Duitsland de route via de ontvangende instanties van het VN-Verdrag van 1956 en de erkenningsregels van het Haags Verdrag van 1973 nog beschikbaar zijn. De Duitse Bundesamt für Justiz noemt in zijn actuele landenlijst bij Turkije alleen het verdrag van 2007. Vraag dit na bij de Centrale Autoriteit voordat u een verzoek indient.
+**Alimentatie voor ouders is een omstreden punt.** Er is geen bepaling die deze verhouding tussen Turkije en de EU uitdrukkelijk regelt, en er is geen bindende rechterlijke uitspraak gevonden. Wat volgt is mijn eigen opvatting; het staat niet vast dat Centrale Autoriteiten of rechters die volgen. Omdat het verdrag van 2007 de oudere verdragen alleen vervangt voor zover hun werkingssfeer overlapt (art. 48, 49), kunnen voor ouderalimentatie tussen Turkije en Nederland of Duitsland de route via de ontvangende instanties van het VN-Verdrag van 1956 en de erkenningsregels van het Haags Verdrag van 1973 nog beschikbaar zijn. De Duitse Bundesamt für Justiz noemt in zijn actuele landenlijst bij Turkije alleen het verdrag van 2007. Vraag dit na bij de Centrale Autoriteit voordat u een verzoek indient.
 
 ## Turkse uitspraak, onderhoudsplichtige in Nederland of Duitsland
 
@@ -83,7 +83,7 @@ De onderhoudsgerechtigde in Turkije dient het verzoek in via het DİABGM; de pro
 
 ### Geldt het Haags Alimentatieverdrag van 1973 nog?
 
-Tussen Turkije, Nederland en Duitsland is het vervangen door het verdrag van 2007 voor zover de werkingssfeer overlapt (art. 48). Of het nog geldt voor soorten alimentatie die het verdrag van 2007 in deze verhouding niet dekt (zoals ouderalimentatie), is zoals hierboven uitgelegd omstreden; volgens de auteur kan het van toepassing blijven.
+Tussen Turkije, Nederland en Duitsland is het vervangen door het verdrag van 2007 voor zover de werkingssfeer overlapt (art. 48). Of het nog geldt voor soorten alimentatie die het verdrag van 2007 in deze verhouding niet dekt (zoals ouderalimentatie), is zoals hierboven uitgelegd omstreden; volgens mij kan het van toepassing blijven.
 
 ### Heb ik een apostille nodig op de alimentatiebeslissing?
 

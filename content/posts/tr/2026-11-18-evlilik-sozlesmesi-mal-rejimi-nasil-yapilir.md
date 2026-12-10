@@ -62,7 +62,7 @@ Malların tasfiyesinde Türkiye’deki taşınmazlar için her durumda Türk huk
 
 Şekil bakımından MÖHUK m. 7 belirleyicidir: hukukî işlemler, yapıldıkları ülke hukukunun veya işlemin esasına uygulanan hukukun maddî hukuk hükümlerinin öngördüğü şekle uygun olarak yapılabilir. MÖHUK’ta mal rejimi sözleşmesinin şekli için ayrı bir kural yoktur. Bu yüzden Alman ya da Hollanda hukukunun öngördüğü şekle uygun olarak orada noterde yapılmış bir sözleşmenin (Ehevertrag, huwelijkse voorwaarden), mal rejimine Türk hukuku uygulansa bile şekil yönünden geçerli sayılması gerektiği kanaatindeyim.
 
-İçerik ayrı bir sorudur. Bu konu tartışmalıdır. Aşağıdakiler yazarın değerlendirmesidir; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+İçerik ayrı bir sorudur. Bu konu tartışmalıdır. Aşağıda kendi değerlendirmemi aktarıyorum; kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 - Mal rejimine Türk hukuku uygulanıyorsa, Alman veya Hollanda hukukuna göre kurulmuş bir düzenlemenin (ör. Gütertrennung) TMK’daki hangi rejime karşılık geldiği sözleşmenin metnine bakılarak belirlenir. TMK’da karşılığı olmayan bir düzenleme TMK m. 203 sınırına takılabilir.
 - Sözleşmede hukuk seçimi açıkça yazılmamışsa, Türk mahkemesinin bunu MÖHUK m. 15 anlamında bir hukuk seçimi sayıp saymayacağı belirsizdir.

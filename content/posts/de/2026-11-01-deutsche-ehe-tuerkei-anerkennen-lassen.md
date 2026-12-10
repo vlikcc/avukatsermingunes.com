@@ -22,7 +22,7 @@ Das türkische Gesetz über das internationale Privat- und Zivilverfahrensrecht 
 - Ehefähigkeit und Ehevoraussetzungen richten sich für jeden Verlobten nach seinem Heimatrecht zum Zeitpunkt der Eheschließung (Art. 13 Abs. 1 MÖHUK). Für den türkischen Ehegatten ist das das TMK.
 - Für die Form der Eheschließung gilt das Recht des Landes, in dem sie geschlossen wird (Art. 13 Abs. 2 MÖHUK). Die standesamtliche Trauung in Deutschland wird formell nach deutschem Recht beurteilt.
 
-Nach Einschätzung der Autorin ist die Formulierung „den Vorschriften des TMK entsprechen“ in Art. 24 Gesetz Nr. 5490 zusammen mit Art. 13 MÖHUK zu lesen: Ehefähigkeit und Ehehindernisse des türkischen Ehegatten prüft man nach dem TMK, die Form der Trauung nach dem Recht des Eheschließungsortes. Mehr dazu im Beitrag zu [Art. 13 MÖHUK](/de/publikationen/gesetze/art-13-mohuk-ehe-allgemeine-wirkungen).
+Meines Erachtens ist die Formulierung „den Vorschriften des TMK entsprechen“ in Art. 24 Gesetz Nr. 5490 zusammen mit Art. 13 MÖHUK zu lesen: Ehefähigkeit und Ehehindernisse des türkischen Ehegatten prüft man nach dem TMK, die Form der Trauung nach dem Recht des Eheschließungsortes. Mehr dazu im Beitrag zu [Art. 13 MÖHUK](/de/publikationen/gesetze/art-13-mohuk-ehe-allgemeine-wirkungen).
 
 Bei Doppelstaatern, die zugleich türkische Staatsangehörige sind, wenden türkische Stellen türkisches Recht an (Art. 4 Abs. 1 lit. b MÖHUK).
 
@@ -65,10 +65,10 @@ Welche Unterlagen das Standesamt verlangt und wie das Verfahren in Deutschland a
 Bei Behördenvorgängen in der Türkei ist das Personenstandsregister maßgeblich (Art. 10 Gesetz Nr. 5490). Ohne Eintragung gelten Sie dort als ledig. Das hat konkrete Folgen:
 
 - **Erbfall.** Stirbt ein Ehegatte, erscheint der überlebende Ehegatte nicht im Register. Reichen die Registereinträge für einen Erbschein nicht aus, darf der Notar keinen ausstellen (Art. 71/B Notargesetz Nr. 1512), und es bleibt nur das Friedensgericht. Mehr dazu im Beitrag [Erbschein in der Türkei beantragen](/de/publikationen/erbschein-tuerkei-beantragen).
-- **Scheidung.** Ausländische Scheidungsurteile werden nach Art. 27/A Gesetz Nr. 5490 eingetragen. Um das Ende einer Ehe einzutragen, die im Register gar nicht steht, muss nach Einschätzung der Autorin zuerst die Ehe selbst eingetragen werden; das folgt aus dem Aufbau des Gesetzes, nicht aus einer ausdrücklichen Regel. Zur Anerkennung siehe [Anerkennung der deutschen Scheidung in der Türkei](/de/publikationen/anerkennung-deutscher-scheidung-in-der-tuerkei).
+- **Scheidung.** Ausländische Scheidungsurteile werden nach Art. 27/A Gesetz Nr. 5490 eingetragen. Um das Ende einer Ehe einzutragen, die im Register gar nicht steht, muss meines Erachtens zuerst die Ehe selbst eingetragen werden; das folgt aus dem Aufbau des Gesetzes, nicht aus einer ausdrücklichen Regel. Zur Anerkennung siehe [Anerkennung der deutschen Scheidung in der Türkei](/de/publikationen/anerkennung-deutscher-scheidung-in-der-tuerkei).
 - **Neue Ehe.** Heiratet jemand, der im türkischen Register als ledig geführt wird, erneut, ist diese zweite Ehe nach Art. 145 Nr. 1 TMK absolut nichtig, weil die erste Ehe fortbesteht. Die fehlende Eintragung beseitigt die erste Ehe nicht.
 
-Im geltenden Gesetzestext gibt es keine Geldbuße für Ehegatten, die die 30-Tage-Frist versäumen. Die Bußgelder in Art. 68 betreffen Amtsträger, die ihre Meldepflicht nicht rechtzeitig erfüllen, und die Adressmeldung. Ebenso fehlt eine Vorschrift, die eine spätere Meldung ausschließt oder von einem Gerichtsurteil abhängig macht. Nach Einschätzung der Autorin ist die Meldung auch nach Fristablauf nach Art. 24 vorzunehmen; fragen Sie vorher beim Konsulat, ob dann zusätzliche Unterlagen verlangt werden.
+Im geltenden Gesetzestext gibt es keine Geldbuße für Ehegatten, die die 30-Tage-Frist versäumen. Die Bußgelder in Art. 68 betreffen Amtsträger, die ihre Meldepflicht nicht rechtzeitig erfüllen, und die Adressmeldung. Ebenso fehlt eine Vorschrift, die eine spätere Meldung ausschließt oder von einem Gerichtsurteil abhängig macht. Nach meiner Auffassung ist die Meldung auch nach Fristablauf nach Art. 24 vorzunehmen; fragen Sie vorher beim Konsulat, ob dann zusätzliche Unterlagen verlangt werden.
 
 ## Nach der Eintragung
 

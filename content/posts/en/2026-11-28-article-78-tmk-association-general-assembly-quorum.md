@@ -55,7 +55,7 @@ Once the meeting is open, decisions are taken by an absolute majority of the mem
 
 If the first meeting lacks a quorum, no majority is needed at the second; the wording sets no separate figure here for an amendment of the statute or dissolution. The only floor is twice the total number of members of the board of directors and the audit committee (denetim kurulu). The day, time and place of the second meeting are already given in the first notice, and the two meetings are at least seven and at most sixty days apart (Regulation Art. 14(1)). For the notice rules, see the post on [Article 77 TMK](/en/publications/legislation/article-77-tmk-association-general-assembly-notice).
 
-Whether substitute members count towards this floor is disputed. The law does not settle it expressly, and no binding court decision was found for this post. In the author's view, “total number of members” means the number of full members set in the statute; on that view, an association with five full board members (Art. 84) and three full audit committee members (Art. 86) needs at least 16 members at the second meeting. Which view a court would take in a given dispute is uncertain.
+Whether substitute members count towards this floor is disputed. The law does not settle it expressly, and no binding court decision was found for this post. In my view, “total number of members” means the number of full members set in the statute; on that view, an association with five full board members (Art. 84) and three full audit committee members (Art. 86) needs at least 16 members at the second meeting. Which view a court would take in a given dispute is uncertain.
 
 ## Points for members living abroad
 

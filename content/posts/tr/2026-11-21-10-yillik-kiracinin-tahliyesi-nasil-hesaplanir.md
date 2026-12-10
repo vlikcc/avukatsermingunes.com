@@ -35,9 +35,9 @@ Hesap üç adımdır:
 
 Örnek: Bir yıllık sözleşme 1 Eylül 2015’te başladıysa ilk süre 1 Eylül 2016’da biter. On yıllık uzama süresi 1 Eylül 2026’da dolar. Bunu izleyen ilk uzama yılı 1 Eylül 2027’de biter; bildirimin en geç 1 Haziran 2027’de kiracıya ulaşması gerekir. Kiracı evde 12 yıl oturmuş olur. Sözleşme başlangıçta beş yıllık yapıldıysa aynı hesap 5 + 10 + 1 = 16 yıl eder.
 
-“10 yıl mı 12 yıl mı” sorusunun kaynağı budur. Yukarıdaki hesap, maddedeki “bu süreyi izleyen her uzama yılının bitiminden” ifadesinin yazar tarafından yapılan lafzi yorumudur. Bu yazı için bu hesabı doğrudan ele alan bir yargı kararı incelenmedi. Yazarın değerlendirmesine göre ev sahibi açısından en az riskli yol, daha geç olan bu tarihe göre plan yapmaktır: Daha erken bir tarih için gönderilen bildirimin o tarihte sonuç doğurmama riski vardır.
+“10 yıl mı 12 yıl mı” sorusunun kaynağı budur. Yukarıdaki hesap, maddedeki “bu süreyi izleyen her uzama yılının bitiminden” ifadesine ilişkin benim lafzi yorumumdur. Bu yazı için bu hesabı doğrudan ele alan bir yargı kararı incelenmedi. Kanaatimce ev sahibi açısından en az riskli yol, daha geç olan bu tarihe göre plan yapmaktır: Daha erken bir tarih için gönderilen bildirimin o tarihte sonuç doğurmama riski vardır.
 
-Sözleşmeniz TBK’nın yürürlüğe girdiği 1/7/2012’den önce yapıldıysa da sona erme TBK’ya tabidir (6101 sayılı Yürürlük Kanunu m. 1). Geçici m. 2’deki iki ve beş yıllık erteleme süreleri 1/7/2014 ve 1/7/2017’de doldu. Bu madde, o tarihte uzama süresi “dolmuş” sözleşmelerden söz ettiği için yazarın değerlendirmesine göre 2012’den önce geçen yıllar da on yılın hesabına girer.
+Sözleşmeniz TBK’nın yürürlüğe girdiği 1/7/2012’den önce yapıldıysa da sona erme TBK’ya tabidir (6101 sayılı Yürürlük Kanunu m. 1). Geçici m. 2’deki iki ve beş yıllık erteleme süreleri 1/7/2014 ve 1/7/2017’de doldu. Bu madde, o tarihte uzama süresi “dolmuş” sözleşmelerden söz ettiği için bana göre 2012’den önce geçen yıllar da on yılın hesabına girer.
 
 ## Belirsiz süreli sözleşmede on yıl
 
@@ -47,19 +47,19 @@ Sözleşmede bir bitiş tarihi yoksa kiraya veren, kiranın başlangıcından on
 
 ## Fesih bildirimi: yazılı şekil, üç ay ve ihtarname
 
-Konut ve çatılı işyeri kiralarında fesih bildirimi ancak **yazılı** yapılırsa geçerlidir (TBK m. 348). Sözlü bildirim bu şartı karşılamaz; noter şartı ise yoktur. Yazarın değerlendirmesine göre noter aracılığıyla gönderilen ihtarname, bildirimin kiracıya hangi gün ulaştığını belgelediği için en güvenli yoldur; üç aylık süreyi gönderme tarihinden değil, kiracıya ulaştığı tarihten hesaplayın.
+Konut ve çatılı işyeri kiralarında fesih bildirimi ancak **yazılı** yapılırsa geçerlidir (TBK m. 348). Sözlü bildirim bu şartı karşılamaz; noter şartı ise yoktur. Kanaatimce noter aracılığıyla gönderilen ihtarname, bildirimin kiracıya hangi gün ulaştığını belgelediği için en güvenli yoldur; üç aylık süreyi gönderme tarihinden değil, kiracıya ulaştığı tarihten hesaplayın.
 
-Kanun bildirimin içeriğini ayrıca düzenlemez. Yazarın önerisi, sözleşmenin tarihini, TBK m. 347’ye dayandığınızı ve sözleşmenin hangi tarihte sona ereceğini bildirimde açıkça yazmanızdır. Kiracı evliyse ve kiracı olmayan eşi size bildirimde bulunarak sözleşmenin tarafı olduysa fesih bildirimini iki eşe ayrı ayrı göndermeniz gerekir (m. 349/3).
+Kanun bildirimin içeriğini ayrıca düzenlemez. Size önerim, sözleşmenin tarihini, TBK m. 347’ye dayandığınızı ve sözleşmenin hangi tarihte sona ereceğini bildirimde açıkça yazmanızdır. Kiracı evliyse ve kiracı olmayan eşi size bildirimde bulunarak sözleşmenin tarafı olduysa fesih bildirimini iki eşe ayrı ayrı göndermeniz gerekir (m. 349/3).
 
-Belirli süreli sözleşmede üç aylık süre kaçtıysa bildirimin bir sonraki uzama yılının sonu için geçerli olup olmayacağı m. 347’de açıkça yazmaz; m. 328/2’deki kural belirsiz süreli sözleşmeler içindir. Bu konu tartışmalıdır; yazarın değerlendirmesine göre süreyi kaçırdıysanız bir sonraki yıl için yeni bir bildirim göndermek en güvenli yoldur.
+Belirli süreli sözleşmede üç aylık süre kaçtıysa bildirimin bir sonraki uzama yılının sonu için geçerli olup olmayacağı m. 347’de açıkça yazmaz; m. 328/2’deki kural belirsiz süreli sözleşmeler içindir. Bu konu tartışmalıdır; bana göre süreyi kaçırdıysanız bir sonraki yıl için yeni bir bildirim göndermek en güvenli yoldur.
 
 ## Kiracı çıkmazsa: arabuluculuk ve tahliye davası
 
 Kiracı sona erme tarihinde evi boşaltmazsa kiraya veren tahliye davası açar. Kira ilişkisinden doğan bütün davalara sulh hukuk mahkemesi bakar (6100 sayılı HMK m. 4/1-a) ve basit yargılama usulü uygulanır (m. 316/1-a). Davadan önce arabulucuya başvurmak dava şartıdır (HUAK m. 18/B/1-a); başvurmadan açılan dava usulden reddedilir (m. 18/A/2). Arabulucu başvuruyu görevlendirildiği tarihten itibaren üç hafta içinde sonuçlandırır, zorunlu hâllerde bu süre en fazla bir hafta uzar (m. 18/A/9).
 
-**Dava ne zaman açılmalı?** TBK m. 350 ve 352’nin aksine m. 347, fesih bildiriminden sonra tahliye davasının hangi süre içinde açılacağını düzenlemez. Bu konu tartışmalıdır; kanunda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı incelenmedi. Yazarın değerlendirmesine göre kiracının oturmaya devam etmesine uzun süre ses çıkarmamak ve kirayı çekincesiz almak, sözleşmenin sürdüğü yönünde tartışmaya yol açabilir; sona erme tarihinden sonra beklemeden arabulucuya başvurmak en az riskli yoldur.
+**Dava ne zaman açılmalı?** TBK m. 350 ve 352’nin aksine m. 347, fesih bildiriminden sonra tahliye davasının hangi süre içinde açılacağını düzenlemez. Bu konu tartışmalıdır; kanunda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı incelenmedi. Değerlendirmeme göre kiracının oturmaya devam etmesine uzun süre ses çıkarmamak ve kirayı çekincesiz almak, sözleşmenin sürdüğü yönünde tartışmaya yol açabilir; sona erme tarihinden sonra beklemeden arabulucuya başvurmak en az riskli yoldur.
 
-Yazılı sözleşmeyle kiralanan taşınmazın süresi bittikten sonra bir ay içinde icra dairesinden tahliye de istenebilir (İİK m. 272); bu yol arabuluculuk şartının dışındadır (HUAK m. 18/B/1-a). Bu yolun m. 347’deki fesih bildirimine dayanarak kullanılıp kullanılamayacağı kanunda ayrıca düzenlenmemiştir ve bu yazı için bu konuda bir karar incelenmedi. Kiracı yedi gün içinde itiraz ederse takip durur (İİK m. 274). Yazarın değerlendirmesine göre bu belirsizlik karşısında arabuluculuk ve dava yolu daha öngörülebilirdir.
+Yazılı sözleşmeyle kiralanan taşınmazın süresi bittikten sonra bir ay içinde icra dairesinden tahliye de istenebilir (İİK m. 272); bu yol arabuluculuk şartının dışındadır (HUAK m. 18/B/1-a). Bu yolun m. 347’deki fesih bildirimine dayanarak kullanılıp kullanılamayacağı kanunda ayrıca düzenlenmemiştir ve bu yazı için bu konuda bir karar incelenmedi. Kiracı yedi gün içinde itiraz ederse takip durur (İİK m. 274). Bence bu belirsizlik karşısında arabuluculuk ve dava yolu daha öngörülebilirdir.
 
 ## On yıl dolmadan kiracı çıkarılabilir mi?
 
@@ -69,7 +69,7 @@ Asıl amacınız kirayı piyasaya yaklaştırmaksa tahliye tek yol değildir: Be
 
 ## Yurt dışında yaşayan ev sahibi için uygulamada önemli noktalar
 
-Bildirim için Türkiye’ye gelmeniz gerekmez. Yazılı bildirimi kendiniz imzalayıp gönderebilirsiniz; ya da Türkiye’deki avukatınız vekâletnameye dayanarak noter aracılığıyla ihtarname çeker. Avukat, dava ve takip dosyasına noterce düzenlenmiş ya da onaylanmış vekâletnameyi koymak zorundadır (HMK m. 76/1); bu vekâletnameyi Almanya’da ya da Hollanda’da Türk konsolosluğunda verebilirsiniz. Yazarın değerlendirmesine göre vekâletnamede ihtarname göndermek, arabuluculuğa katılmak ve tahliye davası açmak yetkilerinin açıkça yer alması sonradan çıkabilecek tartışmaları önler.
+Bildirim için Türkiye’ye gelmeniz gerekmez. Yazılı bildirimi kendiniz imzalayıp gönderebilirsiniz; ya da Türkiye’deki avukatınız vekâletnameye dayanarak noter aracılığıyla ihtarname çeker. Avukat, dava ve takip dosyasına noterce düzenlenmiş ya da onaylanmış vekâletnameyi koymak zorundadır (HMK m. 76/1); bu vekâletnameyi Almanya’da ya da Hollanda’da Türk konsolosluğunda verebilirsiniz. Kanaatimce vekâletnamede ihtarname göndermek, arabuluculuğa katılmak ve tahliye davası açmak yetkilerinin açıkça yer alması sonradan çıkabilecek tartışmaları önler.
 
 Arabuluculuk görüşmelerine taraflar bizzat, kanuni temsilcileri ya da avukatları aracılığıyla katılabilir (HUAK m. 15/6). Arabulucu avukatınız olsa bile size de bilgi verir (m. 18/A/7); güncel telefonunuzu ve e-posta adresinizi verin.
 

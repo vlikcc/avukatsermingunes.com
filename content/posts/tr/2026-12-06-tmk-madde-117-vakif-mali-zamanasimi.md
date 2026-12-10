@@ -33,7 +33,7 @@ Madde eski Medenî Kanunun 81/B maddesini karşılar. Gerekçeye göre eski meti
 
 Medenî Kanun, bir malı uzun süre malik gibi elinde tutan kişiye belirli şartlarla mülkiyet tanır: taşınmazda olağan zamanaşımı on yıldır (TMK m. 712), olağanüstü zamanaşımı yirmi yıldır (TMK m. 713), taşınırda süre beş yıldır (TMK m. 777). Vakfa ait mallarda bu kurallar uygulanmaz. Komşu bir vakıf arazisini yirmi yılı aşkın süre davasız ve aralıksız kullanmış olsa bile m. 713'e dayanarak adına tescil isteyemez.
 
-Kanun "zilyetlik yoluyla kazanma hükümleri" der ve bunlar arasında ayrım yapmaz. Bu yüzden yasağın üç hükmü de kapsadığı yazarın değerlendirmesidir.
+Kanun "zilyetlik yoluyla kazanma hükümleri" der ve bunlar arasında ayrım yapmaz. Bu yüzden yasağın üç hükmü de kapsadığını düşünüyorum.
 
 Aynı cümle 5737 sayılı Vakıflar Kanununun 23. maddesinde kelimesi kelimesine tekrar edilir. Bu Kanunda "vakıflar" kavramı mazbut, mülhak, cemaat ve esnaf vakıfları ile Medenî Kanuna göre kurulan yeni vakıfları kapsar (5737 sayılı Kanun m. 3). Halk arasında "vakıf arazisi" denen, Vakıflar Genel Müdürlüğünün yönettiği mazbut vakıf taşınmazları da yasağın içindedir. Hayrat taşınmazlar, yani toplumun bedelsiz yararlanmasına sunulan taşınmazlar (m. 3) için Kanunun 15. maddesi ayrıca şunu söyler: bu taşınmazlar haczedilemez, rehnedilemez; üzerlerinde mülkiyet ve irtifak hakkı için kazandırıcı zamanaşımı işlemez.
 

@@ -49,13 +49,13 @@ An engagement is made by a mutual promise to marry (Article 118 TMK). Normally a
 
 If it was agreed that the person who refuses to marry must pay, the label does not matter: forfeit, penalty or whatever the families called it. The other side cannot recover it in court. The wording does not declare the agreement void; it only bars the claim. If the money has already been paid, the payer cannot get it back. Turkish law reaches a similar result where someone pays a time-barred debt (Article 78(2) TBK).
 
-The article does not ask who made the promise, only whether the payment was set "for the case of refusal to marry". Two points are not expressly regulated; what follows is the author's assessment: the result is the same where the parents made the agreement, and a notarised "engagement contract" or a promissory note (senet) signed for this purpose does not change the basis of the claim.
+The article does not ask who made the promise, only whether the payment was set "for the case of refusal to marry". Two points are not expressly regulated; what follows is my own assessment: the result is the same where the parents made the agreement, and a notarised "engagement contract" or a promissory note (senet) signed for this purpose does not change the basis of the claim.
 
 ### Relationship with penalty clauses in the Turkish Code of Obligations
 
 Under Article 5 TMK, the general provisions of the Code of Obligations apply to all private-law relationships as far as they fit. Where a penalty is agreed for non-performance or defective performance, the creditor can demand either performance or the penalty (Article 179 TBK), and the penalty is due even if the creditor suffered no loss (Article 180 TBK). Article 178 TBK governs forfeit money (cayma parası): if the giver withdraws, they lose it; if the recipient withdraws, they return double.
 
-Article 119(2) TMK is the special rule for engagements: a penalty agreed for refusing to marry cannot be enforced despite Articles 179 and 180 TBK. In the author's view this also covers a claim for "double" under Article 178 TBK, since that too is a sanction tied to refusing to marry. The second half of Article 119(2) blocks reclaiming the money through the rules on unjust enrichment (Articles 77 ff. TBK).
+Article 119(2) TMK is the special rule for engagements: a penalty agreed for refusing to marry cannot be enforced despite Articles 179 and 180 TBK. I believe this also covers a claim for "double" under Article 178 TBK, since that too is a sanction tied to refusing to marry. The second half of Article 119(2) blocks reclaiming the money through the rules on unjust enrichment (Articles 77 ff. TBK).
 
 ### How it differs from claims under Articles 120–122 TMK
 
@@ -67,11 +67,11 @@ Article 119 only excludes a penalty fixed in advance. The statutory claims on a 
 
 Here the court, not a prior agreement, sets the amount; the claims become time-barred one year after the engagement ends (Article 123). More on this: [Turkish engagement called off: gold and gifts](/en/publications/turkish-engagement-called-off-gold-gifts).
 
-One question is left open: what if a forfeit was paid voluntarily and the payer is also liable under Article 120? This is disputed; there is no express provision and no binding court decision that can be cited here. In the author's view the amount already paid should be taken into account when the court sets "fair" compensation.
+One question is left open: what if a forfeit was paid voluntarily and the payer is also liable under Article 120? This is disputed; there is no express provision and no binding court decision that can be cited here. In my view the amount already paid should be taken into account when the court sets "fair" compensation.
 
 ### Bride price (başlık parası), mahr (mehir) and money given at the "söz kesme"
 
-The TMK does not mention bride price or mahr; their link to Article 119 can only be derived indirectly. The following is the author's assessment; how a court would classify a given payment is uncertain:
+The TMK does not mention bride price or mahr; their link to Article 119 can only be derived indirectly. The following is my own assessment; how a court would classify a given payment is uncertain:
 
 - A payment falls under Article 119(2) only if it was agreed as a sanction for backing out, for example "whoever breaks off the engagement pays this much money or mahr".
 - Gold and money that the fiancés give each other, or that parents give the other fiancé(e), are gifts, not penalties; if beyond the customary, they can be reclaimed under Article 122.
@@ -100,7 +100,7 @@ No. A forfeit or penalty agreed for refusing to marry cannot be claimed in court
 
 ### Does mahr have to be paid if the engagement is broken off?
 
-The TMK does not regulate mahr. In the author's view, mahr agreed as a sanction for breaking off the engagement cannot be claimed under Article 119(2). Engagement gifts beyond the customary can be reclaimed under Article 122.
+The TMK does not regulate mahr. In my view, mahr agreed as a sanction for breaking off the engagement cannot be claimed under Article 119(2). Engagement gifts beyond the customary can be reclaimed under Article 122.
 
 ## Sources
 

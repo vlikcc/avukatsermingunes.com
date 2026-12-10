@@ -96,7 +96,7 @@ Adli kontrolde geçen süre kural olarak cezadan mahsup edilmez. Konutunu terk e
 
 ## Yurt dışında yaşayanlar için
 
-CMK’da yurt dışında yaşamayı tek başına tutuklama nedeni sayan bir hüküm yoktur; kaçma şüphesi m. 100/2-a’ya göre “somut olgulara” dayanmalıdır. Yurt dışında yerleşik olmanın bu anlamda bir somut olgu sayılıp sayılmayacağı kanunda açıkça düzenlenmemiştir. Yazarın değerlendirmesine göre bu, her dosyada kişinin soruşturmadaki tutumu (ör. ifadeye ve duruşmaya kendisinin gelmesi) ile birlikte değerlendirilmesi gereken bir sorudur; yukarıdaki AYM kararı da bu yönde bir tutuma ağırlık vermiştir.
+CMK’da yurt dışında yaşamayı tek başına tutuklama nedeni sayan bir hüküm yoktur; kaçma şüphesi m. 100/2-a’ya göre “somut olgulara” dayanmalıdır. Yurt dışında yerleşik olmanın bu anlamda bir somut olgu sayılıp sayılmayacağı kanunda açıkça düzenlenmemiştir. Bence bu, her dosyada kişinin soruşturmadaki tutumu (ör. ifadeye ve duruşmaya kendisinin gelmesi) ile birlikte değerlendirilmesi gereken bir sorudur; yukarıdaki AYM kararı da bu yönde bir tutuma ağırlık vermiştir.
 
 Tutuklama yerine verilebilecek adli kontrol yükümlülüklerinden biri **yurt dışına çıkış yasağıdır** (m. 109/3-a). Bu durumda Almanya’ya ya da Hollanda’ya dönüş, yasak kaldırılana kadar mümkün olmaz. Adli kontrole ilişkin kararlara da itiraz edilebilir (m. 111/2).
 

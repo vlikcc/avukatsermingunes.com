@@ -67,9 +67,9 @@ Alman kararında velayet hükmü yoksa tanınacak bir velayet kısmı da yoktur.
 
 Ortak velayetin yurt dışına götürülen çocuk dosyalarında da sonucu vardır. Yabancı mahkemenin ortak velayete karar verip yerleşim yerini belirleme yetkisini tek başına anneye verdiği bir dosyada, anne çocukla Türkiye’ye yerleşmişti. Yargıtay o dosyanın koşullarında haksız götürme veya alıkoyma bulunmadığına karar verdi (**Yargıtay 2. HD, E. 2018/7114, K. 2018/13831, T. 29.11.2018**). İade davaları için [yurt dışına kaçırılan çocuğun iadesi](/yayinlar/yurt-disina-kacirilan-cocugun-iadesi-lahey) yazısına bakabilirsiniz.
 
-## Yazarın değerlendirmesi
+## Benim değerlendirmem
 
-Bu bölüm kanun hükmü ya da yerleşik içtihat değil, yazarın değerlendirmesidir. Bu yazıda anılan kararlara göre ortak velayetin en sağlam zemini, ebeveynlerin anlaştığı dosyalardır; 2017/13800 sayılı karar da tarafların çekişmediğini vurgular. Ortak velayet isteyecekseniz protokolde çocuğun nerede yaşayacağını, diğer ebeveynle kişisel ilişkiyi, nafakayı ve okul, sağlık, yurt dışına çıkış gibi hangi kararların birlikte alınacağını açıkça yazmanız ileride çıkacak uyuşmazlıkları azaltır. Diğer aile hukuku konuları için [aile hukuku](/calisma-alanlari/aile-hukuku) sayfasına bakabilirsiniz.
+Bu bölümde kanun hükmünü ya da yerleşik içtihadı değil, kendi değerlendirmemi aktarıyorum. Bu yazıda anılan kararlara göre ortak velayetin en sağlam zemini, ebeveynlerin anlaştığı dosyalardır; 2017/13800 sayılı karar da tarafların çekişmediğini vurgular. Ortak velayet isteyecekseniz protokolde çocuğun nerede yaşayacağını, diğer ebeveynle kişisel ilişkiyi, nafakayı ve okul, sağlık, yurt dışına çıkış gibi hangi kararların birlikte alınacağını açıkça yazmanız ileride çıkacak uyuşmazlıkları azaltır. Diğer aile hukuku konuları için [aile hukuku](/calisma-alanlari/aile-hukuku) sayfasına bakabilirsiniz.
 
 ## Sık sorulan sorular
 

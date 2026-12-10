@@ -34,7 +34,7 @@ De vernietiging rust op twee gronden:
 
 Het Hof heeft geen latere datum bepaald. Volgens artikel 153 van de Grondwet vervalt een vernietigde bepaling op de dag dat de uitspraak in de Staatscourant verschijnt. Ook de wijzigingslijst van Wet nr. 5403 op mevzuat.gov.tr vermeldt **1 december 2026**, en de vernietigde woorden zijn uit de wettekst gehaald.
 
-Vernietigingsuitspraken werken niet terug (artikel 153 van de Grondwet). Een weigering van vóór 1 december 2026 vervalt dus niet vanzelf. Naar het oordeel van de auteur kan de vernietigde vergunningsplicht niet meer worden toegepast op nieuwe aanvragen en in zaken waarin nog niet is beslist. Loopt er al een zaak, dan is het verstandig de rechter op de uitspraak te wijzen.
+Vernietigingsuitspraken werken niet terug (artikel 153 van de Grondwet). Een weigering van vóór 1 december 2026 vervalt dus niet vanzelf. Naar mijn oordeel kan de vernietigde vergunningsplicht niet meer worden toegepast op nieuwe aanvragen en in zaken waarin nog niet is beslist. Loopt er al een zaak, dan is het verstandig de rechter op de uitspraak te wijzen.
 
 ## Welke vergunningen blijven?
 
@@ -57,13 +57,13 @@ Bij geschillen over de verdeling van onroerend goed en de opheffing van mede-eig
 
 ### Een open vraag bij het kadaster
 
-Artikel 8 van de Regeling inzake de overdracht van eigendom van landbouwgrond (Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmelik) schrijft sinds een wijziging in Staatscourant nr. 31683 van 8 december 2021 voor dat bij deze omzetting het advies van de landbouwdirectie van de provincie of het district wordt gevraagd. De wettelijke basis daarvoor is nu vernietigd. In de Staatscourant van 25 november tot en met 1 december 2026 is geen aanpassing van de regeling verschenen. Naar het oordeel van de auteur mag het kadaster geen vergunning eisen die de wet niet meer kent; wanneer en hoe de overheid haar praktijk aanpast, is nog niet duidelijk. Vraag het vooraf na bij het kadasterkantoor (tapu müdürlüğü) waar de grond ligt.
+Artikel 8 van de Regeling inzake de overdracht van eigendom van landbouwgrond (Tarımsal Arazilerin Mülkiyetinin Devrine İlişkin Yönetmelik) schrijft sinds een wijziging in Staatscourant nr. 31683 van 8 december 2021 voor dat bij deze omzetting het advies van de landbouwdirectie van de provincie of het district wordt gevraagd. De wettelijke basis daarvoor is nu vernietigd. In de Staatscourant van 25 november tot en met 1 december 2026 is geen aanpassing van de regeling verschenen. Volgens mij mag het kadaster geen vergunning eisen die de wet niet meer kent; wanneer en hoe de overheid haar praktijk aanpast, is nog niet duidelijk. Vraag het vooraf na bij het kadasterkantoor (tapu müdürlüğü) waar de grond ligt.
 
 ## Als u in Nederland woont
 
 Wonen de erfgenamen in verschillende landen, dan kan een akker in Turkije jarenlang in gezamenlijke eigendom blijven. Zolang dat zo is, moeten alle erfgenamen samen handelen (artikel 640 TMK). Is één erfgenaam onbereikbaar of woont hij in een ander land, dan komt er in de praktijk niets van de grond. Bij eigendom in aandelen staat het aandeel van iedere erfgenaam apart in het kadaster.
 
-U kunt de omzetting via een gevolmachtigde laten regelen zonder naar Turkije te reizen. Naar het oordeel van de auteur voorkomt het vragen bij het kadaster als de volmacht naast het blok- en perceelnummer (ada, parsel) uitdrukkelijk de bevoegdheid noemt om om te zetten in eigendom in aandelen. Over de overschrijving van geërfd vastgoed: [Erfenis in Turkije: huis op naam zetten](/nl/publicaties/erfenis-turkije-huis-op-naam-zetten); over de verdeling: [Erfenis in Turkije: huis verdelen](/nl/publicaties/erfenis-turkije-huis-verdelen); algemeen: [Vastgoedrecht](/nl/rechtsgebieden/vastgoedrecht).
+U kunt de omzetting via een gevolmachtigde laten regelen zonder naar Turkije te reizen. Naar mijn oordeel voorkomt het vragen bij het kadaster als de volmacht naast het blok- en perceelnummer (ada, parsel) uitdrukkelijk de bevoegdheid noemt om om te zetten in eigendom in aandelen. Over de overschrijving van geërfd vastgoed: [Erfenis in Turkije: huis op naam zetten](/nl/publicaties/erfenis-turkije-huis-op-naam-zetten); over de verdeling: [Erfenis in Turkije: huis verdelen](/nl/publicaties/erfenis-turkije-huis-verdelen); algemeen: [Vastgoedrecht](/nl/rechtsgebieden/vastgoedrecht).
 
 ## Veelgestelde vragen
 

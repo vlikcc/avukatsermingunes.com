@@ -31,7 +31,7 @@ Gerekçeye göre dernek şubeleri de merkez gibi zorunlu organ olarak yönetim v
 
 Dernek merkezinin zorunlu organları genel kurul, yönetim kurulu ve denetim kuruludur (TMK m. 72) ve denetim kurulu en az üç asıl, üç yedek üyeden oluşur (TMK m. 86). Şubede ise denetim görevi bir kurul yerine tek bir denetçiye verilebilir; madde organlar bakımından merkezden bu noktada ayrılır. Şubenin hangisiyle çalışacağını tüzükte açıkça yazmak gerekir, çünkü tüzük şubelerin nasıl kurulacağını ve görev ve yetkilerini göstermek zorundadır (5253 sayılı Dernekler Kanunu m. 4/1-g).
 
-Şube yönetim kurulunun üye sayısı için ayrı bir hüküm yoktur. Yazarın değerlendirmesine göre m. 95/2'deki yollama nedeniyle merkez için öngörülen beş asıl ve beş yedek üye alt sınırı (TMK m. 84) şube yönetim kurulunda da aranır. Kanunda bu konuda açık bir hüküm ve bu yazı için bulunmuş bağlayıcı bir yargı kararı yoktur; somut bir durumda idarenin veya mahkemenin hangi görüşü benimseyeceği kesin değildir. Tüzüğü yazmadan önce sivil toplumla ilişkiler biriminin uygulamasını sorabilirsiniz.
+Şube yönetim kurulunun üye sayısı için ayrı bir hüküm yoktur. Kanaatimce m. 95/2'deki yollama nedeniyle merkez için öngörülen beş asıl ve beş yedek üye alt sınırı (TMK m. 84) şube yönetim kurulunda da aranır. Kanunda bu konuda açık bir hüküm ve bu yazı için bulunmuş bağlayıcı bir yargı kararı yoktur; somut bir durumda idarenin veya mahkemenin hangi görüşü benimseyeceği kesin değildir. Tüzüğü yazmadan önce sivil toplumla ilişkiler biriminin uygulamasını sorabilirsiniz.
 
 ### Şube genel kurulu
 

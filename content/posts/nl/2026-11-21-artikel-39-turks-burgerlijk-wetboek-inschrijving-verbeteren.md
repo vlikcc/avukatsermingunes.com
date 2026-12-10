@@ -69,7 +69,7 @@ Vaak wijkt een gegeven in een Nederlandse akte af van de Turkse inschrijving. Wa
 
 Artikel 36 lid 1 a van wet nr. 5490 verwijst naar de rechter van het woonadres. Welke Turkse rechter relatief bevoegd is als uw woonplaats alleen in het buitenland ligt, zegt de wet niet uitdrukkelijk. Een gecontroleerde uitspraak hierover noem ik niet; dit moet vóór het procederen voor het concrete geval worden beoordeeld. Over de geboortedatum: [geboortedatum wijzigen in Turkije](/nl/publicaties/geboortedatum-wijzigen-turkije-rechtszaak).
 
-U kunt de zaak in Turkije via een advocaat laten instellen. Een gemachtigde mag zaken over strikt persoonlijke rechten alleen instellen als de volmacht dat uitdrukkelijk vermeldt (HMK artikel 74). Naar het oordeel van de auteur is het, omdat discussie mogelijk is over de vraag of een registerverbetering daaronder valt, verstandig deze zaak uitdrukkelijk in de volmacht te noemen.
+U kunt de zaak in Turkije via een advocaat laten instellen. Een gemachtigde mag zaken over strikt persoonlijke rechten alleen instellen als de volmacht dat uitdrukkelijk vermeldt (HMK artikel 74). Omdat discussie mogelijk is over de vraag of een registerverbetering daaronder valt, raad ik aan deze zaak uitdrukkelijk in de volmacht te noemen.
 
 ## Veelgestelde vragen
 

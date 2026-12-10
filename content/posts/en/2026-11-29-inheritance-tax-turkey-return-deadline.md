@@ -31,7 +31,7 @@ The deadlines run from the day after the date of death (Article 9(1) VİVK):
 - Death abroad, heir in the same country as the deceased: four months.
 - Death abroad, heir in a different foreign country: eight months.
 
-If your father died in Germany and you also live in Germany, you have **four months**. Living abroad does not always give you more time. For the same death, your sister in the Netherlands would have eight months and your brother in Turkey six. Because the law ties the deadline to where each taxpayer is, in the author’s reading the heirs’ deadlines run separately; this follows from the wording. Where a person is declared missing, the deadline is one month from the entry of the decision in the death register (Article 9(1)(c)).
+If your father died in Germany and you also live in Germany, you have **four months**. Living abroad does not always give you more time. For the same death, your sister in the Netherlands would have eight months and your brother in Turkey six. Because the law ties the deadline to where each taxpayer is, in my reading the heirs’ deadlines run separately; this follows from the wording. Where a person is declared missing, the deadline is one month from the entry of the decision in the death register (Article 9(1)(c)).
 
 ## Where and how to file the return
 
@@ -41,7 +41,7 @@ Taxpayers abroad file their returns with Turkish consulates (Article 8(2)). Heir
 
 The brochure describes a paper return handed in at the tax office or sent by post, signed by the taxpayers or their attorneys. If the deceased lived in Ankara, Istanbul or İzmir, you first book an appointment for “veraset işlemleri” on the website of the relevant provincial finance directorate (defterdarlık).
 
-Whether an heir abroad may file through an attorney in Turkey, or by post directly with the tax office, instead of at the consulate, is not expressly regulated. This point is disputed. What follows is an opinion; there is no express statutory rule and no binding court decision on it, and it is not certain which view would be followed in a dispute. In the author’s view, Article 8(2) is meant to make filing easier for taxpayers abroad, and since the brochure accepts an attorney’s signature, filing at the tax office through an attorney is not ruled out. If you go this way, have the power to file the return stated expressly in the power of attorney and check with the tax office first.
+Whether an heir abroad may file through an attorney in Turkey, or by post directly with the tax office, instead of at the consulate, is not expressly regulated. This point is disputed. What follows is an opinion; there is no express statutory rule and no binding court decision on it, and it is not certain which view would be followed in a dispute. In my view, Article 8(2) is meant to make filing easier for taxpayers abroad, and since the brochure accepts an attorney’s signature, filing at the tax office through an attorney is not ruled out. If you go this way, have the power to file the return stated expressly in the power of attorney and check with the tax office first.
 
 ## Documents to attach
 

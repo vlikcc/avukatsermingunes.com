@@ -43,7 +43,7 @@ Under the Code of Civil Procedure, an appeal does not as a rule stop enforcement
 
 Interim orders are different. The Child Protection Act lists “judgments or interim orders” (ilam veya tedbir kararları) as the decisions the directorate enforces (Art. 41/A, Act No. 5395). Contact ordered while the case is pending is therefore enforced without waiting for finality.
 
-The statute does not expressly say what applies between the judgment and finality. This point is disputed: there is no express statutory rule and no binding court decision verified for this article, and what follows is the author’s own view. To avoid a gap, it is sensible to ask the court to state expressly in the judgment that the interim contact continues until the judgment becomes final. How the court rules depends on the case.
+The statute does not expressly say what applies between the judgment and finality. This point is disputed: there is no express statutory rule and no binding court decision verified for this article, and what follows is my own view. To avoid a gap, it is sensible to ask the court to state expressly in the judgment that the interim contact continues until the judgment becomes final. How the court rules depends on the case.
 
 ## Enforcement through the Directorate of Judicial Support and Victim Services
 

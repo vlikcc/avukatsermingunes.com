@@ -57,7 +57,7 @@ Almanya’da ya da Hollanda’da verilmiş bir boşanma kararının Türk nüfus
 
 Boşanma Türk kaydına işlenmeden Türk nüfusunda evli görünmeye devam edersiniz ve kayıttaki soyadınız da değişmez.
 
-**Tartışmalı bir nokta.** Alman Medeni Kanununa göre boşanan eş, evlilik soyadını (Ehename) korur (BGB § 1355/5). Türk vatandaşı bir kadının Türk nüfus kaydındaki soyadının, yabancı karar tescil edildiğinde bu tercihe göre mi yoksa TMK m. 173/1’e göre mi belirleneceği konusunda kanunda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı doğrulanamamıştır. Somut başvuruda nüfus idaresinin ve mahkemenin hangi yorumu benimseyeceği kesin değildir. Türk kaydında da eski eşinizin soyadını korumak istiyorsanız, yazarın değerlendirmesine göre bunu tanıma veya tescil başvurusundan önce ayrıca değerlendirmeniz gerekir. Alman veya Hollanda hukukundaki soyadı kuralları için o ülkedeki nüfus idaresine (Standesamt, gemeente) ya da orada yetkili bir avukata başvurmalısınız.
+**Tartışmalı bir nokta.** Alman Medeni Kanununa göre boşanan eş, evlilik soyadını (Ehename) korur (BGB § 1355/5). Türk vatandaşı bir kadının Türk nüfus kaydındaki soyadının, yabancı karar tescil edildiğinde bu tercihe göre mi yoksa TMK m. 173/1’e göre mi belirleneceği konusunda kanunda açık bir hüküm yoktur ve bu yazı için bağlayıcı bir yargı kararı doğrulanamamıştır. Somut başvuruda nüfus idaresinin ve mahkemenin hangi yorumu benimseyeceği kesin değildir. Türk kaydında da eski eşinizin soyadını korumak istiyorsanız, kanaatimce bunu tanıma veya tescil başvurusundan önce ayrıca değerlendirmeniz gerekir. Alman veya Hollanda hukukundaki soyadı kuralları için o ülkedeki nüfus idaresine (Standesamt, gemeente) ya da orada yetkili bir avukata başvurmalısınız.
 
 ## Sık sorulan sorular
 

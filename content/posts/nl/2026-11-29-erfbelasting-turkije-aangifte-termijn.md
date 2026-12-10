@@ -31,7 +31,7 @@ De termijnen lopen vanaf de dag na de overlijdensdatum (art. 9 lid 1 VİVK):
 - Overlijden in het buitenland, erfgenaam in hetzelfde land als de overledene: vier maanden.
 - Overlijden in het buitenland, erfgenaam in een ander buitenland: acht maanden.
 
-Is uw vader in Nederland overleden en woont u ook in Nederland, dan heeft u **vier maanden**. Wonen in het buitenland geeft dus niet altijd meer tijd. Bij hetzelfde overlijden heeft uw zus in Duitsland acht maanden en uw broer in Turkije zes. Omdat de wet de termijn koppelt aan de plaats waar iedere belastingplichtige zich bevindt, lopen de termijnen van de erfgenamen naar het oordeel van de auteur afzonderlijk; dat volgt uit de tekst. Bij vermissing is de termijn één maand na inschrijving van de beslissing in het overlijdensregister (art. 9 lid 1 onder c).
+Is uw vader in Nederland overleden en woont u ook in Nederland, dan heeft u **vier maanden**. Wonen in het buitenland geeft dus niet altijd meer tijd. Bij hetzelfde overlijden heeft uw zus in Duitsland acht maanden en uw broer in Turkije zes. Omdat de wet de termijn koppelt aan de plaats waar iedere belastingplichtige zich bevindt, lopen de termijnen van de erfgenamen naar mijn oordeel afzonderlijk; dat volgt uit de tekst. Bij vermissing is de termijn één maand na inschrijving van de beslissing in het overlijdensregister (art. 9 lid 1 onder c).
 
 ## Waar en hoe doet u aangifte?
 
@@ -41,7 +41,7 @@ Belastingplichtigen in het buitenland dienen hun aangifte in bij de Turkse consu
 
 De brochure beschrijft een papieren aangifte die u bij het belastingkantoor afgeeft of per post stuurt, ondertekend door de belastingplichtigen of hun gevolmachtigden. Woonde de overledene in Ankara, Istanbul of İzmir, dan maakt u eerst een afspraak voor “veraset işlemleri” via de website van de provinciale financiële dienst (defterdarlık).
 
-Of een erfgenaam in het buitenland in plaats van bij het consulaat via een gevolmachtigde in Turkije of per post rechtstreeks bij het belastingkantoor aangifte mag doen, regelt de wet niet uitdrukkelijk. Dit punt is omstreden. Wat volgt is een opvatting; er is geen uitdrukkelijke wettelijke regel en geen bindende rechterlijke uitspraak over, en het is niet zeker welke opvatting in een geschil wordt gevolgd. Volgens de auteur is art. 8 lid 2 bedoeld om aangifte vanuit het buitenland makkelijker te maken, en omdat de brochure de handtekening van een gevolmachtigde aanvaardt, is aangifte via een gevolmachtigde bij het belastingkantoor niet uitgesloten. Kiest u die weg, laat dan de bevoegdheid om aangifte te doen uitdrukkelijk in de volmacht opnemen en vraag het vooraf na bij het belastingkantoor.
+Of een erfgenaam in het buitenland in plaats van bij het consulaat via een gevolmachtigde in Turkije of per post rechtstreeks bij het belastingkantoor aangifte mag doen, regelt de wet niet uitdrukkelijk. Dit punt is omstreden. Wat volgt is een opvatting; er is geen uitdrukkelijke wettelijke regel en geen bindende rechterlijke uitspraak over, en het is niet zeker welke opvatting in een geschil wordt gevolgd. Volgens mij is art. 8 lid 2 bedoeld om aangifte vanuit het buitenland makkelijker te maken, en omdat de brochure de handtekening van een gevolmachtigde aanvaardt, is aangifte via een gevolmachtigde bij het belastingkantoor niet uitgesloten. Kiest u die weg, laat dan de bevoegdheid om aangifte te doen uitdrukkelijk in de volmacht opnemen en vraag het vooraf na bij het belastingkantoor.
 
 ## Welke stukken horen bij de aangifte?
 

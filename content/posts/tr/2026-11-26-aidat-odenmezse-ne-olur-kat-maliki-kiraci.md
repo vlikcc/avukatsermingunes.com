@@ -66,7 +66,7 @@ KMK, yurt dışında yaşayan kat malikine ayrı bir kural koymaz; borç, gecikm
 - Toplantıya katılmadıysanız bir kurul kararının iptali için kararı öğrenmenizden itibaren bir ay içinde ve her hâlde karar tarihinden itibaren altı ay içinde taşınmazın bulunduğu yerdeki sulh mahkemesinde dava açabilirsiniz; yok veya mutlak butlanla hükümsüz kararlarda süre aranmaz (m. 33/1). Yurt dışında olmanız altı aylık üst sınırı uzatmaz.
 - Ödeme emri ve dava evrakı Tebligat Kanunu’na göre tebliğ edilir. Türkiye’de güncel bir adresiniz yoksa tebligat yurt dışına gönderilebilir; bu sürecin nasıl işlediği [yurt dışına tebligat](/yayinlar/yurt-disina-tebligat-nasil-yapilir) yazısında anlatılıyor. Ödeme emrine itiraz süresi tebliğden başlar.
 
-Yazarın önerisi, yöneticiye ulaşabileceği bir adres ve iletişim bilgisi bırakmanız, işletme projesini ve kurul kararlarını her yıl istemeniz ve aidatı banka talimatıyla ödemenizdir. Türkiye’de bir yakınınıza ya da avukata vekâletname verdiyseniz yönetimle yazışmaları ve olası bir takibi o kişi izleyebilir. Dairenizi kiraya verdiyseniz kira sözleşmesinde aidatı kimin ödeyeceğini açıkça yazmak, KMK m. 22’deki mahsup kuralı nedeniyle sonradan çıkacak hesap tartışmasını azaltır.
+Önerim, yöneticiye ulaşabileceği bir adres ve iletişim bilgisi bırakmanız, işletme projesini ve kurul kararlarını her yıl istemeniz ve aidatı banka talimatıyla ödemenizdir. Türkiye’de bir yakınınıza ya da avukata vekâletname verdiyseniz yönetimle yazışmaları ve olası bir takibi o kişi izleyebilir. Dairenizi kiraya verdiyseniz kira sözleşmesinde aidatı kimin ödeyeceğini açıkça yazmak, KMK m. 22’deki mahsup kuralı nedeniyle sonradan çıkacak hesap tartışmasını azaltır.
 
 ## Sık sorulan sorular
 

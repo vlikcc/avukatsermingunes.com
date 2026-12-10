@@ -53,7 +53,7 @@ De derde weg naar meerderjarigheid vóór 18 is de meerderjarigverklaring door d
 
 De meerderjarigheid van een Turkse staatsburger wordt beheerst door Turks recht, omdat rechtsbevoegdheid en handelingsbekwaamheid onder het nationale recht vallen (artikel 9 lid 1 MÖHUK, wet nr. 5718). Meerderjarigheid die volgens het nationale recht is verkregen, eindigt niet door een wisseling van nationaliteit (artikel 9 lid 3 MÖHUK). Wie later afstand doet van de Turkse nationaliteit, behoudt de volgens Turks recht verkregen meerderjarigheid.
 
-In de praktijk betekent dat: is een jongere in Nederland erfgenaam in Turkije of staat hij in het Turkse kadaster, dan regelt hij vanaf 18 zelf volmachten, kadaster- en erfeniszaken, of geeft hij zelf een volmacht. Of een volmacht die een ouder vóór de achttiende verjaardag namens het kind heeft gegeven daarna nog bruikbaar is, regelt de wet niet uitdrukkelijk; naar het oordeel van de auteur is het voor nieuwe handelingen het veiligst als de jongere zelf een volmacht geeft. Over volmachten: [Huis in Turkije verkopen met volmacht](/nl/publicaties/huis-in-turkije-verkopen-volmacht).
+In de praktijk betekent dat: is een jongere in Nederland erfgenaam in Turkije of staat hij in het Turkse kadaster, dan regelt hij vanaf 18 zelf volmachten, kadaster- en erfeniszaken, of geeft hij zelf een volmacht. Of een volmacht die een ouder vóór de achttiende verjaardag namens het kind heeft gegeven daarna nog bruikbaar is, regelt de wet niet uitdrukkelijk; naar mijn oordeel is het voor nieuwe handelingen het veiligst als de jongere zelf een volmacht geeft. Over volmachten: [Huis in Turkije verkopen met volmacht](/nl/publicaties/huis-in-turkije-verkopen-volmacht).
 
 ## Veelgestelde vragen
 

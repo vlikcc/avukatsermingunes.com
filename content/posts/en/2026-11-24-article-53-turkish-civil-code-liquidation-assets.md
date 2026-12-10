@@ -51,7 +51,7 @@ If the law and the founding document are silent, Articles 634–636 TMK apply by
 - Ordinary liquidation covers finishing pending business, paying debts, collecting receivables and, where necessary, selling assets (Art. 635).
 - If the assets do not cover the debts, the civil court of peace liquidates under the bankruptcy rules (Art. 636).
 
-These rules were written for heirs and estates. The law does not spell out how they are adapted to an association; for example, the wording does not say who, in an association, holds the right of complaint that Article 634(4) gives to heirs. There is no express statutory rule on this and no binding court decision verified for this post; the reasoning's word "by analogy" leaves the adaptation to the judge. This is the author's assessment, and how a court will adapt the rules in a given case is not certain.
+These rules were written for heirs and estates. The law does not spell out how they are adapted to an association; for example, the wording does not say who, in an association, holds the right of complaint that Article 634(4) gives to heirs. There is no express statutory rule on this and no binding court decision verified for this post; the reasoning's word "by analogy" leaves the adaptation to the judge. This is my own assessment, and how a court will adapt the rules in a given case is not certain.
 
 For the limited continuation of personality during liquidation, see the post on [Article 52 TMK](/en/publications/legislation/article-52-turkish-civil-code-dissolved-association-liquidation); for who receives the remaining assets, see the post on [Article 54 TMK](/en/publications/legislation/article-54-turkish-civil-code-assets-after-dissolution).
 

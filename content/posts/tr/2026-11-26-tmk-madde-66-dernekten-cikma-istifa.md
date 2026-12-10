@@ -37,7 +37,7 @@ Madde, Anayasa m. 33/2'deki “Hiç kimse bir derneğe üye olmaya ve dernekte �
 
 5253 sayılı Dernekler Kanunu m. 4/1-c, üyelikten çıkmanın şart ve şekillerinin tüzükte gösterilmesini zorunlu tutar. TMK m. 66 ise çıkmayı yalnızca yazılı bildirime bağlar.
 
-> Bu konu tartışmalıdır. Tüzüğün çıkmaya yazılı bildirim dışında ek koşullar bağlayıp bağlayamayacağı kanunda açıkça düzenlenmemiştir ve bu yazı için bağlayıcı bir yargı kararı doğrulanamamıştır. Yazarın değerlendirmesine göre, m. 66'daki “Hiç kimse, dernekte üye kalmaya zorlanamaz.” kuralı karşısında çıkmayı fiilen engelleyen bir tüzük koşulu uygulanamaz; bu bir görüştür. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+> Bu konu tartışmalıdır. Tüzüğün çıkmaya yazılı bildirim dışında ek koşullar bağlayıp bağlayamayacağı kanunda açıkça düzenlenmemiştir ve bu yazı için bağlayıcı bir yargı kararı doğrulanamamıştır. Bence, m. 66'daki “Hiç kimse, dernekte üye kalmaya zorlanamaz.” kuralı karşısında çıkmayı fiilen engelleyen bir tüzük koşulu uygulanamaz; bu bir görüştür. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 ### Çıkmanın sonuçları
 

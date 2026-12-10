@@ -69,7 +69,7 @@ A common situation is that a detail in a German or Dutch document does not match
 
 Article 36(1)(a) of Law No. 5490 points to the court of the residence address. The law does not expressly say which Turkish court has territorial jurisdiction if your residence is only abroad. I do not cite a verified court decision on this; it should be assessed for the specific case before filing. For dates of birth see [changing your date of birth in Turkey](/en/publications/change-date-of-birth-turkey-court-case).
 
-You can have the case filed by a lawyer in Türkiye. A representative may not bring cases concerning strictly personal rights unless the power of attorney expressly covers them (HMK Article 74). In the author's assessment, because it can be argued whether a registry correction falls into this category, it is prudent to name this case expressly in the power of attorney.
+You can have the case filed by a lawyer in Türkiye. A representative may not bring cases concerning strictly personal rights unless the power of attorney expressly covers them (HMK Article 74). I think that because it can be argued whether a registry correction falls into this category, it is prudent to name this case expressly in the power of attorney.
 
 ## Frequently asked questions
 

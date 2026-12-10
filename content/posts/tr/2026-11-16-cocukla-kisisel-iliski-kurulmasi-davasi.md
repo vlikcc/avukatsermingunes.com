@@ -43,7 +43,7 @@ Hukuk Muhakemeleri Kanununa göre istinaf ve temyiz kural olarak kararın icras�
 
 Tedbir kararları için durum farklıdır. 5395 sayılı Kanun, müdürlüğün yerine getireceği kararları “ilam veya tedbir kararları” olarak sayar (m. 41/A). Dava sürerken kurulan geçici kişisel ilişki bu nedenle kesinleşme beklemeden uygulanır.
 
-Hüküm ile kesinleşme arasındaki dönem ise kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır: Kanunda açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur; aşağıdaki değerlendirme yazarın görüşüdür. Bu dönemde boşluk kalmaması için, dava sırasında kurulan tedbiren kişisel ilişkinin hüküm kesinleşinceye kadar sürdüğünün kararda açıkça belirtilmesini istemek yararlıdır. Mahkemenin buna nasıl karar vereceği somut dosyaya bağlıdır.
+Hüküm ile kesinleşme arasındaki dönem ise kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır: Kanunda açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur; aşağıda kendi görüşümü yazıyorum. Bu dönemde boşluk kalmaması için, dava sırasında kurulan tedbiren kişisel ilişkinin hüküm kesinleşinceye kadar sürdüğünün kararda açıkça belirtilmesini istemek yararlıdır. Mahkemenin buna nasıl karar vereceği somut dosyaya bağlıdır.
 
 ## Karar uygulanmazsa: adli destek ve mağdur hizmetleri müdürlüğü
 

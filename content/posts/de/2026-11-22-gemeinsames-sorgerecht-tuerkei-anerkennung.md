@@ -65,9 +65,9 @@ Enthält das deutsche Urteil keine Sorgerechtsregelung, gibt es insoweit auch ni
 
 Auch bei Kindesentführungen spielt das gemeinsame Sorgerecht eine Rolle. Ein ausländisches Gericht hatte das gemeinsame Sorgerecht angeordnet und das Aufenthaltsbestimmungsrecht allein der Mutter übertragen; die Mutter zog mit dem Kind in die Türkei. Der Kassationshof sah unter den Umständen dieses Falls kein widerrechtliches Verbringen oder Zurückhalten (**Yargıtay 2. HD, E. 2018/7114, K. 2018/13831, 29.11.2018**). Mehr dazu unter [Kindesentführung in die Türkei](/de/publikationen/kindesentfuehrung-tuerkei-rueckfuehrung-hkue).
 
-## Einschätzung der Autorin
+## Meine Einschätzung
 
-Dieser Abschnitt gibt weder Gesetz noch gefestigte Rechtsprechung wieder, sondern die Einschätzung der Autorin. Nach den hier genannten Urteilen steht das gemeinsame Sorgerecht dort auf der sichersten Grundlage, wo sich die Eltern einig sind; auch das Urteil 2017/13800 hebt hervor, dass die Eltern nicht stritten. Wenn Sie das gemeinsame Sorgerecht anstreben, sollte das Protokoll klar regeln, wo das Kind lebt, wie der Umgang mit dem anderen Elternteil aussieht, wer Unterhalt zahlt und welche Entscheidungen (Schule, Gesundheit, Auslandsreisen) gemeinsam getroffen werden. Weitere Themen finden Sie unter [Familienrecht](/de/rechtsgebiete/familienrecht).
+Dieser Abschnitt gibt weder Gesetz noch gefestigte Rechtsprechung wieder, sondern meine eigene Einschätzung. Nach den hier genannten Urteilen steht das gemeinsame Sorgerecht dort auf der sichersten Grundlage, wo sich die Eltern einig sind; auch das Urteil 2017/13800 hebt hervor, dass die Eltern nicht stritten. Wenn Sie das gemeinsame Sorgerecht anstreben, sollte das Protokoll klar regeln, wo das Kind lebt, wie der Umgang mit dem anderen Elternteil aussieht, wer Unterhalt zahlt und welche Entscheidungen (Schule, Gesundheit, Auslandsreisen) gemeinsam getroffen werden. Weitere Themen finden Sie unter [Familienrecht](/de/rechtsgebiete/familienrecht).
 
 ## Häufige Fragen
 

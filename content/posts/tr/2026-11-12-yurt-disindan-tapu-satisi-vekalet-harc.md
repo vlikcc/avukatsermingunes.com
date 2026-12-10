@@ -68,7 +68,7 @@ Matrah, 4/12/2025 tarihli ve 7566 sayılı Kanunla yeniden yazıldı ve 19/12/20
 
 Kanun, Cumhurbaşkanına bu oranı bir katına kadar artırma ve onda birine kadar indirme yetkisi verir (tarife I/20-a). Kasım 2026 itibarıyla UYAP Mevzuat’taki güncel metinde oran binde 20’dir. Tapu müdürlüğünün döner sermaye hizmet bedeli harçtan ayrıdır ve her yıl belirlenir; tutarını işlemden önce tapu müdürlüğünden öğrenin.
 
-Tapu harcını kim öder? Kanuna göre satışta harç her iki taraftan ayrı ayrı alınır. Tarafların aralarında harcı farklı paylaşması uygulamada görülür. Yazarın değerlendirmesine göre bu iç anlaşma, kanunun her iki tarafı da harçla yükümlü tutmasını değiştirmez.
+Tapu harcını kim öder? Kanuna göre satışta harç her iki taraftan ayrı ayrı alınır. Tarafların aralarında harcı farklı paylaşması uygulamada görülür. Değerlendirmeme göre bu iç anlaşma, kanunun her iki tarafı da harçla yükümlü tutmasını değiştirmez.
 
 ## Satıştan önce kontrol edilecek engeller
 
@@ -93,7 +93,7 @@ Satışta satıcı ve alıcı ayrı ayrı binde 20, yani yüzde 2 öder; toplam 
 
 ### Vekilin yaptığı satışı nasıl engellerim?
 
-Vekâleti her zaman azledebilirsiniz (TBK m. 512). Tapu müdürlüğüne gelen azil belgesi alındığı saat ve dakikayla aziller siciline kaydedilir (Tapu Sicili Tüzüğü m. 77) ve tapu birimleri imzadan önce azil durumunu kontrol eder (Yönetmelik m. 7/2). Yazarın değerlendirmesi: Azli konsoloslukta yaptırıp vekile de bildirmek, azlin hem tapuya hem vekile ulaşmasını sağlar.
+Vekâleti her zaman azledebilirsiniz (TBK m. 512). Tapu müdürlüğüne gelen azil belgesi alındığı saat ve dakikayla aziller siciline kaydedilir (Tapu Sicili Tüzüğü m. 77) ve tapu birimleri imzadan önce azil durumunu kontrol eder (Yönetmelik m. 7/2). Kanaatimce azli konsoloslukta yaptırıp vekile de bildirmek, azlin hem tapuya hem vekile ulaşmasını sağlar.
 
 ## Kaynaklar
 

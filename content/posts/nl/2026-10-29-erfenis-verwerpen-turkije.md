@@ -15,7 +15,7 @@ Een erfenis in Turkije verwerpen (mirasın reddi) doet u met een mondelinge of s
 
 Zowel wettelijke als benoemde erfgenamen kunnen de erfenis verwerpen (artikel 605 lid 1 TBW). Wie verwerpt, krijgt geen rechten op de nalatenschap en is in beginsel ook niet aansprakelijk voor de schulden van de erflater.
 
-Artikel 605 lid 2 TBW bevat een vermoeden: was de insolventie van de erflater op het moment van overlijden duidelijk of officieel vastgesteld, dan wordt de erfenis geacht te zijn verworpen. Hoe u dit in een concreet geval inroept en bewijst, hangt af van de omstandigheden. Ga er niet van uit dat dit gevolg bij elke schuldenlast vanzelf intreedt. Bij twijfel is een uitdrukkelijke verwerping binnen de termijn de veiligere weg (beoordeling van de auteur).
+Artikel 605 lid 2 TBW bevat een vermoeden: was de insolventie van de erflater op het moment van overlijden duidelijk of officieel vastgesteld, dan wordt de erfenis geacht te zijn verworpen. Hoe u dit in een concreet geval inroept en bewijst, hangt af van de omstandigheden. Ga er niet van uit dat dit gevolg bij elke schuldenlast vanzelf intreedt. Bij twijfel is een uitdrukkelijke verwerping binnen de termijn naar mijn mening de veiligere weg.
 
 ## Termijn voor verwerping: drie maanden
 
@@ -66,7 +66,7 @@ Weet u niet of de nalatenschap meer schulden dan bezittingen heeft, dan kunt u a
 
 ## Verwerpen vanuit Nederland of Duitsland
 
-**Via een gemachtigde.** U kunt overwegen de verwerping door een gemachtigde te laten verklaren, zodat u niet naar Turkije hoeft te reizen. Artikel 609 TBW en artikel 74 van het Turkse Wetboek van Burgerlijke Rechtsvordering nr. 6100 (HMK) noemen geen bijzondere volmacht voor verwerping. Omdat verwerping uw positie als erfgenaam rechtstreeks raakt, is het toch raadzaam de bevoegdheid om de erfenis te verwerpen uitdrukkelijk in de volmacht op te nemen (beoordeling van de auteur).
+**Via een gemachtigde.** U kunt overwegen de verwerping door een gemachtigde te laten verklaren, zodat u niet naar Turkije hoeft te reizen. Artikel 609 TBW en artikel 74 van het Turkse Wetboek van Burgerlijke Rechtsvordering nr. 6100 (HMK) noemen geen bijzondere volmacht voor verwerping. Omdat verwerping uw positie als erfgenaam rechtstreeks raakt, raad ik toch aan de bevoegdheid om de erfenis te verwerpen uitdrukkelijk in de volmacht op te nemen.
 
 **In uw woonland kan een aparte verwerping nodig zijn.** Een verwerping in Turkije vervangt geen procedure in Nederland of Duitsland. Naar Duits recht bedraagt de termijn voor verwerping (Erbausschlagung) bijvoorbeeld in beginsel zes weken, en zes maanden als de laatste woonplaats van de erflater alleen in het buitenland lag of de erfgenaam bij het begin van de termijn in het buitenland verblijft (§ 1944 van het Duitse Burgerlijk Wetboek, BGB). De verklaring wordt daar afgelegd bij het Nachlassgericht (§ 1945 BGB). Ook het Nederlandse recht heeft eigen regels. Dit is alleen een algemeen kader: met concrete vragen over Nederlands of Duits recht kunt u het best terecht bij een advocaat, notaris of rechtbank die in dat land bevoegd is.
 
@@ -88,7 +88,7 @@ Wie niet tijdig verwerpt, verkrijgt de erfenis (artikel 610 lid 1 TBW). Bij gewi
 
 ### Geldt een verwerping in Nederland of Duitsland ook voor de nalatenschap in Turkije?
 
-Het antwoord hangt af van het Turkse en het buitenlandse recht samen, en de wet regelt dit niet uitdrukkelijk. Omdat op onroerend goed in Turkije Turks recht van toepassing is (artikel 20 lid 1 MÖHUK), is het de veiligere weg om ook de Turkse verwerpingsregels na te leven (beoordeling van de auteur).
+Het antwoord hangt af van het Turkse en het buitenlandse recht samen, en de wet regelt dit niet uitdrukkelijk. Omdat op onroerend goed in Turkije Turks recht van toepassing is (artikel 20 lid 1 MÖHUK), is het volgens mij de veiligere weg om ook de Turkse verwerpingsregels na te leven.
 
 ## Bronnen
 

@@ -57,7 +57,7 @@ If the deed provides for a supervisory board, that board can carry out the inter
 
 ## Practical points for founders living abroad
 
-If you live in Germany, the Netherlands or elsewhere in Europe, you can sit on the board, but together with other members living abroad you must stay in the minority. Neither the Law nor the Regulation defines "resident in Turkey", and the text does not make clear how the requirement applies to someone who lives in both countries. Fixing an odd number of members in the deed, with a majority living in Turkey, makes it easier to keep meeting the requirement when someone leaves; this is the author's assessment. On the contents of the deed, see [Article 106 TMK](/en/publications/legislation/article-106-tmk-foundation-deed-contents); on the personal liability of members of an organ, see [Article 50 TMK](/en/publications/legislation/article-50-tmk-organs-liability-legal-persons).
+If you live in Germany, the Netherlands or elsewhere in Europe, you can sit on the board, but together with other members living abroad you must stay in the minority. Neither the Law nor the Regulation defines "resident in Turkey", and the text does not make clear how the requirement applies to someone who lives in both countries. I think fixing an odd number of members in the deed, with a majority living in Turkey, makes it easier to keep meeting the requirement when someone leaves. On the contents of the deed, see [Article 106 TMK](/en/publications/legislation/article-106-tmk-foundation-deed-contents); on the personal liability of members of an organ, see [Article 50 TMK](/en/publications/legislation/article-50-tmk-organs-liability-legal-persons).
 
 ## Frequently asked questions
 

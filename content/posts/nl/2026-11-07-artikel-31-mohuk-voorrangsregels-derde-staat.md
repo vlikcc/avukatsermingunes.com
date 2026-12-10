@@ -40,7 +40,7 @@ Wat een voorrangsregel is en dat Turkse voorrangsregels altijd worden toegepast,
 - De overeenkomst is nauw verbonden met die staat.
 - De rechter weegt doel, aard, inhoud en gevolgen van de regel en beslist of hij er gevolg aan geeft.
 
-De wet definieert het begrip „derde staat” niet en zegt ook niet wat „gevolg geven” naast rechtstreekse toepassing kan inhouden. Over beide punten bestaat discussie; er is geen uitdrukkelijke wettelijke bepaling en geen bindende rechterlijke uitspraak. Naar het oordeel van de auteur is een derde staat een andere staat dan die waarvan het recht de overeenkomst beheerst, en een andere dan Turkije.
+De wet definieert het begrip „derde staat” niet en zegt ook niet wat „gevolg geven” naast rechtstreekse toepassing kan inhouden. Over beide punten bestaat discussie; er is geen uitdrukkelijke wettelijke bepaling en geen bindende rechterlijke uitspraak. Ik lees het begrip derde staat zo: een andere staat dan die waarvan het recht de overeenkomst beheerst, en een andere dan Turkije.
 
 Artikel 31 zegt „kan gevolg worden gegeven”, terwijl volgens artikel 6 de Turkse regel „wordt toegepast”.
 

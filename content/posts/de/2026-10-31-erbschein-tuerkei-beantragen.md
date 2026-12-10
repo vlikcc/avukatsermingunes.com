@@ -53,7 +53,7 @@ Die Erteilung eines Erbscheins ist eine Angelegenheit der freiwilligen Gerichtsb
 
 **Örtliche Zuständigkeit.** Nach Art. 384 HMK ist, soweit nichts anderes bestimmt ist, das Gericht am Wohnort des Antragstellers oder eines Beteiligten zuständig. Wohnt ein Miterbe in der Türkei, kann der Antrag dort gestellt werden.
 
-Wohnen alle Erben im Ausland, regelt das Gesetz die Zuständigkeit nicht ausdrücklich. Art. 43 MÖHUK weist Erbschaftsklagen dem Gericht am letzten türkischen Wohnsitz des Erblassers zu, hilfsweise dem Gericht am Ort der Nachlassgegenstände. Ob das auch für einen Erbscheinsantrag gilt, der keine Klage ist, ist umstritten. Das ist eine Einschätzung der Verfasserin; wie das Gericht im Einzelfall über die Zuständigkeit entscheidet, lässt sich nicht sicher sagen.
+Wohnen alle Erben im Ausland, regelt das Gesetz die Zuständigkeit nicht ausdrücklich. Art. 43 MÖHUK weist Erbschaftsklagen dem Gericht am letzten türkischen Wohnsitz des Erblassers zu, hilfsweise dem Gericht am Ort der Nachlassgegenstände. Ob das auch für einen Erbscheinsantrag gilt, der keine Klage ist, ist umstritten. Das ist meine Einschätzung; wie das Gericht im Einzelfall über die Zuständigkeit entscheidet, lässt sich nicht sicher sagen.
 
 **Antrag über einen Bevollmächtigten.** Sie müssen dafür nicht in die Türkei reisen, sondern können einem Anwalt in der Türkei eine Vollmacht erteilen. Wie die Vollmacht in Deutschland errichtet wird, erklärt der Beitrag [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
 
@@ -61,7 +61,7 @@ Wohnen alle Erben im Ausland, regelt das Gesetz die Zuständigkeit nicht ausdrü
 
 ## Kann man den deutschen Erbschein in der Türkei verwenden?
 
-In Deutschland erteilt das Nachlassgericht den Erbschein (§ 2353 BGB). Ob er in der Türkei, etwa beim Grundbuchamt, unmittelbar verwendet werden kann oder zuerst anerkannt werden muss, behandelt dieser Beitrag nicht abschließend. Art. 50 ff. MÖHUK regeln die Vollstreckbarerklärung und Anerkennung ausländischer Gerichtsentscheidungen; ob ein in der freiwilligen Gerichtsbarkeit erteilter Erbschein darunter fällt, ist umstritten und im Gesetz nicht ausdrücklich geregelt. Nach Einschätzung der Verfasserin ist ein türkischer Erbschein für Vorgänge in der Türkei der berechenbarere Weg. Welche Nachweise Sie in Deutschland benötigen, richtet sich nach deutschem Recht; dazu wenden Sie sich bitte an einen in Deutschland zugelassenen Rechtsanwalt oder an das Nachlassgericht.
+In Deutschland erteilt das Nachlassgericht den Erbschein (§ 2353 BGB). Ob er in der Türkei, etwa beim Grundbuchamt, unmittelbar verwendet werden kann oder zuerst anerkannt werden muss, behandelt dieser Beitrag nicht abschließend. Art. 50 ff. MÖHUK regeln die Vollstreckbarerklärung und Anerkennung ausländischer Gerichtsentscheidungen; ob ein in der freiwilligen Gerichtsbarkeit erteilter Erbschein darunter fällt, ist umstritten und im Gesetz nicht ausdrücklich geregelt. Meines Erachtens ist ein türkischer Erbschein für Vorgänge in der Türkei der berechenbarere Weg. Welche Nachweise Sie in Deutschland benötigen, richtet sich nach deutschem Recht; dazu wenden Sie sich bitte an einen in Deutschland zugelassenen Rechtsanwalt oder an das Nachlassgericht.
 
 Wenn Sie überlegen, das Erbe auszuschlagen: Die Frist beträgt drei Monate und beginnt für gesetzliche Erben grundsätzlich mit Kenntnis vom Tod des Erblassers (Art. 606 TMK). Mehr dazu im Beitrag [Erbausschlagung in der Türkei](/de/publikationen/erbausschlagung-tuerkei) und allgemein auf der Seite [Erbrecht](/de/rechtsgebiete/erbrecht).
 

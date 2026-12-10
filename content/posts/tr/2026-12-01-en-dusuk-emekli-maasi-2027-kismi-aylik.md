@@ -62,7 +62,7 @@ Kanunun açık hükmü bu aylıklarda 23.552 TL tabanın uygulanmayacağıdır (
 
 3201 sayılı Kanunun 9. maddesine göre sözleşme uygulanarak kısmi aylık bağlanmış olanlar, yurt dışı sürelerini borçlanıp borcun tamamını öderse kısmi aylık, ödeme tarihini izleyen aybaşından itibaren tam aylığa çevrilir. Borç, yabancı kurumun gönderdiği hizmet cetvelindeki tam aylığa yeterli gün sayısına göre hesaplanır. Borçlanmanın şartları ve tutarı için: [Yurt dışı borçlanması: şartlar, başvuru ve emeklilik](/yayinlar/yurt-disi-borclanmasi-sartlar-basvuru-emeklilik).
 
-Yazarın değerlendirmesi: Tam aylığa çevrilen aylık artık “sözleşme gereğince bağlanan kısmi aylık” olmadığı için ek 19. maddedeki istisnanın dışına çıkar ve taban bu aylığa da uygulanır. Kanun bunu ayrıca yazmaz; sonuç iki maddenin birlikte okunmasından çıkar. Borçlanmanın maliyetini bu farkla karşılaştırmak kişiye özgü bir hesaptır.
+Ben bu hükümleri şöyle okuyorum: Tam aylığa çevrilen aylık artık “sözleşme gereğince bağlanan kısmi aylık” olmadığı için ek 19. maddedeki istisnanın dışına çıkar ve taban bu aylığa da uygulanır. Kanun bunu ayrıca yazmaz; sonuç iki maddenin birlikte okunmasından çıkar. Borçlanmanın maliyetini bu farkla karşılaştırmak kişiye özgü bir hesaptır.
 
 ## Emeklilik yaşı ve kademeli emeklilik değişti mi?
 

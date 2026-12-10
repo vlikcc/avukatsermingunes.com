@@ -59,7 +59,7 @@ To inherit, a person must be alive and capable of inheriting when the deceased d
 
 Suppose a mother and her married son, who has children of his own, die in the same accident. If the son outlived his mother, he first inherits from her. Her share then forms part of his estate and passes to his wife and children; the wife takes one quarter alongside descendants (Article 499(1) TMK). If the son died before his mother, or both are deemed to have died together, he does not inherit from her. His share of her estate goes to his descendants (Article 495(3)), and his wife receives nothing from her mother-in-law's estate, not even indirectly. If the son had no children, the mother's estate goes to her other heirs.
 
-Article 495(3) TMK speaks of descendants taking the place of children who "died before the deceased". The Code has no express rule for a child deemed to have died at the same time. In the author's assessment, the descendants take that child's place as well, because the child was not alive when the estate opened (Article 580(1)); a court may take a different view in a particular case.
+Article 495(3) TMK speaks of descendants taking the place of children who "died before the deceased". The Code has no express rule for a child deemed to have died at the same time. In my view, the descendants take that child's place as well, because the child was not alive when the estate opened (Article 580(1)); a court may take a different view in a particular case.
 
 The same logic applies to legacies: to receive a legacy, the beneficiary must be alive when the testator dies (Article 581(1)). A beneficiary deemed to have died together with the testator does not meet this condition.
 
@@ -67,7 +67,7 @@ The same logic applies to legacies: to receive a legacy, the beneficiary must be
 
 ### An accident abroad
 
-When a Turkish citizen dies abroad, the death is entered in the Turkish civil registry through the consulate or embassy, which must report it within ten days of learning of it (Article 31(1) of the Civil Registry Services Act No. 5490). The evidence on the order of death, however, is usually in the country where the accident happened: hospital files, rescue service reports, police or prosecution files. For a Turkish court to treat foreign public documents as official, they need certification (Article 224 HMK; apostille) and a translation (Article 223 HMK). It is easier to request these documents soon after the accident than to track them down later; this is the author's suggestion.
+When a Turkish citizen dies abroad, the death is entered in the Turkish civil registry through the consulate or embassy, which must report it within ten days of learning of it (Article 31(1) of the Civil Registry Services Act No. 5490). The evidence on the order of death, however, is usually in the country where the accident happened: hospital files, rescue service reports, police or prosecution files. For a Turkish court to treat foreign public documents as official, they need certification (Article 224 HMK; apostille) and a translation (Article 223 HMK). I suggest requesting these documents soon after the accident, as that is easier than tracking them down later.
 
 ### Which law applies
 

@@ -34,7 +34,7 @@ The Code does not list who may apply. The court can also act of its own motion, 
 
 In urgent cases the court may, before appointing a guardian, provisionally withdraw the person’s capacity and appoint a representative (Art. 420). Once final, the restriction is published at the person’s domicile and at their place of civil registration; it does not affect third parties acting in good faith before publication (Art. 410).
 
-**If the parent lives abroad.** This is a disputed point. For a Turkish citizen without a domicile in Turkey there is no express statutory rule and no binding court decision; in the author’s view jurisdiction is determined under Art. 41 MÖHUK. The applicable law is a separate question: [Article 10 MÖHUK – guardianship and restriction](/en/publications/legislation/article-10-mohuk-guardianship-turkey).
+**If the parent lives abroad.** This is a disputed point. For a Turkish citizen without a domicile in Turkey there is no express statutory rule and no binding court decision; in my view jurisdiction is determined under Art. 41 MÖHUK. The applicable law is a separate question: [Article 10 MÖHUK – guardianship and restriction](/en/publications/legislation/article-10-mohuk-guardianship-turkey).
 
 ## Who is appointed guardian?
 
@@ -50,7 +50,7 @@ No provision excludes people who live abroad; residence is not among the disqual
 
 The guardian draws up an inventory of assets (Art. 438), reports and accounts to the guardianship authority at set intervals (Art. 464) and assists the person in all personal matters (Art. 447). That is hard to do from abroad.
 
-No binding Court of Cassation (Yargıtay) decision was found on how much weight residence abroad carries in choosing a guardian; the following two points are the author’s assessment. If a sibling lives in Turkey, the court can be expected to prefer them under Art. 414. If you still want a role, you can propose, with your consent, that more than one guardian be appointed (Art. 413(2)).
+No binding Court of Cassation (Yargıtay) decision was found on how much weight residence abroad carries in choosing a guardian; the following two points are my own assessment. If a sibling lives in Turkey, the court can be expected to prefer them under Art. 414. If you still want a role, you can propose, with your consent, that more than one guardian be appointed (Art. 413(2)).
 
 ## Acts that need the court’s consent
 
@@ -85,7 +85,7 @@ Restriction is not always necessary:
 - A **curator (kayyım)** is appointed for specific matters or to manage assets (Art. 403(2)) and does not affect the person’s capacity (Art. 458(1)). If an adult cannot handle an urgent matter because of illness or absence, a representative curator is appointed (Art. 426(1)); if they cannot manage their assets but there is no sufficient ground for restriction, a management curator (Art. 427(2)).
 - A **legal adviser (yasal danışman)** is appointed where there is no sufficient ground for restriction but the person needs protection. For the acts listed in Art. 429, such as bringing proceedings, buying or selling real property, loans, gifts and guarantees, the adviser’s opinion is obtained.
 
-A power of attorney from your parent may look like a solution. Unless the contract or the nature of the matter indicates otherwise, however, a mandate ends automatically when the principal loses capacity (Turkish Code of Obligations No. 6098, TBK Art. 513(1)). In the author’s view, a power of attorney therefore does not replace the appointment of a guardian once capacity is lost.
+A power of attorney from your parent may look like a solution. Unless the contract or the nature of the matter indicates otherwise, however, a mandate ends automatically when the principal loses capacity (Turkish Code of Obligations No. 6098, TBK Art. 513(1)). I therefore do not think a power of attorney replaces the appointment of a guardian once capacity is lost.
 
 ## Frequently asked questions
 

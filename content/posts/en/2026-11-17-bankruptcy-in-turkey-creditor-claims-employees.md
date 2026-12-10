@@ -82,7 +82,7 @@ The Wage Guarantee Fund also applies in a concordat: the application needs the d
 
 ## Creditors and former employees living abroad
 
-A buyer or supplier in Germany, or a former employee who worked in Turkey and now lives abroad, files the claim with the bankruptcy office in Turkey in the same way. The law allows the filing period to be extended for creditors living very far away or abroad (Article 219 İİK). It only says the period “may” be extended. In the author's assessment the period does not extend by itself, so treat the one-month period in the notice as the deadline.
+A buyer or supplier in Germany, or a former employee who worked in Turkey and now lives abroad, files the claim with the bankruptcy office in Turkey in the same way. The law allows the filing period to be extended for creditors living very far away or abroad (Article 219 İİK). It only says the period “may” be extended. In my view the period does not extend by itself, so treat the one-month period in the notice as the deadline.
 
 If a lawyer in Turkey is to file the claim for you, you can grant a power of attorney at a Turkish consulate; one made before a foreign notary needs an apostille and a Turkish translation. More on this: [Article 30 MÖHUK – power of attorney](/en/publications/legislation/article-30-mohuk-power-of-attorney-agency). Give an address for service so that decisions reach you (Article 223(3)).
 

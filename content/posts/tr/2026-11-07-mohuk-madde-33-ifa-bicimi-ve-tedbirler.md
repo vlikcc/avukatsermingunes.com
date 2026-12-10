@@ -27,7 +27,7 @@ Tasarı gerekçesine göre madde eski Kanunda bulunmayan yeni bir hükümdür. �
 
 Maddenin anahtar kelimesi “dikkate alınır”dır. Sözleşmeye uygulanacak hukuk MÖHUK m. 24 ve devamına göre belirlenir ve değişmez; hâkim bu hukuku uygularken ifa yerindeki kuralları göz önünde bulundurur. Kanun, ifa yeri hukukunun hangi ölçüde dikkate alınacağına dair bir ölçüt vermez; bu somut olayda hâkimin değerlendirmesine kalır.
 
-Kapsamda iki grup vardır: ifa sırasında yapılan fiil ve işlemler (gerekçeye göre ifanın yapılış biçimi, malların denetim ve gözetimi) ve malların korunmasına ilişkin tedbirler. Kanun örnek vermez. Yazarın değerlendirmesine göre teslimin yapılabileceği günler ve saatler, malın teslim alınırken muayene edilme usulü ya da teslim alınmayan malın depolanması bu kapsamda düşünülebilir.
+Kapsamda iki grup vardır: ifa sırasında yapılan fiil ve işlemler (gerekçeye göre ifanın yapılış biçimi, malların denetim ve gözetimi) ve malların korunmasına ilişkin tedbirler. Kanun örnek vermez. Bana göre teslimin yapılabileceği günler ve saatler, malın teslim alınırken muayene edilme usulü ya da teslim alınmayan malın depolanması bu kapsamda düşünülebilir.
 
 Madde, MÖHUK m. 31’den farklıdır: m. 31, sözleşmeyle sıkı ilişkili üçüncü bir devletin doğrudan uygulanan kurallarına etki tanınmasını düzenler; m. 33 ise yalnızca ifanın pratik yönleriyle ilgilidir.
 

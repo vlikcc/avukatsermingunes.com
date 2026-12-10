@@ -95,7 +95,7 @@ Tasarrufun, iptal sebebinin ve hak sahibi olunduğunun öğrenilmesinden itibare
 
 ### Türk konsolosluğunda vasiyetname yapılır mı?
 
-Noterlik Kanunu m. 191 ve 193’e göre yurt dışında noterlik işlerini konsoloslar görür; yazarın bu hükümlerden çıkardığı sonuca göre resmî vasiyetname konsoloslukta da yapılabilir; kanunda bunu açıkça söyleyen ayrı bir hüküm yoktur. Uygulamayı bağlı olduğunuz konsolosluktan öğrenin.
+Noterlik Kanunu m. 191 ve 193’e göre yurt dışında noterlik işlerini konsoloslar görür; ben bu hükümlerden, resmî vasiyetnamenin konsoloslukta da yapılabileceği sonucunu çıkarıyorum; kanunda bunu açıkça söyleyen ayrı bir hüküm yoktur. Uygulamayı bağlı olduğunuz konsolosluktan öğrenin.
 
 ## Kaynaklar
 

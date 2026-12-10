@@ -79,7 +79,7 @@ Wat dit betekent:
 
 De wet kent twee uitzonderingen. Art. 12 lid 3 geldt niet voor percelen met een stichtingsaantekening over icareteyn of mukataa (aanvullend art. 1 lid 2). Ook voor het herstel van meet-, begrenzings- en rekenfouten op grond van art. 41 geldt de termijn van tien jaar niet (art. 41, laatste lid). Volgens art. 41 lid 1, gewijzigd bij Wet nr. 7579, wordt zo'n herstel aan de eigenaren betekend en wordt het onherroepelijk als niet binnen dertig dagen een zaak wordt aangespannen bij het vredegerecht (sulh hukuk mahkemesi).
 
-Of na tien jaar de Staat aansprakelijk kan worden gesteld, is een aparte vraag. Art. 1007 van het Turkse Burgerlijk Wetboek nr. 4721 (TMK) maakt de Staat aansprakelijk voor alle schade door het bijhouden van het kadaster; wanneer een verlies door een kadastrale vaststelling daaronder valt, regelt de wet niet uitdrukkelijk. Deze vraag is omstreden, en dit artikel steunt hiervoor niet op een gecontroleerde rechterlijke uitspraak. Naar het oordeel van de auteur moet dit per zaak worden onderzocht; hoe een rechter beslist, staat niet vast.
+Of na tien jaar de Staat aansprakelijk kan worden gesteld, is een aparte vraag. Art. 1007 van het Turkse Burgerlijk Wetboek nr. 4721 (TMK) maakt de Staat aansprakelijk voor alle schade door het bijhouden van het kadaster; wanneer een verlies door een kadastrale vaststelling daaronder valt, regelt de wet niet uitdrukkelijk. Deze vraag is omstreden, en dit artikel steunt hiervoor niet op een gecontroleerde rechterlijke uitspraak. Naar mijn oordeel moet dit per zaak worden onderzocht; hoe een rechter beslist, staat niet vast.
 
 ## Art. 713 TMK: grond buiten het kadaster
 

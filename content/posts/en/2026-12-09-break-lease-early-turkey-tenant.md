@@ -29,7 +29,7 @@ The law gives no number of days or months. The popular rule of "three months' re
 
 **Yargıtay, 3rd Civil Chamber, E. 2017/8877, K. 2019/5230, 10.06.2019.** A residential tenant had left seven months before the lease ended. The Chamber said the landlord has to try to re-let the flat so as not to increase the loss (Articles 112 and 52 TBK), and that the loss is the rent for the time the flat stood empty until re-letting. It reversed the judgment because the lower court had used the contractual notice period instead of the two months the expert had found after an on-site inspection. The tenant's oral notice was disregarded because notice must be in writing (Article 348 TBK).
 
-On this case law, if the flat is re-let sooner, liability ends on that date. In the author's assessment, the reasonable period also cannot run past the original end of the lease.
+On this case law, if the flat is re-let sooner, liability ends on that date. In my assessment, the reasonable period also cannot run past the original end of the lease.
 
 ## Leaving properly: notice periods
 
@@ -42,7 +42,7 @@ You avoid the consequences of an early exit by using a statutory or contractual 
 
 A common mistake: if a one-year lease is not terminated in writing fifteen days before it ends, it renews for a year, and moving out later is an early exit. In Yargıtay, 3rd Civil Chamber, E. 2017/8681, K. 2018/10302, 18.10.2018, the tenant had deposited the keys with a notary only after the new year had begun; the Chamber treated this as early vacating and held the tenant liable for rent for the reasonable period.
 
-The lease may also give the tenant an early termination right (for example "with two months' written notice"). In the author's assessment, a tenant who uses that right according to its terms is not returning the property in breach of the lease within the meaning of Article 325. Where important reasons make continuing the lease unbearable, either party may terminate with the statutory notice; the court then decides the financial consequences (Article 331 TBK). Whether a reason qualifies is decided case by case.
+The lease may also give the tenant an early termination right (for example "with two months' written notice"). I believe a tenant who uses that right according to its terms is not returning the property in breach of the lease within the meaning of Article 325. Where important reasons make continuing the lease unbearable, either party may terminate with the statutory notice; the court then decides the financial consequences (Article 331 TBK). Whether a reason qualifies is decided case by case.
 
 ## Deposit and penalty clauses
 
@@ -50,7 +50,7 @@ The deposit is not "forfeited" because the tenant leaves early; the law has no s
 
 Leases often say "three months' rent as a penalty if the tenant leaves early" or "the deposit will not be returned". Article 346 TBK provides that no payment obligation other than rent and service charges may be imposed on the tenant; in particular, agreements on a penalty (ceza koşulu) for late payment of rent, or making future rent fall due immediately, are void.
 
-This question is disputed. What follows is a view: Article 346 does not expressly mention a penalty for leaving early, and no binding court decision settling the point for residential leases was verified for this article. Which view a court will take in a given case is uncertain. In the author's view, a fixed penalty for leaving a home early is a payment obligation beyond rent and service charges and is therefore void under Article 346; the landlord can then claim rent for the reasonable period under Article 325. Even a valid penalty is reduced by the court of its own motion if it finds it excessive (Article 182(3) TBK).
+This question is disputed. What follows is a view: Article 346 does not expressly mention a penalty for leaving early, and no binding court decision settling the point for residential leases was verified for this article. Which view a court will take in a given case is uncertain. In my view, a fixed penalty for leaving a home early is a payment obligation beyond rent and service charges and is therefore void under Article 346; the landlord can then claim rent for the reasonable period under Article 325. Even a valid penalty is reduced by the court of its own motion if it finds it excessive (Article 182(3) TBK).
 
 **Yargıtay, 3rd Civil Chamber, E. 2026/192, K. 2026/3740, 10.06.2026.** A penalty for early vacating agreed with a merchant tenant of a shop in a shopping centre was upheld. The Chamber based this on the fact that, under provisional Article 2 of Law No. 6217, Article 346 did not apply for eight years to business leases with merchant tenants at the time. The decision does not concern a home; it only shows that Article 346 is the test for such clauses.
 
@@ -87,7 +87,7 @@ Yes, if the replacement is someone the landlord can reasonably be expected to ac
 
 ### Is an early termination penalty in a lease valid?
 
-For residential leases it is disputed. In the author's view it is void under Article 346 TBK; no binding decision settling this for homes was verified for this article.
+For residential leases it is disputed. In my view it is void under Article 346 TBK; I did not verify any binding decision settling this for homes when writing this article.
 
 ## Sources
 

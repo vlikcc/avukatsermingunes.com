@@ -55,7 +55,7 @@ Wer einen Registerauszug (nüfus kayıt örneği) unmittelbar erhalten kann, zä
 
 Art. 37 Abs. 2 TMK sagt, den Vertretungen „können“ Standesamtsbefugnisse verliehen werden. Das Gesetz Nr. 5490 zählt die Auslandsvertretungen ausdrücklich zu den Stellen, die Personenstandsdienste erbringen (Art. 4 Abs. 1), und weist ihnen die unten genannten Melde- und Eintragungsaufgaben zu. Das Ministerium kann Auslandsvertretungen ermächtigen, Grundlagenurkunden elektronisch zu übermitteln oder selbst einzutragen (Zusatzartikel 2 Abs. 1). Auf Antrag des Außenministeriums kann in den Konsularabteilungen der Botschaften und in Generalkonsulaten außerdem Personal der Personenstandsverwaltung eingesetzt werden (Zusatzartikel 2 Abs. 2).
 
-Einschätzung der Autorin: Die heutige ausführliche Grundlage für Personenstandsvorgänge im Konsulat ist das Gesetz Nr. 5490; Art. 37 Abs. 2 TMK bildet den allgemeinen Rahmen im Zivilgesetzbuch. Welche Vertretung welche Vorgänge erledigt, erfragen Sie vor der Antragstellung bei der Vertretung selbst.
+Nach meiner Einschätzung gilt: Die heutige ausführliche Grundlage für Personenstandsvorgänge im Konsulat ist das Gesetz Nr. 5490; Art. 37 Abs. 2 TMK bildet den allgemeinen Rahmen im Zivilgesetzbuch. Welche Vertretung welche Vorgänge erledigt, erfragen Sie vor der Antragstellung bei der Vertretung selbst.
 
 ## Was Sie in der Praxis wissen sollten, wenn Sie im Ausland leben
 

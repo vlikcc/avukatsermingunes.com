@@ -35,7 +35,7 @@ Volgens de toelichting bij het wetsontwerp is het artikel nieuw; de vroegere wet
 
 Het sleutelwoord is „rekening houden met” (dikkate alınır), niet „toepassen”. Het recht van de overeenkomst wordt bepaald volgens de artikelen 24 e.v. MÖHUK en blijft hetzelfde; de rechter past het toe en houdt daarbij de regels op de plaats van nakoming voor ogen. In welke mate dat gebeurt, zegt de wet niet; dat beoordeelt de rechter per geval.
 
-Het artikel betreft twee groepen: handelingen en rechtshandelingen tijdens de nakoming (volgens de toelichting de wijze van nakoming en de controle en het toezicht op goederen) en maatregelen ter bescherming van goederen. De wet geeft geen voorbeelden. Naar het oordeel van de auteur gaat het onder meer om de dagen en tijden waarop geleverd kan worden, de manier waarop goederen bij ontvangst worden onderzocht, of de opslag van goederen die niet worden afgenomen.
+Het artikel betreft twee groepen: handelingen en rechtshandelingen tijdens de nakoming (volgens de toelichting de wijze van nakoming en de controle en het toezicht op goederen) en maatregelen ter bescherming van goederen. De wet geeft geen voorbeelden. Volgens mij gaat het onder meer om de dagen en tijden waarop geleverd kan worden, de manier waarop goederen bij ontvangst worden onderzocht, of de opslag van goederen die niet worden afgenomen.
 
 Artikel 33 is iets anders dan artikel 31 MÖHUK. Artikel 31 maakt het mogelijk gevolg te geven aan dwingende bepalingen van een derde land dat nauw met de overeenkomst verbonden is; artikel 33 gaat alleen over de praktische kant van de nakoming.
 

@@ -57,7 +57,7 @@ De besproken punten en de besluiten worden in een proces-verbaal (tutanak) vastg
 
 Over de volgende vragen bevat de wet geen uitdrukkelijke regel en voor dit artikel is geen bindende rechterlijke uitspraak gevonden. Het gaat om opvattingen; welke een rechter in een concreet geschil volgt, staat niet vast.
 
-- **Onthoudingen.** De wet vraagt een meerderheid van de leden „die deelnemen“. Naar het oordeel van de auteur tellen leden die zich onthouden of niet stemmen daarom wel mee; in feite werkt dat als een tegenstem.
+- **Onthoudingen.** De wet vraagt een meerderheid van de leden „die deelnemen“. Naar mijn oordeel tellen leden die zich onthouden of niet stemmen daarom wel mee; in feite werkt dat als een tegenstem.
 - **Andere meerderheid in de statuten.** De statuten moeten regelen hoe wordt gestemd en besloten (Verenigingenwet art. 4 lid 1 onder e). Of zij andere meerderheden dan artikel 81 mogen voorschrijven, is in de wet niet uitdrukkelijk geregeld.
 - **Besluiten buiten vergadering.** Of bij besluiten zonder vergadering of zonder oproeping, waaraan alle leden meedoen, de meerderheid van artikel 81 volstaat, staat in het artikel over [artikel 76 TMK](/nl/publicaties/wetgeving/artikel-76-tmk-besluit-buiten-vergadering).
 - **Leden zonder stemrecht.** Of een lid dat op grond van artikel 82 niet mag stemmen meetelt, staat in het artikel over [artikel 82 TMK](/nl/publicaties/wetgeving/artikel-82-tmk-uitsluiting-stemrecht-vereniging).

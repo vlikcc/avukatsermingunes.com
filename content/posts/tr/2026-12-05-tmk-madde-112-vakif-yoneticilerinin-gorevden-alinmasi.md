@@ -57,7 +57,7 @@ Kararın sonuçları ağırdır. Görevden alınan yönetici beş yıl boyunca a
 
 TMK m. 112/1 kişileri değil, düzeni hedef alır: organların yapısı, seçim şekli, işleyiş kuralları. Burada başvuru hakkı denetim makamının yanında vakfın yönetim organına da tanınmıştır. Yargıtay 8. Hukuk Dairesi, vakıf senedinin değiştirilmesine ilişkin bir dosyada TMK m. 112 ve 113'e dayandı; değişikliğin noterde düzenleme şeklinde yapılmasını ve mahkemenin Vakıflar Genel Müdürlüğünün görüşünü almasını aradı (aşağıda).
 
-Bu konu tartışmalıdır: TMK m. 112/1 için görevli ve yetkili mahkemeyi açıkça gösteren bir hüküm yoktur. Vakıf işleri HMK m. 382'deki çekişmesiz yargı işleri listesinde sayılmaz; aksine düzenleme bulunmadıkça görevli mahkeme asliye hukuk mahkemesidir (HMK m. 2). Yargıtay'ın incelediği dosyada da talep asliye hukuk mahkemesinde, hasımsız olarak görülmüştü. Yetki bakımından vakfın sicilinin tutulduğu yerleşim yeri mahkemesine (TMK m. 102) başvurulması gerektiği yazarın değerlendirmesidir; bu konuda bağlayıcı bir yargı kararına rastlanmadı.
+Bu konu tartışmalıdır: TMK m. 112/1 için görevli ve yetkili mahkemeyi açıkça gösteren bir hüküm yoktur. Vakıf işleri HMK m. 382'deki çekişmesiz yargı işleri listesinde sayılmaz; aksine düzenleme bulunmadıkça görevli mahkeme asliye hukuk mahkemesidir (HMK m. 2). Yargıtay'ın incelediği dosyada da talep asliye hukuk mahkemesinde, hasımsız olarak görülmüştü. Yetki bakımından vakfın sicilinin tutulduğu yerleşim yeri mahkemesine (TMK m. 102) başvurulması gerektiği kanaatindeyim; bu konuda bağlayıcı bir yargı kararına rastlamadım.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

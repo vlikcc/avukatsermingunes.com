@@ -29,9 +29,9 @@ Tasarı gerekçesine göre madde, 2675 sayılı eski Kanunda karşılığı olma
 
 **Birinci fıkra: önce uygulanacak hukuk, sonra kuruluş.** Mahkeme, taraflar arasında sözleşme olup olmadığını tartışırken önce sözleşmenin geçerli olduğunu varsayar ve ona uygulanacak hukuku MÖHUK m. 24–29’a göre bulur. Sözleşmede bir hukuk seçimi kaydı varsa seçilen hukuk, yoksa m. 24/4’e göre en sıkı ilişkili hukuk ya da m. 25–29’daki özel kurallar. Teklifin kabul edilip edilmediği, sözleşmenin kurulup kurulmadığı ve maddî geçerliliği bu hukuka göre incelenir. Böylece sözleşmenin kurulması ile sonuçları aynı hukuka bağlanır.
 
-**Ehliyet ve şekil bu maddeye girmez.** Gerekçe ikisini açıkça dışarıda bırakır. Ehliyet kişinin millî hukukuna (MÖHUK m. 9), şekil işlemin yapıldığı ülke hukukuna veya işlemin esasına uygulanan hukuka (MÖHUK m. 7) tabidir. Kanun “maddî geçerlilik” kavramını ayrıca tanımlamaz. Yazarın değerlendirmesine göre hata, aldatma, korkutma gibi irade sakatlıkları ve sözleşme içeriğinin hukuka aykırılığı bu kavramın içindedir.
+**Ehliyet ve şekil bu maddeye girmez.** Gerekçe ikisini açıkça dışarıda bırakır. Ehliyet kişinin millî hukukuna (MÖHUK m. 9), şekil işlemin yapıldığı ülke hukukuna veya işlemin esasına uygulanan hukuka (MÖHUK m. 7) tabidir. Kanun “maddî geçerlilik” kavramını ayrıca tanımlamaz. Kanaatimce hata, aldatma, korkutma gibi irade sakatlıkları ve sözleşme içeriğinin hukuka aykırılığı bu kavramın içindedir.
 
-**Tek bir hükmün varlığı.** Madde yalnızca sözleşmenin bütününü değil, “bir hükmünü” de anar. Maddenin lafzına göre genel işlem koşullarındaki bir kaydın sözleşmenin parçası olup olmadığı da sözleşmeye uygulanacak hukuka göre incelenir. Hukuk seçimi kaydının kendisinin kurulup kurulmadığına seçilen hukukun mu bakacağı kanunda ayrıca düzenlenmemiştir; maddenin lafzı bu yorumu destekler, ama bu yazarın değerlendirmesidir.
+**Tek bir hükmün varlığı.** Madde yalnızca sözleşmenin bütününü değil, “bir hükmünü” de anar. Maddenin lafzına göre genel işlem koşullarındaki bir kaydın sözleşmenin parçası olup olmadığı da sözleşmeye uygulanacak hukuka göre incelenir. Hukuk seçimi kaydının kendisinin kurulup kurulmadığına seçilen hukukun mu bakacağı kanunda ayrıca düzenlenmemiştir; maddenin lafzı bu yorumu destekler, ama bu yorum bana aittir.
 
 **İkinci fıkra: davranış ve susma.** İstisnanın uygulanması için üç şey gerekir:
 
@@ -49,7 +49,7 @@ Bu şartlar varsa yalnızca irade beyanının var olup olmadığı o tarafın mu
 
 **Cevap vermediğiniz teklif.** Almanya’da yaşıyorsunuz ve Türkiye’deki bir firma size Türk hukukuna tabi olduğu yazılı bir teklif ya da sipariş onayı gönderdi; siz cevap vermediniz. Türk mahkemesi önce m. 32/1’e göre Türk hukukuna, dolayısıyla TBK m. 6’ya bakar. Hâlin şartları susmanıza Türk hukukuna göre sonuç bağlamanın hakkaniyete aykırı olacağını gösteriyorsa ve siz rızanız olmadığını ileri sürerseniz, bir irade beyanında bulunup bulunmadığınız mutad meskeninizin bulunduğu Almanya’nın hukukuna göre değerlendirilir. Alman ya da Hollanda hukukunun bu konuda ne öngördüğü bu yazının konusu değildir; o kısım için o ülkede yetkili bir avukata başvurmanız gerekir.
 
-**Kabul etmeyecekseniz yazılı bildirin.** TBK m. 6, örtülü kabulü önerinin “uygun bir sürede” reddedilmemesine bağlar. Yazarın önerisi, kabul etmediğiniz bir teklifi tarihli bir yazıyla reddetmenizdir; böylece ne m. 32/2’deki hakkaniyet değerlendirmesine ne de sürenin uygunluğu tartışmasına ihtiyaç kalır.
+**Kabul etmeyecekseniz yazılı bildirin.** TBK m. 6, örtülü kabulü önerinin “uygun bir sürede” reddedilmemesine bağlar. Kabul etmediğiniz bir teklifi tarihli bir yazıyla reddetmenizi öneririm; böylece ne m. 32/2’deki hakkaniyet değerlendirmesine ne de sürenin uygunluğu tartışmasına ihtiyaç kalır.
 
 **Dava Almanya’da veya Hollanda’da görülürse.** Bu yazı Türk mahkemesinin bakışını anlatır. Avrupa Birliği üye devletlerinin mahkemeleri sözleşmelere uygulanacak hukuku genel olarak Roma I Tüzüğüne göre belirler. Oradaki sonuç için o ülkede yetkili bir avukata danışmanız gerekir.
 

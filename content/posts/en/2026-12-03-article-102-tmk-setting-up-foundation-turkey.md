@@ -81,7 +81,7 @@ Abroad, notarial work is done by consuls, inside the consulate building (Notarie
 
 ### A deed made before a German or Dutch notary
 
-This point is disputed. The assessment below is the author's view; there is no express statutory rule and no binding court decision on it. How a court would decide in a given case is uncertain. Article 7 of the Act No. 5718 on Private International Law and International Civil Procedure (MÖHUK) allows legal acts to be made in the form of the place where they are made. Article 102(2) TMK and Article 5 of the Regulation, however, require a document "drawn up by a notary". It can be argued that a German or Dutch notarial deed with an apostille and a Turkish translation meets this, but that is not certain. The consulate route avoids the question.
+This point is disputed. The assessment below is my own view; there is no express statutory rule and no binding court decision on it. How a court would decide in a given case is uncertain. Article 7 of the Act No. 5718 on Private International Law and International Civil Procedure (MÖHUK) allows legal acts to be made in the form of the place where they are made. Article 102(2) TMK and Article 5 of the Regulation, however, require a document "drawn up by a notary". It can be argued that a German or Dutch notarial deed with an apostille and a Turkish translation meets this, but that is not certain. The consulate route avoids the question.
 
 ### A foundation in a will made abroad
 

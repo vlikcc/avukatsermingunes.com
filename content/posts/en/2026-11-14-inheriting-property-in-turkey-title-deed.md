@@ -30,7 +30,7 @@ Whether all heirs must take part depends on how the property is to be registered
 - **Registration as joint ownership** can be made at the request of a single heir.
 - **Registration as co-ownership in shares (paylı mülkiyet),** with each heir’s share shown, requires all heirs to apply in person or through a representative.
 
-This is administrative practice. The underlying rules of the General Directorate of Land Registry and Cadastre were not reviewed for this article. That the practice fits Art. 17(1) of the Regulation and Art. 640(4) TMK (each heir may ask for the estate’s rights to be protected) is the author’s assessment.
+This is administrative practice. The underlying rules of the General Directorate of Land Registry and Cadastre were not reviewed for this article. In my assessment, the practice fits Art. 17(1) of the Regulation and Art. 640(4) TMK (each heir may ask for the estate’s rights to be protected).
 
 To convert joint ownership into co-ownership in shares, the heirs may conclude a written partition agreement (Art. 676(2)–(3) TMK). For registration, the land registry requires either a notarial agreement that authorises registration or an application by all heirs (Art. 20(1)(c) Regulation). One heir can also ask the civil court of peace (sulh mahkemesi) for the conversion (Art. 644 TMK).
 
@@ -44,13 +44,13 @@ Heirs who have neither Turkish citizenship nor a Blue Card (Mavi Kart) are subje
 
 The current text of tariff (4) of the Fees Law No. 492 (Harçlar Kanunu) on UYAP Mevzuat contains no separate fee item for registering inherited property in the heirs’ names. Tariff item I/3-b expressly excludes inheritance transfers (“intikalinde alınmamak kaydıyla”) from the fee it sets for gifts reverting to the donor and for executing legacies. The Berlin information sheet also lists only the land registry service charge (döner sermaye hizmet bedeli) for the transfer.
 
-Concluding from this that no title deed fee is charged on the transfer is the author’s reading; confirm it with the land registry office beforehand. Ask them for the amount of the service charge as well, which is set each year. A later partition or sale is subject to its own fees (tariff I/3-a and I/20-a).
+I conclude from this that no title deed fee is charged on the transfer, but that is my reading; confirm it with the land registry office beforehand. Ask them for the amount of the service charge as well, which is set each year. A later partition or sale is subject to its own fees (tariff I/3-a and I/20-a).
 
 ## Transferring the title deed from abroad: power of attorney
 
 Powers of attorney for land registry transactions must be drawn up by a notary in full form (düzenleme şeklinde); a certified signature is not enough (Art. 89 of the Notaries Law No. 1512, Noterlik Kanunu). Abroad, Turkish consulates carry out these notarial acts (Art. 191, 193). The land registry office asks for a power of attorney made under the Notaries Law that authorises the transaction applied for and bears the signature of the person granting it (Art. 18(4) Regulation).
 
-Have the province, district, block and parcel of the property written into the power of attorney, together with the authority to register the transfer and, if you want it, to convert to co-ownership in shares. If the representative is also to file the tax return, the author’s view is that this should be stated expressly.
+Have the province, district, block and parcel of the property written into the power of attorney, together with the authority to register the transfer and, if you want it, to convert to co-ownership in shares. If the representative is also to file the tax return, I believe this should be stated expressly.
 
 The Berlin information sheet also lists the inheritance transfer among the services of the land registry office there. How to apply to it is described in [selling property in Turkey from abroad](/en/publications/selling-property-in-turkey-from-abroad). The sheet is undated, so check the current procedure with the office before applying.
 
@@ -66,7 +66,7 @@ The deadlines run from the day after the death (Art. 9(1)):
 - Death abroad, heir in the same country as the deceased (for example, both in Germany): **four months**.
 - Death abroad, heir in a different foreign country (for example, death in Germany, heir in the Netherlands): **eight months**.
 
-Living abroad does not automatically give you more time: if your mother died in Germany and you also live there, you have four months. Where heirs live in different countries, the wording of the law suggests a separate deadline for each heir; this is the author’s assessment.
+Living abroad does not automatically give you more time: if your mother died in Germany and you also live there, you have four months. Where heirs live in different countries, I read the wording of the law as suggesting a separate deadline for each heir.
 
 Taxpayers abroad file their returns with a Turkish consulate (Art. 8(2)). A return may be filed for each taxpayer separately or jointly (Art. 8(3)). The tax is assessed by the tax office where the deceased lived; if the deceased lived abroad, by the tax office of their last residence in Turkey (Art. 6).
 

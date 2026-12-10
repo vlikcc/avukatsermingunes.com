@@ -29,13 +29,13 @@ Gerekçe bu yükümlülükleri üyenin “manevî yükümlülükleri” olarak a
 
 ### Para borcu dışındaki yükümlülükler
 
-Kanun üyelerin yükümlülüklerini iki maddede toplar: aidat m. 70'te, diğerleri m. 71'dedir. Kanun “dernek düzeni” kavramını tanımlamaz; yazarın değerlendirmesine göre kavram kanunu, tüzüğü ve organların bunlara uygun olarak aldığı kararları kapsar. Sadakat ise üyenin derneğe karşı davranışına ilişkin daha geniş bir ölçüdür. İkinci fıkra bu ölçünün en belirgin görünümünü söyler: derneğin amacını güçleştiren veya engelleyen davranışlardan kaçınmak.
+Kanun üyelerin yükümlülüklerini iki maddede toplar: aidat m. 70'te, diğerleri m. 71'dedir. Kanun “dernek düzeni” kavramını tanımlamaz; kanaatimce kavram kanunu, tüzüğü ve organların bunlara uygun olarak aldığı kararları kapsar. Sadakat ise üyenin derneğe karşı davranışına ilişkin daha geniş bir ölçüdür. İkinci fıkra bu ölçünün en belirgin görünümünü söyler: derneğin amacını güçleştiren veya engelleyen davranışlardan kaçınmak.
 
 ### Kanunun çizmediği sınır
 
-> Bu konu tartışmalıdır. Aşağıda aktarılanlar yazarın değerlendirmesidir; kanunda sadakat yükümlülüğünün kapsamını belirleyen açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+> Bu konu tartışmalıdır. Aşağıda aktardıklarım kendi değerlendirmemdir; kanunda sadakat yükümlülüğünün kapsamını belirleyen açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-Kanun hangi davranışın sadakate aykırı olduğunu saymaz. Yazarın değerlendirmesine göre bu yükümlülük, üyenin kanunun tanıdığı haklarını kullanmasını engellemez. Her üyenin derneğin faaliyetlerine ve yönetimine katılma hakkı vardır (m. 68/2); genel kurulda karşı oy kullanmak, olağanüstü toplantı istemek (m. 75) ya da kanuna veya tüzüğe aykırı bir genel kurul kararının iptalini dava etmek (m. 83) sadakatsizlik sayılmamalıdır. Sınır, eleştiri ile derneğin amacını fiilen engelleyen davranış arasında, somut olayın koşullarına göre çizilir.
+Kanun hangi davranışın sadakate aykırı olduğunu saymaz. Bana göre bu yükümlülük, üyenin kanunun tanıdığı haklarını kullanmasını engellemez. Her üyenin derneğin faaliyetlerine ve yönetimine katılma hakkı vardır (m. 68/2); genel kurulda karşı oy kullanmak, olağanüstü toplantı istemek (m. 75) ya da kanuna veya tüzüğe aykırı bir genel kurul kararının iptalini dava etmek (m. 83) sadakatsizlik sayılmamalıdır. Sınır, eleştiri ile derneğin amacını fiilen engelleyen davranış arasında, somut olayın koşullarına göre çizilir.
 
 ### Yükümlülüğün ihlali ve çıkarılma
 
@@ -53,7 +53,7 @@ Kanunda eleştiriyi yasaklayan bir hüküm yoktur ve üyenin yönetime katılma 
 
 ### Dernek düzenine uyma yükümlülüğü neyi kapsar?
 
-Kanun kavramı tanımlamaz (TMK m. 71/1). Yazarın değerlendirmesine göre kanuna, tüzüğe ve organların bunlara uygun olarak aldığı kararlara uymayı kapsar.
+Kanun kavramı tanımlamaz (TMK m. 71/1). Değerlendirmeme göre kanuna, tüzüğe ve organların bunlara uygun olarak aldığı kararlara uymayı kapsar.
 
 ## Kaynaklar
 

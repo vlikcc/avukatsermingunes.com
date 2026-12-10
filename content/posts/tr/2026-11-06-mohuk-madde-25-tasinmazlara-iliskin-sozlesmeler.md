@@ -31,7 +31,7 @@ Sözleşmelere ilişkin genel kural olan MÖHUK m. 24 tarafların hukuk seçimin
 
 Madde yalnızca sözleşmeden doğan borçları belirler. Mülkiyetin geçmesi ve taşınmaz üzerindeki diğer aynî haklar MÖHUK m. 21’e tabidir. Taşınmazlar üzerindeki aynî haklara ilişkin işlemlerin şekli de taşınmazın bulunduğu ülkenin hukukuna tabidir (MÖHUK m. 21/4). Bu, hukukî işlemlerde şekle ilişkin genel kuralın (MÖHUK m. 7) taşınmazlar bakımından ayrıldığı noktadır. Türk hukukunda taşınmaz mülkiyetinin devrini amaçlayan sözleşmeler ancak resmî şekilde yapılırsa geçerlidir (TMK m. 706/1).
 
-Hukuk seçimi yapılmışsa ne olacağı maddede açıkça düzenlenmemiştir. Bu konu tartışmalıdır. Kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Maddenin lafzı ve gerekçedeki “bütün sözleşmeler” ifadesi, taraf iradesine yer bırakmayan bir bağlama kuralına işaret eder; yazarın değerlendirmesi de bu yöndedir. Somut bir uyuşmazlıkta mahkemenin bunu nasıl değerlendireceği kesin değildir.
+Hukuk seçimi yapılmışsa ne olacağı maddede açıkça düzenlenmemiştir. Bu konu tartışmalıdır. Kanunda bu konuda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Maddenin lafzı ve gerekçedeki “bütün sözleşmeler” ifadesi, taraf iradesine yer bırakmayan bir bağlama kuralına işaret eder; benim değerlendirmem de bu yönde. Somut bir uyuşmazlıkta mahkemenin bunu nasıl değerlendireceği kesin değildir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
@@ -49,7 +49,7 @@ Gayrimenkulle ilgili diğer konular için [gayrimenkul hukuku](/calisma-alanlari
 
 ### Türkiye’deki evimin kira sözleşmesine Alman hukukunun uygulanmasını kararlaştırabilir miyim?
 
-MÖHUK m. 25, taşınmazın kullanımına ilişkin sözleşmeleri taşınmazın bulunduğu ülkenin hukukuna bağlar ve hukuk seçiminden söz etmez. Böyle bir seçimin geçerli olup olmadığı tartışmalıdır; yazarın değerlendirmesine göre Türk hukuku uygulanır.
+MÖHUK m. 25, taşınmazın kullanımına ilişkin sözleşmeleri taşınmazın bulunduğu ülkenin hukukuna bağlar ve hukuk seçiminden söz etmez. Böyle bir seçimin geçerli olup olmadığı tartışmalıdır; bana göre Türk hukuku uygulanır.
 
 ### Almanya’da noterde yaptığım satış sözleşmesi Türkiye’de geçerli mi?
 

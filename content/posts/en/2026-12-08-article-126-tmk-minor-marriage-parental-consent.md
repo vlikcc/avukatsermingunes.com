@@ -56,11 +56,11 @@ Who the legal representative is depends on custody:
 
 - Married parents exercise custody jointly (Article 336(1) TMK). The Regulation names only two exceptions: if one parent has died, the surviving parent's signature is enough; after divorce, the signature of the parent who was given custody is enough (Article 20(4)). It follows that in all other cases both signatures are required.
 - After divorce, custody belongs to the parent the child was placed with (Article 336(3) TMK), and that parent gives consent.
-- If the parents have separated or a judicial separation has been ordered, the judge may give custody to one of them (Article 336(2) TMK). The Regulation does not mention this case. Following the principle in the legislative reasoning, that parent is then the sole legal representative; in the author's view, that parent's consent is enough.
+- If the parents have separated or a judicial separation has been ordered, the judge may give custody to one of them (Article 336(2) TMK). The Regulation does not mention this case. Following the principle in the legislative reasoning, that parent is then the sole legal representative; in my view, that parent's consent is enough.
 - If the parents are not married, custody belongs to the mother (Article 337(1) TMK).
 - If the child is under guardianship, the guardian consents.
 
-**Joint custody after divorce.** This point is disputed. The TMK does not provide for joint custody after divorce, but the Turkish Court of Cassation (Yargıtay) does not regard it as manifestly contrary to Turkish public policy (see [Joint custody in Turkey after divorce](/en/publications/joint-custody-turkey-divorce-recognition)). Neither the Code nor the Regulation says whose consent is needed when a minor under joint custody wants to marry, and I have not found a binding court decision on it. How a registry office or court would handle a specific case is uncertain. In the author's view, the safe course is for both parents to sign.
+**Joint custody after divorce.** This point is disputed. The TMK does not provide for joint custody after divorce, but the Turkish Court of Cassation (Yargıtay) does not regard it as manifestly contrary to Turkish public policy (see [Joint custody in Turkey after divorce](/en/publications/joint-custody-turkey-divorce-recognition)). Neither the Code nor the Regulation says whose consent is needed when a minor under joint custody wants to marry, and I have not found a binding court decision on it. How a registry office or court would handle a specific case is uncertain. I think the safe course is for both parents to sign.
 
 ### What if the marriage took place without consent?
 
@@ -89,7 +89,7 @@ If the child is marrying in Turkey and a parent lives in Germany or the Netherla
 - Signature certification at a Turkish consulate. Abroad, consuls carry out notarial functions (Articles 191 and 192 of the Turkish Notaries Law No. 1512). Certifying a signature means confirming by an endorsement that the signature belongs to the signatory (Article 90), and this is among the provisions that also apply to consuls (Article 193). A document issued by the consulate does not need an apostille.
 - Certification by a local notary plus an apostille. Turkey, Germany and the Netherlands are parties to the 1961 Hague Apostille Convention (HCCH status table, December 2026). The document goes to Turkey with the apostille and a Turkish translation.
 
-The Regulation only requires certification by "competent authorities" and does not list them. Ask the Turkish registry office in advance whether it accepts a consent certified by a German or Dutch notary and what the form must contain (for example the name of the future spouse). In the author's view, the consulate route raises fewer questions. The same distinction for powers of attorney: [Power of attorney for Turkey from abroad](/en/publications/power-of-attorney-for-turkey-from-abroad).
+The Regulation only requires certification by "competent authorities" and does not list them. Ask the Turkish registry office in advance whether it accepts a consent certified by a German or Dutch notary and what the form must contain (for example the name of the future spouse). In my view, the consulate route raises fewer questions. The same distinction for powers of attorney: [Power of attorney for Turkey from abroad](/en/publications/power-of-attorney-for-turkey-from-abroad).
 
 ### Marrying at a Turkish consulate
 

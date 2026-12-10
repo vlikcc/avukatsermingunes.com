@@ -58,7 +58,7 @@ Over de volgende vragen bevat de wet geen uitdrukkelijke regel en voor dit artik
 - Of een lid zonder stemrecht meetelt bij de „leden die deelnemen“ van [artikel 81 TMK](/nl/publicaties/wetgeving/artikel-81-tmk-meerderheid-algemene-vergadering).
 - Of een besluit ook kan worden vernietigd als de verboden stem de uitkomst niet heeft veranderd.
 - Of het verbod naar analogie geldt voor broers, zussen of aanverwanten.
-- Transacties tussen de vereniging en een lid dat zelf een rechtspersoon is. Naar het oordeel van de auteur is de rechtspersoon het „lid van de vereniging“, zodat het eerste lid rechtstreeks geldt; het tweede lid breidt het verbod uit tot besluiten over de vertegenwoordiger zelf en zijn verwanten.
+- Transacties tussen de vereniging en een lid dat zelf een rechtspersoon is. Volgens mij is de rechtspersoon het „lid van de vereniging“, zodat het eerste lid rechtstreeks geldt; het tweede lid breidt het verbod uit tot besluiten over de vertegenwoordiger zelf en zijn verwanten.
 
 ## Aandachtspunten voor wie in het buitenland woont
 

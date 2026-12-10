@@ -55,7 +55,7 @@ In Germany, spouses often make a joint will in one document (gemeinschaftliches 
 
 The Turkish Civil Code does not regulate joint wills. It recognises formal, handwritten and oral wills (Article 531 TMK); for a binding arrangement between two people it provides the inheritance contract made in the form of a formal will (Article 545 TMK).
 
-This point is disputed. The two possibilities and the assessment below are the author's view; there is no express statutory rule and no binding court decision on it. How a court would decide in a given case is uncertain.
+This point is disputed. The two possibilities and the assessment below are my own view; there is no express statutory rule and no binding court decision on it. How a court would decide in a given case is uncertain.
 
 If the absence of the joint will in Turkish law is treated as a matter of form, a joint will that is valid in form under German law is valid in Turkey too under Article 4 of the Convention. If it is treated as a matter of content, Turkish law governs Turkish property. The TMK also says nothing on whether the surviving spouse remains bound after the first death. My view: spouses with property in Turkey reduce the risk of later disputes if they make separate wills, or an inheritance contract under Turkish law, for that property.
 
@@ -65,7 +65,7 @@ In Germany, the probate court (Nachlassgericht) opens a will in its custody once
 
 The law has no rule for a will already opened abroad, or for a testator whose domicile was abroad.
 
-This point is disputed. The assessment below is the author's view; there is no express statutory rule and no binding court decision on it. How a court would decide in a given case is uncertain.
+This point is disputed. The assessment below is my own view; there is no express statutory rule and no binding court decision on it. How a court would decide in a given case is uncertain.
 
 My view: if the will is to be relied on in Turkey, for example to obtain the certificate under Article 598(2) TMK, asking a Turkish civil court of peace to open it is the more predictable route. The original stays abroad, so a certified copy, the opening record, an apostille and a Turkish translation are filed. For jurisdiction, the test in Article 43 MÖHUK may help (last domicile in Turkey, failing that the place of the estate's assets). It is also unclear whether a German opening record is a non-contentious decision that must be recognised under Article 58(2) MÖHUK.
 

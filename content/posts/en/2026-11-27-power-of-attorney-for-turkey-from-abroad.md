@@ -61,7 +61,7 @@ Under Article 74 HMK, unless expressly authorised, the representative may not, a
 
 The law does not list the strictly personal rights. In my assessment, divorce and parentage cases belong to this group, so have the type of case written into the power of attorney expressly.
 
-Can a power of attorney from a German notary be used for a court case? This point is disputed. What follows is the author's opinion; there is no express statutory provision and no binding court decision on it. It is not certain which view a court would take in a given case. Article 76 HMK refers to a "notary" and does not mention foreign notaries. Since an apostilled foreign notarial deed is a public document under the Convention, it can be argued that, with a Turkish translation, it meets the requirement. With a litigation power of attorney from the consulate, the question does not arise.
+Can a power of attorney from a German notary be used for a court case? This point is disputed. What follows is my own opinion; there is no express statutory provision and no binding court decision on it. It is not certain which view a court would take in a given case. Article 76 HMK refers to a "notary" and does not mention foreign notaries. Since an apostilled foreign notarial deed is a public document under the Convention, it can be argued that, with a Turkish translation, it meets the requirement. With a litigation power of attorney from the consulate, the question does not arise.
 
 ## How long is a power of attorney valid?
 

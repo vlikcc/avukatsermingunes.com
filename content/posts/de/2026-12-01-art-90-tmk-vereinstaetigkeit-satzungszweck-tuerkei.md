@@ -75,7 +75,7 @@ Das Gesetz Nr. 7262 vom 27.12.2020 hatte in das Vereinsgesetz Art. 30/A eingefü
 
 Das Tätigkeitsverbot beendet den Verein nicht. Ist der Zweck selbst gesetz- oder sittenwidrig geworden, ist die Auflösungsklage der richtige Weg (Art. 89 TMK); in diesem Verfahren trifft das Gericht alle nötigen Maßnahmen einschließlich eines Tätigkeitsverbots. Werden Mängel bei der Gründung nicht behoben, kann die Staatsanwaltschaft mit der Auflösungsklage auch die Einstellung der Tätigkeit beantragen ([Art. 60 Abs. 2 TMK](/de/publikationen/gesetze/art-60-tmk-pruefung-vereinsgruendung-tuerkei)). Art. 90 Abs. 3 betrifft dagegen den Fall, dass der Zweck rechtmäßig ist, die Tätigkeit aber gegen Verbote und Beschränkungen verstößt.
 
-Dauer, Umfang und zuständiges Gericht nennt Art. 90 nicht. Nach Auffassung der Verfasserin ist mangels besonderer Zuständigkeitsregel das Zivilgericht erster Instanz (asliye hukuk mahkemesi) zuständig (Art. 2 Zivilprozessgesetz Nr. 6100, HMK), und das Gericht kann das Verbot auf die beanstandeten Tätigkeiten beschränken. Ausdrücklich geregelt ist das nicht.
+Dauer, Umfang und zuständiges Gericht nennt Art. 90 nicht. Nach meiner Auffassung ist mangels besonderer Zuständigkeitsregel das Zivilgericht erster Instanz (asliye hukuk mahkemesi) zuständig (Art. 2 Zivilprozessgesetz Nr. 6100, HMK), und das Gericht kann das Verbot auf die beanstandeten Tätigkeiten beschränken. Ausdrücklich geregelt ist das nicht.
 
 ## Wichtig für Vereinsmitglieder im Ausland
 

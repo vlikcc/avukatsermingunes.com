@@ -30,7 +30,7 @@ Ob alle Erben mitwirken müssen, hängt von der Art der Eintragung ab. Nach dem 
 - **Eintragung als Gesamthandseigentum:** Der Antrag eines einzigen Erben genügt.
 - **Eintragung als Miteigentum nach Bruchteilen (paylı mülkiyet),** also mit dem Anteil jedes Erben: Alle Erben müssen selbst oder durch Bevollmächtigte mitwirken.
 
-Das ist eine Verwaltungspraxis. Die zugrunde liegenden Regelungen der Generaldirektion für Grundbuch und Kataster wurden für diesen Beitrag nicht ausgewertet. Dass die Praxis mit Art. 17 Abs. 1 Tüzük und Art. 640 Abs. 4 TMK (jeder Erbe kann den Schutz der Nachlassrechte verlangen) übereinstimmt, ist eine Einschätzung der Autorin.
+Das ist eine Verwaltungspraxis. Die zugrunde liegenden Regelungen der Generaldirektion für Grundbuch und Kataster wurden für diesen Beitrag nicht ausgewertet. Dass die Praxis mit Art. 17 Abs. 1 Tüzük und Art. 640 Abs. 4 TMK (jeder Erbe kann den Schutz der Nachlassrechte verlangen) übereinstimmt, ist meine Einschätzung.
 
 Um das Gesamthandseigentum in Bruchteilseigentum umzuwandeln, können die Erben einen schriftlichen Teilungsvertrag schließen (Art. 676 Abs. 2 und 3 TMK). Für die Eintragung verlangt das Grundbuchamt einen notariell errichteten Vertrag mit Eintragungsbewilligung oder den Antrag aller Erben (Art. 20 Abs. 1 Buchst. c Tüzük). Ein Erbe kann die Umwandlung auch beim Friedensgericht (sulh mahkemesi) beantragen (Art. 644 TMK).
 
@@ -44,13 +44,13 @@ Für Erben, die weder die türkische Staatsangehörigkeit noch eine Blaue Karte 
 
 Im aktuellen Text des Gebührentarifs (4) zum Gebührengesetz Nr. 492 (Harçlar Kanunu) in UYAP Mevzuat findet sich kein eigener Gebührentatbestand für die Eintragung der Erben. Tarif I/3-b schränkt die Gebühr für Schenkungsrückfall und Vermächtnisvollzug ausdrücklich mit „intikalinde alınmamak kaydıyla“ (nicht beim Erbübergang) ein. Auch das Berliner Informationsblatt nennt für die Umschreibung nur die Gebühr des Grundbuchamts (döner sermaye hizmet bedeli).
 
-Daraus zu schließen, dass bei der Umschreibung keine Tapu-Gebühr anfällt, ist eine Lesart der Autorin; fragen Sie vorher beim Grundbuchamt nach. Dort erfahren Sie auch die Höhe der jährlich festgelegten Bearbeitungsgebühr. Eine spätere Teilung oder ein Verkauf ist gesondert gebührenpflichtig (Tarif I/3-a und I/20-a).
+Daraus zu schließen, dass bei der Umschreibung keine Tapu-Gebühr anfällt, ist meine Lesart; fragen Sie vorher beim Grundbuchamt nach. Dort erfahren Sie auch die Höhe der jährlich festgelegten Bearbeitungsgebühr. Eine spätere Teilung oder ein Verkauf ist gesondert gebührenpflichtig (Tarif I/3-a und I/20-a).
 
 ## Umschreibung von Deutschland aus: die Vollmacht
 
 Vollmachten für Grundbuchgeschäfte werden vom Notar beurkundet (düzenleme şeklinde); eine bloße Unterschriftsbeglaubigung reicht nicht (Art. 89 Notargesetz Nr. 1512, Noterlik Kanunu). Im Ausland übernehmen die türkischen Konsulate diese Aufgabe (Art. 191, 193). Das Grundbuchamt verlangt eine nach dem Notargesetz errichtete Vollmacht, die zu dem beantragten Geschäft ermächtigt und die Unterschrift des Vollmachtgebers trägt (Art. 18 Abs. 4 Tüzük).
 
-Lassen Sie Provinz, Kreis, Block und Parzelle der Immobilie, die Befugnis zur Umschreibung und, falls gewünscht, zur Umwandlung in Bruchteilseigentum aufnehmen. Soll der Bevollmächtigte auch die Steuererklärung abgeben, sollte das nach Einschätzung der Autorin ausdrücklich in der Vollmacht stehen. Allgemeines dazu: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
+Lassen Sie Provinz, Kreis, Block und Parzelle der Immobilie, die Befugnis zur Umschreibung und, falls gewünscht, zur Umwandlung in Bruchteilseigentum aufnehmen. Soll der Bevollmächtigte auch die Steuererklärung abgeben, sollte das meines Erachtens ausdrücklich in der Vollmacht stehen. Allgemeines dazu: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
 
 Das Berliner Informationsblatt führt die Umschreibung auch unter den Geschäften der Tapu-Vertretung auf. Wie man sich dorthin wendet, beschreibt der Beitrag [Haus in der Türkei verkaufen](/de/publikationen/haus-in-der-tuerkei-verkaufen-vollmacht). Das Blatt ist undatiert; erkundigen Sie sich vor dem Antrag bei der Vertretung nach dem aktuellen Ablauf.
 
@@ -66,7 +66,7 @@ Die Fristen beginnen am Tag nach dem Tod (Art. 9 Nr. 1):
 - Tod im Ausland, Erbe im selben Land wie der Verstorbene (z. B. beide in Deutschland): **vier Monate**.
 - Tod im Ausland, Erbe in einem anderen ausländischen Staat (z. B. Tod in Deutschland, Erbe in den Niederlanden): **acht Monate**.
 
-Ein Wohnsitz im Ausland verlängert die Frist also nicht automatisch: Ist Ihre Mutter in Deutschland gestorben und leben Sie ebenfalls hier, haben Sie vier Monate. Leben die Erben in verschiedenen Ländern, ergibt sich nach dem Wortlaut für jeden Erben eine eigene Frist; das ist eine Einschätzung der Autorin.
+Ein Wohnsitz im Ausland verlängert die Frist also nicht automatisch: Ist Ihre Mutter in Deutschland gestorben und leben Sie ebenfalls hier, haben Sie vier Monate. Leben die Erben in verschiedenen Ländern, ergibt sich nach dem Wortlaut für jeden Erben eine eigene Frist; so lese ich den Wortlaut.
 
 Steuerpflichtige im Ausland reichen die Erklärung beim türkischen Konsulat ein (Art. 8 Abs. 2). Die Erklärung kann für jeden Erben einzeln oder gemeinsam abgegeben werden (Art. 8 Abs. 3). Zuständig für die Festsetzung ist das Finanzamt am Wohnsitz des Verstorbenen, bei Wohnsitz im Ausland an seinem letzten Wohnsitz in der Türkei (Art. 6).
 

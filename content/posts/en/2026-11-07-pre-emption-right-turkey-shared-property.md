@@ -77,7 +77,7 @@ This point is disputed. There is no express statutory rule and no binding court 
 
 **The co-owners cannot agree.** A partition lawsuit (ortaklığın giderilmesi) is a separate route, and mediation must be tried first. See [inherited property in Turkey and the partition lawsuit](/en/publications/inherited-property-turkey-partition-lawsuit). For related topics see [real estate law](/en/practice-areas/real-estate-law) and the [Türkiye–Germany](/en/turkiye-germany) page.
 
-Ownership and other rights in rem over immovable property are governed by the law of the country where the property is located at the time of the transaction (Art. 21(1) of the Turkish Private International Law Act, MÖHUK); for a flat in Turkey that is Turkish law. That the statutory pre-emption right also falls under this rule follows from its place in the TMK as a restriction on ownership; this is an interpretation and the author's assessment. For pre-emption rights over property in Germany or the Netherlands, please consult a lawyer admitted in that country.
+Ownership and other rights in rem over immovable property are governed by the law of the country where the property is located at the time of the transaction (Art. 21(1) of the Turkish Private International Law Act, MÖHUK); for a flat in Turkey that is Turkish law. That the statutory pre-emption right also falls under this rule follows from its place in the TMK as a restriction on ownership; this is my own interpretation. For pre-emption rights over property in Germany or the Netherlands, please consult a lawyer admitted in that country.
 
 ## Frequently asked questions
 

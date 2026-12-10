@@ -57,7 +57,7 @@ The matters discussed and the decisions taken are recorded in minutes (tutanak),
 
 On the following questions the law has no express rule, and no binding court decision was found for this article. What follows are opinions; which one a court would adopt in a particular dispute is uncertain.
 
-- **Abstentions.** The law requires a majority of the members “attending”. In the author's view, members who abstain or do not vote therefore still count, and in effect their position works like a no vote.
+- **Abstentions.** The law requires a majority of the members “attending”. In my view, members who abstain or do not vote therefore still count, and in effect their position works like a no vote.
 - **A different majority in the statute.** The statute must set out how votes are cast and decisions taken (Associations Act Art. 4(1)(e)). Whether it may set majorities other than those in Article 81 is not expressly regulated.
 - **Decisions without a meeting.** Whether the Article 81 majority is enough for decisions taken without a meeting or without notice, with all members taking part, is covered in the article on [Article 76 TMK](/en/publications/legislation/article-76-tmk-association-decisions-without-meeting).
 - **Members barred from voting.** Whether a member who may not vote under Article 82 is counted is covered in the article on [Article 82 TMK](/en/publications/legislation/article-82-tmk-association-voting-exclusion).

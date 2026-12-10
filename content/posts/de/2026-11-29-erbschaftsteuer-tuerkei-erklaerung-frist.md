@@ -31,7 +31,7 @@ Die Fristen laufen ab dem Tag nach dem Todestag (Art. 9 Abs. 1 VİVK):
 - Tod im Ausland, Erbe im selben Land wie der Verstorbene: vier Monate.
 - Tod im Ausland, Erbe in einem anderen ausländischen Staat: acht Monate.
 
-Ist Ihr Vater in Deutschland gestorben und leben Sie ebenfalls in Deutschland, haben Sie **vier Monate**. Der Wohnsitz im Ausland verlängert die Frist also nicht immer. Beim selben Todesfall hätte Ihre Schwester in den Niederlanden acht, Ihr Bruder in der Türkei sechs Monate. Weil das Gesetz die Frist an den Aufenthaltsort jedes Steuerpflichtigen knüpft, laufen die Fristen der Erben nach Einschätzung der Autorin getrennt; so ergibt es sich aus dem Wortlaut. Bei Verschollenerklärung beträgt die Frist einen Monat ab Eintragung der Entscheidung in das Sterberegister (Art. 9 Abs. 1 Buchst. c).
+Ist Ihr Vater in Deutschland gestorben und leben Sie ebenfalls in Deutschland, haben Sie **vier Monate**. Der Wohnsitz im Ausland verlängert die Frist also nicht immer. Beim selben Todesfall hätte Ihre Schwester in den Niederlanden acht, Ihr Bruder in der Türkei sechs Monate. Weil das Gesetz die Frist an den Aufenthaltsort jedes Steuerpflichtigen knüpft, laufen die Fristen der Erben meines Erachtens getrennt; so ergibt es sich aus dem Wortlaut. Bei Verschollenerklärung beträgt die Frist einen Monat ab Eintragung der Entscheidung in das Sterberegister (Art. 9 Abs. 1 Buchst. c).
 
 ## Wo und wie wird die Erklärung abgegeben?
 
@@ -41,7 +41,7 @@ Steuerpflichtige im Ausland geben ihre Erklärung bei den türkischen Konsulaten
 
 Die Broschüre beschreibt die Abgabe auf Papier, persönlich oder per Post beim Finanzamt; unterschreiben können die Steuerpflichtigen oder ihre Bevollmächtigten. Lag der Wohnsitz des Verstorbenen in Ankara, Istanbul oder İzmir, brauchen Sie vorher einen Termin für „veraset işlemleri“ über die Internetseite der jeweiligen Finanzdirektion (defterdarlık).
 
-Ob ein Erbe im Ausland statt beim Konsulat über einen Bevollmächtigten in der Türkei oder per Post direkt beim Finanzamt erklären kann, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten. Was folgt, ist eine Meinung; eine ausdrückliche gesetzliche Regelung und eine verbindliche Gerichtsentscheidung gibt es dazu nicht, und wie im Streitfall entschieden würde, ist offen. Nach Ansicht der Autorin soll Art. 8 Abs. 2 Steuerpflichtigen im Ausland die Abgabe erleichtern; da die Broschüre die Unterschrift eines Bevollmächtigten zulässt, ist auch die Abgabe durch einen Bevollmächtigten beim Finanzamt nicht ausgeschlossen. Wählen Sie diesen Weg, lassen Sie die Befugnis zur Abgabe der Erklärung ausdrücklich in die Vollmacht aufnehmen und fragen Sie vorher beim Finanzamt nach.
+Ob ein Erbe im Ausland statt beim Konsulat über einen Bevollmächtigten in der Türkei oder per Post direkt beim Finanzamt erklären kann, regelt das Gesetz nicht ausdrücklich. Diese Frage ist umstritten. Was folgt, ist eine Meinung; eine ausdrückliche gesetzliche Regelung und eine verbindliche Gerichtsentscheidung gibt es dazu nicht, und wie im Streitfall entschieden würde, ist offen. Nach meiner Ansicht soll Art. 8 Abs. 2 Steuerpflichtigen im Ausland die Abgabe erleichtern; da die Broschüre die Unterschrift eines Bevollmächtigten zulässt, ist auch die Abgabe durch einen Bevollmächtigten beim Finanzamt nicht ausgeschlossen. Wählen Sie diesen Weg, lassen Sie die Befugnis zur Abgabe der Erklärung ausdrücklich in die Vollmacht aufnehmen und fragen Sie vorher beim Finanzamt nach.
 
 ## Welche Unterlagen gehören zur Erklärung?
 

@@ -47,15 +47,15 @@ Maßgeblich ist die Satzung, sie darf aber nicht unter fünf ordentliche und fü
 
 ### Wenn der Vorstand unter die Hälfte fällt
 
-Solange Ersatzmitglieder nachrücken, sinkt die Mitgliederzahl nicht. Nach Einschätzung der Verfasserin greift Abs. 2 erst, wenn auch die Ersatzmitglieder verbraucht sind und weniger als die Hälfte der satzungsmäßigen Gesamtzahl übrig bleibt. Bei einem fünfköpfigen Vorstand ist das der Fall, wenn nur noch zwei Mitglieder im Amt sind, bei sieben Mitgliedern, wenn nur noch drei übrig sind.
+Solange Ersatzmitglieder nachrücken, sinkt die Mitgliederzahl nicht. Meines Erachtens greift Abs. 2 erst, wenn auch die Ersatzmitglieder verbraucht sind und weniger als die Hälfte der satzungsmäßigen Gesamtzahl übrig bleibt. Bei einem fünfköpfigen Vorstand ist das der Fall, wenn nur noch zwei Mitglieder im Amt sind, bei sieben Mitgliedern, wenn nur noch drei übrig sind.
 
-Einberufen können die verbleibenden Vorstandsmitglieder oder das Aufsichtsorgan. Wann die Monatsfrist beginnt, sagt das Gesetz nicht; nach Einschätzung der Verfasserin ist es der Tag, an dem die Zahl unter die Hälfte gesunken ist. Die Versammlung wählt Nachfolger für die freien Sitze. Einberufungsfrist (Art. 77), Beschlussfähigkeit (Art. 78) und Mehrheit (Art. 81) gelten auch hier.
+Einberufen können die verbleibenden Vorstandsmitglieder oder das Aufsichtsorgan. Wann die Monatsfrist beginnt, sagt das Gesetz nicht; ich gehe vom Tag aus, an dem die Zahl unter die Hälfte gesunken ist. Die Versammlung wählt Nachfolger für die freien Sitze. Einberufungsfrist (Art. 77), Beschlussfähigkeit (Art. 78) und Mehrheit (Art. 81) gelten auch hier.
 
 ### Beauftragung durch den Friedensrichter
 
 Erfolgt binnen eines Monats keine Einberufung, genügt der Antrag eines einzigen Mitglieds. Der Richter beauftragt drei Mitglieder mit der Einberufung; denselben Weg gibt es, wenn der Vorstand eine außerordentliche Mitgliederversammlung nicht einberuft ([Art. 75 TMK](/de/publikationen/gesetze/art-75-tmk-ausserordentliche-mitgliederversammlung-verein)). Zuständig ist nach dem Wortlaut das Friedensgericht in Zivilsachen (sulh hukuk mahkemesi); auch Art. 383 der Zivilprozessordnung Nr. 6100 (HMK) weist Angelegenheiten der freiwilligen Gerichtsbarkeit diesem Gericht zu.
 
-Im Katalog des Art. 382 Abs. 2 HMK ist dieser Fall nicht genannt. Die Frage ist umstritten: Das Gesetz enthält für dieses Verfahren keine ausdrückliche Verfahrensregel, und für diesen Beitrag wurde keine bindende Gerichtsentscheidung gefunden. Nach Einschätzung der Verfasserin handelt es sich nach den Kriterien des Art. 382 Abs. 1 HMK um eine Angelegenheit der freiwilligen Gerichtsbarkeit (çekişmesiz yargı). Folgt man dem, ist das Gericht am Wohnort des Antragstellers oder eines Beteiligten zuständig (Art. 384), es gelten das vereinfachte Verfahren und der Untersuchungsgrundsatz (Art. 385), und gegen die Entscheidung ist binnen zwei Wochen ab Kenntnis die Berufung (istinaf) möglich (Art. 387). Ob ein Gericht im Einzelfall dieser Auffassung folgt, ist nicht sicher.
+Im Katalog des Art. 382 Abs. 2 HMK ist dieser Fall nicht genannt. Die Frage ist umstritten: Das Gesetz enthält für dieses Verfahren keine ausdrückliche Verfahrensregel, und für diesen Beitrag wurde keine bindende Gerichtsentscheidung gefunden. Nach meiner Einschätzung handelt es sich nach den Kriterien des Art. 382 Abs. 1 HMK um eine Angelegenheit der freiwilligen Gerichtsbarkeit (çekişmesiz yargı). Folgt man dem, ist das Gericht am Wohnort des Antragstellers oder eines Beteiligten zuständig (Art. 384), es gelten das vereinfachte Verfahren und der Untersuchungsgrundsatz (Art. 385), und gegen die Entscheidung ist binnen zwei Wochen ab Kenntnis die Berufung (istinaf) möglich (Art. 387). Ob ein Gericht im Einzelfall dieser Auffassung folgt, ist nicht sicher.
 
 ### Wenn kein Vorstand mehr gebildet werden kann
 
@@ -63,7 +63,7 @@ Wird es unmöglich, den Vorstand satzungsgemäß zu bilden, endet der Verein von
 
 ### Meldung an die Behörde
 
-Nach Art. 23 des Gesetzes Nr. 5253 gilt für Änderungen in den Vereinsorganen dasselbe Meldeverfahren wie für das Ergebnis der Mitgliederversammlung. Die Vereinsverordnung (Dernekler Yönetmeliği) verlangt in Art. 92, Änderungen außerhalb einer Mitgliederversammlung (etwa das Nachrücken eines Ersatzmitglieds) mit dem Formular Ek-25 binnen 45 Tagen dem Landrats- bzw. Gouverneursamt (mülki idare amirliği) zu melden. Da Art. 23 des Gesetzes selbst eine Frist von dreißig Tagen nennt, ist eine Meldung innerhalb von dreißig Tagen nach Einschätzung der Verfasserin der vorsichtigere Weg.
+Nach Art. 23 des Gesetzes Nr. 5253 gilt für Änderungen in den Vereinsorganen dasselbe Meldeverfahren wie für das Ergebnis der Mitgliederversammlung. Die Vereinsverordnung (Dernekler Yönetmeliği) verlangt in Art. 92, Änderungen außerhalb einer Mitgliederversammlung (etwa das Nachrücken eines Ersatzmitglieds) mit dem Formular Ek-25 binnen 45 Tagen dem Landrats- bzw. Gouverneursamt (mülki idare amirliği) zu melden. Da Art. 23 des Gesetzes selbst eine Frist von dreißig Tagen nennt, halte ich eine Meldung innerhalb von dreißig Tagen für den vorsichtigeren Weg.
 
 ## Was Vorstandsmitglieder im Ausland beachten sollten
 

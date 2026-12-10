@@ -43,7 +43,7 @@ Arabulucuya başvurmadan dava açarsanız dava usulden reddedilir. Ret kararı t
 
 Arabuluculukta işe başlatma konusunda anlaşılırsa işe başlama tarihi, boşta geçen süre ücretinin parasal miktarı ve işe başlatılmazsanız ödenecek tazminatın parasal miktarı tutanakta mutlaka yazılmalıdır. Bunlardan biri eksikse anlaşma sağlanmamış sayılır (4857 m. 21/7). Görüşmelere bizzat veya avukatınız aracılığıyla katılabilirsiniz (7036 m. 3/18). Geçerli bir mazeret olmadan ilk toplantıya gelmeyen taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur (m. 3/12).
 
-Kanun bir aylık ve iki haftalık süreler için ek süre öngörmez. Bu sürelerin geçirilmesi hâlinde işe iade talebinin reddedilme riski yüksektir; süreyi son güne bırakmamak yazarın değerlendirmesidir.
+Kanun bir aylık ve iki haftalık süreler için ek süre öngörmez. Bu sürelerin geçirilmesi hâlinde işe iade talebinin reddedilme riski yüksektir; süreyi son güne bırakmamanızı tavsiye ederim.
 
 ## Dava, ispat ve kanun yolu
 
@@ -66,7 +66,7 @@ Hesabın brüt mü net mi yapılacağı ya da “ücret ve diğer haklar” içi
 
 ## Yurt dışına döndüyseniz veya yurt dışı şantiyede çalıştıysanız
 
-Türkiye’de çalışırken işten çıkarılıp Almanya’ya veya Hollanda’ya taşındıysanız süreler aynen işler. Bir aylık süre fesih bildiriminin tebliğinden başlar; nerede oturduğunuz bunu değiştirmez. Arabuluculuk görüşmelerine avukatınız aracılığıyla katılabilirsiniz (7036 m. 3/18). İşverene karşı açacağınız davada işverenin yerleşim yeri mahkemesi yetkilidir; MÖHUK m. 44 ayrıca işçinin Türkiye’deki yerleşim yeri veya mutad meskeni mahkemesini de yetkili kılar. Ayrıntı: [MÖHUK m. 44](/yayinlar/mevzuat/mohuk-madde-44-is-sozlesmesi-davalari). Davayı kazanırsanız on iş günlük başvuru süresi yurt dışında olsanız da işler; başvuruyu tarihi ispat edilebilir bir yolla yazılı yapmanız yazarın önerisidir.
+Türkiye’de çalışırken işten çıkarılıp Almanya’ya veya Hollanda’ya taşındıysanız süreler aynen işler. Bir aylık süre fesih bildiriminin tebliğinden başlar; nerede oturduğunuz bunu değiştirmez. Arabuluculuk görüşmelerine avukatınız aracılığıyla katılabilirsiniz (7036 m. 3/18). İşverene karşı açacağınız davada işverenin yerleşim yeri mahkemesi yetkilidir; MÖHUK m. 44 ayrıca işçinin Türkiye’deki yerleşim yeri veya mutad meskeni mahkemesini de yetkili kılar. Ayrıntı: [MÖHUK m. 44](/yayinlar/mevzuat/mohuk-madde-44-is-sozlesmesi-davalari). Davayı kazanırsanız on iş günlük başvuru süresi yurt dışında olsanız da işler; başvuruyu tarihi ispat edilebilir bir yolla yazılı yapmanızı öneririm.
 
 Türk bir şirketin yurt dışındaki şantiyesinde çalışan işçi için önce hangi hukukun uygulanacağına bakılır. Taraflar hukuk seçebilir, ancak işçinin mutad işyeri hukukunun emredici hükümleriyle sağladığı asgari koruma saklıdır (5718 sayılı MÖHUK m. 27/1, değişik 7550 sayılı Kanun, yürürlük 4/6/2025). Hukuk seçilmemişse mutad işyeri hukuku uygulanır; işin geçici olarak başka bir ülkede yapılması o yeri mutad işyeri yapmaz (m. 27/2). Ayrıntı: [MÖHUK m. 27](/yayinlar/mevzuat/mohuk-madde-27-is-sozlesmeleri).
 

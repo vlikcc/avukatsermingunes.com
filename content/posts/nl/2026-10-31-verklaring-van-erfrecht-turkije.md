@@ -53,7 +53,7 @@ De afgifte van een verklaring van erfrecht is een zaak van vrijwillige rechtspra
 
 **Welke rechtbank.** Volgens artikel 384 HMK is, tenzij de wet anders bepaalt, de rechter bevoegd van de woonplaats van de aanvrager of van een van de belanghebbenden. Woont een van de erfgenamen in Turkije, dan kan de aanvraag daar worden ingediend.
 
-Wonen alle erfgenamen in het buitenland, dan zegt de wet niet uitdrukkelijk welke rechter bevoegd is. Artikel 43 MÖHUK wijst erfrechtelijke rechtszaken toe aan de rechter van de laatste Turkse woonplaats van de overledene, en anders aan de rechter van de plaats waar zich goederen uit de nalatenschap bevinden. Of dat ook geldt voor een aanvraag van een verklaring, die geen rechtszaak is, is omstreden. Dit is de inschatting van de auteur; hoe de rechter in een concreet geval over zijn bevoegdheid beslist, valt niet met zekerheid te zeggen.
+Wonen alle erfgenamen in het buitenland, dan zegt de wet niet uitdrukkelijk welke rechter bevoegd is. Artikel 43 MÖHUK wijst erfrechtelijke rechtszaken toe aan de rechter van de laatste Turkse woonplaats van de overledene, en anders aan de rechter van de plaats waar zich goederen uit de nalatenschap bevinden. Of dat ook geldt voor een aanvraag van een verklaring, die geen rechtszaak is, is omstreden. Dit is mijn inschatting; hoe de rechter in een concreet geval over zijn bevoegdheid beslist, valt niet met zekerheid te zeggen.
 
 **Aanvraag via een gemachtigde.** U hoeft niet naar Turkije te reizen; u kunt een advocaat in Turkije een volmacht geven.
 
@@ -61,7 +61,7 @@ Wonen alle erfgenamen in het buitenland, dan zegt de wet niet uitdrukkelijk welk
 
 ## Kan een Nederlandse of Duitse verklaring in Turkije worden gebruikt?
 
-Of een in Nederland of Duitsland afgegeven verklaring van erfrecht in Turkije, bijvoorbeeld bij het kadaster, direct bruikbaar is of eerst moet worden erkend, behandelt dit artikel niet. De artikelen 50 e.v. MÖHUK regelen de tenuitvoerlegging en erkenning van buitenlandse rechterlijke uitspraken; of een verklaring die buiten een rechtszaak is afgegeven daaronder valt, is omstreden en niet uitdrukkelijk in de wet geregeld. Naar de inschatting van de auteur is een Turkse verklaring voor handelingen in Turkije de voorspelbaardere weg. Welke documenten u in Nederland nodig heeft, valt onder Nederlands recht; daarvoor kunt u terecht bij een notaris of advocaat in Nederland.
+Of een in Nederland of Duitsland afgegeven verklaring van erfrecht in Turkije, bijvoorbeeld bij het kadaster, direct bruikbaar is of eerst moet worden erkend, behandelt dit artikel niet. De artikelen 50 e.v. MÖHUK regelen de tenuitvoerlegging en erkenning van buitenlandse rechterlijke uitspraken; of een verklaring die buiten een rechtszaak is afgegeven daaronder valt, is omstreden en niet uitdrukkelijk in de wet geregeld. Ik schat in dat een Turkse verklaring voor handelingen in Turkije de voorspelbaardere weg is. Welke documenten u in Nederland nodig heeft, valt onder Nederlands recht; daarvoor kunt u terecht bij een notaris of advocaat in Nederland.
 
 Overweegt u de erfenis te verwerpen? De termijn is drie maanden en begint voor wettelijke erfgenamen in beginsel op het moment dat zij van het overlijden horen (artikel 606 TMK). Zie [Erfenis verwerpen in Turkije](/nl/publicaties/erfenis-verwerpen-turkije) en, voor algemene informatie, de pagina [Erfrecht](/nl/rechtsgebieden/erfrecht).
 

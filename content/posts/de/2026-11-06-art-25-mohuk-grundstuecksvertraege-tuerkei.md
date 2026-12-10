@@ -37,7 +37,7 @@ Die allgemeine Regel für Verträge, Art. 24 MÖHUK, gibt der Rechtswahl der Par
 
 Die Vorschrift bestimmt nur das Recht für die vertraglichen Pflichten. Der Übergang des Eigentums und die anderen dinglichen Rechte (aynî haklar) am Grundstück unterliegen Art. 21 MÖHUK. Auch die Form von Rechtsgeschäften über dingliche Rechte an Grundstücken richtet sich nach dem Recht des Lagestaats (Art. 21 Abs. 4 MÖHUK). An dieser Stelle weicht das Gesetz für Grundstücke von der allgemeinen Formregel für Rechtsgeschäfte (Art. 7 MÖHUK) ab. Nach türkischem Recht sind Verträge, die auf die Übertragung von Grundeigentum gerichtet sind, nur gültig, wenn sie in amtlicher Form (resmî şekil) geschlossen werden (Art. 706 Abs. 1 TMK).
 
-Was gilt, wenn die Parteien trotzdem ein Recht gewählt haben, regelt die Vorschrift nicht ausdrücklich. Diese Frage ist umstritten; eine ausdrückliche gesetzliche Regel und eine verbindliche Gerichtsentscheidung gibt es dazu nicht. Der Wortlaut und die Formulierung „alle Verträge“ in der Begründung deuten auf eine Anknüpfung hin, die dem Parteiwillen keinen Raum lässt; so sieht es auch die Verfasserin. Wie ein Gericht das in einem konkreten Streit beurteilt, ist offen.
+Was gilt, wenn die Parteien trotzdem ein Recht gewählt haben, regelt die Vorschrift nicht ausdrücklich. Diese Frage ist umstritten; eine ausdrückliche gesetzliche Regel und eine verbindliche Gerichtsentscheidung gibt es dazu nicht. Der Wortlaut und die Formulierung „alle Verträge“ in der Begründung deuten auf eine Anknüpfung hin, die dem Parteiwillen keinen Raum lässt; so sehe ich es auch. Wie ein Gericht das in einem konkreten Streit beurteilt, ist offen.
 
 ## Wichtige Hinweise für Türkinnen und Türken im Ausland
 
@@ -55,7 +55,7 @@ Weitere Themen rund um Immobilien finden Sie unter [Immobilienrecht](/de/rechtsg
 
 ### Kann ich für den Mietvertrag über mein Haus in der Türkei deutsches Recht vereinbaren?
 
-Art. 25 MÖHUK unterstellt Verträge über die Nutzung eines Grundstücks dem Recht des Lagestaats und erwähnt die Rechtswahl nicht. Ob eine solche Wahl wirksam ist, ist umstritten; nach Einschätzung der Verfasserin gilt türkisches Recht.
+Art. 25 MÖHUK unterstellt Verträge über die Nutzung eines Grundstücks dem Recht des Lagestaats und erwähnt die Rechtswahl nicht. Ob eine solche Wahl wirksam ist, ist umstritten; ich gehe davon aus, dass türkisches Recht gilt.
 
 ### Ist mein Kaufvertrag vom deutschen Notar in der Türkei gültig?
 

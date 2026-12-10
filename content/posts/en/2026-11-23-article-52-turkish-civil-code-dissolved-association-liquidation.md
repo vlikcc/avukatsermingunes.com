@@ -53,7 +53,7 @@ How the general allocation rule in Article 54 TMK (nearest public body, and in e
 
 ### Standing as a party in court
 
-Anyone with legal capacity also has capacity to be a party (Art. 50 Code of Civil Procedure No. 6100, HMK). Since Article 52 TMK preserves legal capacity during liquidation, an association or foundation in liquidation can be a party to proceedings, within the limits of the liquidation purpose. This is the author's assessment, drawn from reading the two provisions together.
+Anyone with legal capacity also has capacity to be a party (Art. 50 Code of Civil Procedure No. 6100, HMK). Since Article 52 TMK preserves legal capacity during liquidation, an association or foundation in liquidation can be a party to proceedings, within the limits of the liquidation purpose. This is my own assessment, drawn from reading the two provisions together.
 
 ## Practical points for people living abroad
 

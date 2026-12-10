@@ -33,7 +33,7 @@ Maddedeki “Borçlar Kanunu” bugün 6098 sayılı Türk Borçlar Kanunudur (T
 
 “Uygun düştüğü ölçüde” ifadesi bir sıra koyar. Kanun bir konuyu kendisi düzenlemişse o hüküm uygulanır. Vasiyetnamede irade sakatlığı buna iyi bir örnektir. TBK m. 39’a göre sözleşme yapan taraf, yanılmayı ya da aldatmayı öğrendiği veya korkutmanın etkisi ortadan kalktığı andan başlayarak bir yıl içinde sözleşmeyle bağlı olmadığını bildirmez ya da verdiğini geri istemezse sözleşmeyi onamış sayılır. Ölüme bağlı tasarruflar için ise TMK m. 504 ayrı bir kural koyar: tasarruf geçersizdir, ama mirasbırakan bir yıl içinde tasarruftan dönmezse geçerli sayılır. Vasiyetnamede bu yüzden TMK m. 504 esas alınır.
 
-Kanunda ayrı bir hüküm yoksa genel hükme gidilir. Mirasçılar arasındaki paylaşma sözleşmesi için TMK yalnızca yazılı şekli arar (m. 676/3). Sözleşmenin aldatma ya da korkutma altında imzalandığı ileri sürülürse TMK’da buna özgü bir kural bulunmadığından TBK m. 30–39’a bakılır. Bu, m. 5’in metninden çıkan yazarın değerlendirmesidir.
+Kanunda ayrı bir hüküm yoksa genel hükme gidilir. Mirasçılar arasındaki paylaşma sözleşmesi için TMK yalnızca yazılı şekli arar (m. 676/3). Sözleşmenin aldatma ya da korkutma altında imzalandığı ileri sürülürse TMK’da buna özgü bir kural bulunmadığından TBK m. 30–39’a bakılır. Bu sonucu m. 5’in metninden çıkarıyorum.
 
 Madde iki yönlü çalışır. TMK’nın dürüstlük kuralı (m. 2), iyiniyet (m. 3) ve ispat yükü (m. 6) gibi genel hükümleri de ticari ilişkilere ve iş ilişkilerine uygulanır. Türk Ticaret Kanunu da kendisini Medenî Kanunun ayrılmaz bir parçası sayar ve ticari hüküm bulunmayan ticari işlerde ticari örf ve âdete, o da yoksa genel hükümlere gönderir (TTK m. 1).
 

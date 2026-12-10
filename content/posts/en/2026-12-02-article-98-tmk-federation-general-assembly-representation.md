@@ -43,11 +43,11 @@ When a federation is founded, the association's board authorises the founders wh
 
 ### Points the law leaves open
 
-This is a contested area. What follows is the author's assessment; the law contains no express rule on these points and there is no binding court decision. Which view a court would adopt in a given dispute is uncertain.
+This is a contested area. What follows is my own assessment; the law contains no express rule on these points and there is no binding court decision. Which view a court would adopt in a given dispute is uncertain.
 
-- The article says "at least three" and sets no maximum. It does not say whether the number of representatives may rise with the number of members; in the author's view the federation's articles can provide for this.
+- The article says "at least three" and sets no maximum. It does not say whether the number of representatives may rise with the number of members; I believe the federation's articles can provide for this.
 - The article calls the representatives "members". One can infer that they are chosen from among the members of the association they represent; that too is an interpretation.
-- Under Article 6 of the Associations Act No. 5253 (Dernekler Kanunu), when a legal person is a member of an association, its board chair or a person it designates casts its vote. In the author's view Article 98 TMK, as the specific rule for representation in an umbrella body's general assembly, applies here; Article 6 covers cases where a legal person is a direct member of an association.
+- Under Article 6 of the Associations Act No. 5253 (Dernekler Kanunu), when a legal person is a member of an association, its board chair or a person it designates casts its vote. In my view Article 98 TMK, as the specific rule for representation in an umbrella body's general assembly, applies here; Article 6 covers cases where a legal person is a direct member of an association.
 
 ### "Other matters": association rules and special rules
 

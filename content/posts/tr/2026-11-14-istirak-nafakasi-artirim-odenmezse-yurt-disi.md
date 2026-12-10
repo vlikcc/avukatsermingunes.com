@@ -60,7 +60,7 @@ Nafaka kararının gereğini yerine getirmeyen borçlu hakkında alacaklının �
 
 **Nafaka davası Türkiye'de açılırsa.** Uygulanacak hukuk, nafaka alacaklısının, yani çocuğun mutad meskeni hukukudur (MÖHUK m. 19). Çocuk Türkiye'de yaşıyorsa Türk hukuku, Almanya'da yaşıyorsa Türk mahkemesinde de Alman hukuku uygulanır. Ayrıntılar: [MÖHUK Madde 19](/yayinlar/mevzuat/mohuk-madde-19-nafaka).
 
-**Borçlu Türkiye dışındaysa tazyik hapsi.** İcra mahkemesi, başka yerde oturan borçluyu istinabe yoluyla dinletebilir; getirilemezse yargılama gıyabında yapılır (İİK m. 349). Yazarın değerlendirmesine göre, tazyik hapsi fiilen ancak borçlu Türkiye'ye geldiğinde uygulanabilir ve iki yıllık süre (İİK m. 354/2) burada da işler. Türkiye'deki taşınmaz ve banka hesapları ise her zamanki gibi haczedilebilir.
+**Borçlu Türkiye dışındaysa tazyik hapsi.** İcra mahkemesi, başka yerde oturan borçluyu istinabe yoluyla dinletebilir; getirilemezse yargılama gıyabında yapılır (İİK m. 349). Değerlendirmeme göre, tazyik hapsi fiilen ancak borçlu Türkiye'ye geldiğinde uygulanabilir ve iki yıllık süre (İİK m. 354/2) burada da işler. Türkiye'deki taşınmaz ve banka hesapları ise her zamanki gibi haczedilebilir.
 
 **2007 Lahey Sözleşmesi.** Türkiye, Çocuk Nafakası ve Diğer Aile Nafaka Türlerinin Uluslararası Tahsiline İlişkin Sözleşmeye çekince ve beyanlarla katılmıştır (6708 sayılı Kanun, RG 5/5/2016, sayı 29703). Lahey Konferansının statü tablosuna göre Sözleşme Türkiye için 1/2/2017'de yürürlüğe girmiş; Almanya ve Hollanda, Avrupa Birliğinin onayıyla 1/8/2014'ten beri bağlıdır. Sözleşmenin işleyişi kısaca şöyledir:
 

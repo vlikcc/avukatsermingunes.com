@@ -54,6 +54,8 @@ const toUtc = (v) => {
 // force: panelde kaydedilmiş olsa da güncellenir (yalnızca metnin panelde değişmediği doğrulanmışsa).
 // bodies: dile göre ilk metnin SHA-256 başlangıcı; veritabanındaki metin hâlâ bu ilk metinse
 // (panelde kaydedilmiş ama metni değiştirilmemişse) taslak veya yayındaki yazı güncellenir.
+// posts: çeviri grubu yerine tek tek yazılar ("dil/adres" → ilk metnin SHA-256 başlangıcı); çok sayıda
+// yazının birlikte düzeltildiği durumlar için, liste ayrı bir JSON dosyasında tutulur.
 const LIVE_REFRESH = {
   // 29 Ekim yazıları, düzenlenmiş metin siteye ulaşmadan onaylandı; avukat yeni metni 29.10.2026’da onayladı.
   'refresh_2026_10_29': { pairs: ['2026-10-29-mohuk-50', '2026-10-29-mirasin-reddi'] },
@@ -74,6 +76,11 @@ const LIVE_REFRESH = {
     pairs: ['2026-11-08-cekismeli-bosanma'],
     bodies: { tr: 'ac6d98bc1a5e5f63', de: 'aaa0ecf88ccbeef2', en: 'cc5b5e254d895949', nl: 'ac837cbdc9e6a3a1' },
   },
+  // “Yazarın değerlendirmesi/görüşü” ve diğer dillerdeki karşılıkları bütün yazılarda birinci tekil
+  // şahısla yazıldı. Avukatın isteğiyle 10.12.2026’da düzeltildi.
+  'refresh_2026_12_10_yazar_gorusu': {
+    posts: JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'refresh/2026-12-10-yazar-gorusu.json'), 'utf8')),
+  },
 };
 
 function importFiles() {
@@ -88,9 +95,11 @@ function importFiles() {
   );
   const touch = db.prepare(`UPDATE posts SET updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE id = ?`);
   const pending = Object.keys(LIVE_REFRESH).filter((k) => !getSetting(k));
-  const original = (r, p) => Boolean(r.bodies?.[p.lang]) && crypto.createHash('sha256').update(p.body).digest('hex').startsWith(r.bodies[p.lang]);
+  const firstBody = (r, p) => r.posts?.[`${p.lang}/${p.slug}`] || r.bodies?.[p.lang];
+  const original = (r, p) => Boolean(firstBody(r, p)) && crypto.createHash('sha256').update(p.body).digest('hex').startsWith(firstBody(r, p));
+  const covers = (r, p) => (r.posts ? Boolean(r.posts[`${p.lang}/${p.slug}`]) : r.pairs.includes(p.pair));
   const liveRule = (p) =>
-    pending.map((k) => LIVE_REFRESH[k]).find((r) => r.pairs.includes(p.pair) && (!r.langs || r.langs.includes(p.lang)) && (r.force || !panelEdited(p) || original(r, p)));
+    pending.map((k) => LIVE_REFRESH[k]).find((r) => covers(r, p) && (!r.langs || r.langs.includes(p.lang)) && (r.force || !panelEdited(p) || original(r, p)));
   const mark = db.prepare('INSERT OR IGNORE INTO imported_files (path, imported_at) VALUES (?, ?)');
   // Önceki sürüm dosyaları ilk açılışta topluca aktarıyordu; o dosyalar yalnızca işaretlenir.
   const legacy = Boolean(getSetting('posts_imported')) && !getSetting('import_tracking');

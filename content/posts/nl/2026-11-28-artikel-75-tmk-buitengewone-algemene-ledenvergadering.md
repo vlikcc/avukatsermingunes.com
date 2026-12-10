@@ -47,7 +47,7 @@ De wet eist een schriftelijk verzoek en schrijft verder geen vorm voor. Vermeld 
 
 Voor het tweede lid volstaat het verzoek van één lid; het vijfde is dan niet nodig. De rechter wijst drie leden aan die de vergadering bijeenroepen. Zij nemen volgens art. 15 van het Verenigingenbesluit de taken over die dat artikel aan het bestuur geeft, zoals de identiteitscontrole ter plaatse en de opening van de vergadering. Dezelfde weg staat open als het bestuur door vacatures onder de helft van zijn voltallige omvang zakt en de algemene vergadering niet binnen een maand wordt opgeroepen (art. 84 lid 2 TMK).
 
-Bevoegd is volgens de uitdrukkelijke tekst het vredegerecht in burgerlijke zaken (sulh hukuk mahkemesi). Deze zaak staat niet apart in de lijst van zaken van vrijwillige rechtspraak in art. 382 lid 2 van het Wetboek van Burgerlijke Rechtsvordering nr. 6100 (HMK), en er is geen bijzondere regel over de relatieve bevoegdheid; dat moet vóór het verzoek per geval worden nagegaan. Naar het oordeel van de auteur kan het moment waarop het bestuur „niet oproept” worden afgemeten aan de termijn van dertig dagen uit het besluit; de wet zelf noemt geen termijn.
+Bevoegd is volgens de uitdrukkelijke tekst het vredegerecht in burgerlijke zaken (sulh hukuk mahkemesi). Deze zaak staat niet apart in de lijst van zaken van vrijwillige rechtspraak in art. 382 lid 2 van het Wetboek van Burgerlijke Rechtsvordering nr. 6100 (HMK), en er is geen bijzondere regel over de relatieve bevoegdheid; dat moet vóór het verzoek per geval worden nagegaan. Volgens mij kan het moment waarop het bestuur „niet oproept” worden afgemeten aan de termijn van dertig dagen uit het besluit; de wet zelf noemt geen termijn.
 
 ## Waar Turken in het buitenland op moeten letten
 

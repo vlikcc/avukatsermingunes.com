@@ -51,7 +51,7 @@ Agency involves three people: the principal (temsil olunan), the agent (temsilci
 
 **Employment relationship (para. 3).** If the agent works for the principal and has no independent place of business, the law of the principal’s place of business applies.
 
-The wording refers to authority arising from a legal relationship, and the reasoning discusses voluntary agency. In the author’s assessment, statutory representation, such as that of parents under parental custody (velayet) or of a guardian (vesayet), is outside this article.
+The wording refers to authority arising from a legal relationship, and the reasoning discusses voluntary agency. In my view, statutory representation, such as that of parents under parental custody (velayet) or of a guardian (vesayet), is outside this article.
 
 ## What this means if you live abroad
 

@@ -57,7 +57,7 @@ Voorziet de akte in een controlecommissie, dan kan die de interne controle zelf 
 
 ## Aandachtspunten voor oprichters in Nederland
 
-Woont u in Nederland, dan kunt u in het bestuur zitting nemen, maar samen met andere leden die in het buitenland wonen moet u in de minderheid blijven. Wet en verordening definiëren "in Turkije gevestigd" niet; hoe de eis uitpakt voor iemand die in beide landen woont, blijkt niet duidelijk uit de tekst. Een oneven aantal leden in de akte, met een meerderheid die in Turkije woont, maakt het makkelijker om ook na het vertrek van een lid aan de eis te blijven voldoen; dat is de beoordeling van de auteur. Over de inhoud van de akte: [Artikel 106 TMK](/nl/publicaties/wetgeving/artikel-106-tmk-stichtingsakte-inhoud-turkije); over de persoonlijke aansprakelijkheid van leden van een orgaan: [Artikel 50 TMK](/nl/publicaties/wetgeving/artikel-50-tmk-organen-aansprakelijkheid-rechtspersoon).
+Woont u in Nederland, dan kunt u in het bestuur zitting nemen, maar samen met andere leden die in het buitenland wonen moet u in de minderheid blijven. Wet en verordening definiëren "in Turkije gevestigd" niet; hoe de eis uitpakt voor iemand die in beide landen woont, blijkt niet duidelijk uit de tekst. Een oneven aantal leden in de akte, met een meerderheid die in Turkije woont, maakt het makkelijker om ook na het vertrek van een lid aan de eis te blijven voldoen; dat is mijn beoordeling. Over de inhoud van de akte: [Artikel 106 TMK](/nl/publicaties/wetgeving/artikel-106-tmk-stichtingsakte-inhoud-turkije); over de persoonlijke aansprakelijkheid van leden van een orgaan: [Artikel 50 TMK](/nl/publicaties/wetgeving/artikel-50-tmk-organen-aansprakelijkheid-rechtspersoon).
 
 ## Veelgestelde vragen
 

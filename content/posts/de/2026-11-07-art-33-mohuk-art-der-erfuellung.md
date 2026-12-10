@@ -35,7 +35,7 @@ Nach der Begründung des Gesetzentwurfs ist die Vorschrift neu; das alte Gesetz 
 
 Das Gesetz sagt „berücksichtigen“ (dikkate alınır), nicht „anwenden“. Das Vertragsstatut wird nach Art. 24 ff. MÖHUK bestimmt und bleibt dasselbe; das Gericht wendet es an und hat dabei die Regeln am Erfüllungsort vor Augen. In welchem Umfang diese zu berücksichtigen sind, sagt das Gesetz nicht; das beurteilt das Gericht im Einzelfall.
 
-Erfasst sind zwei Gruppen: Handlungen und Rechtshandlungen während der Erfüllung (nach der Begründung die Art der Erfüllung sowie die Kontrolle und Überwachung der Waren) und Maßnahmen zum Schutz der Waren. Beispiele nennt das Gesetz nicht. Nach Einschätzung der Verfasserin gehören etwa die Tage und Uhrzeiten, zu denen geliefert werden kann, die Art der Untersuchung der Ware bei der Übernahme oder die Einlagerung nicht abgenommener Ware dazu.
+Erfasst sind zwei Gruppen: Handlungen und Rechtshandlungen während der Erfüllung (nach der Begründung die Art der Erfüllung sowie die Kontrolle und Überwachung der Waren) und Maßnahmen zum Schutz der Waren. Beispiele nennt das Gesetz nicht. Nach meiner Einschätzung gehören etwa die Tage und Uhrzeiten, zu denen geliefert werden kann, die Art der Untersuchung der Ware bei der Übernahme oder die Einlagerung nicht abgenommener Ware dazu.
 
 Art. 33 ist von Art. 31 MÖHUK zu unterscheiden: Art. 31 regelt, dass Eingriffsnormen eines dritten Staates, mit dem der Vertrag eng verbunden ist, Wirkung verliehen werden kann; Art. 33 betrifft nur die praktische Seite der Erfüllung.
 

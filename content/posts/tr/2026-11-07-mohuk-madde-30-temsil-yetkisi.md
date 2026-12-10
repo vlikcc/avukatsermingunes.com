@@ -39,7 +39,7 @@ Temsilde üç kişi vardır: yetkiyi veren (temsil olunan), temsilci ve temsilci
 
 **Hizmet ilişkisi (m. 30/3).** Temsilci temsil olunanın yanında çalışıyor ve bağımsız bir işyeri yoksa, temsil olunanın işyeri hukuku uygulanır.
 
-Madde metni “hukukî ilişkiden doğan” yetkiden söz eder, gerekçe de iradî temsili anlatır. Yazarın değerlendirmesine göre velayet veya vesayetten doğan kanuni temsil bu maddenin konusu değildir.
+Madde metni “hukukî ilişkiden doğan” yetkiden söz eder, gerekçe de iradî temsili anlatır. Kanaatimce velayet veya vesayetten doğan kanuni temsil bu maddenin konusu değildir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

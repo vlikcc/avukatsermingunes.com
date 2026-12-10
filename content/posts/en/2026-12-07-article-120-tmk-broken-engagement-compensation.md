@@ -53,7 +53,7 @@ The claimant has to prove the loss (Art. 6 TMK). The Yargıtay has held that the
 
 ### What does "fair" compensation mean?
 
-The Code does not speak of full compensation but of a "fair" amount. Where the law leaves a matter to the court's discretion, the judge decides according to law and equity (Art. 4 TMK). The general provisions of the Turkish Code of Obligations apply to all private-law relationships as far as they are suitable (Art. 5 TMK). What follows is the author's assessment: through this route, Article 51 of the Code of Obligations No. 6098 (TBK), under which the court sets compensation with particular regard to the degree of fault, and Article 52 TBK, which allows a reduction where the injured party contributed to the loss arising or growing, can be taken into account. How far these provisions apply to compensation for a broken engagement is not expressly regulated.
+The Code does not speak of full compensation but of a "fair" amount. Where the law leaves a matter to the court's discretion, the judge decides according to law and equity (Art. 4 TMK). The general provisions of the Turkish Code of Obligations apply to all private-law relationships as far as they are suitable (Art. 5 TMK). What follows is my own assessment: through this route, Article 51 of the Code of Obligations No. 6098 (TBK), under which the court sets compensation with particular regard to the degree of fault, and Article 52 TBK, which allows a reduction where the injured party contributed to the loss arising or growing, can be taken into account. How far these provisions apply to compensation for a broken engagement is not expressly regulated.
 
 ### Parents and people who acted as parents
 

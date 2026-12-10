@@ -34,7 +34,7 @@ The sibling in the house has a right to use it too. The question is whether they
 
 > This point is disputed. The exclusion requirement, its scope and its exceptions are not expressly regulated by statute; they rest on court decisions. Those decisions could not be checked in an official database for this article, so no case references are given. How a court will apply the requirement in a particular case is uncertain.
 
-In the author's assessment, the clearest way to show exclusion is to tell your sibling in writing that you want to use the house or be paid for its use, and to keep the reply. A changed lock, or the house being let without the rent being shared, also counts. The mere fact that you lived abroad and did not use the house may not be enough on its own.
+In my view, the clearest way to show exclusion is to tell your sibling in writing that you want to use the house or be paid for its use, and to keep the reply. A changed lock, or the house being let without the rent being shared, also counts. The mere fact that you lived abroad and did not use the house may not be enough on its own.
 
 Use can also be arranged without going to court. Co-owners can agree unanimously on how the property is used (TMK Art. 689); if they cannot agree, the judge decides, which may include dividing use by time or by space (TMK Art. 693(2)). Letting the house requires a majority of shares and of co-owners in co-ownership (TMK Art. 691(1)); in joint ownership, management decisions require unanimity (TMK Art. 702(2)).
 
@@ -42,7 +42,7 @@ Use can also be arranged without going to court. Co-owners can agree unanimously
 
 Not living in Turkey does not reduce your rights as an heir. For a claim brought from abroad, the real question is who brings it.
 
-If the estate has not been divided and the land registry (tapu) still shows joint ownership, the heirs act together in respect of the estate's rights (TMK Art. 640(2)). Each heir may ask for the estate's rights to be protected, and all heirs benefit (TMK Art. 640(4); also Art. 702(4)). Whether one heir can sue alone for their own part of the ecrimisil while joint ownership continues is not expressly regulated. In the author's assessment, three routes reduce the risk of the claim being dismissed on procedural grounds:
+If the estate has not been divided and the land registry (tapu) still shows joint ownership, the heirs act together in respect of the estate's rights (TMK Art. 640(2)). Each heir may ask for the estate's rights to be protected, and all heirs benefit (TMK Art. 640(4); also Art. 702(4)). Whether one heir can sue alone for their own part of the ecrimisil while joint ownership continues is not expressly regulated. I see three routes that reduce the risk of the claim being dismissed on procedural grounds:
 
 1. sue together with the other heirs (other than the sibling in the house),
 2. ask the magistrate's court (sulh mahkemesi) to appoint a representative for the community of heirs (TMK Art. 640(3)),
@@ -63,7 +63,7 @@ Two procedural rules:
 - The court does not apply limitation of its own motion (TBK Art. 161). If your sibling does not raise it, an earlier period may also be included.
 - Limitation is interrupted by filing a claim or starting enforcement proceedings (TBK Art. 154(2)).
 
-In the author's assessment, waiting works against you: since the claim is accepted only for a limited period back, each month that passes can push the oldest month out.
+In my assessment, waiting works against you: since the claim is accepted only for a limited period back, each month that passes can push the oldest month out.
 
 ## Is mediation mandatory for an ecrimisil claim?
 
@@ -76,15 +76,15 @@ Since 1 September 2023, Art. 18/B(1) of Law No. 6325 on Mediation in Civil Dispu
 
 Unofficial translation: a) disputes arising from a tenancy, except eviction without a judgment under Enforcement and Bankruptcy Law No. 2004; b) disputes on the division of movable and immovable property and the ending of co-ownership; c) disputes arising from Condominium Law No. 634; ç) disputes arising from neighbour law.
 
-Ecrimisil is not on this list; the claim concerns payment for past use, not the division of the property. In the author's assessment, a claim for ecrimisil alone therefore does not clearly fall within the wording of Art. 18/B. This is disputed: there is no express provision, and no verified court decision on the point was reviewed for this article. If the siblings have signed a lease, the dispute arises from a tenancy under point (a) and mediation is mandatory.
+Ecrimisil is not on this list; the claim concerns payment for past use, not the division of the property. I therefore do not think a claim for ecrimisil alone clearly falls within the wording of Art. 18/B. This is disputed: there is no express provision, and no verified court decision on the point was reviewed for this article. If the siblings have signed a lease, the dispute arises from a tenancy under point (a) and mediation is mandatory.
 
-Where mediation is a precondition and a claim is filed without it, the claim is dismissed on procedural grounds (HUAK Art. 18/A(2)). Voluntary mediation is always available for disputes the parties can freely dispose of (HUAK Art. 1(2)). If you also want the house divided, the author considers it practical to raise the use payment in the mediation that is mandatory for partition anyway.
+Where mediation is a precondition and a claim is filed without it, the claim is dismissed on procedural grounds (HUAK Art. 18/A(2)). Voluntary mediation is always available for disputes the parties can freely dispose of (HUAK Art. 1(2)). If you also want the house divided, I consider it practical to raise the use payment in the mediation that is mandatory for partition anyway.
 
 ## Which court, and how to file
 
 **Subject-matter jurisdiction.** The cases heard by the civil court of peace (sulh hukuk mahkemesi) are listed in HMK Art. 4(1) (tenancy, partition and ending co-ownership, protection of possession only, cases assigned by statute); ecrimisil is not among them. For claims concerning property rights, the civil court of first instance (asliye hukuk mahkemesi) has jurisdiction unless otherwise provided (HMK Art. 2(1)). An ecrimisil claim therefore normally goes there; where the parties have a tenancy, it goes to the civil court of peace (HMK Art. 4(1)(a)).
 
-**Venue.** The general venue is the court where the defendant, the sibling in the house, is domiciled (HMK Art. 6(1)). For tort claims, the court of the place where the tort was committed also has jurisdiction (HMK Art. 16). In the author's assessment, where the claim is based on tort, the place where the house is located may also qualify; there is, however, no venue rule specific to ecrimisil.
+**Venue.** The general venue is the court where the defendant, the sibling in the house, is domiciled (HMK Art. 6(1)). For tort claims, the court of the place where the tort was committed also has jurisdiction (HMK Art. 16). I think that where the claim is based on tort, the place where the house is located may also qualify; there is, however, no venue rule specific to ecrimisil.
 
 **The unquantified claim is gone.** The amount of ecrimisil is often not known exactly when the claim is filed. The unquantified claim under HMK Art. 107 has not been available since 31 July 2026 (Law No. 7589). If you claim part of the amount, you may increase it once in the same proceedings until the end of the evidence stage; for the increased part, limitation is treated as interrupted from the filing date (HMK Art. 109(4)).
 
@@ -100,7 +100,7 @@ There is no specific statutory period between private persons. In practice, five
 
 ### Is mediation required before suing?
 
-HUAK Art. 18/B does not name ecrimisil. In the author's assessment, a claim for ecrimisil alone is not covered by its wording; a lease changes that. The point is disputed.
+HUAK Art. 18/B does not name ecrimisil. In my view, a claim for ecrimisil alone is not covered by its wording; a lease changes that. The point is disputed.
 
 ### Which court hears an ecrimisil claim?
 

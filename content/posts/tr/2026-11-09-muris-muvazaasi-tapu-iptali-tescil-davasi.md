@@ -32,7 +32,7 @@ Yargıtay’a göre saklı pay sahibi olsun ya da olmasın, miras hakkı çiğne
 
 Dava hakkı mirasbırakanın ölümüyle doğar. Mirasçı bu davayı mirasbırakanın halefi olarak değil, kendi miras hakkı zedelendiği için açar; mirasbırakan hayattayken açılan dava aktif dava ehliyeti yokluğundan usulden reddedilir (1. HD, E. 2022/6485, K. 2023/54, T. 10.01.2023).
 
-Süre konusunda Yargıtay 1. Hukuk Dairesi şöyle demiştir: Muris muvazaasına dayalı tapu iptali ve tescil davalarında herhangi bir hak düşürücü süre veya zamanaşımı yoktur; muvazaalı işlem hiçbir hüküm doğurmaz ve zamanın geçmesiyle geçerli hâle gelmez (E. 2010/2775, K. 2010/5274, T. 05.05.2010). Yazarın değerlendirmesi olarak ekleyeyim: Süre olmaması, beklemenin zararsız olduğu anlamına gelmez; tanıklar ve belgeler zamanla kaybolur.
+Süre konusunda Yargıtay 1. Hukuk Dairesi şöyle demiştir: Muris muvazaasına dayalı tapu iptali ve tescil davalarında herhangi bir hak düşürücü süre veya zamanaşımı yoktur; muvazaalı işlem hiçbir hüküm doğurmaz ve zamanın geçmesiyle geçerli hâle gelmez (E. 2010/2775, K. 2010/5274, T. 05.05.2010). Kendi değerlendirmemi de ekleyeyim: Süre olmaması, beklemenin zararsız olduğu anlamına gelmez; tanıklar ve belgeler zamanla kaybolur.
 
 İnternette sık görülen “muris muvazaası zamanaşımı 10 yıl” ifadesi iki ayrı kuraldan kaynaklanır:
 
@@ -65,7 +65,7 @@ Doğrulanmış kararlara göre dava şu durumlarda reddedilir:
 
 Görevli mahkeme asliye hukuk mahkemesidir (HMK m. 2/1). Taşınmaz üzerindeki aynî hakka ilişkin davalarda taşınmazın bulunduğu yer mahkemesi kesin yetkilidir (HMK m. 12/1).
 
-Mirasbırakan Almanya’da veya Hollanda’da ölmüş olsa da Türkiye’deki taşınmazlara Türk hukuku uygulanır (MÖHUK m. 20/1); taşınmaz üzerindeki aynî haklar da malın bulunduğu ülke hukukuna tâbidir (MÖHUK m. 21/1). Türk mahkemelerinin milletlerarası yetkisi iç hukuktaki yer itibarıyla yetki kurallarıyla belirlenir (MÖHUK m. 40). MÖHUK m. 43’e göre mirasa ilişkin davalara ölenin Türkiye’deki son yerleşim yeri, yoksa terekeye dâhil malların bulunduğu yer mahkemesi bakar. Dava tapu iptali ve tescile yöneldiği için HMK m. 12’deki kesin yetkinin esas alınacağı yazarın değerlendirmesidir.
+Mirasbırakan Almanya’da veya Hollanda’da ölmüş olsa da Türkiye’deki taşınmazlara Türk hukuku uygulanır (MÖHUK m. 20/1); taşınmaz üzerindeki aynî haklar da malın bulunduğu ülke hukukuna tâbidir (MÖHUK m. 21/1). Türk mahkemelerinin milletlerarası yetkisi iç hukuktaki yer itibarıyla yetki kurallarıyla belirlenir (MÖHUK m. 40). MÖHUK m. 43’e göre mirasa ilişkin davalara ölenin Türkiye’deki son yerleşim yeri, yoksa terekeye dâhil malların bulunduğu yer mahkemesi bakar. Dava tapu iptali ve tescile yöneldiği için HMK m. 12’deki kesin yetkinin esas alınacağını düşünüyorum.
 
 Kasım 2026 itibarıyla HUAK m. 18/B’de dava açmadan önce arabulucuya başvurmanın zorunlu olduğu uyuşmazlıklar sayılmıştır: kira, paylaştırma ve ortaklığın giderilmesi, kat mülkiyeti ve komşu hakkı. Muris muvazaasına dayanan tapu iptali ve tescil davası bu listede yer almaz.
 

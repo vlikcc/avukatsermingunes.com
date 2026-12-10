@@ -57,7 +57,7 @@ Voting is where equality is most concrete: each member has one vote in the gener
 
 > This question is disputed. What follows are views put forward in legal writing; there is no express provision in the law and no binding court decision on the point. Which view a court will adopt in a given case is uncertain.
 
-The Code does not expressly answer two questions. First, whether a statute may make distinctions based not on the listed grounds but on an objective criterion, such as lower dues for students. Second, whether reserving membership from the outset to a particular group, such as people from one village or women, is compatible with Article 68. In the author's assessment, Article 68(1) by its wording prohibits discrimination "between its members", so it governs the relationship after admission; at the admission stage, no association can be compelled to admit members (Article 63).
+The Code does not expressly answer two questions. First, whether a statute may make distinctions based not on the listed grounds but on an objective criterion, such as lower dues for students. Second, whether reserving membership from the outset to a particular group, such as people from one village or women, is compatible with Article 68. In my view, Article 68(1) by its wording prohibits discrimination "between its members", so it governs the relationship after admission; at the admission stage, no association can be compelled to admit members (Article 63).
 
 ### Taking part in activities and management
 

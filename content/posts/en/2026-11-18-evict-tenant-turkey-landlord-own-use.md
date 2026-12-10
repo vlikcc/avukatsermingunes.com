@@ -30,7 +30,7 @@ In practice this means:
 - The need must belong to you, your spouse, your children or grandchildren, your parents, or other persons you are legally obliged to support.
 - The law requires a **necessity to use** the property (kullanma zorunluluğu), not just a wish.
 
-The law does not define "necessity". The court looks at the facts of each case to decide whether the need really exists. In the author's assessment, the real question for a landlord living abroad is whether the return is concrete when the claim is filed. A pension decision, the end of a job, notice on a rented home in Germany or the Netherlands, or a child's enrolment at a school or university in Turkey can show that. "I plan to go back in a few years" may not be enough.
+The law does not define "necessity". The court looks at the facts of each case to decide whether the need really exists. In my view, the real question for a landlord living abroad is whether the return is concrete when the claim is filed. A pension decision, the end of a job, notice on a rented home in Germany or the Netherlands, or a child's enrolment at a school or university in Turkey can show that. "I plan to go back in a few years" may not be enough.
 
 These rules cannot be changed to the tenant's detriment (Art. 354 TBK). A clause saying "the tenant will leave whenever the landlord asks" does not let you skip the court claim.
 
@@ -38,7 +38,7 @@ These rules cannot be changed to the tenant's detriment (Art. 354 TBK). A clause
 
 **Fixed-term lease:** the claim must be filed within one month from the end of the term (Art. 350(1) TBK, last sentence).
 
-If the lease has been extended by a year under Article 347 TBK, the author's reading is that the end of each extension year also counts as the end of the term. This is an interpretation of the statutory text; count the extension years from the start date of your own lease.
+If the lease has been extended by a year under Article 347 TBK, I read the law as meaning that the end of each extension year also counts as the end of the term. This is an interpretation of the statutory text; count the extension years from the start date of your own lease.
 
 **Lease of indefinite duration:** the one-month period runs from the date that follows from the general notice dates and periods (Art. 350(1) TBK). Absent local custom, that is the end of a six-month rental period with three months' notice (Art. 329 TBK; periods are counted from the start of the lease, Art. 328).
 
@@ -51,7 +51,7 @@ If you buy a let flat before moving back, the lease continues with you; the new 
 1. **Notice and six months.** You notify the tenant **in writing** of your need within one month of acquiring the property and may end the lease by a claim filed **six months later** (Art. 351(1)).
 2. **End of term.** You may also sue within one month after the lease term ends (Art. 351(2)).
 
-The law does not say expressly how long you have after the six months have passed. No court decision on this point was reviewed for this article. In the author's assessment, applying for mediation as soon as the six months are over is the safest course. When you buy, the one-month notice period runs from registration at the land registry; if you are not in Turkey, have the notice prepared at the same time as the transfer appointment.
+The law does not say expressly how long you have after the six months have passed. No court decision on this point was reviewed for this article. I think applying for mediation as soon as the six months are over is the safest course. When you buy, the one-month notice period runs from registration at the land registry; if you are not in Turkey, have the notice prepared at the same time as the transfer appointment.
 
 ## Is mediation mandatory for own-use eviction in Turkey?
 
@@ -61,10 +61,10 @@ How it works:
 
 - You apply to the mediation office where the competent court sits (Art. 18/A(4)).
 - The mediator concludes the matter within three weeks of appointment, extendable in compelling cases by one week at most (Art. 18/A(9)).
-- From the application until the final report, limitation periods are suspended and preclusive time limits do not run (Art. 18/A(15)). In the author's view the one-month period in Article 350 TBK is such a time limit; if you applied within it, the days spent in mediation do not count against it.
+- From the application until the final report, limitation periods are suspended and preclusive time limits do not run (Art. 18/A(15)). In my view the one-month period in Article 350 TBK is such a time limit; if you applied within it, the days spent in mediation do not count against it.
 - If there is no settlement, you attach the original final report, or a copy certified by the mediator, to your claim (Art. 18/A(2)).
 
-The law does not say when to apply to mediation. In the author's assessment, applying after the right to sue has arisen, that is within the month after the term ends (for a new owner, after the six months), avoids arguments that the application was premature.
+The law does not say when to apply to mediation. In my assessment, applying after the right to sue has arisen, that is within the month after the term ends (for a new owner, after the six months), avoids arguments that the application was premature.
 
 ## Which court, and suing from abroad through a lawyer
 
@@ -72,7 +72,7 @@ All disputes arising from a tenancy go to the civil court of peace regardless of
 
 You do not have to travel to Turkey. Parties may attend mediation in person, through legal representatives or through lawyers (Art. 15(6) HUAK). The mediator will also inform you personally even if you have a lawyer (Art. 18/A(7)), so give your current phone number and email. The lawyer must file a power of attorney drawn up or certified by a notary (Art. 76(1) HMK). You can grant it at a Turkish consulate in the country where you live. Questions of German or Dutch law, for instance on ending your own lease there, belong with a lawyer qualified in that country.
 
-You must also be able to show during the case that the need is yours and that your return is concrete. In the author's assessment, collecting these documents before filing saves the most time in a case run from abroad.
+You must also be able to show during the case that the need is yours and that your return is concrete. I believe collecting these documents before filing saves the most time in a case run from abroad.
 
 ## After the tenant leaves: three-year letting ban
 
@@ -98,7 +98,7 @@ With written notice within one month of acquisition, by a claim six months later
 
 ### Can I sell the flat after an own-use eviction?
 
-Article 355 TBK only bans letting it to others for three years; it says nothing about selling. In the author's assessment, putting the flat up for sale during the case may cast doubt on the need.
+Article 355 TBK only bans letting it to others for three years; it says nothing about selling. In my view, putting the flat up for sale during the case may cast doubt on the need.
 
 ## Sources
 

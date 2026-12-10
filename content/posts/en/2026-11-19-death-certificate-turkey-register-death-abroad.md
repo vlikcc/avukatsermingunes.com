@@ -63,7 +63,7 @@ Late registration does not stop the time limit for renouncing the inheritance. F
 
 ## The surviving spouse: register entry and remarriage
 
-Until the death is registered, the surviving spouse appears as married in the Turkish register. Anyone who wants to remarry must prove that the previous marriage has ended (Article 130 TMK). If you intend to marry in Turkey or at a consulate, in the author's view the simplest route is to have the death registered first.
+Until the death is registered, the surviving spouse appears as married in the Turkish register. Anyone who wants to remarry must prove that the previous marriage has ended (Article 130 TMK). If you intend to marry in Turkey or at a consulate, I think the simplest route is to have the death registered first.
 
 For women there is a waiting period of three hundred days from the end of the marriage (Article 132(1) TMK). Under the Regulation, a widow's waiting period runs from the date of her husband's death (Article 23(1)), so late registration does not extend it. The period ends on giving birth, and the court lifts it if it is established that the woman is not pregnant from the previous marriage (Article 132(2) and (3) TMK).
 
@@ -71,7 +71,7 @@ If the surviving spouse remarries abroad, that marriage must also be notified to
 
 ## Blue Card (Mavi Kart) holders
 
-People who were Turkish by birth and left Turkish citizenship with permission, and their descendants, are recorded in the Blue Card Holders Register (Mavi Kartlılar Kütüğü); they must report all civil-status events to the Turkish missions when abroad and to the registry offices in Turkey (Article 8/A of Law No. 5490). Death is one of the civil-status events listed in the Law (Article 3(1)(y)). The Law does not say who reports the death of a Blue Card holder. In the author's view, the heirs should take the death certificate to the consulate; if there is property in Turkey, the entry is needed for the transfer. Which law governs a Blue Card holder's estate is explained in [Blue Card Turkey (Mavi Kart)](/en/publications/blue-card-turkey-mavi-kart-rights).
+People who were Turkish by birth and left Turkish citizenship with permission, and their descendants, are recorded in the Blue Card Holders Register (Mavi Kartlılar Kütüğü); they must report all civil-status events to the Turkish missions when abroad and to the registry offices in Turkey (Article 8/A of Law No. 5490). Death is one of the civil-status events listed in the Law (Article 3(1)(y)). The Law does not say who reports the death of a Blue Card holder. In my view, the heirs should take the death certificate to the consulate; if there is property in Turkey, the entry is needed for the transfer. Which law governs a Blue Card holder's estate is explained in [Blue Card Turkey (Mavi Kart)](/en/publications/blue-card-turkey-mavi-kart-rights).
 
 ## Frequently asked questions
 
@@ -89,7 +89,7 @@ Not under the current text of Article 68 of Law No. 5490. The effect shows up in
 
 ### Can I get a certificate of inheritance before the death is registered?
 
-Not from a notary, because the notary checks deaths through the register (Additional Article 4 of Law No. 5490). Before the civil court of peace (sulh hukuk mahkemesi) the death can be proved with other documents (Article 30(2) TMK); in the author's view, registering first still makes that case easier.
+Not from a notary, because the notary checks deaths through the register (Additional Article 4 of Law No. 5490). Before the civil court of peace (sulh hukuk mahkemesi) the death can be proved with other documents (Article 30(2) TMK); I believe registering first still makes that case easier.
 
 ## Sources
 

@@ -39,13 +39,13 @@ Die Begründung bezeichnet diese Pflichten als „immaterielle Pflichten“ des 
 
 ### Pflichten neben dem Beitrag
 
-Das Gesetz fasst die Mitgliederpflichten in zwei Artikeln zusammen: den Beitrag in Art. 70, alles Übrige in Art. 71. Den Begriff „Vereinsordnung“ (dernek düzeni) definiert es nicht; nach Einschätzung der Autorin umfasst er Gesetz, Satzung und die danach gefassten Beschlüsse der Organe. Die Treue ist ein weiterer Maßstab für das Verhalten gegenüber dem Verein. Abs. 2 nennt seine deutlichste Ausprägung: kein Verhalten, das den Vereinszweck erschwert oder verhindert.
+Das Gesetz fasst die Mitgliederpflichten in zwei Artikeln zusammen: den Beitrag in Art. 70, alles Übrige in Art. 71. Den Begriff „Vereinsordnung“ (dernek düzeni) definiert es nicht; ich verstehe darunter Gesetz, Satzung und die danach gefassten Beschlüsse der Organe. Die Treue ist ein weiterer Maßstab für das Verhalten gegenüber dem Verein. Abs. 2 nennt seine deutlichste Ausprägung: kein Verhalten, das den Vereinszweck erschwert oder verhindert.
 
 ### Eine Grenze, die das Gesetz nicht zieht
 
-> Diese Frage ist umstritten. Die folgenden Ausführungen sind eine Einschätzung der Autorin; eine ausdrückliche gesetzliche Regelung zum Umfang der Treuepflicht oder eine bindende Gerichtsentscheidung gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen.
+> Diese Frage ist umstritten. Die folgenden Ausführungen geben meine eigene Einschätzung wieder; eine ausdrückliche gesetzliche Regelung zum Umfang der Treuepflicht oder eine bindende Gerichtsentscheidung gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen.
 
-Welches Verhalten treuwidrig ist, zählt das Gesetz nicht auf. Nach Einschätzung der Autorin hindert die Treuepflicht ein Mitglied nicht daran, seine gesetzlichen Rechte auszuüben. Jedes Mitglied darf an Tätigkeit und Verwaltung mitwirken (Art. 68 Abs. 2); wer in der Mitgliederversammlung dagegen stimmt, eine außerordentliche Versammlung verlangt (Art. 75) oder einen gesetz- oder satzungswidrigen Beschluss anficht (Art. 83), sollte nicht als treulos gelten. Die Grenze verläuft zwischen Kritik und einem Verhalten, das den Vereinszweck tatsächlich behindert, und hängt vom Einzelfall ab.
+Welches Verhalten treuwidrig ist, zählt das Gesetz nicht auf. Meines Erachtens hindert die Treuepflicht ein Mitglied nicht daran, seine gesetzlichen Rechte auszuüben. Jedes Mitglied darf an Tätigkeit und Verwaltung mitwirken (Art. 68 Abs. 2); wer in der Mitgliederversammlung dagegen stimmt, eine außerordentliche Versammlung verlangt (Art. 75) oder einen gesetz- oder satzungswidrigen Beschluss anficht (Art. 83), sollte nicht als treulos gelten. Die Grenze verläuft zwischen Kritik und einem Verhalten, das den Vereinszweck tatsächlich behindert, und hängt vom Einzelfall ab.
 
 ### Pflichtverletzung und Ausschluss
 
@@ -63,7 +63,7 @@ Kritik verbietet das Gesetz nicht, und jedes Mitglied hat ein Recht auf Mitwirku
 
 ### Was gehört zur Pflicht, die Vereinsordnung zu beachten?
 
-Das Gesetz definiert den Begriff nicht (Art. 71 Abs. 1 TMK). Nach Einschätzung der Autorin gehört dazu, Gesetz, Satzung und die danach gefassten Beschlüsse der Organe zu beachten.
+Das Gesetz definiert den Begriff nicht (Art. 71 Abs. 1 TMK). Nach meiner Auffassung gehört dazu, Gesetz, Satzung und die danach gefassten Beschlüsse der Organe zu beachten.
 
 ## Quellen
 

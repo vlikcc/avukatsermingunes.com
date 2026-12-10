@@ -47,7 +47,7 @@ Vakfeden bir denetim kurulu öngörmüşse iç denetimi bu organ yapabilir ya da
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
-Almanya'da ya da Hollanda'da yaşayan kurucular yönetim organında görev alabilir, ama azınlıkta kalmaları gerekir. Kanun ve Yönetmelik "Türkiye'de yerleşik" kavramını tanımlamaz; iki ülkede de yaşayan biri için bu şartın nasıl uygulanacağı metinden açıkça anlaşılmaz. Senette üye sayısını tek sayı ve çoğunluğu Türkiye'de oturanlardan oluşacak şekilde belirlemek, sonradan eksilme olduğunda da şartın korunmasını kolaylaştırır; bu yazarın değerlendirmesidir. Organların kuruluştaki yeri için [TMK Madde 106](/yayinlar/mevzuat/tmk-madde-106-vakif-senedi-icerigi), organ üyelerinin kişisel sorumluluğu için [TMK Madde 50](/yayinlar/mevzuat/tmk-madde-50-tuzel-kisi-organlar-sorumluluk) yazısına bakabilirsiniz.
+Almanya'da ya da Hollanda'da yaşayan kurucular yönetim organında görev alabilir, ama azınlıkta kalmaları gerekir. Kanun ve Yönetmelik "Türkiye'de yerleşik" kavramını tanımlamaz; iki ülkede de yaşayan biri için bu şartın nasıl uygulanacağı metinden açıkça anlaşılmaz. Senette üye sayısını tek sayı ve çoğunluğu Türkiye'de oturanlardan oluşacak şekilde belirlemenin, sonradan eksilme olduğunda da şartın korunmasını kolaylaştıracağını düşünüyorum. Organların kuruluştaki yeri için [TMK Madde 106](/yayinlar/mevzuat/tmk-madde-106-vakif-senedi-icerigi), organ üyelerinin kişisel sorumluluğu için [TMK Madde 50](/yayinlar/mevzuat/tmk-madde-50-tuzel-kisi-organlar-sorumluluk) yazısına bakabilirsiniz.
 
 ## Sık sorulan sorular
 

@@ -23,17 +23,17 @@ The difference matters in practice:
 - **Article 166(1) TMK:** the Code sets no specific time limit. The claimant must prove that the marriage has broken down so deeply that the spouses cannot be expected to continue living together. If the claimant is more at fault, the defendant may object (Article 166(2) TMK).
 - **Property:** only “in a divorce on grounds of adultery or attempt on life” may the court reduce or remove the at-fault spouse's share of the surplus value (artık değer) on equitable grounds (Article 236(2) TMK; for separation of property with sharing, Article 252 TMK). The general rules are in [division of property on divorce in Turkey](/en/publications/division-of-property-divorce-turkey).
 
-This point is disputed. The Code does not say whether Article 236(2) applies where the divorce is granted only under Article 166(1) but the court finds the cheating to be fault. Because the wording refers to a divorce “on grounds of adultery”, it is the author's assessment that a spouse who wants this reduction is safer also basing the action on Article 161; no binding court decision on this is cited here.
+This point is disputed. The Code does not say whether Article 236(2) applies where the divorce is granted only under Article 166(1) but the court finds the cheating to be fault. Because the wording refers to a divorce “on grounds of adultery”, in my assessment a spouse who wants this reduction is safer also basing the action on Article 161; there is no binding court decision I can cite on this.
 
 ## Time limits for divorce on grounds of adultery, and forgiveness
 
 The right to sue lapses “six months after learning of the ground for divorce and in any case five years after the act of adultery” (Article 161(2) TMK). These are limitation periods that extinguish the right itself (hak düşürücü süre), not ordinary prescription; whichever expires first ends the right.
 
-The **six months** start on the day you learn of the adultery. Suspicion is not knowledge. Because your spouse may dispute when you found out, keep anything that shows the date separately from the start. The **five years** run from the act itself; once they have passed, Article 161 is closed even if you never knew. Where there were several acts over time, in the author's view the period runs separately for each act, based on the wording “after the act of adultery”.
+The **six months** start on the day you learn of the adultery. Suspicion is not knowledge. Because your spouse may dispute when you found out, keep anything that shows the date separately from the start. The **five years** run from the act itself; once they have passed, Article 161 is closed even if you never knew. Where there were several acts over time, in my view the period runs separately for each act, based on the wording “after the act of adultery”.
 
 “The party who has forgiven has no right to sue” (Article 161(3) TMK). The Code does not say how forgiveness must be given; it can be stated expressly or inferred from conduct. Whether simply carrying on the marriage after finding out counts as forgiveness depends on the facts of each case; the Code sets no test.
 
-The Code is also silent on whether the same events can be relied on in an Article 166(1) action as evidence of breakdown once the time limits have passed or after forgiveness. That this is possible is the author's assessment; no verified decision of the Court of Cassation (Yargıtay) is cited on it.
+The Code is also silent on whether the same events can be relied on in an Article 166(1) action as evidence of breakdown once the time limits have passed or after forgiveness. I believe this is possible, although I cannot point to a verified decision of the Court of Cassation (Yargıtay) on it.
 
 ## Proving adultery: the ban on unlawfully obtained evidence
 
@@ -55,7 +55,7 @@ Whether you can claim compensation from the person your spouse had the affair wi
 
 The Code does not tie custody (velayet) to the ground for divorce or to fault. Where possible the court hears both parents and settles parental rights and contact with the child (Article 182(1) TMK). In arranging contact, the child's interests, in particular health, education and moral development, are decisive (Article 182(3) TMK).
 
-Adultery is not listed in the Code as a reason for losing custody. In the author's assessment what counts is whether the events have a concrete effect on the child's care and development, which the court examines in each case. The criteria are explained in [child custody after divorce in Turkey](/en/publications/child-custody-divorce-turkey).
+Adultery is not listed in the Code as a reason for losing custody. In my view what counts is whether the events have a concrete effect on the child's care and development, which the court examines in each case. The criteria are explained in [child custody after divorce in Turkey](/en/publications/child-custody-divorce-turkey).
 
 ## If you live abroad: which court and which law
 

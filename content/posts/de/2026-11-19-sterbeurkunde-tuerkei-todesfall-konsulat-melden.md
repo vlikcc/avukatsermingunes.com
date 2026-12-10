@@ -63,7 +63,7 @@ Eine späte Eintragung hält die Ausschlagungsfrist nicht an. Die dreimonatige F
 
 ## Witwe oder Witwer: Eintrag und neue Ehe
 
-Bis zur Eintragung des Todes erscheint der überlebende Ehegatte im türkischen Register als verheiratet. Wer wieder heiraten will, muss nachweisen, dass die frühere Ehe beendet ist (Art. 130 TMK). Wollen Sie in der Türkei oder beim Konsulat heiraten, ist nach Einschätzung der Autorin der einfachste Weg, den Tod vorher eintragen zu lassen.
+Bis zur Eintragung des Todes erscheint der überlebende Ehegatte im türkischen Register als verheiratet. Wer wieder heiraten will, muss nachweisen, dass die frühere Ehe beendet ist (Art. 130 TMK). Wollen Sie in der Türkei oder beim Konsulat heiraten, ist es meines Erachtens am einfachsten, den Tod vorher eintragen zu lassen.
 
 Für Frauen gilt eine Wartezeit von dreihundert Tagen ab Ende der Ehe (Art. 132 Abs. 1 TMK). Nach der Durchführungsverordnung läuft sie für die Witwe ab dem Todestag des Ehemannes (Art. 23 Abs. 1); eine späte Eintragung verlängert sie also nicht. Mit der Geburt eines Kindes endet die Frist; steht fest, dass die Frau nicht aus der früheren Ehe schwanger ist, hebt das Gericht sie auf (Art. 132 Abs. 2 und 3 TMK).
 
@@ -71,7 +71,7 @@ Heiratet der überlebende Ehegatte erneut in Deutschland, muss auch diese Ehe de
 
 ## Inhaber der Mavi Kart (Blaue Karte)
 
-Wer durch Geburt Türke war und mit Genehmigung aus der türkischen Staatsangehörigkeit ausgeschieden ist, wird mit seinen Abkömmlingen im Register der Mavi-Kart-Inhaber (Mavi Kartlılar Kütüğü) geführt; diese Personen müssen alle Personenstandsfälle im Ausland der Auslandsvertretung, in der Türkei dem Standesamt melden (Art. 8/A Gesetz Nr. 5490). Der Tod gehört zu den im Gesetz genannten Personenstandsfällen (Art. 3 Abs. 1 Buchst. y). Wer den Tod eines verstorbenen Mavi-Kart-Inhabers meldet, regelt das Gesetz nicht eigens. Nach Einschätzung der Autorin sollten die Erben mit der Sterbeurkunde zum Konsulat gehen; für eine Immobilie in der Türkei wird der Eintrag bei der Umschreibung benötigt. Welches Recht für den Nachlass gilt, steht im Beitrag [Blaue Karte (Mavi Kart)](/de/publikationen/blaue-karte-tuerkei-mavi-kart-rechte).
+Wer durch Geburt Türke war und mit Genehmigung aus der türkischen Staatsangehörigkeit ausgeschieden ist, wird mit seinen Abkömmlingen im Register der Mavi-Kart-Inhaber (Mavi Kartlılar Kütüğü) geführt; diese Personen müssen alle Personenstandsfälle im Ausland der Auslandsvertretung, in der Türkei dem Standesamt melden (Art. 8/A Gesetz Nr. 5490). Der Tod gehört zu den im Gesetz genannten Personenstandsfällen (Art. 3 Abs. 1 Buchst. y). Wer den Tod eines verstorbenen Mavi-Kart-Inhabers meldet, regelt das Gesetz nicht eigens. Ich empfehle den Erben, mit der Sterbeurkunde zum Konsulat zu gehen; für eine Immobilie in der Türkei wird der Eintrag bei der Umschreibung benötigt. Welches Recht für den Nachlass gilt, steht im Beitrag [Blaue Karte (Mavi Kart)](/de/publikationen/blaue-karte-tuerkei-mavi-kart-rechte).
 
 ## Häufige Fragen
 
@@ -89,7 +89,7 @@ Nach dem aktuellen Text von Art. 68 Gesetz Nr. 5490 nicht. Die Folgen zeigen sic
 
 ### Bekomme ich einen Erbschein, bevor der Tod eingetragen ist?
 
-Beim Notar nicht, weil er den Tod über das Register feststellt (Ek Madde 4 Gesetz Nr. 5490). Vor dem Friedensgericht für Zivilsachen (sulh hukuk mahkemesi) kann der Tod mit anderen Urkunden bewiesen werden (Art. 30 Abs. 2 TMK); nach Einschätzung der Autorin erleichtert die vorherige Eintragung aber auch dieses Verfahren.
+Beim Notar nicht, weil er den Tod über das Register feststellt (Ek Madde 4 Gesetz Nr. 5490). Vor dem Friedensgericht für Zivilsachen (sulh hukuk mahkemesi) kann der Tod mit anderen Urkunden bewiesen werden (Art. 30 Abs. 2 TMK); meines Erachtens erleichtert die vorherige Eintragung aber auch dieses Verfahren.
 
 ## Quellen
 

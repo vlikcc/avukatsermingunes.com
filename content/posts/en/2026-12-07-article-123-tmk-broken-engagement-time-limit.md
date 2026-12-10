@@ -37,7 +37,7 @@ Article 123 corresponds to Article 87 of the former Civil Code. According to the
 
 Turkish engagement law knows three claims that can be taken to court: compensation for expenses (Article 120 TMK), non-pecuniary damages (manevi tazminat, Article 121) and the return of gifts beyond the customary (Article 122). The one-year period applies to all three. It makes no difference who sues; parents or people acting as parents who claim their expenses under Article 120(2) are bound by it too. If the engagement ends in marriage, these claims do not arise at all.
 
-Where a gift cannot be returned in kind or in equivalent form, Article 122(2) refers to the rules on unjust enrichment. Those rules normally have a limitation period of two years from knowledge and ten years at most (Article 82 TBK). The code does not say which period applies in this situation. In the author's assessment, Article 122(2) only defines what has to be returned; the claim still arises from the end of the engagement, so the one-year period of Article 123 applies. The question is open, and it is not certain which view a court would follow in a given case.
+Where a gift cannot be returned in kind or in equivalent form, Article 122(2) refers to the rules on unjust enrichment. Those rules normally have a limitation period of two years from knowledge and ten years at most (Article 82 TBK). The code does not say which period applies in this situation. I read Article 122(2) as only defining what has to be returned; the claim still arises from the end of the engagement, so the one-year period of Article 123 applies. The question is open, and it is not certain which view a court would follow in a given case.
 
 ### When the period starts and how it is counted
 
@@ -68,7 +68,7 @@ Article 123 presupposes an engagement (on how one comes about, see [Article 118 
 
 Limitation is governed by the law that applies to the legal relationship itself (Article 8 MÖHUK, the Turkish Private International Law Act No. 5718). For the effects and consequences of an engagement, a Turkish court applies the parties' common national law, and Turkish law if their nationalities differ (Article 12(2) MÖHUK). For details see [Article 12 MÖHUK – engagement](/en/publications/legislation/article-12-mohuk-engagement) and [Article 8 MÖHUK – limitation periods](/en/publications/legislation/article-8-mohuk-limitation-periods). Where the Turkish court applies Turkish law, the one-year period and the TBK rules on suspension and interruption apply, even if both parties live in Germany or the Netherlands.
 
-The code does not answer two questions expressly. What follows is the author's assessment; there is no express statutory rule and no binding court decision that could be cited here:
+The code does not answer two questions expressly. What follows is my own assessment; there is no express statutory rule and no binding court decision that I could cite here:
 
 - The fact that the defendant lives abroad does not, on its own, mean that the claim "cannot be brought before the Turkish courts" (Article 153 no. 6 TBK). The international jurisdiction of Turkish courts follows from Article 40 et seq. MÖHUK; if a claim can be filed in Türkiye, the period keeps running.
 - Whether a claim filed in Germany or the Netherlands interrupts the period under Article 154 no. 2 TBK when the dispute is governed by Turkish law is disputed. It is safer not to rely on it and not to let the Turkish period run out.

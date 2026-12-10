@@ -42,7 +42,7 @@ Soybağının düzeltilmesi (örneğin soybağının reddi davası sonunda kocay
 - **Yurt dışında evlat edinme:** Yabancı yetkili makamlar önünde yapılan evlat edinme, aslî şartlar bakımından Türk mevzuatına uygun olmak şartıyla Türkiye'de de geçerlidir (m. 30/1). Ancak yabancı adlî veya idarî makamların evlat edinmeye ilişkin kesinleşmiş karar ve belgelerinin Türkiye'de icra olunabilmesi, yetkili Türk mahkemesinin tenfiz veya tanıma kararına bağlıdır (m. 30/2).
 - **Yabancı mahkeme kararları:** Yurt dışında verilmiş babalık, soybağının reddi veya evlat edinme kararları kural olarak Türkiye'de tanınmadan Türk nüfus kütüğüne işlenmez; yabancı mahkeme ilâmına dayanılarak Türkiye'de idarî bir işlem yapılması da tanıma usulüne tabidir (MÖHUK m. 58/3).
 
-Yazarın değerlendirmesi: m. 30/1 ile m. 30/2'nin birlikte nasıl uygulanacağı, yani hangi durumda yabancı evlat edinmenin doğrudan kütüğe işlenebileceği, hangi durumda önce tanıma kararı gerektiği, somut belgeye ve dış temsilciliğin uygulamasına göre değişebilir; başvurmadan önce bunu ilgili temsilcilikten öğrenmek gerekir.
+Kanaatimce m. 30/1 ile m. 30/2'nin birlikte nasıl uygulanacağı, yani hangi durumda yabancı evlat edinmenin doğrudan kütüğe işlenebileceği, hangi durumda önce tanıma kararı gerektiği, somut belgeye ve dış temsilciliğin uygulamasına göre değişebilir; başvurmadan önce bunu ilgili temsilcilikten öğrenmek gerekir.
 
 ## Sık sorulan sorular
 

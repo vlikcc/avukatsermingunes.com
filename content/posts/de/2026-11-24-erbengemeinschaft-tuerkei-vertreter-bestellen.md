@@ -30,11 +30,11 @@ Die gesetzliche Grundlage ist ein einziger Satz. Auf Antrag eines Erben kann das
 - Das Gesetz sagt „kann“. Das Gericht muss also nicht jedem Antrag folgen; der Antragsteller sollte darlegen, warum gemeinsames Handeln nicht möglich ist.
 - Die Bestellung gilt „bis zur Teilung“.
 
-In der Liste der Angelegenheiten der freiwilligen Gerichtsbarkeit (çekişmesiz yargı) in Art. 382 Abs. 2 HMK ist die Vertreterbestellung nicht eigens genannt. Nach Einschätzung der Autorin gehört sie trotzdem dazu, weil das Gericht keinen Rechtsstreit entscheidet, sondern eine Maßnahme für die Gemeinschaft trifft. Dann gilt das vereinfachte Verfahren mit Amtsermittlung (Art. 385 Abs. 1 und 2 HMK), und Beteiligte mit rechtlichem Interesse können binnen zwei Wochen ab Kenntnis Berufung (istinaf) einlegen (Art. 387 Abs. 1 HMK).
+In der Liste der Angelegenheiten der freiwilligen Gerichtsbarkeit (çekişmesiz yargı) in Art. 382 Abs. 2 HMK ist die Vertreterbestellung nicht eigens genannt. Ich meine, sie gehört trotzdem dazu, weil das Gericht keinen Rechtsstreit entscheidet, sondern eine Maßnahme für die Gemeinschaft trifft. Dann gilt das vereinfachte Verfahren mit Amtsermittlung (Art. 385 Abs. 1 und 2 HMK), und Beteiligte mit rechtlichem Interesse können binnen zwei Wochen ab Kenntnis Berufung (istinaf) einlegen (Art. 387 Abs. 1 HMK).
 
 ### Was in den Antrag gehört
 
-Den Inhalt des Antrags regelt das Gesetz nicht. Statt eines Musters hier die Angaben, die das Gericht nach Einschätzung der Autorin braucht:
+Den Inhalt des Antrags regelt das Gesetz nicht. Statt eines Musters hier die Angaben, die das Gericht meines Erachtens braucht:
 
 1. Türkischer Erbschein (mirasçılık belgesi, Art. 598 TMK) und die Anschriften aller Erben, auch der im Ausland lebenden.
 2. Was zum Nachlass gehört: Grundbuchdaten, Bankkonten, Mietverträge, Aktenzeichen laufender Verfahren.
@@ -52,7 +52,7 @@ Diese Frage ist umstritten. Die folgenden Punkte sind vertretbare Auffassungen; 
 - **Ort der Erbschaftseröffnung:** Der Erbfall wird am letzten Wohnsitz des Erblassers eröffnet; Teilungsklagen und ähnliche Klagen gehören dorthin (Art. 576 TMK). Die Vertreterbestellung ist dort nicht genannt, eine Anknüpfung an diesen Ort lässt sich aber vertreten.
 - **Letzter Wohnsitz im Ausland:** Erbrechtliche Klagen werden am letzten Wohnsitz des Verstorbenen in der Türkei verhandelt, fehlt ein solcher, am Ort der Nachlassgegenstände (Art. 43 Abs. 1 MÖHUK, türkisches IPR-Gesetz). Die Vorschrift betrifft Klagen; ob sie hier gilt, ist offen.
 
-Nach Einschätzung der Autorin ist das Friedensgericht am letzten türkischen Wohnsitz des Erblassers nach beiden Lesarten zuständig, wenn dort auch ein Miterbe wohnt. Leben alle Erben im Ausland, ist die Zuständigkeit unsicherer und sollte vor dem Antrag gesondert geprüft werden.
+Meines Erachtens ist das Friedensgericht am letzten türkischen Wohnsitz des Erblassers nach beiden Lesarten zuständig, wenn dort auch ein Miterbe wohnt. Leben alle Erben im Ausland, ist die Zuständigkeit unsicherer und sollte vor dem Antrag gesondert geprüft werden.
 
 ## Was darf der Vertreter?
 
@@ -60,11 +60,11 @@ Das Gesetz regelt weder die Befugnisse des Vertreters noch, wer Vertreter sein k
 
 Diese Frage ist umstritten. Die folgenden Punkte sind Auffassungen; eine ausdrückliche gesetzliche Regel zum Umfang der Befugnisse und eine im Rahmen dieses Beitrags geprüfte bindende Gerichtsentscheidung gibt es nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen.
 
-- **Verwaltung und Sicherung.** Im Kern geht es um die Verwaltung und Erhaltung des Nachlasses: Mieten einziehen, Nachlassforderungen verfolgen, Verfahren führen, an denen der Nachlass beteiligt ist. Nach Einschätzung der Autorin ist genau das der Zweck der Bestellung.
+- **Verwaltung und Sicherung.** Im Kern geht es um die Verwaltung und Erhaltung des Nachlasses: Mieten einziehen, Nachlassforderungen verfolgen, Verfahren führen, an denen der Nachlass beteiligt ist. Genau das ist nach meiner Auffassung der Zweck der Bestellung.
 - **Verkauf, Belastung mit Hypothek und andere Verfügungen.** Nach einer Lesart darf der Vertreter auch das, weil er an die Stelle der Erben tritt. Nach der anderen soll er den Nachlass sichern; eine Veräußerung geht darüber hinaus und braucht eine ausdrückliche Erlaubnis des Gerichts oder die Zustimmung der Erben.
-- **Teilungsklage.** Jeder Erbe kann ohnehin allein die Teilung verlangen (Art. 642 Abs. 1 TMK). Nach Einschätzung der Autorin wird der Vertreter bestellt, um die Gemeinschaft bis zur Teilung zu führen, nicht um sie aufzulösen; ob er im Namen der Gemeinschaft auf Teilung klagen kann, ist umstritten.
+- **Teilungsklage.** Jeder Erbe kann ohnehin allein die Teilung verlangen (Art. 642 Abs. 1 TMK). Ich verstehe die Vorschrift so, dass der Vertreter bestellt wird, um die Gemeinschaft bis zur Teilung zu führen, nicht um sie aufzulösen; ob er im Namen der Gemeinschaft auf Teilung klagen kann, ist umstritten.
 
-Bank, Grundbuchamt oder Gegenseite werden die Befugnisse aus dem Gerichtsbeschluss ablesen. Nach Einschätzung der Autorin hilft es deshalb, die Aufgaben im Antrag konkret zu benennen und zu beantragen, dass der Beschluss sie ebenso aufführt.
+Bank, Grundbuchamt oder Gegenseite werden die Befugnisse aus dem Gerichtsbeschluss ablesen. Deshalb hilft es meines Erachtens, die Aufgaben im Antrag konkret zu benennen und zu beantragen, dass der Beschluss sie ebenso aufführt.
 
 ## Andere Wege ohne Vertreter
 

@@ -53,7 +53,7 @@ Der dritte Weg zur Volljährigkeit vor 18 ist die Volljährigerklärung durch da
 
 Die Volljährigkeit eines türkischen Staatsangehörigen richtet sich nach türkischem Recht, weil Rechts- und Geschäftsfähigkeit dem Heimatrecht unterliegen (Art. 9 Abs. 1 MÖHUK, Gesetz Nr. 5718). Eine nach dem Heimatrecht erlangte Volljährigkeit endet nicht durch einen Wechsel der Staatsangehörigkeit (Art. 9 Abs. 3 MÖHUK). Wer die türkische Staatsangehörigkeit später aufgibt, behält also die nach türkischem Recht erworbene Volljährigkeit.
 
-In der Praxis zeigt sich das so: Ist ein junger Mensch in Deutschland Erbe in der Türkei oder steht er im türkischen Grundbuch, nimmt er ab 18 die Vollmachten, Grundbuch- und Nachlassgeschäfte selbst vor oder erteilt selbst Vollmacht. Ob eine Vollmacht, die der Elternteil vor dem 18. Geburtstag im Namen des Kindes erteilt hat, danach noch genutzt werden kann, regelt das Gesetz nicht ausdrücklich; nach Einschätzung der Autorin ist es für neue Geschäfte am sichersten, wenn der junge Mensch selbst eine Vollmacht erteilt. Zur Vollmacht: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
+In der Praxis zeigt sich das so: Ist ein junger Mensch in Deutschland Erbe in der Türkei oder steht er im türkischen Grundbuch, nimmt er ab 18 die Vollmachten, Grundbuch- und Nachlassgeschäfte selbst vor oder erteilt selbst Vollmacht. Ob eine Vollmacht, die der Elternteil vor dem 18. Geburtstag im Namen des Kindes erteilt hat, danach noch genutzt werden kann, regelt das Gesetz nicht ausdrücklich; meiner Einschätzung nach ist es für neue Geschäfte am sichersten, wenn der junge Mensch selbst eine Vollmacht erteilt. Zur Vollmacht: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
 
 ## Häufige Fragen
 

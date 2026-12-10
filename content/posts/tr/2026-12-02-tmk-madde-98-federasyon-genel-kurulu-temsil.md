@@ -33,11 +33,11 @@ Federasyon kurulurken derneği temsil edecek kurucuları dernek yönetim kurulu 
 
 ### Kanunun açıkça çözmediği noktalar
 
-Bu konu tartışmalıdır. Aşağıda aktarılanlar yazarın değerlendirmesidir; kanunda bu noktalarda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+Bu konu tartışmalıdır. Aşağıda aktardıklarım benim değerlendirmemdir; kanunda bu noktalarda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-- Madde "en az üçer üye" der ve üst sınır koymaz. Temsilci sayısının üye sayısına göre artıp artmayacağı Kanunda düzenlenmemiştir; yazarın görüşüne göre bu, federasyon tüzüğünde düzenlenebilir.
+- Madde "en az üçer üye" der ve üst sınır koymaz. Temsilci sayısının üye sayısına göre artıp artmayacağı Kanunda düzenlenmemiştir; bana göre bu, federasyon tüzüğünde düzenlenebilir.
 - Madde temsilcilerden "üye" diye söz eder. Bundan temsilcilerin temsil edilen derneğin üyeleri arasından seçileceği sonucu çıkarılabilir; bu da bir yorumdur.
-- 5253 sayılı Dernekler Kanunu m. 6'ya göre bir tüzel kişi derneğe üye olduğunda oyunu onun yönetim kurulu başkanı veya görevlendirdiği kişi kullanır. Yazarın görüşüne göre üst kuruluş genel kurulunda temsil için özel hüküm olan TMK m. 98 uygulanır; m. 6 tüzel kişinin bir derneğe doğrudan üye olduğu durumları düzenler.
+- 5253 sayılı Dernekler Kanunu m. 6'ya göre bir tüzel kişi derneğe üye olduğunda oyunu onun yönetim kurulu başkanı veya görevlendirdiği kişi kullanır. Görüşüme göre üst kuruluş genel kurulunda temsil için özel hüküm olan TMK m. 98 uygulanır; m. 6 tüzel kişinin bir derneğe doğrudan üye olduğu durumları düzenler.
 
 ### "Diğer hususlar": dernek hükümleri ve özel kurallar
 

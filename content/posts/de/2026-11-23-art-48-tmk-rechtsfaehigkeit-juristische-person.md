@@ -43,7 +43,7 @@ Die Rechtsfähigkeit natürlicher Personen regelt Art. 8 TMK; zum Vergleich sieh
 
 ### Begrenzt der Zweck die Rechtsfähigkeit?
 
-Art. 48 nennt als Grenze nur die menschlichen Eigenschaften, nicht den Zweck der juristischen Person. Die Begründung zu Art. 90 TMK sagt dagegen, dass die in der Satzung genannten Zwecke und Tätigkeitsbereiche auch den Umfang der Rechts- und Handlungsfähigkeit des Vereins bestimmen. Diese Frage ist umstritten. Welche Folge ein Geschäft außerhalb des Zwecks hat, regelt das Gesetz nicht ausdrücklich, und in der Lehre werden unterschiedliche Auffassungen vertreten; welcher Ansicht ein Gericht im Einzelfall folgt, ist offen. Einschätzung der Verfasserin: Wer mit einer juristischen Person ein wichtiges Geschäft abschließt, sollte prüfen, ob es zu Zweck und Tätigkeitsbereichen der Satzung passt; damit lässt sich dieser Streit von vornherein vermeiden.
+Art. 48 nennt als Grenze nur die menschlichen Eigenschaften, nicht den Zweck der juristischen Person. Die Begründung zu Art. 90 TMK sagt dagegen, dass die in der Satzung genannten Zwecke und Tätigkeitsbereiche auch den Umfang der Rechts- und Handlungsfähigkeit des Vereins bestimmen. Diese Frage ist umstritten. Welche Folge ein Geschäft außerhalb des Zwecks hat, regelt das Gesetz nicht ausdrücklich, und in der Lehre werden unterschiedliche Auffassungen vertreten; welcher Ansicht ein Gericht im Einzelfall folgt, ist offen. Ich empfehle: Wer mit einer juristischen Person ein wichtiges Geschäft abschließt, sollte prüfen, ob es zu Zweck und Tätigkeitsbereichen der Satzung passt; damit lässt sich dieser Streit von vornherein vermeiden.
 
 ## Was im Ausland lebende Türkinnen und Türken beachten sollten
 

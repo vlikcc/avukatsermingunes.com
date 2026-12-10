@@ -48,7 +48,7 @@ Tüzük tasfiye şeklini genel kurula bırakmış, ama genel kurul bu konuda kar
 
 ### Tüzük fesih yetkisini sınırlayabilir mi
 
-Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda açık bir hüküm ve bu yazı için bulunmuş bağlayıcı bir yargı kararı yoktur. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Yazarın görüşüne göre maddedeki “her zaman” ifadesi ve gerekçedeki devredilemezlik vurgusu karşısında tüzük, genel kurulun fesih yetkisini kaldıramaz ya da başka bir organa veremez. Tüzüğün m. 81'deki üçte ikiden yüksek bir oran koyup koyamayacağı da kanunda açıkça düzenlenmemiştir.
+Bu konu tartışmalıdır. Aşağıdaki değerlendirme bir görüştür; kanunda açık bir hüküm ve bu yazı için bulunmuş bağlayıcı bir yargı kararı yoktur. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Bence maddedeki “her zaman” ifadesi ve gerekçedeki devredilemezlik vurgusu karşısında tüzük, genel kurulun fesih yetkisini kaldıramaz ya da başka bir organa veremez. Tüzüğün m. 81'deki üçte ikiden yüksek bir oran koyup koyamayacağı da kanunda açıkça düzenlenmemiştir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

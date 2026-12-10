@@ -55,7 +55,7 @@ Artikel 44 van Wet nr. 5490 somt op wie een uittreksel (nüfus kayıt örneği) 
 
 Artikel 37 lid 2 TMK zegt dat de vertegenwoordigingen de bevoegdheid „kunnen“ krijgen. Wet nr. 5490 noemt de vertegenwoordigingen in het buitenland uitdrukkelijk als uitvoerders van de bevolkingsadministratie (artikel 4 lid 1) en geeft hun de hieronder genoemde taken bij aangifte en inschrijving. Het ministerie kan vertegenwoordigingen machtigen brondocumenten elektronisch door te sturen of zelf in te schrijven (aanvullend artikel 2 lid 1). Op verzoek van het ministerie van Buitenlandse Zaken kan ook personeel van de bevolkingsadministratie worden geplaatst bij de consulaire afdelingen van ambassades en bij consulaten-generaal (aanvullend artikel 2 lid 2).
 
-Beoordeling van de auteur: de gedetailleerde grondslag voor handelingen van de bevolkingsadministratie op het consulaat is tegenwoordig Wet nr. 5490; artikel 37 lid 2 TMK vormt het algemene kader in het Burgerlijk Wetboek. Vraag vóór uw aanvraag bij de vertegenwoordiging zelf na welke handelingen zij verricht.
+Mijn beoordeling: de gedetailleerde grondslag voor handelingen van de bevolkingsadministratie op het consulaat is tegenwoordig Wet nr. 5490; artikel 37 lid 2 TMK vormt het algemene kader in het Burgerlijk Wetboek. Vraag vóór uw aanvraag bij de vertegenwoordiging zelf na welke handelingen zij verricht.
 
 ## Wat dit in de praktijk betekent als u in het buitenland woont
 

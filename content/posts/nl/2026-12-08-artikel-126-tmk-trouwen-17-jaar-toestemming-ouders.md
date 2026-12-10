@@ -56,11 +56,11 @@ Wie wettelijk vertegenwoordiger is, volgt uit het gezag:
 
 - Getrouwde ouders oefenen het gezag samen uit (artikel 336 lid 1 TMK). Het besluit noemt maar twee uitzonderingen: is een ouder overleden, dan volstaat de handtekening van de andere; na een scheiding volstaat de handtekening van de ouder aan wie het gezag is toegekend (artikel 20 lid 4). Daaruit volgt dat in alle andere gevallen beide handtekeningen nodig zijn.
 - Na een scheiding heeft de ouder bij wie het kind is geplaatst het gezag (artikel 336 lid 3 TMK); die ouder geeft toestemming.
-- Is het samenleven beëindigd of is een scheiding van tafel en bed uitgesproken, dan kan de rechter het gezag aan één ouder geven (artikel 336 lid 2 TMK). Het besluit noemt dit geval niet. Volgens het uitgangspunt van de toelichting is die ouder dan alleen wettelijk vertegenwoordiger; naar het oordeel van de auteur volstaat zijn of haar toestemming.
+- Is het samenleven beëindigd of is een scheiding van tafel en bed uitgesproken, dan kan de rechter het gezag aan één ouder geven (artikel 336 lid 2 TMK). Het besluit noemt dit geval niet. Volgens het uitgangspunt van de toelichting is die ouder dan alleen wettelijk vertegenwoordiger; naar mijn oordeel volstaat zijn of haar toestemming.
 - Zijn de ouders niet getrouwd, dan heeft de moeder het gezag (artikel 337 lid 1 TMK).
 - Staat het kind onder voogdij, dan geeft de voogd toestemming.
 
-**Gezamenlijk gezag na scheiding.** Dit punt is omstreden. Het TMK regelt gezamenlijk gezag na scheiding niet; het Turkse Hof van Cassatie (Yargıtay) acht het wel niet kennelijk in strijd met de Turkse openbare orde (zie [Gezamenlijk gezag in Turkije na scheiding](/nl/publicaties/gezamenlijk-gezag-turkije-scheiding-erkenning)). Wiens toestemming nodig is als een minderjarige onder gezamenlijk gezag wil trouwen, staat niet uitdrukkelijk in de wet of het besluit, en een bindende rechterlijke uitspraak daarover heb ik niet gevonden. Hoe een ambtenaar of rechter in een concreet geval handelt, is onzeker. Naar het oordeel van de auteur is de veilige weg dat beide ouders tekenen.
+**Gezamenlijk gezag na scheiding.** Dit punt is omstreden. Het TMK regelt gezamenlijk gezag na scheiding niet; het Turkse Hof van Cassatie (Yargıtay) acht het wel niet kennelijk in strijd met de Turkse openbare orde (zie [Gezamenlijk gezag in Turkije na scheiding](/nl/publicaties/gezamenlijk-gezag-turkije-scheiding-erkenning)). Wiens toestemming nodig is als een minderjarige onder gezamenlijk gezag wil trouwen, staat niet uitdrukkelijk in de wet of het besluit, en een bindende rechterlijke uitspraak daarover heb ik niet gevonden. Hoe een ambtenaar of rechter in een concreet geval handelt, is onzeker. Volgens mij is de veilige weg dat beide ouders tekenen.
 
 ### Wat als zonder toestemming is getrouwd?
 
@@ -89,7 +89,7 @@ Trouwt het kind in Turkije en woont een ouder in Nederland of Duitsland, dan zij
 - Legalisatie van de handtekening bij een Turks consulaat. In het buitenland verrichten consuls de notariële taken (artikel 191 en 192 van de Turkse Notariswet nr. 1512). Bij legalisatie van een handtekening wordt met een aantekening bevestigd dat de handtekening van de ondertekenaar is (artikel 90); deze bepaling geldt ook voor consuls (artikel 193). Een stuk van het consulaat heeft geen apostille nodig.
 - Legalisatie bij een Nederlandse notaris met apostille. Turkije, Nederland en Duitsland zijn partij bij het Haagse Apostilleverdrag van 1961 (statustabel van de HCCH, december 2026). Het stuk gaat met apostille en Turkse vertaling naar Turkije.
 
-Het besluit vraagt alleen legalisatie door "bevoegde instanties" en noemt die niet. Vraag daarom vooraf bij de Turkse ambtenaar of een verklaring met Nederlandse legalisatie wordt aanvaard en welke gegevens erin moeten staan (bijvoorbeeld de naam van de toekomstige echtgenoot). Naar het oordeel van de auteur roept de weg via het consulaat minder vragen op. Hetzelfde onderscheid bij volmachten: [Volmacht voor Turkije](/nl/publicaties/volmacht-turkije-consulaat-apostille).
+Het besluit vraagt alleen legalisatie door "bevoegde instanties" en noemt die niet. Vraag daarom vooraf bij de Turkse ambtenaar of een verklaring met Nederlandse legalisatie wordt aanvaard en welke gegevens erin moeten staan (bijvoorbeeld de naam van de toekomstige echtgenoot). Ik denk dat de weg via het consulaat minder vragen oproept. Hetzelfde onderscheid bij volmachten: [Volmacht voor Turkije](/nl/publicaties/volmacht-turkije-consulaat-apostille).
 
 ### Trouwen op een Turks consulaat
 

@@ -59,7 +59,7 @@ Kaydın gecikmesi mirası ret süresini durdurmaz. Üç aylık süre yasal miras
 
 ## Eşin durumu: dul kaydı ve yeniden evlenme
 
-Ölüm işlenmeden sağ kalan eş Türk kaydında evli görünür. Yeniden evlenmek isteyen kimse önceki evliliğinin sona erdiğini ispat etmek zorundadır (TMK m. 130). Türkiye’de ya da konsoloslukta evlenecekseniz bunun en kolay yolu, yazarın değerlendirmesine göre, eşin ölümünün önceden nüfusa işlenmiş olmasıdır.
+Ölüm işlenmeden sağ kalan eş Türk kaydında evli görünür. Yeniden evlenmek isteyen kimse önceki evliliğinin sona erdiğini ispat etmek zorundadır (TMK m. 130). Türkiye’de ya da konsoloslukta evlenecekseniz bunun en kolay yolu, bence, eşin ölümünün önceden nüfusa işlenmiş olmasıdır.
 
 Kadın için bekleme süresi, evliliğin sona ermesinden başlayarak üç yüz gündür (TMK m. 132/1). Yönetmeliğe göre kocası ölen kadının bekleme süresi kocasının ölüm tarihinden itibaren işler (m. 23/1). Ölümün geç kaydedilmesi süreyi uzatmaz. Doğurmakla süre biter; kadının gebe olmadığı anlaşılırsa mahkeme süreyi kaldırır (TMK m. 132/2-3).
 
@@ -67,7 +67,7 @@ Eş yeniden yurt dışında evlenirse bu evlilik de Türk nüfusuna bildirilir (
 
 ## Mavi Kart sahibi yurt dışında ölürse
 
-Doğumla Türk vatandaşı olup çıkma izniyle vatandaşlıktan ayrılanlar ve altsoyları Mavi Kartlılar Kütüğüne kaydedilir; bu kişiler her türlü nüfus olayını yurt dışında dış temsilciliklere, Türkiye’de nüfus müdürlüklerine beyan etmekle yükümlüdür (5490 sayılı Kanun m. 8/A). Ölüm de kanunda sayılan nüfus olaylarındandır (m. 3/1-y). Ölen Mavi Kart sahibinin ölümünü kimin bildireceği kanunda ayrıca yazılı değildir. Yazarın değerlendirmesine göre mirasçılar ölüm belgesiyle temsilciliğe başvurmalıdır; Türkiye’de taşınmaz varsa intikal için bu kayıt gerekir. Mavi Kart sahibinin mirasına hangi hukukun uygulandığı [Mavi Kart yazısında](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) anlatıldı.
+Doğumla Türk vatandaşı olup çıkma izniyle vatandaşlıktan ayrılanlar ve altsoyları Mavi Kartlılar Kütüğüne kaydedilir; bu kişiler her türlü nüfus olayını yurt dışında dış temsilciliklere, Türkiye’de nüfus müdürlüklerine beyan etmekle yükümlüdür (5490 sayılı Kanun m. 8/A). Ölüm de kanunda sayılan nüfus olaylarındandır (m. 3/1-y). Ölen Mavi Kart sahibinin ölümünü kimin bildireceği kanunda ayrıca yazılı değildir. Kanaatimce mirasçılar ölüm belgesiyle temsilciliğe başvurmalıdır; Türkiye’de taşınmaz varsa intikal için bu kayıt gerekir. Mavi Kart sahibinin mirasına hangi hukukun uygulandığı [Mavi Kart yazısında](/yayinlar/mavi-kart-nedir-haklar-nasil-alinir) anlatıldı.
 
 ## Sık sorulan sorular
 
@@ -85,7 +85,7 @@ Kanun yakınlara bir süre koymaz. On günlük süre, ölümden haberdar olan d�
 
 ### Ölüm nüfusa işlenmeden veraset ilamı alınır mı?
 
-Noterden alınamaz, çünkü noter ölümü nüfus kaydından görür (5490 sayılı Kanun Ek m. 4). Sulh hukuk mahkemesinde ölüm başka belgelerle ispat edilebilir (TMK m. 30/2); yazarın değerlendirmesine göre önce kaydı tamamlatmak bu dosyayı da kolaylaştırır.
+Noterden alınamaz, çünkü noter ölümü nüfus kaydından görür (5490 sayılı Kanun Ek m. 4). Sulh hukuk mahkemesinde ölüm başka belgelerle ispat edilebilir (TMK m. 30/2); bana göre önce kaydı tamamlatmak bu dosyayı da kolaylaştırır.
 
 ## Kaynaklar
 

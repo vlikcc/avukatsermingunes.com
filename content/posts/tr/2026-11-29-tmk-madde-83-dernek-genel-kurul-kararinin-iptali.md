@@ -37,7 +37,7 @@ Maddenin lafzına göre toplantıda bulunup karara olumlu oy veren üyeye bu mad
 
 ### Sürelerin niteliği
 
-Kanun bu sürelerin hak düşürücü olduğunu açıkça söylemez. Yargıtay 8. Hukuk Dairesi aşağıda anılan kararında bir ve üç aylık süreleri hak düşürücü süre olarak nitelendirmiş ve bu süre içinde dava açılmazsa kararın iptal edilebilirliğinin artık ileri sürülemeyeceğini belirtmiştir. Bu bir daire kararıdır, bağlayıcı bir içtihadı birleştirme kararı değildir; somut uyuşmazlıkta mahkemenin aynı nitelendirmeyi yapacağı kesin değildir. Yazarın değerlendirmesi, sürelerin hak düşürücü kabul edileceği varsayımıyla hareket etmenin daha güvenli olduğu yönündedir.
+Kanun bu sürelerin hak düşürücü olduğunu açıkça söylemez. Yargıtay 8. Hukuk Dairesi aşağıda anılan kararında bir ve üç aylık süreleri hak düşürücü süre olarak nitelendirmiş ve bu süre içinde dava açılmazsa kararın iptal edilebilirliğinin artık ileri sürülemeyeceğini belirtmiştir. Bu bir daire kararıdır, bağlayıcı bir içtihadı birleştirme kararı değildir; somut uyuşmazlıkta mahkemenin aynı nitelendirmeyi yapacağı kesin değildir. Bence sürelerin hak düşürücü kabul edileceği varsayımıyla hareket etmek daha güvenlidir.
 
 ### Diğer organların kararları
 
@@ -49,7 +49,7 @@ Yönetim kurulu gibi diğer organların kararlarına karşı doğrudan iptal dav
 
 ### Mahkeme ve usul
 
-Madde yalnızca “mahkemeye başvurmak” der. TMK m. 83'te ve 5253 sayılı Dernekler Kanununda bu dava için ayrı bir görev hükmü yoktur; HMK m. 2'ye göre aksine düzenleme bulunmadıkça görevli mahkeme asliye hukuk mahkemesidir. Genel yetkili mahkeme davalının yerleşim yeri mahkemesidir (HMK m. 6); tüzel kişinin yerleşim yeri, kuruluş belgesinde başka hüküm yoksa işlerinin yönetildiği yerdir (TMK m. 51). HMK m. 14/2, üyelik ilişkisinden doğan bazı davalarda tüzel kişinin merkezinin bulunduğu yer mahkemesini kesin yetkili kılar; bu hükmün üyenin derneğe karşı açtığı iptal davasını da kapsadığı yazarın değerlendirmesidir. Bu konuda kanunda açık hüküm yoktur ve bu yazı için bağlayıcı bir karar bulunamamıştır. Kanun davalıyı da açıkça belirtmez; incelenen Yargıtay kararlarında davalı dernektir (vakıf davasında vakıf).
+Madde yalnızca “mahkemeye başvurmak” der. TMK m. 83'te ve 5253 sayılı Dernekler Kanununda bu dava için ayrı bir görev hükmü yoktur; HMK m. 2'ye göre aksine düzenleme bulunmadıkça görevli mahkeme asliye hukuk mahkemesidir. Genel yetkili mahkeme davalının yerleşim yeri mahkemesidir (HMK m. 6); tüzel kişinin yerleşim yeri, kuruluş belgesinde başka hüküm yoksa işlerinin yönetildiği yerdir (TMK m. 51). HMK m. 14/2, üyelik ilişkisinden doğan bazı davalarda tüzel kişinin merkezinin bulunduğu yer mahkemesini kesin yetkili kılar; bu hükmün üyenin derneğe karşı açtığı iptal davasını da kapsadığını düşünüyorum. Bu konuda kanunda açık hüküm yoktur ve bu yazı için bağlayıcı bir karar bulunamamıştır. Kanun davalıyı da açıkça belirtmez; incelenen Yargıtay kararlarında davalı dernektir (vakıf davasında vakıf).
 
 Kasım 2026 itibarıyla dava şartı olarak arabuluculuk sayılan uyuşmazlıklar arasında (HUAK m. 18/B: kira, ortaklığın giderilmesi, kat mülkiyeti, komşu hakkı) bu dava yer almaz; TMK ve 5253 sayılı Kanunda da böyle bir şart yoktur. 5253 sayılı Kanun m. 32/1-b, kanun ve tüzüğe aykırı yapılan genel kurul toplantılarının mahkemece iptaline karar verilebileceğini ayrıca belirtir.
 

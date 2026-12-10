@@ -57,7 +57,7 @@ Am greifbarsten wird die Gleichheit beim Stimmrecht: Jedes Mitglied hat in der M
 
 > Diese Frage ist umstritten. Die folgenden Ausführungen geben in der Rechtslehre vertretene Auffassungen wieder; eine ausdrückliche gesetzliche Regelung oder eine bindende Gerichtsentscheidung gibt es dazu nicht. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen.
 
-Zwei Fragen beantwortet das Gesetz nicht ausdrücklich. Erstens, ob die Satzung Unterschiede vorsehen darf, die nicht auf den genannten Merkmalen, sondern auf einem sachlichen Kriterium beruhen (etwa ein niedrigerer Beitrag für Studierende). Zweitens, ob es mit Art. 68 vereinbar ist, die Mitgliedschaft von vornherein einer bestimmten Gruppe vorzubehalten (etwa Personen aus einem Dorf oder Frauen). Nach Einschätzung der Autorin verbietet Art. 68 Abs. 1 dem Wortlaut nach Unterschiede „zwischen seinen Mitgliedern“, betrifft also das Verhältnis nach dem Beitritt; bei der Aufnahme kann kein Verein gezwungen werden, Mitglieder aufzunehmen (Art. 63).
+Zwei Fragen beantwortet das Gesetz nicht ausdrücklich. Erstens, ob die Satzung Unterschiede vorsehen darf, die nicht auf den genannten Merkmalen, sondern auf einem sachlichen Kriterium beruhen (etwa ein niedrigerer Beitrag für Studierende). Zweitens, ob es mit Art. 68 vereinbar ist, die Mitgliedschaft von vornherein einer bestimmten Gruppe vorzubehalten (etwa Personen aus einem Dorf oder Frauen). Ich verstehe die Vorschrift so: Art. 68 Abs. 1 verbietet dem Wortlaut nach Unterschiede „zwischen seinen Mitgliedern“, betrifft also das Verhältnis nach dem Beitritt; bei der Aufnahme kann kein Verein gezwungen werden, Mitglieder aufzunehmen (Art. 63).
 
 ### Mitwirkung an Tätigkeit und Verwaltung
 

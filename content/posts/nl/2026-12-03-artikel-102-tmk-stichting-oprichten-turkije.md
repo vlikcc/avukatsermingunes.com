@@ -81,7 +81,7 @@ In het buitenland verrichten consuls het notariële werk, in het consulaatgebouw
 
 ### Een akte van een Nederlandse notaris
 
-Dit punt is omstreden. Wat volgt is de mening van de auteur; er is geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak over. Hoe een rechtbank in een concreet geval beslist, is onzeker. Artikel 7 van de Turkse wet nr. 5718 op het internationaal privaatrecht en procesrecht (MÖHUK) staat toe dat rechtshandelingen worden verricht in de vorm van de plaats waar ze worden verricht. Artikel 102 lid 2 TMK en artikel 5 van het besluit vragen echter een document dat "door de notaris is opgemaakt". Er valt te verdedigen dat een Nederlandse notariële akte met apostille en Turkse vertaling daaraan voldoet, maar zeker is dat niet. Via het consulaat speelt deze vraag niet.
+Dit punt is omstreden. Wat volgt is mijn eigen mening; er is geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak over. Hoe een rechtbank in een concreet geval beslist, is onzeker. Artikel 7 van de Turkse wet nr. 5718 op het internationaal privaatrecht en procesrecht (MÖHUK) staat toe dat rechtshandelingen worden verricht in de vorm van de plaats waar ze worden verricht. Artikel 102 lid 2 TMK en artikel 5 van het besluit vragen echter een document dat "door de notaris is opgemaakt". Er valt te verdedigen dat een Nederlandse notariële akte met apostille en Turkse vertaling daaraan voldoet, maar zeker is dat niet. Via het consulaat speelt deze vraag niet.
 
 ### Een stichting in een testament dat in Nederland is gemaakt
 

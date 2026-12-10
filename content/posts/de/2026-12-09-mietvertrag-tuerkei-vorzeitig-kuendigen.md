@@ -29,7 +29,7 @@ Das Gesetz nennt keine Zahl von Tagen oder Monaten. Auch die verbreitete Regel �
 
 **Yargıtay, 3. Zivilsenat, E. 2017/8877, K. 2019/5230, 10.06.2019.** Ein Wohnungsmieter war sieben Monate vor Vertragsende ausgezogen. Der Senat stellte fest, dass der Vermieter sich um eine Neuvermietung bemühen muss, um den Schaden nicht zu vergrößern (Art. 112 und 52 TBK), und dass sein Schaden die Miete für die Leerstandszeit bis zur Neuvermietung ist. Er hob das Urteil auf, weil das Gericht statt der vom Sachverständigen vor Ort ermittelten zwei Monate die vertragliche Kündigungsfrist zugrunde gelegt hatte. Eine nur mündliche Ankündigung blieb unberücksichtigt, weil die Kündigung schriftlich erfolgen muss (Art. 348 TBK).
 
-Wird die Wohnung schneller neu vermietet, endet die Haftung nach diesen Entscheidungen an diesem Tag. Nach Einschätzung der Autorin kann die angemessene Frist auch nicht über das ursprüngliche Vertragsende hinausreichen.
+Wird die Wohnung schneller neu vermietet, endet die Haftung nach diesen Entscheidungen an diesem Tag. Meines Erachtens kann die angemessene Frist auch nicht über das ursprüngliche Vertragsende hinausreichen.
 
 ## Ordentlich ausziehen: Kündigungsfristen
 
@@ -42,7 +42,7 @@ Die Folgen eines vorzeitigen Auszugs vermeiden Sie, wenn Sie eine gesetzliche od
 
 Ein häufiger Fehler: Wird ein Einjahresvertrag nicht fünfzehn Tage vor Ablauf schriftlich gekündigt, verlängert er sich um ein Jahr, und ein späterer Auszug ist ein vorzeitiger Auszug. Im Urteil Yargıtay, 3. Zivilsenat, E. 2017/8681, K. 2018/10302, 18.10.2018, hatte der Mieter den Schlüssel erst nach Beginn der neuen Periode beim Notar hinterlegt; der Senat wertete das als vorzeitige Räumung und hielt ihn für die Miete der angemessenen Frist haftbar.
 
-Der Vertrag kann dem Mieter zusätzlich ein vorzeitiges Kündigungsrecht geben (z. B. „mit zwei Monaten schriftlicher Ankündigung“). Nach Einschätzung der Autorin liegt keine vertragswidrige Rückgabe im Sinne von Art. 325 vor, wenn der Mieter dieses Recht ordnungsgemäß ausübt. Bei wichtigen Gründen, die die Fortsetzung unzumutbar machen, kann jede Seite mit der gesetzlichen Frist kündigen; die finanziellen Folgen legt dann das Gericht fest (Art. 331 TBK). Was als wichtiger Grund gilt, wird im Einzelfall beurteilt.
+Der Vertrag kann dem Mieter zusätzlich ein vorzeitiges Kündigungsrecht geben (z. B. „mit zwei Monaten schriftlicher Ankündigung“). Nach meiner Auffassung liegt keine vertragswidrige Rückgabe im Sinne von Art. 325 vor, wenn der Mieter dieses Recht ordnungsgemäß ausübt. Bei wichtigen Gründen, die die Fortsetzung unzumutbar machen, kann jede Seite mit der gesetzlichen Frist kündigen; die finanziellen Folgen legt dann das Gericht fest (Art. 331 TBK). Was als wichtiger Grund gilt, wird im Einzelfall beurteilt.
 
 ## Kaution und Vertragsstrafe
 
@@ -50,7 +50,7 @@ Die Kaution „verfällt“ bei einem vorzeitigen Auszug nicht; eine solche Rege
 
 Häufig enthalten Verträge Klauseln wie „bei vorzeitigem Auszug drei Monatsmieten Strafe“ oder „die Kaution wird nicht erstattet“. Art. 346 TBK bestimmt: Dem Mieter darf außer Miete und Nebenkosten keine weitere Zahlungspflicht auferlegt werden; unwirksam sind insbesondere Abreden über eine Vertragsstrafe (ceza koşulu) bei verspäteter Mietzahlung oder über die Fälligkeit künftiger Mieten.
 
-Diese Frage ist umstritten. Das Folgende ist eine Auffassung: Art. 346 nennt die Strafe für vorzeitigen Auszug nicht ausdrücklich, und für diesen Beitrag wurde keine verbindliche Entscheidung geprüft, die die Frage für Wohnraum unmittelbar klärt. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen. Nach Auffassung der Autorin ist eine feste Strafe für den vorzeitigen Auszug bei Wohnraum eine Zahlungspflicht außerhalb von Miete und Nebenkosten und damit nach Art. 346 unwirksam; der Vermieter kann dann die Miete der angemessenen Frist nach Art. 325 verlangen. Eine wirksame Vertragsstrafe setzt das Gericht von Amts wegen herab, wenn es sie für übermäßig hält (Art. 182 Abs. 3 TBK).
+Diese Frage ist umstritten. Das Folgende ist eine Auffassung: Art. 346 nennt die Strafe für vorzeitigen Auszug nicht ausdrücklich, und für diesen Beitrag wurde keine verbindliche Entscheidung geprüft, die die Frage für Wohnraum unmittelbar klärt. Welcher Auffassung ein Gericht im Einzelfall folgt, ist offen. Nach meiner Auffassung ist eine feste Strafe für den vorzeitigen Auszug bei Wohnraum eine Zahlungspflicht außerhalb von Miete und Nebenkosten und damit nach Art. 346 unwirksam; der Vermieter kann dann die Miete der angemessenen Frist nach Art. 325 verlangen. Eine wirksame Vertragsstrafe setzt das Gericht von Amts wegen herab, wenn es sie für übermäßig hält (Art. 182 Abs. 3 TBK).
 
 **Yargıtay, 3. Zivilsenat, E. 2026/192, K. 2026/3740, 10.06.2026.** Eine Vertragsstrafe für den vorzeitigen Auszug eines kaufmännischen Mieters aus einem Ladenlokal in einem Einkaufszentrum wurde als wirksam angesehen. Der Senat stützte das darauf, dass Art. 346 damals nach Art. 2 der Übergangsbestimmungen des Gesetzes Nr. 6217 für Geschäftsraummieten mit kaufmännischen Mietern acht Jahre lang nicht anwendbar war. Die Entscheidung betrifft keine Wohnung; sie zeigt nur, dass Art. 346 der Maßstab für solche Klauseln ist.
 
@@ -87,7 +87,7 @@ Ja, wenn der Nachmieter für den Vermieter zumutbar, zahlungsfähig und zur Übe
 
 ### Ist eine Vertragsstrafe für vorzeitige Kündigung wirksam?
 
-Bei Wohnraum ist das umstritten. Nach Auffassung der Autorin ist sie wegen Art. 346 TBK unwirksam; für diesen Beitrag wurde keine verbindliche Entscheidung geprüft, die das für Wohnraum unmittelbar klärt.
+Bei Wohnraum ist das umstritten. Nach meiner Auffassung ist sie wegen Art. 346 TBK unwirksam; eine verbindliche Entscheidung, die das für Wohnraum unmittelbar klärt, habe ich nicht geprüft.
 
 ## Quellen
 

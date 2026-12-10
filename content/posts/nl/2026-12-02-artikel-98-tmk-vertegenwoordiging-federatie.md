@@ -43,11 +43,11 @@ Bij de oprichting van een federatie machtigt het bestuur van de vereniging de op
 
 ### Wat de wet openlaat
 
-Dit is een omstreden punt. Wat volgt is de inschatting van de auteur; de wet bevat hierover geen uitdrukkelijke regel en er is geen bindende rechterlijke uitspraak. Welk standpunt een rechter in een concreet geschil inneemt, is onzeker.
+Dit is een omstreden punt. Wat volgt is mijn eigen inschatting; de wet bevat hierover geen uitdrukkelijke regel en er is geen bindende rechterlijke uitspraak. Welk standpunt een rechter in een concreet geschil inneemt, is onzeker.
 
-- De wet zegt „ten minste drie” en noemt geen maximum. Of het aantal vertegenwoordigers mag oplopen met het ledental, regelt zij niet; volgens de auteur kunnen de statuten van de federatie dat bepalen.
+- De wet zegt „ten minste drie” en noemt geen maximum. Of het aantal vertegenwoordigers mag oplopen met het ledental, regelt zij niet; volgens mij kunnen de statuten van de federatie dat bepalen.
 - De wet noemt de vertegenwoordigers „leden”. Daaruit kan worden afgeleid dat zij uit de leden van de vertegenwoordigde vereniging worden gekozen; ook dat is een uitleg.
-- Volgens artikel 6 van de Verenigingenwet nr. 5253 (Dernekler Kanunu) brengt bij een rechtspersoon die lid is van een vereniging de bestuursvoorzitter of een door de rechtspersoon aangewezen persoon de stem uit. Volgens de auteur geldt voor de vertegenwoordiging in de algemene vergadering van een koepelorganisatie de bijzondere regel van artikel 98 TMK; artikel 6 gaat over gevallen waarin een rechtspersoon rechtstreeks lid is van een vereniging.
+- Volgens artikel 6 van de Verenigingenwet nr. 5253 (Dernekler Kanunu) brengt bij een rechtspersoon die lid is van een vereniging de bestuursvoorzitter of een door de rechtspersoon aangewezen persoon de stem uit. Naar mijn mening geldt voor de vertegenwoordiging in de algemene vergadering van een koepelorganisatie de bijzondere regel van artikel 98 TMK; artikel 6 gaat over gevallen waarin een rechtspersoon rechtstreeks lid is van een vereniging.
 
 ### „Andere aangelegenheden”: verenigingsrecht en bijzondere regels
 

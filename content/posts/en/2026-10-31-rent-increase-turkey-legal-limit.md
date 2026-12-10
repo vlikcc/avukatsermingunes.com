@@ -61,7 +61,7 @@ The competent court is the civil court of peace (sulh hukuk mahkemesi, Article 4
 
 The law refers to the "previous rental year" but does not say which TÜİK monthly figure is to be used.
 
-This point is disputed. The following is an interpretation of the statutory text; there is no express provision on it in the law, and no binding court decision was verified for this article. In the author's assessment, the twelve-month average rate in the latest CPI bulletin published before the new rental period begins comes closest to the "previous rental year". Which monthly figure a court would use in a dispute is not certain.
+This point is disputed. The following is an interpretation of the statutory text; there is no express provision on it in the law, and no binding court decision was verified for this article. I think the twelve-month average rate in the latest CPI bulletin published before the new rental period begins comes closest to the "previous rental year". Which monthly figure a court would use in a dispute is not certain.
 
 ## Points for landlords and tenants living abroad
 

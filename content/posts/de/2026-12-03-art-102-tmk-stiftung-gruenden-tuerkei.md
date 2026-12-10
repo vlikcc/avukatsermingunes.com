@@ -81,7 +81,7 @@ Im Ausland übernehmen die Konsuln die Aufgaben des Notars, und zwar im Konsulat
 
 ### Urkunde eines deutschen Notars
 
-Diese Frage ist umstritten. Die folgende Einschätzung ist die Auffassung der Verfasserin; eine ausdrückliche gesetzliche Regelung oder eine verbindliche Gerichtsentscheidung gibt es dazu nicht. Wie ein Gericht im Einzelfall entscheidet, ist offen. Nach Art. 7 des Gesetzes Nr. 5718 über das internationale Privat- und Zivilverfahrensrecht (MÖHUK) können Rechtsgeschäfte in der Form des Ortes vorgenommen werden. Art. 102 Abs. 2 TMK und Art. 5 der Verordnung verlangen aber eine „notariell errichtete“ Urkunde. Man kann vertreten, dass eine deutsche notarielle Beurkundung mit Apostille und türkischer Übersetzung genügt; sicher ist das nicht. Beim Konsulat stellt sich die Frage nicht.
+Diese Frage ist umstritten. Die folgende Einschätzung gibt meine eigene Auffassung wieder; eine ausdrückliche gesetzliche Regelung oder eine verbindliche Gerichtsentscheidung gibt es dazu nicht. Wie ein Gericht im Einzelfall entscheidet, ist offen. Nach Art. 7 des Gesetzes Nr. 5718 über das internationale Privat- und Zivilverfahrensrecht (MÖHUK) können Rechtsgeschäfte in der Form des Ortes vorgenommen werden. Art. 102 Abs. 2 TMK und Art. 5 der Verordnung verlangen aber eine „notariell errichtete“ Urkunde. Man kann vertreten, dass eine deutsche notarielle Beurkundung mit Apostille und türkischer Übersetzung genügt; sicher ist das nicht. Beim Konsulat stellt sich die Frage nicht.
 
 ### Stiftung im in Deutschland errichteten Testament
 

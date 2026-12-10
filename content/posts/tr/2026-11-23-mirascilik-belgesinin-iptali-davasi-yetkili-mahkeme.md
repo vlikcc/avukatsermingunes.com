@@ -33,7 +33,7 @@ Noter mirasçıları nüfus kayıtlarına bakarak belirler; kayıtlar yeterli de
 - Almanya’da verilen boşanma kararı Türkiye’de tanınıp nüfusa işlenmemişse eski eş kayıtta hâlâ eş olarak görünür ve belgeye mirasçı olarak girebilir.
 - Yalnız yabancı vatandaşlığı olan bir çocuk Türk nüfus kaydında hiç bulunmayabilir. TMK yasal mirasçıları sayarken (m. 495 vd.) vatandaşlık şartı aramaz; böyle bir çocuk da mirasçıdır.
 
-Bu kişilerin belgede yer almaması mirasçılık haklarını ortadan kaldırmaz. Belgeyi düzelttirmenin yolu iptal davasıdır. Davadan önce ya da dava sırasında eksik nüfus kaydını tamamlatmak, ispatı kolaylaştırır; bu yazarın değerlendirmesidir. Doğum tescili için [yurt dışında doğan çocuğun nüfusa kaydı](/yayinlar/yurt-disinda-dogan-cocugun-nufusa-kaydi) yazısına bakabilirsiniz.
+Bu kişilerin belgede yer almaması mirasçılık haklarını ortadan kaldırmaz. Belgeyi düzelttirmenin yolu iptal davasıdır. Davadan önce ya da dava sırasında eksik nüfus kaydını tamamlatmanın ispatı kolaylaştıracağını düşünüyorum. Doğum tescili için [yurt dışında doğan çocuğun nüfusa kaydı](/yayinlar/yurt-disinda-dogan-cocugun-nufusa-kaydi) yazısına bakabilirsiniz.
 
 Belgede bir mirasçının adı yalnızca yanlış yazılmışsa, önce nüfus kaydının doğru olup olmadığına bakılır. Böyle bir hatanın iptal davasıyla mı yoksa başka bir yolla mı giderileceği somut belgeye göre değerlendirilmelidir; bu yazı mirasçının hiç yer almadığı ya da payın yanlış gösterildiği durumları anlatır.
 
@@ -41,7 +41,7 @@ Belgede bir mirasçının adı yalnızca yanlış yazılmışsa, önce nüfus ka
 
 TMK m. 598/3 kimin dava açabileceğini saymaz. Genel kural, davacının dava açmakta hukuki yararının bulunmasıdır (HMK m. 114/1-h). Belgede adı geçmeyen mirasçı, payı eksik gösterilen mirasçı ya da mirasçı olmadığı hâlde belgeye girmiş birinin karşısındaki mirasçılar bu yararı taşır.
 
-Davalının kim olacağı kanunda ayrıca yazmaz. Belgenin değişmesinden etkilenecek bütün mirasçıların davada yer alması gerektiği yazarın değerlendirmesidir. Eski belgenin iptaliyle birlikte yeni belge verilmesi de istenebilir; HMK m. 11/3 bu iki talebi birlikte anar.
+Davalının kim olacağı kanunda ayrıca yazmaz. Belgenin değişmesinden etkilenecek bütün mirasçıların davada yer alması gerektiği kanaatindeyim. Eski belgenin iptaliyle birlikte yeni belge verilmesi de istenebilir; HMK m. 11/3 bu iki talebi birlikte anar.
 
 ## Hangi mahkeme yetkili, hangi mahkeme görevli?
 
@@ -51,7 +51,7 @@ HMK m. 11/3 açıktır:
 
 > Mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda, mirasçıların her birinin oturduğu yer mahkemesi de yetkilidir.
 
-Fıkradaki “de” ifadesi, ölenin son yerleşim yeri mahkemesinin (m. 11/1) yanında mirasçıların oturduğu yerlerin mahkemelerinin de seçilebileceğini gösterir. İptal davası m. 11/1’deki listede ayrıca sayılmadığı için bu okuma yazarın değerlendirmesidir.
+Fıkradaki “de” ifadesi, ölenin son yerleşim yeri mahkemesinin (m. 11/1) yanında mirasçıların oturduğu yerlerin mahkemelerinin de seçilebileceğini gösterir. İptal davası m. 11/1’deki listede ayrıca sayılmadığı için bu okuma bana aittir.
 
 Mirasbırakan Almanya’da ya da Hollanda’da yerleşikken öldüyse ve mirasçıların hiçbiri Türkiye’de oturmuyorsa iç hukuktaki kurallar bir Türk mahkemesi göstermez. Bu durumda MÖHUK m. 43’e göre terekeye dâhil malların Türkiye’de bulunduğu yer mahkemesine gidilir. Ayrıntılar: [MÖHUK Madde 43](/yayinlar/mevzuat/mohuk-madde-43-miras-davalari).
 
@@ -95,7 +95,7 @@ Bu konu tartışmalıdır. m. 639’daki süre dolduktan sonra alınan bir iptal
 
 Türk mahkemesi Almanya’da verilmiş bir Erbschein’ı (Alman mirasçılık belgesi) iptal edemez; o belgenin geri alınması Alman hukukuna tabidir ve bu konuda Almanya’da yetkili bir avukata başvurmanız gerekir.
 
-Türkiye bakımından MÖHUK m. 58/2, ihtilafsız kaza (çekişmesiz yargı) kararlarının tanınmasını da tenfiz şartlarına bağlar; m. 58/3 yabancı ilama dayanılarak idari bir işlem yapılmasında aynı usulü arar. Yabancılar için Tapu Kanunu m. 37 de yabancı makamlardan alınan veraset senetlerinin Türk mahkemelerince tasdikini öngörür. Bir Erbschein’ın MÖHUK anlamında “mahkeme ilamı” sayılıp sayılmayacağı ise kanunda açıkça düzenlenmemiştir ve tartışmalıdır. Yazarın değerlendirmesine göre Türkiye’deki işlemler için Türk mirasçılık belgesi almak daha öngörülebilir bir yoldur. Tanıma usulü için [MÖHUK Madde 58](/yayinlar/mevzuat/mohuk-madde-58-tanima) yazısına bakabilirsiniz.
+Türkiye bakımından MÖHUK m. 58/2, ihtilafsız kaza (çekişmesiz yargı) kararlarının tanınmasını da tenfiz şartlarına bağlar; m. 58/3 yabancı ilama dayanılarak idari bir işlem yapılmasında aynı usulü arar. Yabancılar için Tapu Kanunu m. 37 de yabancı makamlardan alınan veraset senetlerinin Türk mahkemelerince tasdikini öngörür. Bir Erbschein’ın MÖHUK anlamında “mahkeme ilamı” sayılıp sayılmayacağı ise kanunda açıkça düzenlenmemiştir ve tartışmalıdır. Değerlendirmeme göre Türkiye’deki işlemler için Türk mirasçılık belgesi almak daha öngörülebilir bir yoldur. Tanıma usulü için [MÖHUK Madde 58](/yayinlar/mevzuat/mohuk-madde-58-tanima) yazısına bakabilirsiniz.
 
 Diğer miras konuları için [miras hukuku](/calisma-alanlari/miras-hukuku) sayfasına bakabilirsiniz.
 

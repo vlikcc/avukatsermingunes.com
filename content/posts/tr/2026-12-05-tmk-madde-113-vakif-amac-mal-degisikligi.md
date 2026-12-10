@@ -33,7 +33,7 @@ Madde, eski Medenî Kanunun 80 ve 80/A maddelerini karşılar; bu iki madde "Ama
 
 Vakıf senedini değiştirmek için mahkeme kararı gerekir mi? TMK'da "senet değişikliği" adıyla genel bir hüküm yok. Kanun, değişikliği konusuna göre ayırır: senetteki eksikliklerin sonradan tamamlanması m. 107/2'ye, örgüt, yönetim ve işleyiş m. 112'ye, amaç, amaca bağlı koşullar ve vakıf malları m. 113'e tabidir. Üçünde de kararı mahkeme verir.
 
-Birçok vakıf senedi bir "senet değişikliğine yetkili organ" öngörür; Vakıflar Yönetmeliğinin 13. maddesi de bu kavramı kullanır. Bu organın kararı, m. 113 kapsamındaki bir değişiklikte mahkemeye başvurunun ön adımıdır, değişikliğin kendisi değil. Bu, kanunun lafzından çıkan bir sonuçtur ve yazarın değerlendirmesidir: m. 113 amacı değiştirme yetkisini açıkça mahkemeye verir.
+Birçok vakıf senedi bir "senet değişikliğine yetkili organ" öngörür; Vakıflar Yönetmeliğinin 13. maddesi de bu kavramı kullanır. Bu organın kararı, m. 113 kapsamındaki bir değişiklikte mahkemeye başvurunun ön adımıdır, değişikliğin kendisi değil. Bu sonucu kanunun lafzından çıkarıyorum: m. 113 amacı değiştirme yetkisini açıkça mahkemeye verir.
 
 ### Amaç değişikliği ile yönetim değişikliği arasındaki fark
 
@@ -56,7 +56,7 @@ Başvuru hakkı yalnız vakfın yönetim organına ve denetim makamına aittir. 
 
 Kuruluşta senette yazılı olan taşınmaz için mahkeme izni gerekir; vakfın yıllar içinde satın aldığı ya da bağış olarak aldığı bir daire ise ekspertiz raporu ve organ kararıyla satılabilir. Vakıf yöneticileri edindikleri veya değiştirdikleri taşınmazları tapuya tescilden itibaren bir ay içinde Genel Müdürlüğe bildirir (5737 sayılı Kanun m. 12/4). Bildirim, Vakıflar Yönetmeliğinin Ek-5 formuyla bölge müdürlüğüne yapılır (Yönetmelik m. 36).
 
-TMK m. 113/3 başvuru hakkını denetim makamına da tanır, 5737 sayılı Kanun m. 12/3 ise yalnız vakıf yönetimini sayar. İki hükmün ilişkisi kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır; aşağıdaki değerlendirme yazarın görüşüdür, bu konuda bağlayıcı bir yargı kararı bu yazı için incelenemedi. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Bana göre 5737 sayılı Kanun, başlangıç mallarında vakfın kendi talebini düzenler ve Genel Müdürlüğün TMK m. 113/3'ten doğan başvuru hakkını kaldırmaz.
+TMK m. 113/3 başvuru hakkını denetim makamına da tanır, 5737 sayılı Kanun m. 12/3 ise yalnız vakıf yönetimini sayar. İki hükmün ilişkisi kanunda açıkça düzenlenmemiştir. Bu konu tartışmalıdır; aşağıdaki değerlendirme benim görüşümdür ve bu konuda bağlayıcı bir yargı kararını inceleyemedim. Somut bir uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir. Bana göre 5737 sayılı Kanun, başlangıç mallarında vakfın kendi talebini düzenler ve Genel Müdürlüğün TMK m. 113/3'ten doğan başvuru hakkını kaldırmaz.
 
 5737 sayılı Kanunun 14. maddesindeki "amaç ve işlev değişikliği" ile 12. maddenin ikinci fıkrası karıştırılmamalıdır. Bunlar mazbut, mülhak, cemaat ve esnaf vakıfları için Vakıflar Meclisine yetki verir. TMK'ya göre kurulan "yeni vakıflar"da amaç değişikliğinin yolu TMK m. 113'tür.
 

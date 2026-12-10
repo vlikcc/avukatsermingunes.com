@@ -43,7 +43,7 @@ De rechtsbevoegdheid van natuurlijke personen staat in artikel 8 TMK; ter vergel
 
 ### Beperkt het doel de rechtsbevoegdheid?
 
-Artikel 48 noemt alleen menselijke eigenschappen als grens, niet het doel van de rechtspersoon. De toelichting bij artikel 90 TMK zegt daarentegen dat de doelen en werkterreinen in de statuten van een vereniging ook de omvang van haar rechtsbevoegdheid en handelingsbekwaamheid bepalen. Dit punt is omstreden. De wet regelt niet uitdrukkelijk wat er gebeurt met een rechtshandeling buiten het doel, en in de literatuur worden verschillende opvattingen verdedigd; welke opvatting een rechter in een concreet geval volgt, staat niet vast. Beoordeling van de auteur: wie met een rechtspersoon een belangrijke transactie aangaat, kan dit debat voorkomen door na te gaan of die past bij het doel en de werkterreinen in de statuten.
+Artikel 48 noemt alleen menselijke eigenschappen als grens, niet het doel van de rechtspersoon. De toelichting bij artikel 90 TMK zegt daarentegen dat de doelen en werkterreinen in de statuten van een vereniging ook de omvang van haar rechtsbevoegdheid en handelingsbekwaamheid bepalen. Dit punt is omstreden. De wet regelt niet uitdrukkelijk wat er gebeurt met een rechtshandeling buiten het doel, en in de literatuur worden verschillende opvattingen verdedigd; welke opvatting een rechter in een concreet geval volgt, staat niet vast. Mijn advies: wie met een rechtspersoon een belangrijke transactie aangaat, kan dit debat voorkomen door na te gaan of die past bij het doel en de werkterreinen in de statuten.
 
 ## Aandachtspunten voor wie in het buitenland woont
 

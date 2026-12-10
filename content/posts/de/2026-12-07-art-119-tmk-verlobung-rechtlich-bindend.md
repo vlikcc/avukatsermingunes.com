@@ -49,13 +49,13 @@ Die Verlobung entsteht durch das gegenseitige Eheversprechen (Art. 118 TMK). Aus
 
 Ist vereinbart, dass derjenige zahlt, der die Ehe nicht eingehen will, spielt der Name keine Rolle, ob Reuegeld, Vertragsstrafe oder eine im Familienkreis übliche Bezeichnung. Der Berechtigte kann den Betrag nicht vor Gericht verlangen. Der Wortlaut erklärt die Vereinbarung nicht für nichtig, er verbietet nur die Klage; wer schon gezahlt hat, bekommt das Geld nicht zurück. Ein ähnliches Ergebnis kennt das türkische Recht bei der Zahlung einer verjährten Schuld (Art. 78 Abs. 2 TBK).
 
-Die Vorschrift fragt nicht, wer das Versprechen abgegeben hat, sondern nur, ob die Zahlung „für den Fall der Weigerung, die Ehe einzugehen“ vorgesehen war. Zwei Punkte regelt das Gesetz nicht ausdrücklich; das Folgende ist die Einschätzung der Autorin: Das Ergebnis ist dasselbe, wenn die Eltern die Abrede getroffen haben, und ein notariell beglaubigter „Verlobungsvertrag“ oder ein zu diesem Zweck unterschriebener Schuldschein (senet) ändert die Grundlage der Forderung nicht.
+Die Vorschrift fragt nicht, wer das Versprechen abgegeben hat, sondern nur, ob die Zahlung „für den Fall der Weigerung, die Ehe einzugehen“ vorgesehen war. Zwei Punkte regelt das Gesetz nicht ausdrücklich; das Folgende ist meine eigene Einschätzung: Das Ergebnis ist dasselbe, wenn die Eltern die Abrede getroffen haben, und ein notariell beglaubigter „Verlobungsvertrag“ oder ein zu diesem Zweck unterschriebener Schuldschein (senet) ändert die Grundlage der Forderung nicht.
 
 ### Verhältnis zur Vertragsstrafe im türkischen Obligationenrecht
 
 Nach Art. 5 TMK gelten die allgemeinen Vorschriften des Obligationengesetzes, soweit passend, für alle privatrechtlichen Verhältnisse. Ist für die Nicht- oder Schlechterfüllung eines Vertrags eine Strafe vereinbart, kann der Gläubiger Erfüllung oder Strafe verlangen (Art. 179 TBK); die Strafe ist auch dann geschuldet, wenn kein Schaden entstanden ist (Art. 180 TBK). Art. 178 TBK regelt das Reuegeld (cayma parası): Tritt der Geber zurück, verliert er es, tritt der Empfänger zurück, gibt er das Doppelte zurück.
 
-Art. 119 Abs. 2 TMK ist die Sonderregel für die Verlobung: Eine für die Weigerung zu heiraten vereinbarte Strafe kann trotz Art. 179 und 180 TBK nicht eingefordert werden. Nach Einschätzung der Autorin gilt das auch für eine Forderung auf das „Doppelte“ nach Art. 178 TBK, weil auch dies eine an die Weigerung geknüpfte Sanktion ist. Die Rückforderung des Gezahlten über die ungerechtfertigte Bereicherung (Art. 77 ff. TBK) sperrt der zweite Halbsatz von Art. 119 Abs. 2.
+Art. 119 Abs. 2 TMK ist die Sonderregel für die Verlobung: Eine für die Weigerung zu heiraten vereinbarte Strafe kann trotz Art. 179 und 180 TBK nicht eingefordert werden. Meines Erachtens gilt das auch für eine Forderung auf das „Doppelte“ nach Art. 178 TBK, weil auch dies eine an die Weigerung geknüpfte Sanktion ist. Die Rückforderung des Gezahlten über die ungerechtfertigte Bereicherung (Art. 77 ff. TBK) sperrt der zweite Halbsatz von Art. 119 Abs. 2.
 
 ### Abgrenzung zu den Ansprüchen nach Art. 120–122 TMK
 
@@ -67,11 +67,11 @@ Art. 119 schließt nur die vorab vereinbarte Strafe aus. Die gesetzlichen Anspr�
 
 Die Höhe legt hier nicht die Absprache, sondern das Gericht fest; die Ansprüche verjähren ein Jahr nach Ende der Verlobung (Art. 123). Mehr dazu: [Verlobung aufgelöst: Gold und Geschenke](/de/publikationen/verlobung-aufgeloest-tuerkei-gold-geschenke).
 
-Offen ist, was gilt, wenn ein Reuegeld freiwillig gezahlt wurde und der Zahlende zusätzlich nach Art. 120 haftet. Diese Frage ist umstritten; eine ausdrückliche Vorschrift und eine hier anführbare bindende Gerichtsentscheidung gibt es nicht. Nach Ansicht der Autorin sollte der bereits gezahlte Betrag bei der „angemessenen“ Entschädigung berücksichtigt werden.
+Offen ist, was gilt, wenn ein Reuegeld freiwillig gezahlt wurde und der Zahlende zusätzlich nach Art. 120 haftet. Diese Frage ist umstritten; eine ausdrückliche Vorschrift und eine hier anführbare bindende Gerichtsentscheidung gibt es nicht. Nach meiner Ansicht sollte der bereits gezahlte Betrag bei der „angemessenen“ Entschädigung berücksichtigt werden.
 
 ### Brautgeld (başlık parası), Mehr (mehir) und Geld beim „söz kesme“
 
-Brautgeld und Mehr kommen im TMK nicht vor; ihr Verhältnis zu Art. 119 lässt sich nur mittelbar aus dem Gesetz ableiten. Das Folgende ist die Einschätzung der Autorin; wie ein Gericht im Einzelfall einordnen würde, ist offen:
+Brautgeld und Mehr kommen im TMK nicht vor; ihr Verhältnis zu Art. 119 lässt sich nur mittelbar aus dem Gesetz ableiten. Das Folgende gibt meine eigene Einschätzung wieder; wie ein Gericht im Einzelfall einordnen würde, ist offen:
 
 - Unter Art. 119 Abs. 2 fällt eine Zahlung nur, wenn sie als Sanktion für den Rückzieher vereinbart war, etwa „wer die Verlobung löst, zahlt so viel Geld oder Mehr“.
 - Gold und Geld, die sich die Verlobten schenken oder die Eltern dem anderen Verlobten geben, sind Geschenke, keine Strafe; sind sie ungewöhnlich, können sie nach Art. 122 zurückverlangt werden.
@@ -100,7 +100,7 @@ Nein. Ein für die Weigerung zu heiraten vereinbartes Reuegeld oder eine Vertrag
 
 ### Muss bei Auflösung der Verlobung das Mehr gezahlt werden?
 
-Das TMK regelt das Mehr nicht. Nach Ansicht der Autorin ist ein Mehr, das als Sanktion für die Auflösung vereinbart wurde, nach Art. 119 Abs. 2 nicht einklagbar. Ungewöhnliche Verlobungsgeschenke können nach Art. 122 zurückverlangt werden.
+Das TMK regelt das Mehr nicht. Nach meiner Auffassung ist ein Mehr, das als Sanktion für die Auflösung vereinbart wurde, nach Art. 119 Abs. 2 nicht einklagbar. Ungewöhnliche Verlobungsgeschenke können nach Art. 122 zurückverlangt werden.
 
 ## Quellen
 

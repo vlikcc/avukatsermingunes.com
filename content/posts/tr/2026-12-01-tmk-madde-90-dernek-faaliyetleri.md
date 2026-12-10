@@ -61,7 +61,7 @@ Dernekler Kanununa 27/12/2020 tarihli 7262 sayılı Kanunla eklenen m. 30/A, der
 
 Faaliyetten alıkoyma derneği sona erdirmez. Derneğin amacı kanuna veya ahlâka aykırı hâle gelmişse yol fesih davasıdır (TMK m. 89); o davada mahkeme, dava sırasında faaliyetten alıkoyma dahil gerekli bütün önlemleri alır. Kuruluştaki eksiklikler giderilmezse savcı fesih davasında faaliyetin durdurulmasını da isteyebilir ([TMK m. 60/2](/yayinlar/mevzuat/tmk-madde-60-dernek-kurulus-inceleme)). M. 90/3 ise amaç meşru olsa bile faaliyetin yasak ve sınırlamalara aykırı olduğu durum içindir.
 
-Kanun alıkoymanın süresini, kapsamını ve hangi mahkemede isteneceğini bu maddede göstermez. Yazarın değerlendirmesine göre özel bir görev kuralı bulunmadığından asliye hukuk mahkemesi görevlidir (HMK m. 2) ve mahkeme alıkoymayı aykırılığın gerektirdiği ölçüde, belirli faaliyetlerle sınırlı tutabilir. Bu konuda kanunda açık hüküm yoktur.
+Kanun alıkoymanın süresini, kapsamını ve hangi mahkemede isteneceğini bu maddede göstermez. Kanaatimce özel bir görev kuralı bulunmadığından asliye hukuk mahkemesi görevlidir (HMK m. 2) ve mahkeme alıkoymayı aykırılığın gerektirdiği ölçüde, belirli faaliyetlerle sınırlı tutabilir. Bu konuda kanunda açık hüküm yoktur.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

@@ -82,7 +82,7 @@ Konkordato mühleti içinde borçluya karşı takip yapılamaz. Ancak m. 206’n
 
 ## Yurt dışında yaşayan alacaklılar ve eski işçiler
 
-İflas eden şirketten alacağı olan Almanya’daki bir alıcı ya da tedarikçi, yahut Türkiye’de çalışıp sonra yurt dışına yerleşmiş bir eski işçi de alacağını aynı yolla, Türkiye’deki iflas dairesine bildirir. Kanun, çok uzak yerlerde veya yabancı ülkelerde oturan alacaklılar için bildirim süresinin uzatılabileceğini öngörür (İİK m. 219). Kanun yalnızca “uzatılabilir” der. Yazarın değerlendirmesi: süre kendiliğinden uzamaz, ilandaki bir aylık süreyi esas alın.
+İflas eden şirketten alacağı olan Almanya’daki bir alıcı ya da tedarikçi, yahut Türkiye’de çalışıp sonra yurt dışına yerleşmiş bir eski işçi de alacağını aynı yolla, Türkiye’deki iflas dairesine bildirir. Kanun, çok uzak yerlerde veya yabancı ülkelerde oturan alacaklılar için bildirim süresinin uzatılabileceğini öngörür (İİK m. 219). Kanun yalnızca “uzatılabilir” der. Benim değerlendirmem şu: süre kendiliğinden uzamaz, ilandaki bir aylık süreyi esas alın.
 
 Bildirimi Türkiye’deki bir avukat aracılığıyla yapacaksanız vekâletnameyi Türk konsolosluğunda verebilirsiniz; yabancı noterde düzenlenen vekâletname için apostil şerhi ve Türkçe tercüme gerekir. Ayrıntılar: [Almanya’dan Türkiye için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname). Kararların size ulaşması için tebligata elverişli bir adres bildirmeniz gerekir (m. 223/3).
 

@@ -23,7 +23,7 @@ Kira, sözleşmede aksi yoksa her ayın sonunda ödenir (TBK m. 314). Kiracı ki
 >
 > Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.
 
-Gereken şunlardır: ödenmemiş bir kira ya da yan gider borcu, **yazılı** bildirim, **en az otuz günlük** süre ve süre içinde ödenmezse sözleşmenin feshedileceği uyarısı. Süre, bildirimin gönderildiği günden değil, kiracıya ulaştığı günü izleyen günden başlar. Yazarın değerlendirmesine göre noter ihtarnamesi, bu tarihi belgelediği için en güvenli yoldur.
+Gereken şunlardır: ödenmemiş bir kira ya da yan gider borcu, **yazılı** bildirim, **en az otuz günlük** süre ve süre içinde ödenmezse sözleşmenin feshedileceği uyarısı. Süre, bildirimin gönderildiği günden değil, kiracıya ulaştığı günü izleyen günden başlar. Kanaatimce noter ihtarnamesi, bu tarihi belgelediği için en güvenli yoldur.
 
 Kiracının eşi aile konutu nedeniyle size bildirimde bulunarak sözleşmenin tarafı olduysa, ödeme süresini içeren ihtarı kiracıya ve eşine **ayrı ayrı** göndermeniz gerekir (TBK m. 349/3).
 
@@ -64,9 +64,9 @@ Kanun metninden çıkanlar:
 - Bu yol yalnız **dava** yoluyla kullanılır, icra yoluyla kullanılmaz.
 - Dava, ihtarların yapıldığı kira yılının (bir yıldan kısa sözleşmede kira süresinin) bitiminden başlayarak **bir ay** içinde açılır. Bu süre içinde kiracıya dava açacağınızı yazılı olarak bildirirseniz süre bir kira yılı uzar (TBK m. 353).
 
-Davadan önce arabuluculuk yine zorunludur. Arabuluculuk bürosuna başvurduğunuz tarihten son tutanağın düzenlendiği tarihe kadar hak düşürücü süre işlemez (HUAK m. 18/A/15); bir aylık sürenin hak düşürücü süre sayılıp sayılmadığı kanunda ayrıca yazmaz. Yazarın değerlendirmesine göre en güvenli yol, arabulucuya kira yılının bitiminden sonraki bir ay içinde başvurmak ve son tutanaktan sonra davayı beklemeden açmaktır.
+Davadan önce arabuluculuk yine zorunludur. Arabuluculuk bürosuna başvurduğunuz tarihten son tutanağın düzenlendiği tarihe kadar hak düşürücü süre işlemez (HUAK m. 18/A/15); bir aylık sürenin hak düşürücü süre sayılıp sayılmadığı kanunda ayrıca yazmaz. Bana göre en güvenli yol, arabulucuya kira yılının bitiminden sonraki bir ay içinde başvurmak ve son tutanaktan sonra davayı beklemeden açmaktır.
 
-Kanunda yazmayan bazı ayrıntılar yargı uygulamasına bırakılmıştır: iki ihtarın ayrı aylara ait kira borçları için yapılması, bir ihtarın ne zaman “haklı” sayılacağı ve ihtarın kiracıya ulaşmış olması gerekip gerekmediği gibi. Bu yazı için bu konularda bir Yargıtay kararı doğrulanmadı; bu yüzden yukarıdaki listeye kesin kural olarak alınmadılar. Yazarın önerisi, her ihtarı ayrı bir aya ait gecikme için ve kiracıya ulaştığını belgeleyecek şekilde göndermenizdir.
+Kanunda yazmayan bazı ayrıntılar yargı uygulamasına bırakılmıştır: iki ihtarın ayrı aylara ait kira borçları için yapılması, bir ihtarın ne zaman “haklı” sayılacağı ve ihtarın kiracıya ulaşmış olması gerekip gerekmediği gibi. Bu yazı için bu konularda bir Yargıtay kararı doğrulanmadı; bu yüzden yukarıdaki listeye kesin kural olarak alınmadılar. Önerim, her ihtarı ayrı bir aya ait gecikme için ve kiracıya ulaştığını belgeleyecek şekilde göndermenizdir.
 
 ## Kefile ne olur?
 
@@ -78,7 +78,7 @@ Geçerli bir kefalette kefil, sözleşmedeki azami miktara kadar sorumludur (m. 
 
 İcra takibi, ihtarname, arabuluculuk ve dava için Türkiye’ye gelmeniz gerekmez. Avukat, takip ve dava dosyasına noterce düzenlenmiş ya da onaylanmış vekâletnameyi koymak zorundadır (HMK m. 76/1); bu vekâletnameyi Almanya’da veya Hollanda’da Türk konsolosluğunda verebilirsiniz. Arabuluculuk görüşmelerine bizzat ya da avukatınız aracılığıyla katılabilirsiniz (HUAK m. 15/6); arabulucu avukatınız olsa bile size de bilgi verir (m. 18/A/7).
 
-İtirazın kaldırılması için altı aylık süre itirazın size tebliğinden işler; Türkiye’deki tebligat adresinizi güncel tutun. Yazarın önerisi, kiranın banka hesabına ödenmesini sözleşmede kararlaştırmanız ve hangi ayın kirasının ne zaman ödendiğini bir listede tutmanızdır; iki haklı ihtarda hangi kira yılında olduğunuzu bu liste gösterir.
+İtirazın kaldırılması için altı aylık süre itirazın size tebliğinden işler; Türkiye’deki tebligat adresinizi güncel tutun. Kiranın banka hesabına ödenmesini sözleşmede kararlaştırmanızı ve hangi ayın kirasının ne zaman ödendiğini bir listede tutmanızı da öneririm; iki haklı ihtarda hangi kira yılında olduğunuzu bu liste gösterir.
 
 Kira borcu dışındaki tahliye sebepleri ayrı yazılarda anlatılıyor: [tahliye taahhüdü](/yayinlar/tahliye-taahhudu-gecerlilik-sartlari-icra), [ihtiyaç nedeniyle tahliye](/yayinlar/ihtiyac-nedeniyle-tahliye-davasi-sure-arabuluculuk) ve [10 yıllık kiracının tahliyesi](/yayinlar/10-yillik-kiracinin-tahliyesi-nasil-hesaplanir).
 

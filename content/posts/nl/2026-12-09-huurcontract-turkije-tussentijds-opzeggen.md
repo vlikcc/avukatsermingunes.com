@@ -29,7 +29,7 @@ De wet noemt geen aantal dagen of maanden. De bekende vuistregel "drie maanden h
 
 **Yargıtay, 3e civiele kamer, E. 2017/8877, K. 2019/5230, 10.06.2019.** Een huurder van een woning was zeven maanden voor het einde van het contract vertrokken. De kamer overwoog dat de verhuurder moet proberen opnieuw te verhuren om de schade niet te vergroten (artikelen 112 en 52 TBK), en dat zijn schade de huur is over de periode van leegstand tot de nieuwe verhuur. Het vonnis werd vernietigd omdat de rechter de contractuele opzegtermijn had gebruikt in plaats van de twee maanden die de deskundige na een bezichtiging ter plaatse had vastgesteld. Een alleen mondelinge aankondiging telde niet mee, omdat de opzegging schriftelijk moet gebeuren (artikel 348 TBK).
 
-Wordt de woning eerder opnieuw verhuurd, dan eindigt de aansprakelijkheid volgens deze rechtspraak op die dag. Naar de inschatting van de auteur kan de redelijke termijn ook niet verder lopen dan het oorspronkelijke einde van het contract.
+Wordt de woning eerder opnieuw verhuurd, dan eindigt de aansprakelijkheid volgens deze rechtspraak op die dag. Naar mijn inschatting kan de redelijke termijn ook niet verder lopen dan het oorspronkelijke einde van het contract.
 
 ## Netjes vertrekken: opzegtermijnen
 
@@ -42,7 +42,7 @@ De gevolgen van tussentijds vertrek voorkomt u door een wettelijke of contractue
 
 Een veelgemaakte fout: wordt een jaarcontract niet vijftien dagen voor het einde schriftelijk opgezegd, dan loopt het een jaar door en is later vertrekken een tussentijds vertrek. In Yargıtay, 3e civiele kamer, E. 2017/8681, K. 2018/10302, 18.10.2018, had de huurder de sleutels pas na het begin van het nieuwe huurjaar bij een notaris gedeponeerd; de kamer zag dat als vervroegde ontruiming en hield hem aansprakelijk voor de huur over de redelijke termijn.
 
-Het contract kan de huurder ook een eigen recht op tussentijdse opzegging geven (bijvoorbeeld "met twee maanden schriftelijke opzegging"). Naar de inschatting van de auteur is er geen teruggave in strijd met het contract in de zin van artikel 325 als de huurder dat recht volgens de voorwaarden gebruikt. Bij gewichtige redenen die voortzetting ondraaglijk maken, kan elke partij met de wettelijke termijn opzeggen; de rechter bepaalt dan de financiële gevolgen (artikel 331 TBK). Wat als gewichtige reden geldt, wordt per geval beoordeeld.
+Het contract kan de huurder ook een eigen recht op tussentijdse opzegging geven (bijvoorbeeld "met twee maanden schriftelijke opzegging"). Ik schat in dat er geen teruggave in strijd met het contract in de zin van artikel 325 is als de huurder dat recht volgens de voorwaarden gebruikt. Bij gewichtige redenen die voortzetting ondraaglijk maken, kan elke partij met de wettelijke termijn opzeggen; de rechter bepaalt dan de financiële gevolgen (artikel 331 TBK). Wat als gewichtige reden geldt, wordt per geval beoordeeld.
 
 ## Borg en boeteclausule
 
@@ -50,7 +50,7 @@ De borg "vervalt" niet doordat de huurder eerder vertrekt; zo'n regel kent de we
 
 Huurcontracten bevatten vaak bepalingen als "bij tussentijds vertrek drie maanden huur als boete" of "de borg wordt niet terugbetaald". Artikel 346 TBK bepaalt dat de huurder naast huur en bijkomende kosten geen andere betalingsverplichting mag worden opgelegd; in het bijzonder zijn afspraken over een boete (ceza koşulu) bij te late huurbetaling of over het direct opeisbaar worden van toekomstige huur nietig.
 
-Dit punt is omstreden. Wat volgt is een opvatting: artikel 346 noemt een boete voor tussentijds vertrek niet uitdrukkelijk, en voor dit artikel is geen bindende uitspraak geverifieerd die de vraag voor woninghuur rechtstreeks beslist. Welke opvatting een rechter in een concreet geval volgt, is onzeker. Volgens de auteur is een vaste boete voor tussentijds vertrek uit een woning een betalingsverplichting buiten huur en bijkomende kosten en daarom nietig op grond van artikel 346; de verhuurder kan dan de huur over de redelijke termijn vorderen op grond van artikel 325. Een geldige boete matigt de rechter ambtshalve als hij die buitensporig vindt (artikel 182 lid 3 TBK).
+Dit punt is omstreden. Wat volgt is een opvatting: artikel 346 noemt een boete voor tussentijds vertrek niet uitdrukkelijk, en voor dit artikel is geen bindende uitspraak geverifieerd die de vraag voor woninghuur rechtstreeks beslist. Welke opvatting een rechter in een concreet geval volgt, is onzeker. Naar mijn mening is een vaste boete voor tussentijds vertrek uit een woning een betalingsverplichting buiten huur en bijkomende kosten en daarom nietig op grond van artikel 346; de verhuurder kan dan de huur over de redelijke termijn vorderen op grond van artikel 325. Een geldige boete matigt de rechter ambtshalve als hij die buitensporig vindt (artikel 182 lid 3 TBK).
 
 **Yargıtay, 3e civiele kamer, E. 2026/192, K. 2026/3740, 10.06.2026.** Een boete voor vervroegd vertrek, afgesproken met een huurder-koopman van een winkel in een winkelcentrum, werd geldig geacht. De kamer baseerde dat erop dat artikel 346 op grond van overgangsartikel 2 van wet nr. 6217 destijds acht jaar lang niet gold voor bedrijfsruimte met een huurder-koopman. De uitspraak gaat niet over een woning; ze laat alleen zien dat artikel 346 de maatstaf is voor zulke clausules.
 
@@ -87,7 +87,7 @@ Ja, als de opvolger iemand is die de verhuurder redelijkerwijs moet aanvaarden, 
 
 ### Is een boeteclausule voor tussentijdse opzegging geldig?
 
-Bij woninghuur is dat omstreden. Volgens de auteur is ze nietig op grond van artikel 346 TBK; voor dit artikel is geen bindende uitspraak geverifieerd die dit voor woningen rechtstreeks beslist.
+Bij woninghuur is dat omstreden. Volgens mij is ze nietig op grond van artikel 346 TBK; voor dit artikel heb ik geen bindende uitspraak geverifieerd die dit voor woningen rechtstreeks beslist.
 
 ## Bronnen
 

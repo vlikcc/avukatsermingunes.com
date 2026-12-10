@@ -45,7 +45,7 @@ Artikel 66 sluit aan bij artikel 33 lid 2 van de Turkse Grondwet: „Niemand kan
 
 Artikel 4 lid 1 onder c van de Verenigingswet nr. 5253 (Dernekler Kanunu) eist dat de statuten de voorwaarden en de vorm van uittreding regelen. Artikel 66 TMK verbindt de uittreding daarentegen alleen aan een schriftelijke mededeling.
 
-> Dit punt is omstreden. Of de statuten naast de schriftelijke mededeling nog andere voorwaarden aan uittreding mogen verbinden, regelt de wet niet uitdrukkelijk, en een bindende rechterlijke uitspraak kon voor dit artikel niet worden geverifieerd. Naar het oordeel van de auteur kan een statutaire bepaling die uittreding in de praktijk onmogelijk maakt, niet worden toegepast, gelet op de regel dat niemand kan worden gedwongen lid te blijven; dit is een standpunt. Hoe een rechter in een concreet geval beslist, staat niet vast.
+> Dit punt is omstreden. Of de statuten naast de schriftelijke mededeling nog andere voorwaarden aan uittreding mogen verbinden, regelt de wet niet uitdrukkelijk, en een bindende rechterlijke uitspraak kon voor dit artikel niet worden geverifieerd. Naar mijn oordeel kan een statutaire bepaling die uittreding in de praktijk onmogelijk maakt, niet worden toegepast, gelet op de regel dat niemand kan worden gedwongen lid te blijven; dit is een standpunt. Hoe een rechter in een concreet geval beslist, staat niet vast.
 
 ### Gevolgen van de opzegging
 

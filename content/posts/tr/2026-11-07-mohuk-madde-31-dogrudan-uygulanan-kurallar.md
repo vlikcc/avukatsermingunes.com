@@ -32,7 +32,7 @@ Doğrudan uygulanan kuralın ne olduğunu ve Türk hukukunun bu tür kuralların
 - Sözleşme o devletle sıkı ilişkili olmalıdır.
 - Hâkim kuralın amacını, niteliğini, içeriğini ve sonuçlarını tartarak etki tanıyıp tanımamaya karar verir.
 
-Kanun “üçüncü devlet” kavramını tanımlamaz; “etki tanımak” ifadesinin kuralı doğrudan uygulamaktan başka hangi sonuçları kapsadığını da söylemez. Bu iki nokta tartışmalıdır: Kanunda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Yazarın değerlendirmesine göre üçüncü devlet, sözleşmeye uygulanan hukukun ait olduğu devlet ve Türkiye dışında kalan bir devlettir.
+Kanun “üçüncü devlet” kavramını tanımlamaz; “etki tanımak” ifadesinin kuralı doğrudan uygulamaktan başka hangi sonuçları kapsadığını da söylemez. Bu iki nokta tartışmalıdır: Kanunda açık bir hüküm ve bağlayıcı bir yargı kararı bulunmamaktadır. Bana göre üçüncü devlet, sözleşmeye uygulanan hukukun ait olduğu devlet ve Türkiye dışında kalan bir devlettir.
 
 Madde “etki tanınabilir” der; m. 6 ise “o kural uygulanır” der.
 

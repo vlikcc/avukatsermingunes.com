@@ -33,13 +33,13 @@ Devletçe tanınmış bir bakım kurumunun yetkili makamların koşullarına uya
 
 Kanunda ya da Tapu Sicili Tüzüğünde yaşa bağlı bir rapor zorunluluğu yoktur. Tapu müdürlüğü, kişinin ifade, tavır ve davranışlarından fiil ehliyeti konusunda şüpheye düşerse ayırt etme gücüne ilişkin fotoğraflı sağlık raporu ister (Tüzük m. 19/2). Raporun tarihi ve numarası resmî senede yazılır.
 
-Yazarın değerlendirmesi: Bakım alacaklısı ileri yaştaysa, istenmemiş olsa bile işlemden kısa süre önce alınmış bir rapor sonraki bir ehliyet tartışmasında ispatı kolaylaştırır. Bakım alacaklısı kısıtlanmış ve kendisine vasi atanmışsa ölünceye kadar bakma sözleşmesi için vesayet makamının ve denetim makamının izni gerekir (TMK m. 463, bent 4). Vesayet süreci için: [Yaşlı anne babaya vasi atanması](/yayinlar/yasli-anne-babaya-vasi-atanmasi).
+Bakım alacaklısı ileri yaştaysa, istenmemiş olsa bile işlemden kısa süre önce alınmış bir raporun sonraki bir ehliyet tartışmasında ispatı kolaylaştıracağını düşünüyorum. Bakım alacaklısı kısıtlanmış ve kendisine vasi atanmışsa ölünceye kadar bakma sözleşmesi için vesayet makamının ve denetim makamının izni gerekir (TMK m. 463, bent 4). Vesayet süreci için: [Yaşlı anne babaya vasi atanması](/yayinlar/yasli-anne-babaya-vasi-atanmasi).
 
 ## Tapu devri ne zaman olur?
 
 Devrin zamanı sözleşmede kararlaştırılır. İki yol vardır:
 
-1. **Sağlıkta devir.** Taşınmaz sözleşmeyle aynı gün tapuda bakım borçlusu adına tescil edilir. Bakım alacaklısının güvencesi, devrettiği taşınmaz üzerindeki yasal ipotek hakkıdır; kanun onu bu bakımdan satıcı gibi korur (TBK m. 613). Satıcının kanunî ipoteği mülkiyetin naklini izleyen üç ay içinde tapuya tescil edilmelidir (TMK m. 893, 894). TBK m. 613 “satıcı gibi” dediği için bu sürenin bakım alacaklısı için de gözetilmesi gerektiği yazarın değerlendirmesidir.
+1. **Sağlıkta devir.** Taşınmaz sözleşmeyle aynı gün tapuda bakım borçlusu adına tescil edilir. Bakım alacaklısının güvencesi, devrettiği taşınmaz üzerindeki yasal ipotek hakkıdır; kanun onu bu bakımdan satıcı gibi korur (TBK m. 613). Satıcının kanunî ipoteği mülkiyetin naklini izleyen üç ay içinde tapuya tescil edilmelidir (TMK m. 893, 894). TBK m. 613 “satıcı gibi” dediği için bu sürenin bakım alacaklısı için de gözetilmesi gerektiği kanaatindeyim.
 2. **Ölümden sonra geçiş.** Taşınmaz bakım alacaklısı öldükten sonra bakım borçlusuna kalacaksa sözleşme mirasçı atamasıdır ve miras sözleşmesi hükümlerine tabidir (TBK m. 611/2). Bu durumda bakım alacaklısı malında serbestçe tasarruf etmeye devam eder; ancak sözleşmeyle bağdaşmayan ölüme bağlı tasarruflarına ve bağışlamalarına itiraz edilebilir (TMK m. 527/2).
 
 Sözleşmede devir borcu kararlaştırıldığı hâlde bakım alacaklısı tapuda devirden kaçınırsa, bakım borçlusu mülkiyetin hükmen geçirilmesini dava edebilir (TMK m. 716/1).
@@ -48,7 +48,7 @@ Sözleşmede devir borcu kararlaştırıldığı hâlde bakım alacaklısı tapu
 
 Bakım borçlusu, aldığı malların değerine ve bakım alacaklısının önceki sosyal durumuna göre hakkaniyetin gerektirdiği edimleri yerine getirir. Özellikle uygun gıda ve konut sağlamak, hastalığında gerekli özenle bakmak ve tedavi ettirmek zorundadır (TBK m. 614/1-2). Bakım alacaklısı bu hakkını başkasına devredemez (TBK m. 619/1).
 
-Bakımın bakıcı tutularak başkası eliyle yapılmasının yeterli olup olmadığı kanunda ayrıca düzenlenmemiştir. Yazarın değerlendirmesi: Bu, sözleşmenin metnine ve TBK m. 614’teki hakkaniyet ölçüsüne göre cevaplanır; bakımın nasıl ve kimin eliyle yapılacağını sözleşmeye yazmak sonraki tartışmayı azaltır.
+Bakımın bakıcı tutularak başkası eliyle yapılmasının yeterli olup olmadığı kanunda ayrıca düzenlenmemiştir. Bana göre bu, sözleşmenin metnine ve TBK m. 614’teki hakkaniyet ölçüsüne göre cevaplanır; bakımın nasıl ve kimin eliyle yapılacağını sözleşmeye yazmak sonraki tartışmayı azaltır.
 
 ## Sözleşme nasıl sona erer? Fesih ve iptal
 

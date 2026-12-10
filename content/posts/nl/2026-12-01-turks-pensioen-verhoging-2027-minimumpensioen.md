@@ -72,7 +72,7 @@ De wet zegt duidelijk dat de ondergrens van 23.552 TL niet geldt voor deze deelp
 
 Op grond van artikel 9 van Wet nr. 3201 wordt een deelpensioen op grond van een verdrag omgezet in een volledig pensioen vanaf de eerste dag van de maand na volledige betaling, als u uw buitenlandse tijdvakken inkoopt (borçlanma) en de schuld helemaal voldoet. De schuld wordt berekend op basis van het aantal dagen dat voor een volledig pensioen nodig is volgens het overzicht van het buitenlandse orgaan. Voorwaarden en kosten: [Turks pensioen: jaren in het buitenland inkopen (borçlanma)](/nl/publicaties/turks-pensioen-buitenlandse-jaren-inkopen).
 
-Beoordeling van de auteur: een op deze manier omgezet pensioen is geen „op grond van een verdrag toegekend deelpensioen” meer en valt dus buiten de uitzondering van aanvullend artikel 19; de ondergrens geldt dan ook daarvoor. De wet zegt dit niet uitdrukkelijk; het volgt uit het samenlezen van beide bepalingen. Of inkopen loont, hangt af van uw eigen cijfers.
+Mijn beoordeling: een op deze manier omgezet pensioen is geen „op grond van een verdrag toegekend deelpensioen” meer en valt dus buiten de uitzondering van aanvullend artikel 19; de ondergrens geldt dan ook daarvoor. De wet zegt dit niet uitdrukkelijk; het volgt uit het samenlezen van beide bepalingen. Of inkopen loont, hangt af van uw eigen cijfers.
 
 ## Is de pensioenleeftijd veranderd?
 

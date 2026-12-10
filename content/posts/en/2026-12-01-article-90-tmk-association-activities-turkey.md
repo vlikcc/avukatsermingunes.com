@@ -75,7 +75,7 @@ Act No. 7262 of 27 December 2020 added Article 30/A to the Associations Act. Whe
 
 Suspension does not end the association. If its purpose itself has become unlawful or immoral, the route is an action for dissolution (Article 89 TMK), and in that case the court takes all necessary measures during the proceedings, including suspension. If defects found at formation are not remedied, the prosecutor may also ask for the association's activities to be halted in the dissolution action ([Article 60(2) TMK](/en/publications/legislation/article-60-tmk-association-review-turkey)). Article 90(3) covers the case where the purpose is lawful but the activities breach prohibitions and restrictions.
 
-Article 90 does not say how long a suspension lasts, how far it extends or which court hears it. In the author's view, since there is no special rule on jurisdiction, the civil court of first instance (asliye hukuk mahkemesi) is competent (Article 2 of the Code of Civil Procedure No. 6100, HMK), and the court may limit the suspension to the activities in breach. The law has no express rule on this.
+Article 90 does not say how long a suspension lasts, how far it extends or which court hears it. In my view, since there is no special rule on jurisdiction, the civil court of first instance (asliye hukuk mahkemesi) is competent (Article 2 of the Code of Civil Procedure No. 6100, HMK), and the court may limit the suspension to the activities in breach. The law has no express rule on this.
 
 ## Points for members living abroad
 

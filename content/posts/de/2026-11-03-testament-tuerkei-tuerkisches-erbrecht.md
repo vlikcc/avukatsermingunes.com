@@ -93,7 +93,7 @@ Ein Jahr ab Kenntnis von Verfügung, Ungültigkeitsgrund und eigener Berechtigun
 
 ### Kann ich ein türkisches Testament im Konsulat errichten?
 
-Nach Art. 191 und 193 Notariatsgesetz nehmen Konsuln im Ausland notarielle Aufgaben wahr; nach Auffassung der Autorin folgt daraus, dass ein öffentliches Testament auch im Konsulat errichtet werden kann; eine ausdrückliche Vorschrift dazu enthält das Gesetz nicht. Die Praxis erfragen Sie bei Ihrem Konsulat.
+Nach Art. 191 und 193 Notariatsgesetz nehmen Konsuln im Ausland notarielle Aufgaben wahr; nach meiner Auffassung folgt daraus, dass ein öffentliches Testament auch im Konsulat errichtet werden kann; eine ausdrückliche Vorschrift dazu enthält das Gesetz nicht. Die Praxis erfragen Sie bei Ihrem Konsulat.
 
 ## Quellen
 

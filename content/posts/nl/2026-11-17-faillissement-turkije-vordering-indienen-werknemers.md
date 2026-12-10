@@ -82,7 +82,7 @@ Het loongarantiefonds geldt ook bij een akkoord: nodig zijn de beslissing over d
 
 ## Schuldeisers en oud-werknemers in het buitenland
 
-Ook een afnemer of leverancier in Nederland of Duitsland, of een oud-werknemer die nu in het buitenland woont, dient zijn vordering in bij het faillissementskantoor in Turkije. Voor schuldeisers die heel ver weg of in het buitenland wonen, kan de termijn worden verlengd (artikel 219 İİK). De wet zegt alleen dat dit „kan”. Naar het oordeel van de auteur wordt de termijn niet vanzelf verlengd en kunt u het best uitgaan van de termijn van een maand uit de bekendmaking.
+Ook een afnemer of leverancier in Nederland of Duitsland, of een oud-werknemer die nu in het buitenland woont, dient zijn vordering in bij het faillissementskantoor in Turkije. Voor schuldeisers die heel ver weg of in het buitenland wonen, kan de termijn worden verlengd (artikel 219 İİK). De wet zegt alleen dat dit „kan”. Ik denk dat de termijn niet vanzelf wordt verlengd en dat u het best kunt uitgaan van de termijn van een maand uit de bekendmaking.
 
 Laat u de vordering indienen door een advocaat in Turkije, dan kunt u de volmacht afgeven bij het Turkse consulaat; een volmacht die bij een Nederlandse notaris is opgemaakt, heeft een apostille en een Turkse vertaling nodig. Meer hierover: [Huis in Turkije verkopen met volmacht](/nl/publicaties/huis-in-turkije-verkopen-volmacht). Geef een adres voor betekening op, zodat besluiten u bereiken (artikel 223 lid 3).
 

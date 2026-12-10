@@ -60,7 +60,7 @@ Die Reihenfolge hat Gewicht. Über den Beitritt entscheidet die Mitgliederversam
 
 Mit der Übergabe der Unterlagen ist die Föderation rechtsfähig; eine Genehmigung ist nicht vorgesehen. Die Prüfung folgt danach, und zwar nach den Regeln für Vereine (Art. 11 Vereinsverordnung; Art. 60 TMK). Die Föderation wird von der Provinzdirektion an ihrem Sitz in das Vereinsregister (dernekler kütüğü) eingetragen. Ein Verein, dessen Satzung die Prüfung nicht durchlaufen hat oder der beanstandete Mängel trotz Zustellung nicht behoben hat, kann nicht Gründer einer Föderation sein (Art. 11 Abs. 2 Vereinsverordnung).
 
-Woran sich „derselbe Gründungszweck“ misst, sagt das Gesetz nicht. Da die Prüfung anhand der Satzungen erfolgt, sollten sich die Zweckbestimmungen der Gründungsvereine decken; das ist eine Einschätzung der Verfasserin.
+Woran sich „derselbe Gründungszweck“ misst, sagt das Gesetz nicht. Da die Prüfung anhand der Satzungen erfolgt, sollten sich die Zweckbestimmungen der Gründungsvereine meines Erachtens decken.
 
 ### Fünf Vereine auch nach der Gründung
 

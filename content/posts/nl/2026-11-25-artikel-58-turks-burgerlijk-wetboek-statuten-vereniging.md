@@ -74,7 +74,7 @@ Waar de statuten zwijgen, gelden de verenigingsbepalingen van het TMK en Wet nr.
 
 De algemene vergadering wijzigt de statuten met twee derde van de aanwezige leden (artikel 81 TMK). De wijziging wordt aan de instantie gemeld als bijlage bij de uitslagmelding van de algemene vergadering (genel kurul sonuç bildirimi), samen met de notulen, de oude en nieuwe tekst van de gewijzigde artikelen en de volledige nieuwe statuten, waarvan elke pagina door een meerderheid van de bestuursleden is ondertekend (Verenigingsbesluit, artikel 17 lid 1 en artikel 92 lid 2).
 
-Over de termijn verschillen wet en besluit. Artikel 23 lid 1 Wet nr. 5253 noemt voor de uitslagmelding „dertig dagen na de algemene vergadering”; artikel 17 en 92 van het Besluit noemen sinds de wijziging van 21 oktober 2021 vijfenveertig dagen. Dit punt is omstreden: er is geen uitdrukkelijke bepaling die het verschil oplost en geen bindende rechterlijke uitspraak, en welke termijn een rechter zou toepassen staat niet vast. Naar het oordeel van de auteur is melden binnen dertig dagen de veiligste weg, omdat de wet boven het besluit staat.
+Over de termijn verschillen wet en besluit. Artikel 23 lid 1 Wet nr. 5253 noemt voor de uitslagmelding „dertig dagen na de algemene vergadering”; artikel 17 en 92 van het Besluit noemen sinds de wijziging van 21 oktober 2021 vijfenveertig dagen. Dit punt is omstreden: er is geen uitdrukkelijke bepaling die het verschil oplost en geen bindende rechterlijke uitspraak, en welke termijn een rechter zou toepassen staat niet vast. Naar mijn oordeel is melden binnen dertig dagen de veiligste weg, omdat de wet boven het besluit staat.
 
 ## Waar Turken in het buitenland op moeten letten
 

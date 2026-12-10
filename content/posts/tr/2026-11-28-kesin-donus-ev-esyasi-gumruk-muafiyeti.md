@@ -36,7 +36,7 @@ Karar m. 48/1-a yurt dışında “devamlı olarak” en az yirmi dört ay ikame
 
 Giriş-çıkışlarınızı gümrük idaresi elektronik sistemden kendisi görür (Tebliğ m. 11/1-c). Son yıllarda Türkiye'de uzun süreler geçirdiyseniz pasaportunuzdaki ya da e-Devlet'teki giriş-çıkış kayıtlarınızı önceden kontrol edin.
 
-Beş yıl istisnasının kapsamı metinden tam olarak anlaşılmıyor. Cümle, takvim yılında altı aydan fazla kalmama şartının hemen ardından geliyor. Yazarın değerlendirmesine göre en azından bu şartı kaldırıyor; yirmi dört ay şartını da kaldırıp kaldırmadığı tartışmaya açıktır. Bu bir görüştür; durumunuz sınırdaysa başvuracağınız gümrük müdürlüğüne önceden danışmanız sağlıklı olur.
+Beş yıl istisnasının kapsamı metinden tam olarak anlaşılmıyor. Cümle, takvim yılında altı aydan fazla kalmama şartının hemen ardından geliyor. Kanaatimce en azından bu şartı kaldırıyor; yirmi dört ay şartını da kaldırıp kaldırmadığı tartışmaya açıktır. Bu bir görüştür; durumunuz sınırdaysa başvuracağınız gümrük müdürlüğüne önceden danışmanız sağlıklı olur.
 
 Muafiyeti bir kez kullandıysanız ikinci kez yararlanmak için yurt dışında yeniden en az yirmi dört ay ikamet etmeniz gerekir (Tebliğ m. 11/2).
 

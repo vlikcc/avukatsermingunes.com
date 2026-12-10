@@ -53,7 +53,7 @@ Für die erste Versammlung gelten die allgemeinen Regeln. Die Mitglieder werden 
 
 ### Nach der Versammlung
 
-Die gewählten ordentlichen und Ersatzmitglieder der Organe werden der Vereinsabteilung gemeldet (Art. 23 Gesetz Nr. 5253; Verordnung Art. 17). Bei der Frist weichen die Texte voneinander ab: Das Gesetz nennt dreißig Tage nach der Versammlung, Art. 17 der Verordnung seit der Änderung von 2021 dagegen fünfundvierzig Tage. Dieser Punkt ist offen; eine bindende Gerichtsentscheidung wird hier nicht angeführt. Nach Einschätzung der Verfasserin ist es sicherer, sich an die dreißig Tage zu halten, weil das Gesetz der Verordnung vorgeht.
+Die gewählten ordentlichen und Ersatzmitglieder der Organe werden der Vereinsabteilung gemeldet (Art. 23 Gesetz Nr. 5253; Verordnung Art. 17). Bei der Frist weichen die Texte voneinander ab: Das Gesetz nennt dreißig Tage nach der Versammlung, Art. 17 der Verordnung seit der Änderung von 2021 dagegen fünfundvierzig Tage. Dieser Punkt ist offen; eine bindende Gerichtsentscheidung wird hier nicht angeführt. Ich halte es für sicherer, sich an die dreißig Tage zu halten, weil das Gesetz der Verordnung vorgeht.
 
 ### Wenn die Frist versäumt wird
 

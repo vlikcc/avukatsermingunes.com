@@ -30,7 +30,7 @@ Daraus folgt:
 - Der Bedarf muss bei Ihnen, Ihrem Ehegatten, Kindern und Enkeln, Eltern oder anderen Personen bestehen, denen Sie gesetzlich unterhaltspflichtig sind.
 - Das Gesetz verlangt keinen bloßen Wunsch, sondern einen **Zwang zur Nutzung** (kullanma zorunluluğu).
 
-Was „Zwang“ bedeutet, definiert das Gesetz nicht. Das Gericht prüft anhand der Umstände des Einzelfalls, ob der Bedarf tatsächlich besteht. Nach Einschätzung der Autorin ist für Vermieter im Ausland die entscheidende Frage, ob die Rückkehr bei Klageerhebung schon konkret geplant ist. Ein Rentenbescheid, die Kündigung des Arbeitsverhältnisses oder der Mietwohnung in Deutschland, die Einschreibung des Kindes in der Türkei können das belegen. „Ich will in ein paar Jahren zurück“ reicht möglicherweise nicht.
+Was „Zwang“ bedeutet, definiert das Gesetz nicht. Das Gericht prüft anhand der Umstände des Einzelfalls, ob der Bedarf tatsächlich besteht. Für Vermieter im Ausland ist meines Erachtens die entscheidende Frage, ob die Rückkehr bei Klageerhebung schon konkret geplant ist. Ein Rentenbescheid, die Kündigung des Arbeitsverhältnisses oder der Mietwohnung in Deutschland, die Einschreibung des Kindes in der Türkei können das belegen. „Ich will in ein paar Jahren zurück“ reicht möglicherweise nicht.
 
 Diese Regeln können nicht zulasten des Mieters geändert werden (Art. 354 TBK). Eine Klausel „der Mieter zieht aus, wenn der Vermieter es verlangt“ erspart Ihnen die Klage also nicht.
 
@@ -38,7 +38,7 @@ Diese Regeln können nicht zulasten des Mieters geändert werden (Art. 354 TBK).
 
 **Befristeter Vertrag:** Die Klage ist innerhalb eines Monats ab Ende der Vertragszeit zu erheben (Art. 350 Abs. 1 TBK, letzter Satz).
 
-Hat sich der Vertrag nach Art. 347 TBK um ein Jahr verlängert, ist nach Auffassung der Autorin auch das Ende des Verlängerungsjahres ein solches Vertragsende. Das ist eine Auslegung des Gesetzestextes; rechnen Sie die Verlängerungsjahre vom Beginn Ihres Vertrags aus.
+Hat sich der Vertrag nach Art. 347 TBK um ein Jahr verlängert, ist nach meiner Auffassung auch das Ende des Verlängerungsjahres ein solches Vertragsende. Das ist eine Auslegung des Gesetzestextes; rechnen Sie die Verlängerungsjahre vom Beginn Ihres Vertrags aus.
 
 **Unbefristeter Vertrag:** Die Monatsfrist läuft ab dem Termin, der sich aus den allgemeinen Kündigungsterminen und -fristen ergibt (Art. 350 Abs. 1 TBK). Ohne Ortsgebrauch ist das das Ende einer sechsmonatigen Mietperiode bei dreimonatiger Kündigungsfrist (Art. 329 TBK; maßgeblich ist der Vertragsbeginn, Art. 328).
 
@@ -51,7 +51,7 @@ Kaufen Sie vor Ihrer Rückkehr eine vermietete Wohnung, läuft der Mietvertrag m
 1. **Mitteilung und sechs Monate.** Sie teilen dem Mieter innerhalb eines Monats ab Erwerb Ihren Bedarf **schriftlich** mit und können den Vertrag **nach sechs Monaten** durch Klage beenden (Art. 351 Abs. 1).
 2. **Vertragsende.** Sie können auch innerhalb eines Monats ab Ende der Vertragszeit klagen (Art. 351 Abs. 2).
 
-Bis wann nach Ablauf der sechs Monate geklagt werden muss, sagt das Gesetz nicht ausdrücklich. Für diesen Beitrag wurde dazu keine Gerichtsentscheidung ausgewertet. Nach Einschätzung der Autorin ist es am sichersten, direkt nach Ablauf der sechs Monate den Schlichter anzurufen. Beim Kauf läuft die Monatsfrist für die Mitteilung ab der Eintragung im Grundbuch; sind Sie nicht in der Türkei, lassen Sie die Mitteilung zeitgleich mit dem Grundbuchtermin vorbereiten.
+Bis wann nach Ablauf der sechs Monate geklagt werden muss, sagt das Gesetz nicht ausdrücklich. Für diesen Beitrag wurde dazu keine Gerichtsentscheidung ausgewertet. Am sichersten ist es meines Erachtens, direkt nach Ablauf der sechs Monate den Schlichter anzurufen. Beim Kauf läuft die Monatsfrist für die Mitteilung ab der Eintragung im Grundbuch; sind Sie nicht in der Türkei, lassen Sie die Mitteilung zeitgleich mit dem Grundbuchtermin vorbereiten.
 
 ## Ist die Schlichtung beim Eigenbedarf Pflicht?
 
@@ -61,10 +61,10 @@ So läuft es ab:
 
 - Der Antrag geht an das Schlichtungsbüro am Ort des zuständigen Gerichts (Art. 18/A Abs. 4).
 - Der Schlichter schließt das Verfahren innerhalb von drei Wochen ab seiner Bestellung ab, in zwingenden Fällen höchstens eine Woche später (Art. 18/A Abs. 9).
-- Vom Antrag bis zum Abschlussprotokoll ist die Verjährung gehemmt und läuft keine Ausschlussfrist (Art. 18/A Abs. 15). Nach Auffassung der Autorin fällt auch die Monatsfrist des Art. 350 TBK darunter; haben Sie innerhalb dieser Frist beantragt, zählen die Tage der Schlichtung nicht mit.
+- Vom Antrag bis zum Abschlussprotokoll ist die Verjährung gehemmt und läuft keine Ausschlussfrist (Art. 18/A Abs. 15). Ich verstehe die Vorschrift so, dass auch die Monatsfrist des Art. 350 TBK darunter fällt; haben Sie innerhalb dieser Frist beantragt, zählen die Tage der Schlichtung nicht mit.
 - Ohne Einigung legen Sie der Klage das Abschlussprotokoll im Original oder als vom Schlichter beglaubigte Abschrift bei (Art. 18/A Abs. 2).
 
-Wann Sie die Schlichtung beantragen, regelt das Gesetz nicht ausdrücklich. Nach Einschätzung der Autorin vermeidet ein Antrag nach Entstehen des Klagerechts, also innerhalb des Monats nach Vertragsende (beim neuen Eigentümer nach Ablauf der sechs Monate), Streit über einen verfrühten Antrag.
+Wann Sie die Schlichtung beantragen, regelt das Gesetz nicht ausdrücklich. Meines Erachtens vermeidet ein Antrag nach Entstehen des Klagerechts, also innerhalb des Monats nach Vertragsende (beim neuen Eigentümer nach Ablauf der sechs Monate), Streit über einen verfrühten Antrag.
 
 ## Zuständiges Gericht und Klage per Vollmacht aus Deutschland
 
@@ -72,7 +72,7 @@ Für alle Streitigkeiten aus Mietverhältnissen ist unabhängig vom Streitwert d
 
 Sie müssen dafür nicht in die Türkei reisen. An der Schlichtung können die Parteien persönlich, durch gesetzliche Vertreter oder durch Anwälte teilnehmen (Art. 15 Abs. 6 HUAK). Der Schlichter informiert auch Sie selbst, selbst wenn Sie einen Anwalt haben (Art. 18/A Abs. 7); geben Sie aktuelle Telefon- und E-Mail-Daten an. Der Anwalt muss eine notariell errichtete oder beglaubigte Vollmacht zur Akte geben (Art. 76 Abs. 1 HMK). Die Vollmacht können Sie beim türkischen Konsulat in Deutschland erteilen; mehr dazu unter [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
 
-Dass der Bedarf bei Ihnen besteht und die Rückkehr konkret ist, müssen Sie auch während des Verfahrens zeigen können. Nach Einschätzung der Autorin sparen Sie in einem Verfahren, das Sie aus dem Ausland führen, am meisten Zeit, wenn Sie diese Unterlagen vor der Klage sammeln. Fragen zum deutschen Recht, etwa zur Kündigung Ihrer Wohnung in Deutschland, klären Sie mit einem dort zugelassenen Rechtsanwalt.
+Dass der Bedarf bei Ihnen besteht und die Rückkehr konkret ist, müssen Sie auch während des Verfahrens zeigen können. Nach meiner Einschätzung sparen Sie in einem Verfahren, das Sie aus dem Ausland führen, am meisten Zeit, wenn Sie diese Unterlagen vor der Klage sammeln. Fragen zum deutschen Recht, etwa zur Kündigung Ihrer Wohnung in Deutschland, klären Sie mit einem dort zugelassenen Rechtsanwalt.
 
 ## Nach dem Auszug: drei Jahre Vermietungssperre
 
@@ -98,7 +98,7 @@ Mit schriftlicher Mitteilung innerhalb eines Monats ab Erwerb durch eine Klage n
 
 ### Darf ich die Wohnung nach der Räumung verkaufen?
 
-Art. 355 TBK verbietet nur, sie drei Jahre an andere zu vermieten; zum Verkauf sagt er nichts. Nach Einschätzung der Autorin kann ein Verkaufsangebot während des Prozesses aber Zweifel am Bedarf wecken.
+Art. 355 TBK verbietet nur, sie drei Jahre an andere zu vermieten; zum Verkauf sagt er nichts. Ein Verkaufsangebot während des Prozesses kann meines Erachtens aber Zweifel am Bedarf wecken.
 
 ## Quellen
 

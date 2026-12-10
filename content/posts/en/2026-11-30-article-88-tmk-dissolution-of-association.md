@@ -56,7 +56,7 @@ If the statute leaves the method of liquidation to the general assembly and the 
 
 ### Can the statute restrict the right to dissolve?
 
-This point is disputed. What follows is an opinion; the law has no express rule on it and no binding court decision was found for this post. It is not certain which view a court would adopt in a given case. In the author's view, the words “at any time” and the ban on delegation stated in the reasoning mean that the statute can neither take the power to dissolve away from the general assembly nor give it to another body. Whether the statute may require a majority higher than the two thirds in Article 81 is not expressly regulated either.
+This point is disputed. What follows is an opinion; the law has no express rule on it and no binding court decision was found for this post. It is not certain which view a court would adopt in a given case. In my view, the words “at any time” and the ban on delegation stated in the reasoning mean that the statute can neither take the power to dissolve away from the general assembly nor give it to another body. Whether the statute may require a majority higher than the two thirds in Article 81 is not expressly regulated either.
 
 ## Points for members living abroad
 

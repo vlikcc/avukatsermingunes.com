@@ -35,7 +35,7 @@ According to the reasoning of the draft law, the article is new; the former law 
 
 The wording is “regard shall be had” (dikkate alınır), not “shall apply”. The law governing the contract is determined under Articles 24 et seq. MÖHUK and stays the same; the court applies it while keeping the rules at the place of performance in view. The Law gives no test for how far those rules are to be taken into account; the court decides this case by case.
 
-Two groups are covered: acts and transactions in the course of performance (according to the reasoning, the manner of performance and the inspection and supervision of goods) and measures to protect goods. The Law gives no examples. In the author’s assessment, the days and hours on which delivery can be made, how goods are inspected on receipt, or the storage of goods that the buyer does not take over are the kind of matters covered.
+Two groups are covered: acts and transactions in the course of performance (according to the reasoning, the manner of performance and the inspection and supervision of goods) and measures to protect goods. The Law gives no examples. In my view, the days and hours on which delivery can be made, how goods are inspected on receipt, or the storage of goods that the buyer does not take over are the kind of matters covered.
 
 Article 33 differs from Article 31 MÖHUK. Article 31 allows effect to be given to overriding mandatory rules of a third country closely connected with the contract; Article 33 concerns only the practical side of performance.
 

@@ -48,7 +48,7 @@ Aşağıdaki sorularda kanunda açık bir hüküm yoktur ve bu yazı için bağl
 - Oy kullanamayan üyenin, [TMK m. 81](/yayinlar/mevzuat/tmk-madde-81-dernek-genel-kurul-karar-yeter-sayisi)'deki “toplantıya katılan üyeler” tabanına sayılıp sayılmayacağı.
 - Yasağa aykırı oy sonucu değiştirmemişse kararın yine de iptal edilip edilemeyeceği.
 - Kardeşler veya kayın hısımlarıyla ilgili kararlarda yasağın kıyasen uygulanıp uygulanmayacağı.
-- Dernek ile tüzel kişi üyenin kendisi arasındaki işlem. Yazarın görüşüne göre tüzel kişi “dernek üyesi” olduğundan bu durumda birinci fıkra doğrudan uygulanır; ikinci fıkra ise yasağı temsilcinin kendisi ve yakınlarıyla ilgili kararlara genişletir.
+- Dernek ile tüzel kişi üyenin kendisi arasındaki işlem. Görüşüme göre tüzel kişi “dernek üyesi” olduğundan bu durumda birinci fıkra doğrudan uygulanır; ikinci fıkra ise yasağı temsilcinin kendisi ve yakınlarıyla ilgili kararlara genişletir.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

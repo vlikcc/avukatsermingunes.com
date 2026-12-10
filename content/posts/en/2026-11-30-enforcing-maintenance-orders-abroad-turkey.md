@@ -35,7 +35,7 @@ On 7 October 2016 Turkey extended the whole Convention to spousal support, to ch
 
 Free legal assistance also differs. For a creditor's application for maintenance of a child under 21, the requested state must in principle provide free legal assistance (Art. 15). For a former spouse's application it may be made subject to a means or merits test (Art. 17).
 
-**Maintenance for parents is a contested point.** No provision expressly governs this relationship between Turkey and the EU, and no binding court decision was found. What follows is the author's own view, and it is not certain that Central Authorities or courts will share it. Because the 2007 Convention replaces the older conventions only where their scope coincides (Art. 48, 49), the 1956 UN Convention's receiving-agency route and the recognition rules of the 1973 Hague Convention may still be available for parental maintenance between Turkey and Germany or the Netherlands. The German Federal Office of Justice's current list of states names only the 2007 Convention for Turkey. Check with the Central Authority before applying.
+**Maintenance for parents is a contested point.** No provision expressly governs this relationship between Turkey and the EU, and no binding court decision was found. What follows is my own view, and it is not certain that Central Authorities or courts will share it. Because the 2007 Convention replaces the older conventions only where their scope coincides (Art. 48, 49), the 1956 UN Convention's receiving-agency route and the recognition rules of the 1973 Hague Convention may still be available for parental maintenance between Turkey and Germany or the Netherlands. The German Federal Office of Justice's current list of states names only the 2007 Convention for Turkey. Check with the Central Authority before applying.
 
 ## Turkish order, debtor in Germany or the Netherlands
 
@@ -83,7 +83,7 @@ The creditor in Turkey applies through the DİABGM; the procedure in Germany or 
 
 ### Does the 1973 Hague maintenance convention still apply?
 
-Between Turkey, Germany and the Netherlands it has been replaced by the 2007 Convention where their scope coincides (Art. 48). Whether it still applies to types of maintenance the 2007 Convention does not cover in this relationship (such as maintenance for parents) is contested, as explained above; in the author's view it may continue to apply.
+Between Turkey, Germany and the Netherlands it has been replaced by the 2007 Convention where their scope coincides (Art. 48). Whether it still applies to types of maintenance the 2007 Convention does not cover in this relationship (such as maintenance for parents) is contested, as explained above; in my view it may continue to apply.
 
 ### Do I need an apostille on the maintenance decision?
 

@@ -29,7 +29,7 @@ De Turkse tekst:
 >
 > Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.
 
-U hebt dus nodig: onbetaalde huur of bijkomende kosten, een **schriftelijke** aanmaning, een termijn van **minstens dertig dagen** en de aankondiging dat u opzegt. De termijn loopt niet vanaf het versturen, maar vanaf de dag nadat de aanmaning de huurder heeft bereikt. Volgens de inschatting van de auteur is een aanmaning via de notaris (ihtarname) de veiligste weg, omdat die deze datum vastlegt.
+U hebt dus nodig: onbetaalde huur of bijkomende kosten, een **schriftelijke** aanmaning, een termijn van **minstens dertig dagen** en de aankondiging dat u opzegt. De termijn loopt niet vanaf het versturen, maar vanaf de dag nadat de aanmaning de huurder heeft bereikt. Naar mijn inschatting is een aanmaning via de notaris (ihtarname) de veiligste weg, omdat die deze datum vastlegt.
 
 Is de echtgenoot van de huurder partij bij de huur geworden door u te melden dat het om de gezinswoning gaat, dan moet u de aanmaning met betalingstermijn **afzonderlijk** aan de huurder en aan de echtgenoot sturen (artikel 349 lid 3 TBK).
 
@@ -74,9 +74,9 @@ Uit de wettekst volgt:
 - Deze weg kan alleen via een **rechtszaak**, niet via het executiekantoor.
 - De zaak moet worden ingesteld binnen **een maand** na het einde van het huurjaar waarin de aanmaningen zijn gedaan (bij een huur korter dan een jaar: na het einde van de huurtermijn). Laat u de huurder binnen die maand schriftelijk weten dat u een zaak begint, dan wordt de termijn met een huurjaar verlengd (artikel 353 TBK).
 
-Ook hier gaat bemiddeling voor. Vanaf de aanvraag bij het bemiddelingsbureau tot het slotproces-verbaal lopen vervaltermijnen (hak düşürücü süre) niet (artikel 18/A lid 15 HUAK); of de termijn van een maand zo’n vervaltermijn is, staat niet uitdrukkelijk in de wet. Volgens de inschatting van de auteur is het veiligst om binnen de maand na het einde van het huurjaar bemiddeling aan te vragen en na het slotproces-verbaal zonder uitstel de zaak te beginnen.
+Ook hier gaat bemiddeling voor. Vanaf de aanvraag bij het bemiddelingsbureau tot het slotproces-verbaal lopen vervaltermijnen (hak düşürücü süre) niet (artikel 18/A lid 15 HUAK); of de termijn van een maand zo’n vervaltermijn is, staat niet uitdrukkelijk in de wet. Ik denk dat het veiligst is om binnen de maand na het einde van het huurjaar bemiddeling aan te vragen en na het slotproces-verbaal zonder uitstel de zaak te beginnen.
 
-Sommige details staan niet in de wet en zijn aan de rechtspraak overgelaten: of de twee aanmaningen over de huur van verschillende maanden moeten gaan, wanneer een aanmaning „terecht” is en of zij de huurder moet hebben bereikt. Voor dit artikel is daarover geen uitspraak van het Hof van Cassatie (Yargıtay) geverifieerd; daarom staan deze punten niet als vaste regels in de lijst hierboven. De auteur raadt aan elke aanmaning te sturen voor de te late huur van een andere maand, en zo dat u kunt aantonen dat zij de huurder heeft bereikt.
+Sommige details staan niet in de wet en zijn aan de rechtspraak overgelaten: of de twee aanmaningen over de huur van verschillende maanden moeten gaan, wanneer een aanmaning „terecht” is en of zij de huurder moet hebben bereikt. Voor dit artikel is daarover geen uitspraak van het Hof van Cassatie (Yargıtay) geverifieerd; daarom staan deze punten niet als vaste regels in de lijst hierboven. Ik raad aan elke aanmaning te sturen voor de te late huur van een andere maand, en zo dat u kunt aantonen dat zij de huurder heeft bereikt.
 
 ## Wat gebeurt er met de borg?
 
@@ -88,7 +88,7 @@ Bij een geldige borgtocht is de borg aansprakelijk tot het afgesproken maximumbe
 
 Voor incasso, aanmaning, bemiddeling en rechtszaak hoeft u niet naar Turkije te reizen. Uw advocaat in Turkije moet een door een notaris opgestelde of gewaarmerkte volmacht in het dossier leggen (artikel 76 lid 1 HMK); die volmacht kunt u bij een Turks consulaat in Nederland afgeven. Aan de bemiddeling kunt u zelf of via uw advocaat deelnemen (artikel 15 lid 6 HUAK); ook als u een advocaat hebt, informeert de bemiddelaar u zelf (artikel 18/A lid 7).
 
-De termijn van zes maanden voor opheffing van het bezwaar loopt vanaf de betekening van het bezwaar aan u; houd uw adres voor betekening in Turkije actueel. De auteur raadt aan in het huurcontract betaling op een bankrekening af te spreken en bij te houden wanneer de huur van elke maand binnenkwam; bij twee terechte aanmaningen ziet u daaraan in welk huurjaar u zit.
+De termijn van zes maanden voor opheffing van het bezwaar loopt vanaf de betekening van het bezwaar aan u; houd uw adres voor betekening in Turkije actueel. Mijn advies is in het huurcontract betaling op een bankrekening af te spreken en bij te houden wanneer de huur van elke maand binnenkwam; bij twee terechte aanmaningen ziet u daaraan in welk huurjaar u zit.
 
 Andere ontruimingsgronden komen in aparte artikelen aan bod: [de ontruimingsbelofte van de huurder](/nl/publicaties/huurder-uitzetten-turkije-ontruimingsbelofte), [ontruiming wegens eigen gebruik](/nl/publicaties/huurder-uitzetten-turkije-eigen-gebruik) en [de huurder na 10 jaar](/nl/publicaties/huurder-na-10-jaar-uitzetten-turkije).
 

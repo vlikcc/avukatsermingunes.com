@@ -30,11 +30,11 @@ The legal basis is one sentence: at the request of one heir, the civil court of 
 - The law says “may”. The court is not bound to grant every application, so the applicant should explain why joint action is not possible.
 - The appointment lasts “until division”.
 
-Appointing a representative is not listed among the non-contentious matters (çekişmesiz yargı) in Article 382(2) HMK. In the author's assessment it is still non-contentious, because the court does not decide a dispute over rights but takes a measure for the community. On that view the simplified procedure applies and the court investigates of its own motion (Article 385(1) and (2) HMK); anyone with a legal interest can appeal (istinaf) within two weeks of learning of the decision (Article 387(1) HMK).
+Appointing a representative is not listed among the non-contentious matters (çekişmesiz yargı) in Article 382(2) HMK. In my view it is still non-contentious, because the court does not decide a dispute over rights but takes a measure for the community. On that view the simplified procedure applies and the court investigates of its own motion (Article 385(1) and (2) HMK); anyone with a legal interest can appeal (istinaf) within two weeks of learning of the decision (Article 387(1) HMK).
 
 ### What to put in the application
 
-The law does not set out what the application must contain. Instead of a template, here is the information the court will need, in the author's view:
+The law does not set out what the application must contain. Instead of a template, here is the information I believe the court will need:
 
 1. The Turkish certificate of inheritance (mirasçılık belgesi, Article 598 TMK) and the addresses of all heirs, including those abroad.
 2. What the estate consists of: land registry details, bank accounts, leases, file numbers of pending cases.
@@ -52,7 +52,7 @@ This point is disputed. What follows are arguable views; there is no express sta
 - **Place where succession opens:** succession opens at the deceased's last domicile, and partition and similar actions are heard there (Article 576 TMK). The appointment of a representative is not mentioned, but linking it to that place is arguable.
 - **Last domicile abroad:** inheritance actions are heard at the deceased's last domicile in Turkey or, if there was none, where estate assets are located (Article 43(1) of the Turkish Private International Law Act, MÖHUK). The provision concerns lawsuits; whether it applies here is unclear.
 
-In the author's assessment, if the deceased's last domicile in Turkey is also where one of the heirs lives, the civil court of peace there has jurisdiction on either reading. If all heirs live abroad, the question is less certain and should be checked before applying.
+In my assessment, if the deceased's last domicile in Turkey is also where one of the heirs lives, the civil court of peace there has jurisdiction on either reading. If all heirs live abroad, the question is less certain and should be checked before applying.
 
 ## What can the representative do?
 
@@ -60,11 +60,11 @@ The law does not regulate the representative's powers, who may be appointed, rem
 
 This point is disputed. What follows are views; there is no express statutory rule on the scope of the powers and no binding court decision verified for this article. Which view a court will follow in a given case is uncertain.
 
-- **Management and protection.** The core of the role is managing and preserving the estate: collecting rent, pursuing claims of the estate, conducting cases to which the estate is a party. In the author's assessment, that is the very purpose of the appointment.
+- **Management and protection.** The core of the role is managing and preserving the estate: collecting rent, pursuing claims of the estate, conducting cases to which the estate is a party. In my view, that is the very purpose of the appointment.
 - **Sale, mortgage and other dispositions.** On one reading the representative may do this too, since he or she steps into the heirs' place. On the other, the role is to preserve the estate; selling assets goes beyond that and needs express court permission or the heirs' consent.
-- **Partition action.** Every heir can demand division alone anyway (Article 642(1) TMK). In the author's assessment, a representative is appointed to run the community until division, not to end it; whether the representative can sue for partition in the community's name is disputed.
+- **Partition action.** Every heir can demand division alone anyway (Article 642(1) TMK). I believe a representative is appointed to run the community until division, not to end it; whether the representative can sue for partition in the community's name is disputed.
 
-A bank, land registry or opposing party will read the representative's authority from the court decision. In the author's view it helps to list the tasks specifically in the application and ask for the decision to state them in the same way.
+A bank, land registry or opposing party will read the representative's authority from the court decision. I think it helps to list the tasks specifically in the application and ask for the decision to state them in the same way.
 
 ## Other routes without a representative
 

@@ -50,11 +50,11 @@ If one spouse is only a foreign national (for example, someone who gave up Turki
 
 The law requires the judge to hear the parties “in person” (bizzat). A lawyer can represent you in the case but cannot declare your wish to divorce before the judge on your behalf. As a rule, you have to attend the hearing yourself.
 
-Under Art. 149(1) of the Turkish Code of Civil Procedure No. 6100 (HMK), the court may, at a party's request, allow that party to take part in the hearing from where they are by simultaneous audio and video transmission. **This point is disputed.** Whether hearing a spouse abroad this way satisfies the “personal hearing” in TMK Art. 166(3) is not expressly regulated, and no binding court decision on the point was verified for this article. Whether a request succeeds depends on the court's discretion and the technical set-up. How a court will decide in a given case is uncertain; attending in person in Turkey is the safest course (the author's assessment).
+Under Art. 149(1) of the Turkish Code of Civil Procedure No. 6100 (HMK), the court may, at a party's request, allow that party to take part in the hearing from where they are by simultaneous audio and video transmission. **This point is disputed.** Whether hearing a spouse abroad this way satisfies the “personal hearing” in TMK Art. 166(3) is not expressly regulated, and no binding court decision on the point was verified for this article. Whether a request succeeds depends on the court's discretion and the technical set-up. How a court will decide in a given case is uncertain; in my assessment, attending in person in Turkey is the safest course.
 
 ## Power of attorney and lawyer
 
-You can have a lawyer in Turkey file and conduct the case. Under HMK Art. 74, without express authority a representative cannot accept a claim or settle, and cannot bring or conduct cases about strictly personal rights unless the power of attorney names them. Divorce depends solely on the person's own will, so the power of attorney should expressly include authority to file and conduct the divorce case and, where relevant, to accept the claim (the author's assessment).
+You can have a lawyer in Turkey file and conduct the case. Under HMK Art. 74, without express authority a representative cannot accept a claim or settle, and cannot bring or conduct cases about strictly personal rights unless the power of attorney names them. Divorce depends solely on the person's own will, so in my view the power of attorney should expressly include authority to file and conduct the divorce case and, where relevant, to accept the claim.
 
 The agreement should deal clearly with the following, because the judge examines each point:
 

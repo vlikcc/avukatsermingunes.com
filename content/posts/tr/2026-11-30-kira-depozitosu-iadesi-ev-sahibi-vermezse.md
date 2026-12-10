@@ -17,7 +17,7 @@ Bilgiler Kasım 2026 itibarıyla günceldir. mevzuat.gov.tr'deki güncel metne g
 
 Kanun depozitoya "güvence" der. Kiracının güvence verme borcu ancak sözleşmede kararlaştırılmışsa doğar ve konut ile çatılı işyeri kiralarında güvence **üç aylık kira bedelini aşamaz** (TBK m. 342/1). Altı ay veya daha kısa süreyle kiralanan, niteliği gereği geçici kullanıma ayrılmış taşınmazlarda, örneğin sezonluk bir yazlıkta, bu özel hükümler uygulanmaz (TBK m. 339).
 
-Sınırı aşan bir depozitonun akıbetini m. 342 ayrıca söylemez. Yazarın değerlendirmesine göre yalnız aşan kısım geçersizdir, sözleşmenin geri kalanı ayakta kalır (TBK m. 27/2) ve kiracı aşan kısmı geri isteyebilir.
+Sınırı aşan bir depozitonun akıbetini m. 342 ayrıca söylemez. Kanaatimce yalnız aşan kısım geçersizdir, sözleşmenin geri kalanı ayakta kalır (TBK m. 27/2) ve kiracı aşan kısmı geri isteyebilir.
 
 ## Depozito bankaya yatırılmak zorunda mı?
 
@@ -62,7 +62,7 @@ Uygulamada sık atlanan bir yükümlülük daha vardır: Ev sahibi geri verme s�
 
 **İlamsız icra.** Kiracı depozito alacağı için icra dairesinde ilamsız takip de başlatabilir. Ev sahibi ödeme emrine yedi gün içinde itiraz ederse takip durur (2004 sayılı İİK m. 62); kiracı itirazın tebliğinden itibaren bir yıl içinde itirazın iptali davası açabilir (İİK m. 67).
 
-HUAK m. 18/B arabuluculuğu "dava açılmadan önce" şart koşar. Yazarın değerlendirmesine göre icra takibi dava olmadığından takip için arabulucuya gitmek gerekmez; itirazın iptali davasından önce ise arabuluculuk aranır. İcra mahkemesinde itirazın kaldırılması isteminin (İİK m. 68) bu şarta girip girmediği konusunda bu yazı için bir Yargıtay kararı doğrulanmadı.
+HUAK m. 18/B arabuluculuğu "dava açılmadan önce" şart koşar. Bana göre icra takibi dava olmadığından takip için arabulucuya gitmek gerekmez; itirazın iptali davasından önce ise arabuluculuk aranır. İcra mahkemesinde itirazın kaldırılması isteminin (İİK m. 68) bu şarta girip girmediği konusunda bu yazı için bir Yargıtay kararı doğrulanmadı.
 
 ## Ev sahibi değişirse depozitoyu kim iade eder?
 
@@ -74,11 +74,11 @@ Evinizi kiracılı satıyorsanız depozitonun alıcıya devredildiğini yazılı
 
 ## Yurt dışında yaşayan ev sahipleri ve kiracılar için notlar
 
-Türkiye'deki dairenizi kiraya verdiyseniz takvim önemlidir. Depozito bankadaysa üç aylık süre sözleşmenin sona ermesinden itibaren işler (TBK m. 342/3). Arabuluculuk bu maddede sayılmamıştır. HUAK m. 18/A/15'e göre arabuluculuk sırasında hak düşürücü süre işlemez, ama m. 342/3'teki sürenin bu kapsamda olup olmadığı kanunda yazmaz. Yazarın değerlendirmesine göre üç ay dolmadan ilamsız takip başlatıp bankaya bildirmek daha güvenlidir.
+Türkiye'deki dairenizi kiraya verdiyseniz takvim önemlidir. Depozito bankadaysa üç aylık süre sözleşmenin sona ermesinden itibaren işler (TBK m. 342/3). Arabuluculuk bu maddede sayılmamıştır. HUAK m. 18/A/15'e göre arabuluculuk sırasında hak düşürücü süre işlemez, ama m. 342/3'teki sürenin bu kapsamda olup olmadığı kanunda yazmaz. Kanaatimce üç ay dolmadan ilamsız takip başlatıp bankaya bildirmek daha güvenlidir.
 
 Teslimde Türkiye'de olamayacaksanız daireyi sizin adınıza teslim alacak kişiyi önceden belirleyin; bu kişi teslim günü tutanak düzenlemeli, fotoğraf çekmeli ve eksiklikleri kiracıya hemen yazılı bildirmelidir (TBK m. 335). Arabuluculuk görüşmelerine bizzat ya da avukatınız aracılığıyla katılabilirsiniz (HUAK m. 15/6); arabulucu avukatınız olsa bile sizi ayrıca bilgilendirir (m. 18/A/7).
 
-Bu yazı Türk hukukunun uygulandığı varsayımıyla yazıldı. Sözleşmede hukuk seçimi yoksa MÖHUK m. 24/4 kural olarak karakteristik edim borçlusunun mutad meskeni hukukunu esas alır, ama hâlin bütün şartlarına göre daha sıkı ilişkili bir hukuk varsa o uygulanır. Bu konu tartışmalıdır: Kiraya veren Almanya'da ya da Hollanda'da yaşıyorsa Türkiye'deki daireye hangi hukukun uygulanacağı konusunda kanunda açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur. Yazarın önerisi, sözleşmeye Türk hukukunun uygulanacağını yazmanızdır ([MÖHUK m. 24](/yayinlar/mevzuat/mohuk-madde-24-sozlesmeye-uygulanacak-hukuk)). Depozitonun döviz cinsinden kararlaştırılmasına ilişkin sınırlamalar bu yazının konusu dışındadır.
+Bu yazı Türk hukukunun uygulandığı varsayımıyla yazıldı. Sözleşmede hukuk seçimi yoksa MÖHUK m. 24/4 kural olarak karakteristik edim borçlusunun mutad meskeni hukukunu esas alır, ama hâlin bütün şartlarına göre daha sıkı ilişkili bir hukuk varsa o uygulanır. Bu konu tartışmalıdır: Kiraya veren Almanya'da ya da Hollanda'da yaşıyorsa Türkiye'deki daireye hangi hukukun uygulanacağı konusunda kanunda açık bir hüküm ve bu yazı için doğrulanmış bağlayıcı bir yargı kararı yoktur. Önerim, sözleşmeye Türk hukukunun uygulanacağını yazmanızdır ([MÖHUK m. 24](/yayinlar/mevzuat/mohuk-madde-24-sozlesmeye-uygulanacak-hukuk)). Depozitonun döviz cinsinden kararlaştırılmasına ilişkin sınırlamalar bu yazının konusu dışındadır.
 
 Kira ödenmemesi ve tahliye için: [kiracı kirayı ödemezse](/yayinlar/kiraci-kirayi-odemezse-ne-olur-tahliye) ve [tahliye taahhüdü](/yayinlar/tahliye-taahhudu-gecerlilik-sartlari-icra).
 

@@ -77,7 +77,7 @@ Diese Frage ist umstritten. Für die Zeit nach der Aufhebung gibt es keine ausdr
 
 **Die Miteigentümer sind sich nicht einig.** Die Auflösung der Gemeinschaft durch Klage (ortaklığın giderilmesi) ist ein eigener Weg; vorher ist ein Mediationsversuch Pflicht. Mehr dazu unter [Erbengemeinschaft in der Türkei auflösen](/de/publikationen/erbengemeinschaft-tuerkei-aufloesen). Weitere Themen finden Sie unter [Immobilienrecht](/de/rechtsgebiete/immobilienrecht) und auf der Seite [Türkei–Deutschland](/de/tuerkei-deutschland).
 
-Eigentum und andere dingliche Rechte an Grundstücken unterliegen dem Recht des Staates, in dem sich die Sache zum Zeitpunkt des Rechtsgeschäfts befindet (Art. 21 Abs. 1 des türkischen IPR-Gesetzes, MÖHUK); für eine Wohnung in der Türkei ist das türkisches Recht. Dass auch das gesetzliche Vorkaufsrecht darunter fällt, folgt aus seiner Einordnung im TMK als Beschränkung des Eigentums; das ist eine Auslegung und Einschätzung der Autorin. Für ein Vorkaufsrecht an einer Immobilie in Deutschland oder den Niederlanden wenden Sie sich bitte an einen dort zugelassenen Rechtsanwalt.
+Eigentum und andere dingliche Rechte an Grundstücken unterliegen dem Recht des Staates, in dem sich die Sache zum Zeitpunkt des Rechtsgeschäfts befindet (Art. 21 Abs. 1 des türkischen IPR-Gesetzes, MÖHUK); für eine Wohnung in der Türkei ist das türkisches Recht. Dass auch das gesetzliche Vorkaufsrecht darunter fällt, folgt aus seiner Einordnung im TMK als Beschränkung des Eigentums; das ist meine Auslegung und Einschätzung. Für ein Vorkaufsrecht an einer Immobilie in Deutschland oder den Niederlanden wenden Sie sich bitte an einen dort zugelassenen Rechtsanwalt.
 
 ## Häufige Fragen
 

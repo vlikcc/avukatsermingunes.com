@@ -40,7 +40,7 @@ Was eine Eingriffsnorm ist und dass türkische Eingriffsnormen stets angewendet 
 - Der Vertrag ist mit diesem Staat eng verbunden.
 - Das Gericht wägt Zweck, Natur, Inhalt und Folgen der Norm ab und entscheidet, ob es ihr Wirkung verleiht.
 
-Das Gesetz definiert den Begriff „Drittstaat“ nicht und sagt auch nicht, welche Folgen das „Wirkung verleihen“ außer der unmittelbaren Anwendung haben kann. Beide Punkte sind umstritten; eine ausdrückliche gesetzliche Regel und eine verbindliche Gerichtsentscheidung gibt es dazu nicht. Nach Einschätzung der Verfasserin ist Drittstaat ein Staat, der weder der Staat des Vertragsstatuts noch die Türkei ist.
+Das Gesetz definiert den Begriff „Drittstaat“ nicht und sagt auch nicht, welche Folgen das „Wirkung verleihen“ außer der unmittelbaren Anwendung haben kann. Beide Punkte sind umstritten; eine ausdrückliche gesetzliche Regel und eine verbindliche Gerichtsentscheidung gibt es dazu nicht. Ich verstehe unter Drittstaat einen Staat, der weder der Staat des Vertragsstatuts noch die Türkei ist.
 
 Art. 31 sagt „kann Wirkung verliehen werden“, Art. 6 dagegen „ist anzuwenden“.
 

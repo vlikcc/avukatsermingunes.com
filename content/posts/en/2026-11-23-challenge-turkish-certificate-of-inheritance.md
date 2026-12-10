@@ -39,7 +39,7 @@ A notary identifies the heirs from the Turkish civil register (nüfus kaydı). I
 - A German divorce was not recognised and registered in Turkey. The former spouse still appears as spouse in the register and may be listed as an heir.
 - A child who only holds German or Dutch nationality may not appear in the Turkish register at all. The TMK does not require any particular nationality for statutory heirs (Articles 495 et seq.); such a child is still an heir.
 
-Being left out of the certificate does not take away anyone's inheritance rights. The way to correct the certificate is an action for annulment (iptal davası). In the author's assessment, completing the missing register entries before or during the proceedings makes proof easier. On birth registration, see [registering a child born abroad in Turkey](/en/publications/birth-registration-turkey-child-born-abroad).
+Being left out of the certificate does not take away anyone's inheritance rights. The way to correct the certificate is an action for annulment (iptal davası). I think completing the missing register entries before or during the proceedings makes proof easier. On birth registration, see [registering a child born abroad in Turkey](/en/publications/birth-registration-turkey-child-born-abroad).
 
 If an heir's name is merely misspelt, first check whether the register itself is correct. Whether a pure spelling error is fixed through an annulment action or in another way depends on the certificate in question; this article covers cases where an heir is missing entirely or a share is wrong.
 
@@ -47,7 +47,7 @@ If an heir's name is merely misspelt, first check whether the register itself is
 
 Article 598(3) TMK does not say who may sue. The general rule applies: the claimant must have a legal interest in bringing the action (HMK Article 114(1)(h)). An heir who was left out, an heir shown with too small a share, and the heirs alongside whom a non-heir is listed all have that interest.
 
-The law does not separately state who the defendants are. In the author's assessment, all heirs whose position would change under a new certificate should be party to the case. A new certificate can be requested together with the annulment; HMK Article 11(3) mentions both requests together.
+The law does not separately state who the defendants are. In my view, all heirs whose position would change under a new certificate should be party to the case. A new certificate can be requested together with the annulment; HMK Article 11(3) mentions both requests together.
 
 ## Which court has jurisdiction?
 
@@ -57,7 +57,7 @@ HMK Article 11(3) reads (unofficial translation): "In actions for the annulment 
 
 > Mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda, mirasçıların her birinin oturduğu yer mahkemesi de yetkilidir.
 
-The word "also" (de) indicates that, besides the court of the deceased's last domicile (HMK Article 11(1)), the courts where the heirs live may be chosen. Because the annulment action is not expressly listed in paragraph 1, this reading is the author's interpretation.
+The word "also" (de) indicates that, besides the court of the deceased's last domicile (HMK Article 11(1)), the courts where the heirs live may be chosen. Because the annulment action is not expressly listed in paragraph 1, this reading is my own interpretation.
 
 If the deceased last lived in Germany or the Netherlands and none of the heirs lives in Turkey, the domestic rules point to no Turkish court. Under MÖHUK Article 43 the case then goes to the court where assets of the estate are located in Turkey. More on this: [Article 43 MÖHUK](/en/publications/legislation/article-43-mohuk-inheritance-dispute-turkey-court).
 
@@ -107,7 +107,7 @@ The law does not fix how long the proceedings take; it depends on factors such a
 
 A Turkish court cannot annul a German Erbschein; its withdrawal is a matter of German law, for which you should consult a lawyer admitted in Germany.
 
-On the Turkish side, MÖHUK Article 58(2) makes the recognition (tanıma) of non-contentious decisions (ihtilafsız kaza) subject to the same rule as foreign judgments (the conditions for enforcement must be met), and Article 58(3) requires the same procedure where an administrative act in Turkey is to be based on a foreign decision. For foreign nationals, Article 37 of the Land Registry Law (Tapu Kanunu) provides that certificates of inheritance issued by foreign authorities must be confirmed by Turkish courts. Whether an Erbschein counts as a "court judgment" within the meaning of MÖHUK is not expressly regulated and is disputed. In the author's assessment, a Turkish certificate is the more predictable route for transactions in Turkey. On recognition: [Article 58 MÖHUK](/en/publications/legislation/article-58-mohuk-recognition-foreign-judgments-turkey). For general information see [inheritance law](/en/practice-areas/inheritance-law).
+On the Turkish side, MÖHUK Article 58(2) makes the recognition (tanıma) of non-contentious decisions (ihtilafsız kaza) subject to the same rule as foreign judgments (the conditions for enforcement must be met), and Article 58(3) requires the same procedure where an administrative act in Turkey is to be based on a foreign decision. For foreign nationals, Article 37 of the Land Registry Law (Tapu Kanunu) provides that certificates of inheritance issued by foreign authorities must be confirmed by Turkish courts. Whether an Erbschein counts as a "court judgment" within the meaning of MÖHUK is not expressly regulated and is disputed. In my assessment, a Turkish certificate is the more predictable route for transactions in Turkey. On recognition: [Article 58 MÖHUK](/en/publications/legislation/article-58-mohuk-recognition-foreign-judgments-turkey). For general information see [inheritance law](/en/practice-areas/inheritance-law).
 
 ## Frequently asked questions
 
@@ -125,7 +125,7 @@ By objecting to the civil court of peace (Article 71/C Notaries Law). The law se
 
 ### Is a German Erbschein valid in Turkey?
 
-Not automatically. Whether and how it is recognised is disputed (MÖHUK Article 58, Tapu Kanunu Article 37). In the author's assessment, a Turkish certificate is more predictable for transactions in Turkey.
+Not automatically. Whether and how it is recognised is disputed (MÖHUK Article 58, Tapu Kanunu Article 37). I believe a Turkish certificate is more predictable for transactions in Turkey.
 
 ## Sources
 

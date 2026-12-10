@@ -29,7 +29,7 @@ Der türkische Wortlaut:
 >
 > Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.
 
-Sie brauchen also eine offene Miet- oder Nebenkostenforderung, eine **schriftliche** Mahnung, eine Frist von **mindestens dreißig Tagen** und die Ankündigung der Kündigung. Die Frist läuft nicht ab dem Versand, sondern ab dem Tag nach dem Zugang beim Mieter. Nach Einschätzung der Autorin ist eine notarielle Mahnung (ihtarname) der sicherste Weg, weil sie den Zugang belegt.
+Sie brauchen also eine offene Miet- oder Nebenkostenforderung, eine **schriftliche** Mahnung, eine Frist von **mindestens dreißig Tagen** und die Ankündigung der Kündigung. Die Frist läuft nicht ab dem Versand, sondern ab dem Tag nach dem Zugang beim Mieter. Ich halte eine notarielle Mahnung (ihtarname) für den sichersten Weg, weil sie den Zugang belegt.
 
 Ist der Ehegatte des Mieters wegen der Familienwohnung durch Mitteilung an Sie Vertragspartei geworden, müssen Sie die Mahnung mit Zahlungsfrist dem Mieter und dem Ehegatten **jeweils gesondert** zustellen (Art. 349 Abs. 3 TBK).
 
@@ -74,9 +74,9 @@ Aus dem Gesetzestext ergibt sich:
 - Dieser Weg steht nur als **Klage** offen, nicht als Vollstreckung.
 - Die Klage ist innerhalb **eines Monats** ab Ende des Mietjahres zu erheben, in dem die Mahnungen erfolgt sind (bei Verträgen unter einem Jahr ab Ende der Mietzeit). Teilen Sie dem Mieter innerhalb dieser Frist schriftlich mit, dass Sie klagen werden, verlängert sich die Frist um ein Mietjahr (Art. 353 TBK).
 
-Auch hier ist zuerst die Schlichtung nötig. Von der Antragstellung beim Schlichtungsbüro bis zum Abschlussprotokoll läuft keine Ausschlussfrist (HUAK Art. 18/A Abs. 15); ob die Monatsfrist eine Ausschlussfrist ist, sagt das Gesetz nicht ausdrücklich. Nach Einschätzung der Autorin ist es am sichersten, den Schlichtungsantrag innerhalb des Monats nach Ende des Mietjahres zu stellen und nach dem Abschlussprotokoll ohne Abwarten zu klagen.
+Auch hier ist zuerst die Schlichtung nötig. Von der Antragstellung beim Schlichtungsbüro bis zum Abschlussprotokoll läuft keine Ausschlussfrist (HUAK Art. 18/A Abs. 15); ob die Monatsfrist eine Ausschlussfrist ist, sagt das Gesetz nicht ausdrücklich. Am sichersten ist es meines Erachtens, den Schlichtungsantrag innerhalb des Monats nach Ende des Mietjahres zu stellen und nach dem Abschlussprotokoll ohne Abwarten zu klagen.
 
-Einige Einzelheiten regelt das Gesetz nicht, sie sind der Rechtsprechung überlassen: etwa ob die beiden Mahnungen Mieten verschiedener Monate betreffen müssen, wann eine Mahnung „berechtigt“ ist und ob sie dem Mieter zugegangen sein muss. Für diesen Beitrag wurde dazu keine Entscheidung des Kassationshofs (Yargıtay) überprüft; deshalb stehen diese Punkte nicht als feste Regeln in der Liste oben. Die Autorin empfiehlt, jede Mahnung für den Verzug eines anderen Monats zu versenden und so, dass der Zugang beim Mieter belegt ist.
+Einige Einzelheiten regelt das Gesetz nicht, sie sind der Rechtsprechung überlassen: etwa ob die beiden Mahnungen Mieten verschiedener Monate betreffen müssen, wann eine Mahnung „berechtigt“ ist und ob sie dem Mieter zugegangen sein muss. Für diesen Beitrag wurde dazu keine Entscheidung des Kassationshofs (Yargıtay) überprüft; deshalb stehen diese Punkte nicht als feste Regeln in der Liste oben. Ich empfehle, jede Mahnung für den Verzug eines anderen Monats zu versenden und so, dass der Zugang beim Mieter belegt ist.
 
 ## Was passiert mit dem Bürgen?
 
@@ -88,7 +88,7 @@ Der Bürge haftet bis zum vereinbarten Höchstbetrag (Art. 589). Beim einfachen 
 
 Für Vollstreckung, Mahnung, Schlichtung und Klage müssen Sie nicht in die Türkei reisen. Ihr Anwalt in der Türkei muss eine notariell errichtete oder beglaubigte Vollmacht zur Akte geben (Art. 76 Abs. 1 HMK); diese Vollmacht können Sie beim türkischen Konsulat in Deutschland erteilen. An der Schlichtung können Sie selbst oder über Ihren Anwalt teilnehmen (Art. 15 Abs. 6 HUAK); der Schlichter informiert auch Sie persönlich, wenn Sie anwaltlich vertreten sind (Art. 18/A Abs. 7).
 
-Die Sechsmonatsfrist für die Aufhebung des Widerspruchs läuft ab Zustellung des Widerspruchs an Sie; halten Sie Ihre Zustellanschrift in der Türkei aktuell. Die Autorin empfiehlt, im Vertrag die Zahlung auf ein Bankkonto zu vereinbaren und eine Liste zu führen, welche Monatsmiete wann eingegangen ist; daraus sehen Sie bei zwei berechtigten Mahnungen, in welchem Mietjahr Sie sich befinden.
+Die Sechsmonatsfrist für die Aufhebung des Widerspruchs läuft ab Zustellung des Widerspruchs an Sie; halten Sie Ihre Zustellanschrift in der Türkei aktuell. Ich empfehle, im Vertrag die Zahlung auf ein Bankkonto zu vereinbaren und eine Liste zu führen, welche Monatsmiete wann eingegangen ist; daraus sehen Sie bei zwei berechtigten Mahnungen, in welchem Mietjahr Sie sich befinden.
 
 Andere Räumungsgründe behandeln eigene Beiträge: [Räumungsverpflichtung des Mieters](/de/publikationen/mietvertrag-tuerkei-raeumungsverpflichtung-mieter), [Eigenbedarf](/de/publikationen/eigenbedarf-tuerkei-mieter-raeumungsklage) und [Kündigung nach 10 Jahren](/de/publikationen/mietrecht-tuerkei-kuendigung-nach-10-jahren).
 

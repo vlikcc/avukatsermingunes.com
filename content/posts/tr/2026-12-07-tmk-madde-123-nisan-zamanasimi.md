@@ -29,7 +29,7 @@ Madde eski Medenî Kanunun 87. maddesini karşılar. Gerekçeye göre "nişanlı
 
 Nişanlılık hükümlerinde dava konusu olabilecek üç talep vardır: maddi tazminat (m. 120), manevi tazminat (m. 121) ve alışılmışın dışındaki hediyelerin geri istenmesi (m. 122). Üçü de bir yıllık süreye tabidir. Kimin dava açtığı fark etmez; m. 120/2 uyarınca harcama yapan anne baba ya da onlar gibi davranan kişiler tazminat istediğinde de süre aynıdır. Nişanlılık evlenmeyle sona ererse bu talepler zaten doğmaz.
 
-Hediye aynen veya mislen geri verilemiyorsa m. 122/2 sebepsiz zenginleşme hükümlerine gönderme yapar. Sebepsiz zenginleşmede genel süre, geri isteme hakkının öğrenilmesinden itibaren iki, her hâlde on yıldır (TBK m. 82). Bu durumda hangi sürenin uygulanacağı kanunda açıkça yazmaz. Yazarın değerlendirmesine göre m. 122/2 yalnızca iadenin kapsamını belirler; talep yine nişanlılığın sona ermesinden doğduğu için m. 123'teki bir yıllık süre uygulanır. Bu konu tartışmaya açıktır ve somut uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
+Hediye aynen veya mislen geri verilemiyorsa m. 122/2 sebepsiz zenginleşme hükümlerine gönderme yapar. Sebepsiz zenginleşmede genel süre, geri isteme hakkının öğrenilmesinden itibaren iki, her hâlde on yıldır (TBK m. 82). Bu durumda hangi sürenin uygulanacağı kanunda açıkça yazmaz. Bana göre m. 122/2 yalnızca iadenin kapsamını belirler; talep yine nişanlılığın sona ermesinden doğduğu için m. 123'teki bir yıllık süre uygulanır. Bu konu tartışmaya açıktır ve somut uyuşmazlıkta mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
 ### Süre ne zaman başlar, nasıl hesaplanır?
 
@@ -60,7 +60,7 @@ Madde 123 yalnızca kurulmuş bir nişanlılığın sona ermesinde uygulanır (n
 
 Zamanaşımı, hukuki ilişkinin esasına uygulanan hukuka tabidir (MÖHUK m. 8). Nişanlılığın hükümlerine ve sonuçlarına ise tarafların müşterek millî hukuku, vatandaşlıkları farklıysa Türk hukuku uygulanır (MÖHUK m. 12/2). Ayrıntılar: [MÖHUK Madde 12 Nişanlılık](/yayinlar/mevzuat/mohuk-madde-12-nisanlilik) ve [MÖHUK Madde 8 Zamanaşımı](/yayinlar/mevzuat/mohuk-madde-8-zamanasimi). Türk mahkemesi Türk hukukunu uyguluyorsa bir yıllık süre de, TBK'daki durma ve kesilme kuralları da uygulanır; tarafların Almanya'da ya da Hollanda'da yaşaması bunu değiştirmez.
 
-Kanunun açıkça cevaplamadığı iki soru vardır. Aşağıdakiler yazarın değerlendirmesidir; kanunda açık hüküm ve bu yazıda aktarılabilecek bağlayıcı bir yargı kararı yoktur:
+Kanunun açıkça cevaplamadığı iki soru vardır. Aşağıda kendi değerlendirmemi aktarıyorum; kanunda açık hüküm yoktur, aktarabileceğim bağlayıcı bir yargı kararı da yoktur:
 
 - Davalının yurt dışında oturması, tek başına "alacağı Türk mahkemelerinde ileri sürme imkânının bulunmaması" (TBK m. 153, bent 6) sayılmaz. Türk mahkemelerinin milletlerarası yetkisi MÖHUK m. 40 vd. ile belirlenir; dava Türkiye'de açılabiliyorsa süre işlemeye devam eder.
 - Almanya'da veya Hollanda'da açılan bir davanın, Türk hukukunun uygulandığı bir uyuşmazlıkta TBK m. 154/2 anlamında zamanaşımını kesip kesmediği tartışmalıdır. Bu yola güvenip Türkiye'deki süreyi geçirmemek daha güvenli olur.

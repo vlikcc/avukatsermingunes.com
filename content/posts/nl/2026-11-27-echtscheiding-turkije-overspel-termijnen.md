@@ -23,17 +23,17 @@ Het verschil heeft gevolgen:
 - **Artikel 166 lid 1 TMK:** de wet kent geen specifieke termijn. De eiser moet bewijzen dat het huwelijk zo ernstig ontwricht is dat van de echtgenoten niet kan worden verwacht dat zij samen verder leven. Heeft de eiser de grootste schuld, dan kan de gedaagde bezwaar maken (artikel 166 lid 2 TMK).
 - **Vermogen:** alleen „bij echtscheiding wegens overspel of aanslag op het leven” mag de rechter het aandeel van de schuldige echtgenoot in de meerwaarde (artık değer) naar billijkheid verminderen of laten vervallen (artikel 236 lid 2 TMK; bij scheiding van goederen met verdeling artikel 252 TMK). De algemene regels vindt u in [verdeling van vermogen bij scheiding in Turkije](/nl/publicaties/scheiding-turkije-verdeling-vermogen).
 
-Dit punt is omstreden. De wet regelt niet uitdrukkelijk of artikel 236 lid 2 ook geldt als de echtscheiding alleen op grond van artikel 166 lid 1 wordt uitgesproken, maar de rechter het vreemdgaan wel als schuld aanmerkt. Omdat de tekst spreekt van echtscheiding „wegens overspel”, is het naar het oordeel van de auteur veiliger de zaak ook op artikel 161 te gronden als u deze vermindering wilt bereiken; een bindende rechterlijke uitspraak hierover wordt hier niet aangehaald.
+Dit punt is omstreden. De wet regelt niet uitdrukkelijk of artikel 236 lid 2 ook geldt als de echtscheiding alleen op grond van artikel 166 lid 1 wordt uitgesproken, maar de rechter het vreemdgaan wel als schuld aanmerkt. Omdat de tekst spreekt van echtscheiding „wegens overspel”, is het naar mijn oordeel veiliger de zaak ook op artikel 161 te gronden als u deze vermindering wilt bereiken; een bindende rechterlijke uitspraak hierover haal ik hier niet aan.
 
 ## Termijnen bij echtscheiding wegens overspel en vergeving
 
 Het vorderingsrecht vervalt „zes maanden nadat de echtgenoot de echtscheidingsgrond heeft vernomen en in elk geval vijf jaar na het overspel” (artikel 161 lid 2 TMK). Het gaat om vervaltermijnen (hak düşürücü süre), niet om verjaring; de termijn die het eerst afloopt, is beslissend.
 
-De **zes maanden** beginnen op de dag waarop u van het overspel hoort. Een vermoeden is nog geen wetenschap. Omdat uw echtgenoot het tijdstip kan betwisten, is het verstandig gegevens die dat moment aantonen vanaf het begin apart te bewaren. De **vijf jaar** lopen vanaf het overspel zelf; daarna is artikel 161 gesloten, ook als u er nooit van wist. Bij meerdere opeenvolgende handelingen loopt de termijn naar het oordeel van de auteur voor elke handeling afzonderlijk, op grond van de woorden „na het overspel”.
+De **zes maanden** beginnen op de dag waarop u van het overspel hoort. Een vermoeden is nog geen wetenschap. Omdat uw echtgenoot het tijdstip kan betwisten, is het verstandig gegevens die dat moment aantonen vanaf het begin apart te bewaren. De **vijf jaar** lopen vanaf het overspel zelf; daarna is artikel 161 gesloten, ook als u er nooit van wist. Bij meerdere opeenvolgende handelingen loopt de termijn volgens mij voor elke handeling afzonderlijk, op grond van de woorden „na het overspel”.
 
 „Wie heeft vergeven, heeft geen vorderingsrecht” (artikel 161 lid 3 TMK). Hoe vergeving moet plaatsvinden, zegt de wet niet; dat kan uitdrukkelijk of blijken uit gedrag. Of alleen al het voortzetten van het huwelijk na de ontdekking als vergeving geldt, hangt af van de omstandigheden van het geval; een wettelijke maatstaf ontbreekt.
 
-Ook regelt de wet niet uitdrukkelijk of dezelfde gebeurtenissen na het verstrijken van de termijnen of na vergeving in een zaak op grond van artikel 166 lid 1 als teken van ontwrichting kunnen worden aangevoerd. Dat dit mogelijk is, is het oordeel van de auteur; een gecontroleerde uitspraak van het Turkse Hof van Cassatie (Yargıtay) wordt hierover niet aangehaald.
+Ook regelt de wet niet uitdrukkelijk of dezelfde gebeurtenissen na het verstrijken van de termijnen of na vergeving in een zaak op grond van artikel 166 lid 1 als teken van ontwrichting kunnen worden aangevoerd. Ik denk dat dit mogelijk is, al kan ik mij hiervoor niet op een gecontroleerde uitspraak van het Turkse Hof van Cassatie (Yargıtay) beroepen.
 
 ## Bewijs van overspel: verbod op onrechtmatig verkregen bewijs
 
@@ -55,7 +55,7 @@ Of u schadevergoeding kunt vorderen van de persoon met wie uw echtgenoot de rela
 
 De wet koppelt het gezag (velayet) niet aan de echtscheidingsgrond of aan schuld. De rechter hoort zo mogelijk beide ouders en regelt de ouderlijke rechten en de omgang met het kind (artikel 182 lid 1 TMK). Bij de omgangsregeling staat het belang van het kind voorop, met name wat gezondheid, opvoeding en morele ontwikkeling betreft (artikel 182 lid 3 TMK).
 
-Overspel staat in de wet niet als reden voor verlies van het gezag. Naar het oordeel van de auteur gaat het erom of de gebeurtenissen concreet invloed hebben op de verzorging en ontwikkeling van het kind; dat onderzoekt de rechter in elke zaak afzonderlijk. De criteria leest u in [gezag over kinderen na scheiding in Turkije](/nl/publicaties/gezag-kinderen-scheiding-turkije).
+Overspel staat in de wet niet als reden voor verlies van het gezag. Naar mijn oordeel gaat het erom of de gebeurtenissen concreet invloed hebben op de verzorging en ontwikkeling van het kind; dat onderzoekt de rechter in elke zaak afzonderlijk. De criteria leest u in [gezag over kinderen na scheiding in Turkije](/nl/publicaties/gezag-kinderen-scheiding-turkije).
 
 ## Woont u in Nederland: bevoegde rechter en toepasselijk recht
 

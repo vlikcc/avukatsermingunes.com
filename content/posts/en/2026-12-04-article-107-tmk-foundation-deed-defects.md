@@ -57,9 +57,9 @@ The supervisory authority is the General Directorate of Foundations. Article 3 o
 
 Paragraph 3 applies only to foundations set up by disposition upon death. The testator can no longer correct the deed. The law's answer: if the assets and rights are not enough for the purpose, the judge, after hearing the supervisory authority, dedicates them to a foundation with a similar purpose. If the will provides otherwise, this rule does not apply.
 
-The law does not define "sufficient". Under Article 5(2) of Law No. 5737, the Foundations Council (Vakıflar Meclisi) sets each year the minimum assets to be dedicated, according to purpose, when new foundations are created. Whether that minimum alone is the yardstick under Article 107(3) TMK is not expressly settled by the law, and no binding court decision on the point could be reviewed for this article. The author's assessment: the minimum is a floor, and the court also assesses sufficiency against the foundation's purpose. Which approach a court will take in a given case is uncertain.
+The law does not define "sufficient". Under Article 5(2) of Law No. 5737, the Foundations Council (Vakıflar Meclisi) sets each year the minimum assets to be dedicated, according to purpose, when new foundations are created. Whether that minimum alone is the yardstick under Article 107(3) TMK is not expressly settled by the law, and no binding court decision on the point could be reviewed for this article. In my assessment, the minimum is a floor, and the court also assesses sufficiency against the foundation's purpose. Which approach a court will take in a given case is uncertain.
 
-If the founder declared a contrary intention, the property does not go to a foundation with a similar purpose. Article 107 TMK does not say what happens instead. That the solution set out in the will applies (for example, that the property passes to a named person or institution) is the author's assessment.
+If the founder declared a contrary intention, the property does not go to a foundation with a similar purpose. Article 107 TMK does not say what happens instead. In my view, the solution set out in the will applies (for example, that the property passes to a named person or institution).
 
 ## Practical points for people living abroad
 

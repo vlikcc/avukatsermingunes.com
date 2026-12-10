@@ -51,15 +51,15 @@ Dit punt is omstreden. De wet zegt niet uitdrukkelijk of de termijn van een maan
 
 De 8e Civiele Kamer paste bij de registratie van een nieuwe stichting een maand toe op het cassatieberoep tegen het arrest van het regionale hof. Bij de registratie van een statutenwijziging bevestigde zij echter bij meerderheid dat een hoger beroep dat na twee weken was ingesteld, te laat was (vindplaatsen hieronder).
 
-Beoordeling van de auteur: wie op de termijn van een maand vertrouwt en twee weken laat verstrijken, loopt het risico het rechtsmiddel te verliezen. Kijk naar de termijn die in de uitspraak staat en dien hoger beroep en cassatie zo mogelijk binnen twee weken in.
+Mijn inschatting: wie op de termijn van een maand vertrouwt en twee weken laat verstrijken, loopt het risico het rechtsmiddel te verliezen. Kijk naar de termijn die in de uitspraak staat en dien hoger beroep en cassatie zo mogelijk binnen twee weken in.
 
 Naar de tekst komt het rechtsmiddel alleen toe aan de aanvrager en het Directoraat-Generaal. Erfgenamen en schuldeisers van de oprichter worden daar niet genoemd; voor hen staan de vernietigingsvordering en artikel 108 TMK open.
 
 ### Vernietigingsvordering: wie, op welke grond, tot wanneer
 
-Het Directoraat-Generaal of „belanghebbenden” (ilgililer) kunnen de vordering instellen. De wet omschrijft het begrip niet. Dat personen van wie de rechtspositie rechtstreeks door de oprichting wordt geraakt, vooral de erfgenamen van de oprichter, daaronder vallen, is een beoordeling van de auteur.
+Het Directoraat-Generaal of „belanghebbenden” (ilgililer) kunnen de vordering instellen. De wet omschrijft het begrip niet. Ik denk dat personen van wie de rechtspositie rechtstreeks door de oprichting wordt geraakt, vooral de erfgenamen van de oprichter, daaronder vallen.
 
-De grond is een omstandigheid die aan de oprichting in de weg staat. Naast de gronden uit de toelichting (handelingsonbekwaamheid, wilsgebreken zoals dwaling, bedrog of bedreiging) stelt de wet zelf eisen: de verboden doelen van artikel 101 TMK, de vorm van artikel 102 TMK (een officiële akte of een uiterste wilsbeschikking) en, bij oprichting door een vertegenwoordiger, een notarieel opgemaakte volmacht die het doel en de in te brengen vermogensbestanddelen en rechten noemt. Dat deze eisen ook in een vernietigingsprocedure als beletsel gelden, is een beoordeling van de auteur; het Hof van Cassatie behandelde zulke gebreken in de uitspraken hieronder in de registratiefase.
+De grond is een omstandigheid die aan de oprichting in de weg staat. Naast de gronden uit de toelichting (handelingsonbekwaamheid, wilsgebreken zoals dwaling, bedrog of bedreiging) stelt de wet zelf eisen: de verboden doelen van artikel 101 TMK, de vorm van artikel 102 TMK (een officiële akte of een uiterste wilsbeschikking) en, bij oprichting door een vertegenwoordiger, een notarieel opgemaakte volmacht die het doel en de in te brengen vermogensbestanddelen en rechten noemt. Dat deze eisen ook in een vernietigingsprocedure als beletsel gelden, is mijn beoordeling; het Hof van Cassatie behandelde zulke gebreken in de uitspraken hieronder in de registratiefase.
 
 Artikel 103 TMK noemt geen termijn voor de vernietigingsvordering, en de Stichtingenwet nr. 5737 en het Stichtingenbesluit evenmin. Voor vorderingen van erfgenamen via artikel 108 TMK gelden eigen termijnen (hieronder).
 

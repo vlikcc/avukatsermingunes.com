@@ -30,7 +30,7 @@ Of alle erfgenamen moeten meedoen, hangt af van de manier van inschrijven. Volge
 - **Inschrijving als gezamenlijke eigendom** kan op verzoek van één erfgenaam.
 - **Inschrijving als mede-eigendom in aandelen (paylı mülkiyet),** met het aandeel van elke erfgenaam, vereist dat alle erfgenamen zelf of via een gevolmachtigde meedoen.
 
-Dit is een bestuurspraktijk. De onderliggende regels van het Turkse Directoraat-Generaal voor Kadaster zijn voor dit artikel niet onderzocht. Dat deze praktijk past bij art. 17 lid 1 Reglement en art. 640 lid 4 TMK (iedere erfgenaam kan bescherming van de rechten van de nalatenschap vragen) is een beoordeling van de auteur.
+Dit is een bestuurspraktijk. De onderliggende regels van het Turkse Directoraat-Generaal voor Kadaster zijn voor dit artikel niet onderzocht. Ik denk dat deze praktijk past bij art. 17 lid 1 Reglement en art. 640 lid 4 TMK (iedere erfgenaam kan bescherming van de rechten van de nalatenschap vragen).
 
 Om gezamenlijke eigendom om te zetten in mede-eigendom in aandelen kunnen de erfgenamen een schriftelijke verdelingsovereenkomst sluiten (art. 676 lid 2 en 3 TMK). Voor de inschrijving verlangt het kadaster een notariële overeenkomst met machtiging tot inschrijving, of een aanvraag van alle erfgenamen (art. 20 lid 1 onder c Reglement). Een erfgenaam kan de omzetting ook aan het vredegerecht (sulh mahkemesi) vragen (art. 644 TMK).
 
@@ -44,13 +44,13 @@ Voor erfgenamen die noch de Turkse nationaliteit noch een Blauwe Kaart (Mavi Kar
 
 In de actuele tekst van tarief (4) bij de Wet op de heffingen nr. 492 (Harçlar Kanunu) in UYAP Mevzuat staat geen aparte heffing voor de inschrijving van erfgenamen. Tariefpost I/3-b sluit de overgang door erfopvolging uitdrukkelijk uit (“intikalinde alınmamak kaydıyla”) van de heffing bij herroeping van een schenking en uitvoering van een legaat. Ook het informatieblad uit Berlijn noemt voor de overschrijving alleen de dienstvergoeding van het kadaster (döner sermaye hizmet bedeli).
 
-Dat bij de overschrijving geen tapu-heffing verschuldigd is, is een lezing van de auteur; vraag het vooraf na bij het kadasterkantoor. Daar hoort u ook hoe hoog de jaarlijks vastgestelde dienstvergoeding is. Een latere verdeling of verkoop is wel apart belast (tarief I/3-a en I/20-a).
+Ik lees de regels zo dat bij de overschrijving geen tapu-heffing verschuldigd is; vraag het vooraf na bij het kadasterkantoor. Daar hoort u ook hoe hoog de jaarlijks vastgestelde dienstvergoeding is. Een latere verdeling of verkoop is wel apart belast (tarief I/3-a en I/20-a).
 
 ## Overschrijven vanuit Nederland: de volmacht
 
 Volmachten voor kadasterhandelingen worden door de notaris in volledige vorm opgemaakt (düzenleme şeklinde); alleen een handtekening laten legaliseren is niet genoeg (art. 89 van de Notariswet nr. 1512, Noterlik Kanunu). In het buitenland doen de Turkse consulaten dit notariswerk (art. 191 en 193). Het kadasterkantoor vraagt een volmacht die volgens de Notariswet is opgemaakt, die bevoegdheid geeft voor de aangevraagde handeling en die door de volmachtgever is ondertekend (art. 18 lid 4 Reglement).
 
-Laat provincie, district, blok en perceel van het huis in de volmacht opnemen, met de bevoegdheid tot overschrijving en, als u dat wilt, tot omzetting in mede-eigendom in aandelen. Moet de gevolmachtigde ook de belastingaangifte doen, dan kan dat volgens de auteur het best uitdrukkelijk in de volmacht staan.
+Laat provincie, district, blok en perceel van het huis in de volmacht opnemen, met de bevoegdheid tot overschrijving en, als u dat wilt, tot omzetting in mede-eigendom in aandelen. Moet de gevolmachtigde ook de belastingaangifte doen, dan kan dat volgens mij het best uitdrukkelijk in de volmacht staan.
 
 Het informatieblad uit Berlijn noemt de overschrijving ook onder de handelingen van het kadasterkantoor daar. Hoe u zich tot dat kantoor wendt, staat in [huis in Turkije verkopen](/nl/publicaties/huis-in-turkije-verkopen-volmacht). Het blad is niet gedateerd; vraag vóór uw aanvraag bij het kantoor naar de actuele werkwijze.
 
@@ -66,7 +66,7 @@ De termijnen lopen vanaf de dag na het overlijden (art. 9 onder 1):
 - Overlijden in het buitenland, erfgenaam in hetzelfde land als de overledene (bijvoorbeeld allebei in Nederland): **vier maanden**.
 - Overlijden in het buitenland, erfgenaam in een ander buitenland (bijvoorbeeld overlijden in Duitsland, erfgenaam in Nederland): **acht maanden**.
 
-Wonen in het buitenland geeft dus niet vanzelf meer tijd: is uw moeder in Nederland overleden en woont u zelf ook hier, dan heeft u vier maanden. Wonen de erfgenamen in verschillende landen, dan volgt uit de tekst van de wet voor elke erfgenaam een eigen termijn; dat is een beoordeling van de auteur.
+Wonen in het buitenland geeft dus niet vanzelf meer tijd: is uw moeder in Nederland overleden en woont u zelf ook hier, dan heeft u vier maanden. Wonen de erfgenamen in verschillende landen, dan lees ik de tekst van de wet zo dat elke erfgenaam een eigen termijn heeft.
 
 Belastingplichtigen in het buitenland dienen hun aangifte in bij een Turks consulaat (art. 8 lid 2). De aangifte kan per erfgenaam apart of gezamenlijk worden gedaan (art. 8 lid 3). De aanslag wordt opgelegd door het belastingkantoor van de woonplaats van de overledene; woonde die in het buitenland, dan van de laatste woonplaats in Turkije (art. 6).
 

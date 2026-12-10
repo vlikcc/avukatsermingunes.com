@@ -15,7 +15,7 @@ Türkiye’de mirasın reddi, mirasçının üç ay içinde sulh mahkemesine sö
 
 TMK m. 605/1’e göre yasal ve atanmış mirasçılar mirası reddedebilir. Mirası reddeden kişi mirasbırakanın malvarlığı üzerinde hak sahibi olmaz; kural olarak onun borçlarından da sorumlu tutulmaz.
 
-TMK m. 605/2 ayrıca bir karine öngörür: Mirasbırakanın ölümü tarihinde ödemeden aczi açıkça belli veya resmen tespit edilmişse, miras reddedilmiş sayılır. Bu karinenin somut olayda nasıl ileri sürüleceği ve nasıl ispat edileceği olayın özelliklerine bağlıdır. Borçların terekeyi aştığı her durumda bu sonucun kendiliğinden doğacağını varsaymamak gerekir. Şüphe varsa süresi içinde açık bir ret beyanında bulunmak daha güvenli yoldur (yazarın değerlendirmesi).
+TMK m. 605/2 ayrıca bir karine öngörür: Mirasbırakanın ölümü tarihinde ödemeden aczi açıkça belli veya resmen tespit edilmişse, miras reddedilmiş sayılır. Bu karinenin somut olayda nasıl ileri sürüleceği ve nasıl ispat edileceği olayın özelliklerine bağlıdır. Borçların terekeyi aştığı her durumda bu sonucun kendiliğinden doğacağını varsaymamak gerekir. Şüphe varsa süresi içinde açık bir ret beyanında bulunmanın daha güvenli olduğunu düşünüyorum.
 
 ## Mirasın reddi süresi: üç ay
 
@@ -66,7 +66,7 @@ Terekenin borca batık olup olmadığı bilinmiyorsa, mirası reddetmeye hakkı 
 
 ## Almanya veya Hollanda’dan mirasın reddi
 
-Türkiye’ye gitmeden ret beyanını bir vekil aracılığıyla yapmayı düşünebilirsiniz. TMK m. 609 ve 6100 sayılı HMK m. 74, mirasın reddi için vekâletnamede özel bir yetki bulunmasını ayrıca saymaz. Yine de ret, kişinin mirasçılık durumunu doğrudan etkilediği için vekâletnamede “mirasın reddi” yetkisinin açıkça yazılması daha doğru olur (yazarın değerlendirmesi). Vekâletnamenin konsoloslukta veya Alman noterinde düzenlenmesi için [Almanya’dan Türkiye’deki işlemler için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname) yazımıza bakabilirsiniz.
+Türkiye’ye gitmeden ret beyanını bir vekil aracılığıyla yapmayı düşünebilirsiniz. TMK m. 609 ve 6100 sayılı HMK m. 74, mirasın reddi için vekâletnamede özel bir yetki bulunmasını ayrıca saymaz. Yine de ret, kişinin mirasçılık durumunu doğrudan etkilediği için vekâletnamede “mirasın reddi” yetkisinin açıkça yazılmasını daha doğru buluyorum. Vekâletnamenin konsoloslukta veya Alman noterinde düzenlenmesi için [Almanya’dan Türkiye’deki işlemler için vekâletname](/yayinlar/almanyadan-turkiye-icin-vekaletname) yazımıza bakabilirsiniz.
 
 **Yaşanılan ülkede ayrıca ret gerekebilir.** Türkiye’deki ret beyanı, Almanya veya Hollanda’daki miras işlemlerinin yerine geçmez. Örneğin Alman Medeni Kanunu (BGB) § 1944’e göre mirasın reddi (Erbausschlagung) kural olarak altı hafta içinde yapılmalıdır; mirasbırakanın son yerleşim yeri yalnızca yurt dışındaysa veya mirasçı sürenin başladığı anda yurt dışında bulunuyorsa süre altı aydır. BGB § 1945’e göre beyan Nachlassgericht’e yapılır. Hollanda hukukunun da kendi kuralları vardır. Bunlar yalnızca genel çerçevedir; Alman veya Hollanda hukukuna ilişkin somut sorularınız için o ülkede yetkili bir avukata, notere veya mahkemeye başvurmanız gerekir.
 
@@ -88,7 +88,7 @@ Süresinde reddetmeyen mirasçı mirası kazanmış olur (TMK m. 610/1). Önemli
 
 ### Almanya’da mirası reddetmek Türkiye’deki mirası da kapsar mı?
 
-Bu soru Türk ve Alman hukukunun birlikte değerlendirilmesini gerektirir ve kanunda açıkça düzenlenmemiştir. Türkiye’deki taşınmazlara Türk hukuku uygulandığından (MÖHUK m. 20/1), Türkiye’deki ret kurallarına ayrıca uymak güvenli yoldur (yazarın değerlendirmesi).
+Bu soru Türk ve Alman hukukunun birlikte değerlendirilmesini gerektirir ve kanunda açıkça düzenlenmemiştir. Türkiye’deki taşınmazlara Türk hukuku uygulandığından (MÖHUK m. 20/1), Türkiye’deki ret kurallarına ayrıca uymanın güvenli yol olduğu kanaatindeyim.
 
 ## Kaynaklar
 

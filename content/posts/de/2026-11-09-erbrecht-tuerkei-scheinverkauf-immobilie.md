@@ -32,7 +32,7 @@ Nach dem Yargıtay können alle Erben, deren Erbrecht verletzt wurde, einzeln kl
 
 Das Klagerecht entsteht mit dem Tod des Erblassers. Der Erbe klagt nicht als Rechtsnachfolger des Erblassers, sondern aus seinem eigenen, verletzten Erbrecht. Eine Klage zu Lebzeiten des Erblassers wird mangels Klagebefugnis als unzulässig abgewiesen (1. Zivilkammer, E. 2022/6485, K. 2023/54, Urteil vom 10.01.2023).
 
-Zur Frist hat die 1. Zivilkammer festgehalten: Für Klagen auf Grundbuchberichtigung wegen muris muvazaası gibt es keine Ausschlussfrist und keine Verjährung; das Scheingeschäft entfaltet keine Wirkung und wird durch Zeitablauf nicht wirksam (E. 2010/2775, K. 2010/5274, Urteil vom 05.05.2010). Als Einschätzung der Verfasserin: Dass keine Frist läuft, heißt nicht, dass Abwarten folgenlos bleibt. Zeugen und Unterlagen gehen mit der Zeit verloren.
+Zur Frist hat die 1. Zivilkammer festgehalten: Für Klagen auf Grundbuchberichtigung wegen muris muvazaası gibt es keine Ausschlussfrist und keine Verjährung; das Scheingeschäft entfaltet keine Wirkung und wird durch Zeitablauf nicht wirksam (E. 2010/2775, K. 2010/5274, Urteil vom 05.05.2010). Meine Einschätzung dazu: Dass keine Frist läuft, heißt nicht, dass Abwarten folgenlos bleibt. Zeugen und Unterlagen gehen mit der Zeit verloren.
 
 Die oft zu lesende Angabe „10 Jahre“ stammt aus zwei anderen Regeln:
 
@@ -65,7 +65,7 @@ Nach den überprüften Entscheidungen wird die Klage in diesen Fällen abgewiese
 
 Sachlich zuständig ist das Zivilgericht erster Instanz (asliye hukuk mahkemesi, Art. 2 Abs. 1 der Zivilprozessordnung HMK). Für Klagen über dingliche Rechte an Grundstücken ist das Gericht am Ort des Grundstücks ausschließlich zuständig (Art. 12 Abs. 1 HMK).
 
-Auch wenn der Erblasser in Deutschland oder den Niederlanden gestorben ist, gilt für Immobilien in der Türkei türkisches Recht (Art. 20 Abs. 1 des Gesetzes über das internationale Privat- und Zivilverfahrensrecht, MÖHUK); dingliche Rechte unterliegen dem Recht des Lageorts (Art. 21 Abs. 1 MÖHUK). Die internationale Zuständigkeit türkischer Gerichte richtet sich nach den innerstaatlichen Regeln zur örtlichen Zuständigkeit (Art. 40 MÖHUK). Für erbrechtliche Klagen verweist Art. 43 MÖHUK auf den letzten Wohnsitz des Verstorbenen in der Türkei, hilfsweise auf den Ort der Nachlassgegenstände. Dass wegen des Antrags auf Grundbuchberichtigung die ausschließliche Zuständigkeit nach Art. 12 HMK maßgeblich ist, ist eine Einschätzung der Verfasserin.
+Auch wenn der Erblasser in Deutschland oder den Niederlanden gestorben ist, gilt für Immobilien in der Türkei türkisches Recht (Art. 20 Abs. 1 des Gesetzes über das internationale Privat- und Zivilverfahrensrecht, MÖHUK); dingliche Rechte unterliegen dem Recht des Lageorts (Art. 21 Abs. 1 MÖHUK). Die internationale Zuständigkeit türkischer Gerichte richtet sich nach den innerstaatlichen Regeln zur örtlichen Zuständigkeit (Art. 40 MÖHUK). Für erbrechtliche Klagen verweist Art. 43 MÖHUK auf den letzten Wohnsitz des Verstorbenen in der Türkei, hilfsweise auf den Ort der Nachlassgegenstände. Meines Erachtens ist wegen des Antrags auf Grundbuchberichtigung die ausschließliche Zuständigkeit nach Art. 12 HMK maßgeblich.
 
 Art. 18/B des Gesetzes über die Mediation in Zivilstreitigkeiten (HUAK) nennt die Streitigkeiten, in denen vor der Klage eine Mediation Pflicht ist: Miete, Teilung und Aufhebung von Miteigentum, Wohnungseigentum und Nachbarrecht. Die Klage wegen muris muvazaası ist dort (Stand November 2026) nicht aufgeführt.
 

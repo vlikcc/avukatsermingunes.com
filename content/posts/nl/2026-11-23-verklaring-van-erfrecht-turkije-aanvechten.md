@@ -39,7 +39,7 @@ De notaris stelt de erfgenamen vast aan de hand van het Turkse bevolkingsregiste
 - Een buitenlandse echtscheiding is in Turkije niet erkend en niet ingeschreven. De ex-echtgenoot staat dan nog als echtgenoot in het register en kan als erfgenaam in de verklaring komen.
 - Een kind met alleen de Duitse of Nederlandse nationaliteit staat mogelijk helemaal niet in het Turkse register. Het TMK stelt bij de wettelijke erfgenamen (artikel 495 e.v.) geen nationaliteitseis; ook zo'n kind is erfgenaam.
 
-Wie in de verklaring ontbreekt, verliest daardoor zijn erfrecht niet. De weg om de verklaring te corrigeren is een vordering tot vernietiging (iptal davası). Naar het oordeel van de auteur maakt het het bewijs eenvoudiger als de ontbrekende inschrijvingen vóór of tijdens de procedure worden aangevuld. Over het inschrijven van een kind: [kind registreren bij het Turkse consulaat](/nl/publicaties/kind-registreren-turks-consulaat-turkse-nationaliteit).
+Wie in de verklaring ontbreekt, verliest daardoor zijn erfrecht niet. De weg om de verklaring te corrigeren is een vordering tot vernietiging (iptal davası). Naar mijn oordeel maakt het het bewijs eenvoudiger als de ontbrekende inschrijvingen vóór of tijdens de procedure worden aangevuld. Over het inschrijven van een kind: [kind registreren bij het Turkse consulaat](/nl/publicaties/kind-registreren-turks-consulaat-turkse-nationaliteit).
 
 Is alleen de naam van een erfgenaam verkeerd gespeld, kijk dan eerst of het register zelf klopt. Of een louter schrijffout via de vernietigingsvordering of op een andere manier wordt hersteld, hangt af van de concrete verklaring; dit artikel gaat over gevallen waarin een erfgenaam helemaal ontbreekt of een aandeel onjuist is.
 
@@ -47,7 +47,7 @@ Is alleen de naam van een erfgenaam verkeerd gespeld, kijk dan eerst of het regi
 
 Artikel 598 lid 3 TMK zegt niet wie mag procederen. De algemene regel geldt: de eiser moet een rechtens te respecteren belang bij de vordering hebben (artikel 114 lid 1 onder h HMK). Dat belang heeft de vergeten erfgenaam, de erfgenaam met een te klein aandeel en de erfgenamen naast wie iemand staat die geen erfgenaam is.
 
-Wie gedaagd moet worden, regelt de wet niet afzonderlijk. Naar het oordeel van de auteur moeten alle erfgenamen bij de procedure betrokken zijn van wie de positie door een nieuwe verklaring verandert. Samen met de vernietiging kan om een nieuwe verklaring worden gevraagd; artikel 11 lid 3 HMK noemt beide verzoeken samen.
+Wie gedaagd moet worden, regelt de wet niet afzonderlijk. Volgens mij moeten alle erfgenamen bij de procedure betrokken zijn van wie de positie door een nieuwe verklaring verandert. Samen met de vernietiging kan om een nieuwe verklaring worden gevraagd; artikel 11 lid 3 HMK noemt beide verzoeken samen.
 
 ## Welke rechter is bevoegd?
 
@@ -57,7 +57,7 @@ Artikel 11 lid 3 HMK luidt (niet-officiële vertaling): "Bij vorderingen tot ver
 
 > Mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda, mirasçıların her birinin oturduğu yer mahkemesi de yetkilidir.
 
-Het woord "ook" (de) laat zien dat naast de rechter van de laatste woonplaats van de overledene (artikel 11 lid 1 HMK) ook de rechters van de woonplaatsen van de erfgenamen kunnen worden gekozen. Omdat de vernietigingsvordering niet uitdrukkelijk in de lijst van lid 1 staat, is dit een lezing van de auteur.
+Het woord "ook" (de) laat zien dat naast de rechter van de laatste woonplaats van de overledene (artikel 11 lid 1 HMK) ook de rechters van de woonplaatsen van de erfgenamen kunnen worden gekozen. Omdat de vernietigingsvordering niet uitdrukkelijk in de lijst van lid 1 staat, is dit mijn eigen lezing.
 
 Woonde de overledene laatst in Nederland of Duitsland en woont geen van de erfgenamen in Turkije, dan wijst het Turkse interne recht geen Turkse rechter aan. Volgens artikel 43 MÖHUK is dan de rechter bevoegd van de plaats waar zich goederen van de nalatenschap in Turkije bevinden. Meer hierover: [artikel 43 MÖHUK](/nl/publicaties/wetgeving/artikel-43-mohuk-erfenis-turkije-rechtbank).
 
@@ -107,7 +107,7 @@ Hoe lang de procedure duurt, legt de wet niet vast; dat hangt onder meer af van 
 
 Een Turkse rechter kan een Duitse Erbschein niet vernietigen; de intrekking daarvan valt onder Duits recht. Daarvoor kunt u terecht bij een in Duitsland bevoegde advocaat.
 
-Voor Turkije onderwerpt artikel 58 lid 2 MÖHUK ook beslissingen van vrijwillige rechtspraak (ihtilafsız kaza) aan de voorwaarden voor erkenning (tanıma); lid 3 eist dezelfde procedure als op basis van een buitenlandse beslissing in Turkije een bestuurshandeling moet worden verricht. Voor buitenlanders bepaalt artikel 37 van de Turkse Kadasterwet (Tapu Kanunu) dat door buitenlandse instanties afgegeven verklaringen van erfrecht door Turkse rechters moeten worden bekrachtigd. Of een Erbschein als "rechterlijke beslissing" in de zin van de MÖHUK geldt, is niet uitdrukkelijk geregeld en omstreden. Naar het oordeel van de auteur is een Turkse verklaring van erfrecht voor handelingen in Turkije de voorspelbaardere weg. Over erkenning: [artikel 58 MÖHUK](/nl/publicaties/wetgeving/artikel-58-mohuk-erkenning-buitenlands-vonnis-turkije). Algemene informatie vindt u bij [erfrecht](/nl/rechtsgebieden/erfrecht).
+Voor Turkije onderwerpt artikel 58 lid 2 MÖHUK ook beslissingen van vrijwillige rechtspraak (ihtilafsız kaza) aan de voorwaarden voor erkenning (tanıma); lid 3 eist dezelfde procedure als op basis van een buitenlandse beslissing in Turkije een bestuurshandeling moet worden verricht. Voor buitenlanders bepaalt artikel 37 van de Turkse Kadasterwet (Tapu Kanunu) dat door buitenlandse instanties afgegeven verklaringen van erfrecht door Turkse rechters moeten worden bekrachtigd. Of een Erbschein als "rechterlijke beslissing" in de zin van de MÖHUK geldt, is niet uitdrukkelijk geregeld en omstreden. Naar mijn oordeel is een Turkse verklaring van erfrecht voor handelingen in Turkije de voorspelbaardere weg. Over erkenning: [artikel 58 MÖHUK](/nl/publicaties/wetgeving/artikel-58-mohuk-erkenning-buitenlands-vonnis-turkije). Algemene informatie vindt u bij [erfrecht](/nl/rechtsgebieden/erfrecht).
 
 ## Veelgestelde vragen
 
@@ -125,7 +125,7 @@ Met een bezwaar bij de vrederechter (artikel 71/C Notariswet). De wet noemt geen
 
 ### Is een Duitse Erbschein geldig in Turkije?
 
-Niet zonder meer. Of en hoe hij wordt erkend, is omstreden (artikel 58 MÖHUK, artikel 37 Tapu Kanunu). Naar het oordeel van de auteur is een Turkse verklaring voor handelingen in Turkije voorspelbaarder.
+Niet zonder meer. Of en hoe hij wordt erkend, is omstreden (artikel 58 MÖHUK, artikel 37 Tapu Kanunu). Ik denk dat een Turkse verklaring voor handelingen in Turkije voorspelbaarder is.
 
 ## Bronnen
 

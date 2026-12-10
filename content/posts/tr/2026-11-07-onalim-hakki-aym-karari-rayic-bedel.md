@@ -77,7 +77,7 @@ Bu konu tartışmalıdır. Kanunda iptal sonrası dönem için açık bir hükü
 
 **Satış yapılmadan önce.** Paydaşlar anlaşamıyorsa ortaklığın giderilmesi davası ayrı bir yoldur; önce arabuluculuğa başvurmak zorunludur. Ayrıntıları [ortaklığın giderilmesi davası](/yayinlar/ortakligin-giderilmesi-davasi-yurt-disindan) yazısında anlattım. Taşınmazla ilgili diğer konular için [gayrimenkul hukuku](/calisma-alanlari/gayrimenkul-hukuku) ve [Türkiye–Almanya](/turkiye-almanya) sayfalarına bakabilirsiniz.
 
-Taşınmazlar üzerindeki mülkiyet hakkı ve diğer aynî haklar, işlem anında malın bulunduğu ülke hukukuna tabidir (MÖHUK m. 21/1); Türkiye’deki bir taşınmazda bu Türk hukukudur. Yasal önalım hakkının da bu kurala göre Türk hukukuna tabi olduğu, önalımın TMK’da mülkiyetin kısıtlamaları arasında düzenlenmesinden çıkan bir yorumdur ve yazarın değerlendirmesidir. Almanya veya Hollanda’daki bir taşınmazda geçerli kurallar (ör. Almanya’daki Vorkaufsrecht) için o ülkede yetkili bir avukata başvurmalısınız.
+Taşınmazlar üzerindeki mülkiyet hakkı ve diğer aynî haklar, işlem anında malın bulunduğu ülke hukukuna tabidir (MÖHUK m. 21/1); Türkiye’deki bir taşınmazda bu Türk hukukudur. Yasal önalım hakkının da bu kurala göre Türk hukukuna tabi olduğu, önalımın TMK’da mülkiyetin kısıtlamaları arasında düzenlenmesinden benim çıkardığım bir yorumdur. Almanya veya Hollanda’daki bir taşınmazda geçerli kurallar (ör. Almanya’daki Vorkaufsrecht) için o ülkede yetkili bir avukata başvurmalısınız.
 
 ## Sık sorulan sorular
 

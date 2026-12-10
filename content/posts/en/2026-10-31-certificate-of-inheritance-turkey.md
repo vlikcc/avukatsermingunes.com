@@ -53,7 +53,7 @@ Issuing a certificate of inheritance is a non-contentious matter (Article 382(2)
 
 **Which court.** Under Article 384 HMK, unless the law provides otherwise, the court where the applicant or one of the persons concerned lives is competent. If one of the heirs lives in Turkey, the application can be made there.
 
-If all heirs live abroad, the law does not expressly say which court is competent. Article 43 MÖHUK assigns inheritance lawsuits to the court of the deceased's last domicile in Turkey or, failing that, the court where estate assets are located. Whether this also applies to an application for a certificate, which is not a lawsuit, is disputed. This is the author's assessment; how a court will decide on its competence in a specific case cannot be predicted with certainty.
+If all heirs live abroad, the law does not expressly say which court is competent. Article 43 MÖHUK assigns inheritance lawsuits to the court of the deceased's last domicile in Turkey or, failing that, the court where estate assets are located. Whether this also applies to an application for a certificate, which is not a lawsuit, is disputed. This is my own assessment; how a court will decide on its competence in a specific case cannot be predicted with certainty.
 
 **Applying through a representative.** You do not have to travel to Turkey; you can give a power of attorney to a lawyer there.
 
@@ -61,7 +61,7 @@ If all heirs live abroad, the law does not expressly say which court is competen
 
 ## Can a German Erbschein be used in Turkey?
 
-In Germany the certificate of inheritance (Erbschein) is issued by the probate court (Nachlassgericht) (§ 2353 BGB). Whether it can be used directly in Turkey, for example at the land registry, or must first be recognised, is not settled in this article. Articles 50 et seq. MÖHUK govern the enforcement and recognition of foreign court judgments; whether a certificate issued in non-contentious proceedings falls under them is disputed and not expressly regulated by law. In the author's assessment, a Turkish certificate is the more predictable route for transactions in Turkey. Which documents you need in Germany or the Netherlands is a matter for the law of that country; please consult a lawyer or authority qualified there.
+In Germany the certificate of inheritance (Erbschein) is issued by the probate court (Nachlassgericht) (§ 2353 BGB). Whether it can be used directly in Turkey, for example at the land registry, or must first be recognised, is not settled in this article. Articles 50 et seq. MÖHUK govern the enforcement and recognition of foreign court judgments; whether a certificate issued in non-contentious proceedings falls under them is disputed and not expressly regulated by law. In my assessment, a Turkish certificate is the more predictable route for transactions in Turkey. Which documents you need in Germany or the Netherlands is a matter for the law of that country; please consult a lawyer or authority qualified there.
 
 If you are considering renouncing the inheritance: the period is three months and, for statutory heirs, in principle starts when they learn of the death (Article 606 TMK). See [Renouncing an inheritance in Turkey](/en/publications/renouncing-inheritance-in-turkey) and, for general information, the [inheritance law](/en/practice-areas/inheritance-law) page.
 

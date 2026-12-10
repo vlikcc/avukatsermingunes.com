@@ -69,7 +69,7 @@ Häufig weicht eine Angabe in einer deutschen Urkunde vom türkischen Eintrag ab
 
 Art. 36 Abs. 1 a des Gesetzes Nr. 5490 verweist auf das Gericht am Wohnsitz. Welches türkische Gericht örtlich zuständig ist, wenn der Wohnsitz nur in Deutschland liegt, sagt das Gesetz nicht ausdrücklich. Eine überprüfte Gerichtsentscheidung dazu führe ich nicht an; das sollte vor Klageerhebung im Einzelfall geklärt werden. Zum Geburtsdatum siehe [Geburtsdatum in der Türkei ändern](/de/publikationen/tuerkei-geburtsdatum-aendern-klage).
 
-Sie können die Klage durch einen Anwalt in der Türkei erheben lassen. Ein Bevollmächtigter darf Klagen über höchstpersönliche Rechte nur erheben, wenn die Vollmacht das ausdrücklich nennt (HMK Art. 74). Einschätzung der Autorin: Da streitig sein kann, ob die Registerberichtigung darunter fällt, sollte die Vollmacht diese Klage ausdrücklich erwähnen. Zur Vollmacht: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
+Sie können die Klage durch einen Anwalt in der Türkei erheben lassen. Ein Bevollmächtigter darf Klagen über höchstpersönliche Rechte nur erheben, wenn die Vollmacht das ausdrücklich nennt (HMK Art. 74). Da streitig sein kann, ob die Registerberichtigung darunter fällt, empfehle ich, diese Klage in der Vollmacht ausdrücklich zu erwähnen. Zur Vollmacht: [Vollmacht für die Türkei](/de/publikationen/vollmacht-fuer-die-tuerkei).
 
 ## Häufige Fragen
 
