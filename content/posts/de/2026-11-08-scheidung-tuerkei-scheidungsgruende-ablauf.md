@@ -21,7 +21,7 @@ Das TMK unterscheidet zwei Arten. Bei den besonderen Gründen beschreibt das Ges
 
 Begeht ein Ehegatte Ehebruch (zina), kann der andere auf Scheidung klagen (Art. 161 TMK). Ein eigener Grund ist es, wenn ein Ehegatte dem anderen nach dem Leben trachtet, ihn sehr schlecht behandelt oder sich ihm gegenüber schwer ehrverletzend verhält (Art. 162 TMK).
 
-Für beide Gründe gelten feste Fristen. Das Klagerecht erlischt **sechs Monate** nach Kenntnis vom Scheidungsgrund und in jedem Fall **fünf Jahre** nach dem Ereignis. Wer verziehen hat, kann nicht mehr klagen (Art. 161 Abs. 2–3, Art. 162 Abs. 2–3 TMK). Ob dieselben Vorfälle nach Fristablauf noch in einer Klage wegen Zerrüttung (Art. 166 Abs. 1 TMK) vorgebracht werden können, regelt das Gesetz nicht ausdrücklich. Dass dies möglich ist, ist eine Einschätzung der Verfasserin; eine überprüfte Entscheidung des Kassationshofs (Yargıtay) wird hierzu nicht angeführt.
+Für beide Gründe gelten feste Fristen. Das Klagerecht erlischt **sechs Monate** nach Kenntnis vom Scheidungsgrund und in jedem Fall **fünf Jahre** nach dem Ereignis. Wer verziehen hat, kann nicht mehr klagen (Art. 161 Abs. 2–3, Art. 162 Abs. 2–3 TMK). Ob dieselben Vorfälle nach Fristablauf noch in einer Klage wegen Zerrüttung (Art. 166 Abs. 1 TMK) vorgebracht werden können, regelt das Gesetz nicht ausdrücklich. Ich halte das für möglich, kann mich dafür aber nicht auf eine überprüfte Entscheidung des Kassationshofs (Yargıtay) stützen.
 
 ### Straftat, ehrloser Lebenswandel, Geisteskrankheit
 

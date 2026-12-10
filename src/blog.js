@@ -64,6 +64,16 @@ const LIVE_REFRESH = {
     pairs: ['2026-11-02-ortakligin-giderilmesi'],
     bodies: { tr: '50c9df53ebab1a8c', de: 'e0015d20500910c3', en: 'a2e254be277d1e57', nl: '822a1388288af2ff' },
   },
+  // Yeşil pasaport yazısı yeniden yazıldı (teklifler 10.12.2026 itibarıyla); çekişmeli boşanma yazısında
+  // “yazarın değerlendirmesi” cümlesi birinci tekil şahısla yazıldı. Avukatın isteğiyle 10.12.2026’da düzeltildi.
+  'refresh_2026_12_10_yesil_pasaport': {
+    pairs: ['2026-11-08-yesil-pasaport'],
+    bodies: { tr: '0ca417a588888b07', de: 'a73d9ac2a3fa822a', en: 'e05b81e6dd6efc7a', nl: 'c99edacf2fde2bc1' },
+  },
+  'refresh_2026_12_10_cekismeli_bosanma': {
+    pairs: ['2026-11-08-cekismeli-bosanma'],
+    bodies: { tr: 'ac6d98bc1a5e5f63', de: 'aaa0ecf88ccbeef2', en: 'cc5b5e254d895949', nl: 'ac837cbdc9e6a3a1' },
+  },
 };
 
 function importFiles() {

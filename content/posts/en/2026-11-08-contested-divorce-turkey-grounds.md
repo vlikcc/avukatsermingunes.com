@@ -21,7 +21,7 @@ The TMK has two kinds of ground. A specific ground describes a particular event;
 
 If one spouse commits adultery (zina), the other may sue for divorce (Art. 161 TMK). A separate ground exists where a spouse makes an attempt on the other’s life, treats them very badly or behaves towards them in a seriously degrading way (Art. 162 TMK).
 
-The time limits for both grounds are strict. The right to sue lapses **six months** after learning of the ground and in any event **five years** after the event. A spouse who has forgiven has no right to sue (Art. 161(2)–(3), Art. 162(2)–(3) TMK). Whether the same events can still be relied on after the deadline in a breakdown case under Art. 166(1) TMK is not expressly regulated. That this is possible is the author’s assessment; no verified Court of Cassation (Yargıtay) decision on the point is cited here.
+The time limits for both grounds are strict. The right to sue lapses **six months** after learning of the ground and in any event **five years** after the event. A spouse who has forgiven has no right to sue (Art. 161(2)–(3), Art. 162(2)–(3) TMK). Whether the same events can still be relied on after the deadline in a breakdown case under Art. 166(1) TMK is not expressly regulated. I believe this is possible, although I cannot point to a verified Court of Cassation (Yargıtay) decision on the point.
 
 ### Crime, dishonourable life and mental illness
 

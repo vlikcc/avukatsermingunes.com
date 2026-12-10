@@ -21,7 +21,7 @@ TMK boşanma sebeplerini ikiye ayırır. Özel sebeplerde kanun belirli bir olay
 
 Eşlerden biri zina ederse diğer eş boşanma davası açabilir (TMK m. 161). Eşin hayatına kastedilmesi, ona pek kötü davranılması ya da ağır derecede onur kırıcı bir davranışta bulunulması da ayrı bir boşanma sebebidir (TMK m. 162).
 
-Bu iki sebepte süreler kesindir. Dava hakkı, boşanma sebebinin öğrenilmesinden itibaren **altı ay** ve her hâlde olayın üzerinden **beş yıl** geçince düşer. Affeden eşin dava hakkı yoktur (TMK m. 161/2–3, 162/2–3). Süre geçmişse aynı olayların TMK m. 166/1’e dayanan bir davada evlilik birliğinin sarsıldığını gösteren olgular olarak ileri sürülüp sürülemeyeceği kanunda açıkça düzenlenmemiştir. Bunun mümkün olduğu yazarın değerlendirmesidir; bu yazı için bu konuda doğrulanmış bir Yargıtay kararı aktarılmamıştır.
+Bu iki sebepte süreler kesindir. Dava hakkı, boşanma sebebinin öğrenilmesinden itibaren **altı ay** ve her hâlde olayın üzerinden **beş yıl** geçince düşer. Affeden eşin dava hakkı yoktur (TMK m. 161/2–3, 162/2–3). Süre geçmişse aynı olayların TMK m. 166/1’e dayanan bir davada evlilik birliğinin sarsıldığını gösteren olgular olarak ileri sürülüp sürülemeyeceği kanunda açıkça düzenlenmemiştir. Ben bunun mümkün olduğunu düşünüyorum; ancak bu konuda doğrulanmış bir Yargıtay kararına dayanamıyorum.
 
 ### Suç işleme, haysiyetsiz hayat ve akıl hastalığı
 

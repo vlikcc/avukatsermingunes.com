@@ -21,7 +21,7 @@ De TMK kent twee soorten gronden. Bij een bijzondere grond beschrijft de wet een
 
 Pleegt een echtgenoot overspel (zina), dan kan de ander echtscheiding vorderen (art. 161 TMK). Een aparte grond is het geval waarin een echtgenoot de ander naar het leven staat, hem of haar zeer slecht behandelt of zich ernstig vernederend gedraagt (art. 162 TMK).
 
-Voor beide gronden gelden vaste termijnen. Het recht om te procederen vervalt **zes maanden** nadat u van de grond op de hoogte bent geraakt en in elk geval **vijf jaar** na de gebeurtenis. Wie heeft vergeven, kan niet meer procederen (art. 161 leden 2–3, art. 162 leden 2–3 TMK). Of dezelfde gebeurtenissen na het verstrijken van de termijn nog kunnen worden aangevoerd in een zaak wegens ontwrichting (art. 166 lid 1 TMK), regelt de wet niet uitdrukkelijk. Dat dit mogelijk is, is de beoordeling van de auteur; een geverifieerde uitspraak van het Hof van Cassatie (Yargıtay) wordt hierover niet aangehaald.
+Voor beide gronden gelden vaste termijnen. Het recht om te procederen vervalt **zes maanden** nadat u van de grond op de hoogte bent geraakt en in elk geval **vijf jaar** na de gebeurtenis. Wie heeft vergeven, kan niet meer procederen (art. 161 leden 2–3, art. 162 leden 2–3 TMK). Of dezelfde gebeurtenissen na het verstrijken van de termijn nog kunnen worden aangevoerd in een zaak wegens ontwrichting (art. 166 lid 1 TMK), regelt de wet niet uitdrukkelijk. Ik denk dat dit mogelijk is, al kan ik mij hiervoor niet op een geverifieerde uitspraak van het Hof van Cassatie (Yargıtay) beroepen.
 
 ### Misdrijf, eerloze levenswandel en geestesziekte
 

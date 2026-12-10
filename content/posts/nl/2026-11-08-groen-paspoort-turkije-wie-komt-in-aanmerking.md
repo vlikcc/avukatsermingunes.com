@@ -1,6 +1,6 @@
 ---
 title: Groen paspoort Turkije: wie komt in aanmerking?
-description: Groen paspoort Turkije (yeşil pasaport): wie volgens art. 14 Paspoortwet recht heeft, wat geldt voor partner en kinderen en hoe ver de wetsvoorstellen zijn.
+description: Wie nu een Turks groen paspoort kan krijgen, wanneer partner en kinderen meedoen en hoe ver de wetsvoorstellen voor artsen, ingenieurs en andere beroepen zijn.
 date: 2026-11-08
 slug: groen-paspoort-turkije-wie-komt-in-aanmerking
 pair: 2026-11-08-yesil-pasaport
@@ -10,82 +10,89 @@ publish_at: 2026-11-08T08:00:00+03:00
 draft: true
 ---
 
-Het Turkse groene paspoort, in de wet „hususi damgalı pasaport” (bijzonder paspoort met speciale stempel), krijgen alleen de personen die artikel 14 van de Turkse Paspoortwet nr. 5682 (Pasaport Kanunu) of enkele bijzondere wetten noemen: bepaalde hogere ambtenaren en gepensioneerden uit die functies, burgemeesters, advocaten met minstens vijftien jaar ervaring, bestuurders van bepaalde exportbedrijven, en hun echtgenoten en kinderen. Artsen, ingenieurs, architecten, apothekers, accountants en dorpshoofden hebben dat recht nu niet. De wetsvoorstellen die hen willen toevoegen, lagen in november 2026 nog bij een commissie van het Turkse parlement.
+Turkse nieuwssites melden geregeld dat artsen, ingenieurs of accountants binnenkort een groen paspoort krijgen. Vraagt u zich af of dat al geldt, dan is het korte antwoord: nog niet. Er liggen wetsvoorstellen voor deze beroepen, maar op 10 december 2026 liggen ze allebei nog bij de commissie Binnenlandse Zaken van het Turkse parlement (TBMM). Zolang ze geen wet zijn, geven ze niemand rechten.
 
-Op 7 november 2026 hoorde de zoekterm „10 meslek grubuna yeşil pasaport” (groen paspoort voor tien beroepsgroepen) bij de meest gezochte termen in Turkije. Hieronder leest u wat de wet nu zegt, hoe het met de voorstellen staat volgens de officiële gegevens, en wat dit betekent als u in Nederland of elders in Europa woont.
+Hieronder leg ik uit wie nu een groen paspoort kan krijgen, wat er voor het gezin geldt en wat de voorstellen inhouden.
 
-## Groen paspoort Turkije: wie heeft er volgens de wet recht op?
+## Wat is het groene paspoort?
 
-Artikel 12 van de Paspoortwet kent vijf soorten paspoorten: diplomatiek, bijzonder (hususi damgalı), dienstpaspoort (hizmet damgalı), gewoon paspoort (umuma mahsus) en het paspoort voor vreemdelingen. Het „groene paspoort” is het bijzondere paspoort. Wie het krijgt, staat in artikel 14 onder A. Volgens de tekst die in november 2026 geldt, zijn dat:
+Het „groene paspoort” (yeşil pasaport) heet in de wet **hususi damgalı pasaport**, een bijzonder paspoort met speciale stempel. Artikel 12 van de Turkse Paspoortwet nr. 5682 (Pasaport Kanunu) kent vijf soorten paspoorten: diplomatiek, bijzonder, dienstpaspoort (hizmet damgalı), het gewone paspoort (umuma mahsus, het bordeauxrode paspoort) en het paspoort voor vreemdelingen. Het groene paspoort is er één van en is alleen voor de personen die de wet noemt.
 
-- ambtenaren en andere overheidsfunctionarissen in functies van de eerste, tweede en derde rang (ook contractanten die op zulke functies zijn aangesteld),
-- hoogleraren en docenten aan stichtingsuniversiteiten met minstens 15 jaar beroepservaring,
-- burgemeesters die vanuit een functie van de eerste rang pensioenrecht hebben opgebouwd,
-- personen uit deze groepen die met pensioen zijn gegaan of ontslag hebben genomen,
-- burgemeesters van provincies en districten, zolang hun ambtstermijn loopt,
-- advocaten die bij een orde van advocaten zijn ingeschreven en minstens vijftien jaar ervaring hebben (zie hieronder),
-- bestuurders van bedrijven waarvan de gemiddelde jaarlijkse export in de laatste drie jaar boven een door de president vastgesteld bedrag ligt, voor vier jaar, mits zij niet zijn veroordeeld voor de in de wet genoemde misdrijven.
+## Wie kan nu een groen paspoort krijgen?
 
-Enkele andere wetten verwijzen naar artikel 14 onder A. Zo krijgen sporters met een erepensioen en de titel „staatssporter” op aanvraag een bijzonder paspoort (artikel 8 lid 1 van Wet nr. 5774).
+Artikel 14 onder A van de Paspoortwet somt de rechthebbenden één voor één op:
 
-De alinea over advocaten is in 2019 toegevoegd door Wet nr. 7188. Er geldt een voorwaarde: tegen de advocaat mag geen opsporingsonderzoek of strafvervolging lopen voor de misdrijven uit Boek Twee, Deel Vier, afdelingen vier tot en met zeven van het Turkse Wetboek van Strafrecht (TCK) of op grond van Antiterreurwet nr. 3713. De wet zegt „kan worden verstrekt”; de details staan in een regeling van het ministerie van Binnenlandse Zaken. Dit is de bepaling in artikel 14 die een vrij beroep een bijzonder paspoort geeft op basis van ervaring en voorwaarden. Het hieronder genoemde voorstel nr. 2/3200 volgt een vergelijkbare opbouw: vijftien jaar ervaring en geen lopend onderzoek of lopende vervolging.
+- **Hogere ambtenaren:** ambtenaren en andere overheidsfunctionarissen in functies van de eerste, tweede en derde rang (ook contractanten die op zulke functies zijn aangesteld),
+- **Hoogleraren en docenten aan stichtingsuniversiteiten** met minstens 15 jaar beroepservaring,
+- **Burgemeesters:** burgemeesters van provincies en districten tijdens hun ambtstermijn, en burgemeesters die vanuit een functie van de eerste rang pensioenrecht hebben opgebouwd,
+- **Gepensioneerden:** personen uit deze groepen die met pensioen zijn gegaan of ontslag hebben genomen,
+- **Advocaten** die bij een orde van advocaten zijn ingeschreven en minstens 15 jaar ervaring hebben,
+- **Exporteurs:** bestuurders van bedrijven waarvan de gemiddelde jaarlijkse export in de laatste drie jaar boven een door de president vastgesteld bedrag ligt, voor vier jaar en alleen als zij niet zijn veroordeeld voor de in de wet genoemde misdrijven.
 
-## Groen paspoort voor partner en kinderen
+Enkele bijzondere wetten verwijzen naar deze bepaling. Zo krijgen sporters met een erepensioen en de titel „staatssporter” op aanvraag een bijzonder paspoort (artikel 8 lid 1 van Wet nr. 5774).
 
-Ook gezinsleden staan in artikel 14 onder A:
+### Waarom worden advocaten apart genoemd?
 
-- De **echtgenoot** van iemand die recht heeft op een bijzonder paspoort, krijgt hetzelfde paspoort.
-- De weduwe of weduwnaar van iemand die bij overlijden recht had, kan het krijgen zolang hij of zij niet hertrouwt.
-- **Kinderen:** minderjarige kinderen; meerderjarige kinderen die bij de rechthebbende wonen, ongehuwd zijn, geen werk hebben en nog studeren, **tot hun 25e verjaardag**; en meerderjarige kinderen die bij de rechthebbende wonen, ongehuwd zijn, geen werk hebben en door een handicap blijvend zorg nodig hebben, aangetoond met een rapport van een officiële medische commissie.
+Advocaten zijn het enige vrije beroep in artikel 14. Het recht is in 2019 toegevoegd door Wet nr. 7188 en kent voorwaarden: tegen de advocaat mag geen opsporingsonderzoek of strafvervolging lopen voor de misdrijven uit Boek Twee, Deel Vier, afdelingen vier tot en met zeven van het Turkse Wetboek van Strafrecht (TCK) of op grond van Antiterreurwet nr. 3713. De wet zegt „kan worden verstrekt”; de details staan in een regeling van het ministerie van Binnenlandse Zaken.
 
-Voor meerderjarige kinderen moeten alle voorwaarden tegelijk vervuld zijn. Een kind dat trouwt of gaat werken valt erbuiten, ook als het nog studeert.
+Dat is van belang, omdat de meeste voorstellen voor andere beroepen hetzelfde model volgen: een minimum aantal jaren in het beroep en geen lopend onderzoek of lopende vervolging.
 
-In de wettekst staan de alinea’s over partner en kinderen na de alinea over advocaten en vóór de alinea over exporteurs. Of ook het gezin van bestuurders van exportbedrijven recht heeft, blijkt niet duidelijk uit de tekst. Dit punt is omstreden: ik heb geen uitdrukkelijke wettelijke regeling en geen bindende rechterlijke uitspraak gevonden; de praktijk moet bij het Turkse ministerie van Binnenlandse Zaken worden nagevraagd.
+## Krijgen partner en kinderen het ook?
 
-## Wat betekent „groen paspoort voor 10 beroepsgroepen”?
+Ja, onder bepaalde voorwaarden. Volgens artikel 14 onder A:
 
-In november 2026 bestaat er **geen** nieuwe wet die beroepsgroepen een groen paspoort geeft. Dat heb ik in drie officiële bronnen nagegaan:
+- De **echtgenoot** van een rechthebbende krijgt hetzelfde paspoort.
+- De **weduwe of weduwnaar** van iemand die bij overlijden recht had, kan het krijgen zolang hij of zij niet hertrouwt.
+- **Minderjarige kinderen** komen in aanmerking.
+- **Meerderjarige kinderen** alleen als zij bij hun ouder wonen, ongehuwd zijn, niet werken en nog studeren, en dan **tot hun 25e verjaardag**.
+- Voor kinderen die bij hun ouder wonen, ongehuwd zijn, niet werken en door een handicap blijvend zorg nodig hebben (aangetoond met een rapport van een officiële medische commissie), geldt geen leeftijdsgrens.
 
-- De actuele tekst van de Paspoortwet in het UYAP Mevzuat-systeem van het ministerie van Justitie (geregistreerd op 21/11/2024) en de officiële pdf op mevzuat.gov.tr dragen dezelfde datum. De laatste vermelding in de lijst van wijzigingen is de uitspraak van het Grondwettelijk Hof van 24/9/2024, E. 2024/112, K. 2024/160, over artikel 22. Artikel 14 is voor het laatst gewijzigd door Wet nr. 7243 (in werking sinds 17/4/2020).
-- In het Turkse Staatsblad (Resmî Gazete) van 7 november 2026, nr. 33423, is geen wet verschenen en niets over de Paspoortwet.
-- In de gegevens van de Turkse Grote Nationale Assemblee (TBMM) staan de betreffende voorstellen op „Komisyonda” (bij de commissie).
+Bij meerderjarige kinderen moeten alle voorwaarden tegelijk vervuld zijn. Een kind dat studeert maar trouwt of gaat werken, valt erbuiten.
 
-Op de website van de TBMM heb ik twee voorstellen bekeken:
+Minder duidelijk is het voor het gezin van bestuurders van exportbedrijven. In de wettekst staan de alinea's over het gezin vóór de alinea over exporteurs, en de wet zegt niet uitdrukkelijk of ze ook voor exporteurs gelden. Een rechterlijke uitspraak hierover heb ik ook niet gevonden. Bent u in deze situatie, dan raad ik u aan de praktijk vóór de aanvraag na te vragen bij het Turkse ministerie van Binnenlandse Zaken.
 
-- **Voorstel nr. 2/3836** (28e zittingsperiode, 5e parlementair jaar, ingediend 16/09/2026): volgens de samenvatting zouden dorpshoofden (muhtar), accountants (mali müşavir), apothekers, artsen, ingenieurs en architecten die aan bepaalde criteria voldoen een bijzonder paspoort kunnen krijgen. Hoofdcommissie: commissie Binnenlandse Zaken (ontvangen 01/10/2026). Stand: bij de commissie.
-- **Voorstel nr. 2/3200** (28e zittingsperiode, 3e parlementair jaar, ingediend 08/07/2025): ingenieurs en architecten die lid zijn van een kamer van de TMMOB en minstens vijftien jaar ervaring hebben, zouden een bijzonder paspoort krijgen als er geen onderzoek of vervolging voor bepaalde misdrijven tegen hen loopt. Hoofdcommissie: commissie Binnenlandse Zaken (ontvangen 09/07/2025). Stand: bij de commissie.
+## Hoe ver zijn de voorstellen voor andere beroepsgroepen?
 
-Een voorstel of officiële tekst die past bij „10 beroepsgroepen” heb ik niet gevonden; in de pers worden verschillende aantallen beroepsgroepen en verschillende voorstellen genoemd. Een wetsvoorstel geeft niemand rechten zolang het niet in de commissie is aangenomen, in de plenaire vergadering is behandeld, als wet in de Resmî Gazete is gepubliceerd en in werking is getreden. Een voorstel bij de commissie kan nog veranderen of helemaal niet worden aangenomen.
+In de pers is sprake van zes, zeven of tien beroepsgroepen, omdat verschillende Kamerleden verschillende voorstellen hebben ingediend. Twee daarvan heb ik in de gegevens van de TBMM bekeken:
 
-## Waar vraagt u het aan?
+- **Voorstel nr. 2/3836** (ingediend 16/09/2026): dorpshoofden (muhtar), accountants (mali müşavir), apothekers, artsen, ingenieurs en architecten die aan bepaalde criteria voldoen, zouden een groen paspoort kunnen krijgen. Op 01/10/2026 doorverwezen naar de commissie Binnenlandse Zaken.
+- **Voorstel nr. 2/3200** (ingediend 08/07/2025): ingenieurs en architecten die lid zijn van een kamer van de TMMOB, minstens 15 jaar ervaring hebben en tegen wie geen onderzoek of vervolging voor bepaalde misdrijven loopt, zouden een groen paspoort krijgen. Op 09/07/2025 doorverwezen naar de commissie Binnenlandse Zaken.
 
-De procedure staat in artikel 14 onder C. Het bijzondere paspoort wordt door het ministerie van Binnenlandse Zaken verstrekt op aanvraag van de bevoegde leidinggevende van de instantie waar de aanvrager onder valt. Onder dezelfde voorwaarden kunnen Turkse ambassades en gezantschappen het verstrekken, met toestemming van Binnenlandse Zaken en op instructie van Buitenlandse Zaken. Voor partner en kinderen is dezelfde schriftelijke aanvraag nodig.
+Op 10 december 2026 hebben beide de status **„Komisyonda”** (bij de commissie). Er is geen commissieverslag en de plenaire vergadering heeft ze niet behandeld.
 
-Wie met pensioen is gegaan of ontslag heeft genomen, wendt zich met bewijsstukken rechtstreeks tot het ministerie van Binnenlandse Zaken. Het ministerie bepaalt de geldigheidsduur, minstens zes maanden; een verlopen paspoort kan door ambassades en gezantschappen vijf keer worden verlengd, ook dan met toestemming van het ministerie en instructie van Buitenlandse Zaken.
+Een voorstel geeft pas rechten als het in de commissie is aangenomen, in de plenaire vergadering is goedgekeurd, in het Turkse Staatsblad (Resmî Gazete) is gepubliceerd en in werking is getreden. Tot die tijd kan de tekst veranderen, of komt de wet er helemaal niet. Deze beroepsgroepen kunnen dus nu nog geen aanvraag indienen.
 
-Bij welk loket de aanvraag nu in de praktijk wordt ingediend, welke documenten nodig zijn en wat het kost, staat niet in de wet. Controleer dat in de officiële mededelingen van het Turkse directoraat-generaal voor Bevolkings- en Burgerschapszaken (NVİ) en de Turkse vertegenwoordigingen. Bedragen noem ik hier niet.
+## Hoe vraagt u het aan?
 
-## Wat betekent dit als u in Nederland woont?
+De procedure staat in artikel 14 onder C. Voor wie in functie is, dient niet de betrokkene zelf de aanvraag in, maar de bevoegde leidinggevende van zijn of haar instantie; het paspoort wordt verstrekt door het ministerie van Binnenlandse Zaken. Onder dezelfde voorwaarden kunnen Turkse ambassades en gezantschappen het verstrekken, met toestemming van Binnenlandse Zaken en op instructie van Buitenlandse Zaken. Voor partner en kinderen is dezelfde schriftelijke aanvraag nodig.
 
-Het visumvoordeel van een groen paspoort komt niet uit de Turkse wet. Het Turkse recht bepaalt alleen de soort paspoort en wie het krijgt. Of u zonder visum een land in mag, beslist dat land of de groep landen.
+Wie met pensioen is gegaan of ontslag heeft genomen, wendt zich met bewijsstukken rechtstreeks tot het ministerie van Binnenlandse Zaken.
 
-Voor het Schengengebied is Verordening (EU) 2018/1806 de basis. Turkije staat in bijlage I daarvan, de lijst van landen waarvan de onderdanen een visum nodig hebben. Volgens artikel 6 lid 1 onder a kunnen lidstaten houders van diplomatieke paspoorten, dienstpaspoorten en bijzondere paspoorten vrijstellen van de visumplicht. „Kunnen” betekent dat elke lidstaat zelf beslist. Hoe Nederland, Duitsland of een andere Schengenstaat het Turkse bijzondere paspoort nu behandelt, kunt u nagaan bij de officiële instanties van dat land, zoals rijksoverheid.nl en de IND. Over Nederlands of Duits recht geef ik geen advies; daarvoor kunt u terecht bij een in dat land bevoegde advocaat of de bevoegde instantie.
+Het ministerie bepaalt de geldigheidsduur, minstens zes maanden. Een verlopen paspoort kan door ambassades en gezantschappen tot vijf keer worden verlengd, ook dan met toestemming van het ministerie en instructie van Buitenlandse Zaken.
 
-Woont u in Nederland met een verblijfsvergunning, dan berust uw verblijf op die vergunning. Een groen paspoort vervangt haar niet. De rechten van wie met toestemming afstand heeft gedaan van de Turkse nationaliteit zijn een apart onderwerp; zie ons [artikel over de Blauwe Kaart (Mavi Kart)](/nl/publicaties/blauwe-kaart-turkije-mavi-kart-rechten). Andere juridische kwesties tussen Turkije en Duitsland vindt u op de pagina [Turkije–Duitsland](/nl/turkije-duitsland).
+Bij welk loket de aanvraag in de praktijk wordt ingediend, welke documenten nodig zijn en wat het kost, staat niet in de wet en verandert af en toe. Kijk daarvoor in de actuele mededelingen van het Turkse directoraat-generaal voor Bevolkings- en Burgerschapszaken (NVİ) en de Turkse vertegenwoordigingen.
+
+## Als u in Nederland woont
+
+Het visumvoordeel van een groen paspoort komt niet uit de Turkse wet. Het Turkse recht bepaalt alleen de soort paspoort en wie het krijgt. Of u zonder visum een land in mag, beslist dat land.
+
+Voor het Schengengebied is Verordening (EU) 2018/1806 de basis. Turkije staat in bijlage I daarvan, de lijst van landen waarvan de onderdanen een visum nodig hebben. Volgens artikel 6 lid 1 onder a **kunnen** lidstaten houders van bijzondere paspoorten vrijstellen van de visumplicht; elke lidstaat beslist dus zelf. Hoe Nederland of Duitsland het Turkse groene paspoort nu behandelt, kunt u nagaan bij de officiële instanties van dat land, zoals rijksoverheid.nl en de IND. Voor vragen over Nederlands of Duits recht kunt u terecht bij een in dat land bevoegde advocaat of de bevoegde instantie.
+
+Woont u in Nederland met een verblijfsvergunning, dan berust uw verblijf op die vergunning; een groen paspoort vervangt haar niet. De rechten in Turkije van wie met toestemming afstand heeft gedaan van de Turkse nationaliteit, leg ik uit in het [artikel over de Blauwe Kaart (Mavi Kart)](/nl/publicaties/blauwe-kaart-turkije-mavi-kart-rechten). Andere juridische kwesties tussen Turkije en Duitsland vindt u op de pagina [Turkije–Duitsland](/nl/turkije-duitsland).
 
 ## Veelgestelde vragen
 
 ### Krijgen artsen en ingenieurs nu een groen paspoort?
 
-Nee. In november 2026 noemt artikel 14 van de Paspoortwet geen artsen, ingenieurs, architecten, apothekers, accountants of dorpshoofden. Voor deze beroepen liggen de voorstellen nr. 2/3836 en 2/3200 bij de commissie Binnenlandse Zaken van de TBMM.
+Nee. Artikel 14 van de Paspoortwet noemt geen artsen, ingenieurs, architecten, apothekers, accountants of dorpshoofden. De voorstellen nr. 2/3836 en 2/3200 voor deze beroepen liggen op 10 december 2026 nog bij de commissie Binnenlandse Zaken van de TBMM.
 
-### Krijgen alle Turkse ambtenaren een groen paspoort?
+### Krijgt elke Turkse ambtenaar een groen paspoort?
 
-Nee. De wet noemt ambtenaren en andere overheidsfunctionarissen in functies van de eerste, tweede en derde rang, en wie van hen met pensioen is gegaan of ontslag heeft genomen.
+Nee. De wet noemt alleen ambtenaren en andere overheidsfunctionarissen in functies van de eerste, tweede en derde rang. Wie vanuit zo'n functie met pensioen is gegaan of ontslag heeft genomen, blijft recht houden.
 
 ### Tot welke leeftijd krijgen kinderen een groen paspoort?
 
-Minderjarige kinderen hebben recht. Meerderjarige kinderen alleen als zij bij de rechthebbende wonen, ongehuwd zijn, geen werk hebben en studeren, en dan tot hun 25e verjaardag. Voor kinderen met een handicap die blijvend zorg nodig hebben, geldt geen leeftijdsgrens.
+Minderjarige kinderen hebben altijd recht. Meerderjarige kinderen alleen als zij bij hun ouder wonen, ongehuwd zijn, niet werken en studeren, en dan tot hun 25e verjaardag. Voor kinderen met een handicap die blijvend zorg nodig hebben, geldt geen leeftijdsgrens.
 
 ### Kunt u met een groen paspoort zonder visum naar Nederland reizen?
 
@@ -93,11 +100,10 @@ Dat bepalen niet de Turkse wet, maar Verordening (EU) 2018/1806 en de Nederlands
 
 ## Bronnen
 
-- [Paspoortwet nr. 5682 (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.3.5682.pdf); UYAP Mevzuat, geregistreerd op 21/11/2024
+- [Paspoortwet nr. 5682 (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.3.5682.pdf), artikelen 12 en 14
 - [Wet nr. 5774 (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5774&MevzuatTur=1&MevzuatTertip=5), artikel 8
 - [TBMM, wetsvoorstel nr. 2/3836](https://www.tbmm.gov.tr/Yasama/KanunTeklifi/c53caf39-0900-4f51-97b2-01a0aa3fa3af)
 - [TBMM, wetsvoorstel nr. 2/3200](https://www.tbmm.gov.tr/Yasama/KanunTeklifi/9cdca4ef-621a-48fa-8f36-0197ea59303f)
-- [Resmî Gazete van 7 november 2026, nr. 33423](https://www.resmigazete.gov.tr/eskiler/2026/11/20261107.htm)
 - [Verordening (EU) 2018/1806 (EUR-Lex)](https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32018R1806)
 
 ## Vragen over uw situatie

@@ -1,6 +1,6 @@
 ---
-title: Turkish green passport: who is eligible in 2026?
-description: Turkish green passport (yeşil pasaport): who qualifies under Article 14 of the Passport Law, rules for spouses and children, and where the bills stand.
+title: Turkish green passport: who is eligible?
+description: Who can get a Turkish green passport today, when spouses and children qualify, and how far the bills for doctors, engineers and other professions have got.
 date: 2026-11-08
 slug: turkish-green-passport-who-is-eligible
 pair: 2026-11-08-yesil-pasaport
@@ -10,82 +10,89 @@ publish_at: 2026-11-08T08:00:00+03:00
 draft: true
 ---
 
-The Turkish green passport, called “hususi damgalı pasaport” (special stamped passport) in the law, is issued only to the people listed in Article 14 of Passport Law No. 5682 (Pasaport Kanunu) and in a few special laws: senior public officials and those who retired from such posts, mayors, lawyers with at least fifteen years of practice, executives of certain exporting companies, and the spouses and children of these people. Doctors, engineers, architects, pharmacists, accountants and village heads have no such right today. The bills that would add them were still before a committee of the Turkish parliament in November 2026.
+Turkish news sites keep reporting that doctors, engineers or accountants are about to get the green passport. If you are wondering whether that already applies to you, the short answer is: not yet. Bills for these professions exist, but as of 10 December 2026 both are still before the Interior Affairs Committee of the Turkish parliament (TBMM). Until they become law, they give no one any rights.
 
-On 7 November 2026 the search “10 meslek grubuna yeşil pasaport” (green passport for ten professions) was among the most searched terms in Turkey. Below you will find what the law says today, the official status of the bills, and what matters if you live in Germany, the Netherlands or elsewhere in Europe.
+Below I explain who can get a green passport today, how it extends to the family, and what the bills propose.
 
-## Turkish green passport: who is eligible under the law?
+## What is the green passport?
 
-Article 12 of the Passport Law lists five kinds of passport: diplomatic, special stamped (hususi damgalı), service stamped (hizmet damgalı), ordinary (umuma mahsus) and passports for foreigners. The “green passport” is the special stamped passport. Article 14(A) lists who can receive it. Under the text in force in November 2026 they are:
+The “green passport” (yeşil pasaport) is called the **hususi damgalı pasaport** (special stamped passport) in the law. Article 12 of Passport Law No. 5682 (Pasaport Kanunu) lists five kinds of passport: diplomatic, special, service (hizmet damgalı), ordinary (umuma mahsus, the burgundy passport) and passports for foreigners. The green passport is one of them, and only the people named in the law can get it.
 
-- civil servants and other public officials in first, second and third grade posts (including contract staff counted against those posts),
-- professors at foundation universities with at least 15 years of professional seniority,
-- mayors who earned a pension from a first grade post,
-- people from these groups who left office through retirement or resignation,
-- provincial and district mayors, for their term of office,
-- lawyers registered with a bar and with at least fifteen years of seniority (see below),
-- executives of companies whose average annual exports over the last three years exceed a value set by the President, for four years, provided they have not been convicted of the offences listed in the law.
+## Who can get a green passport today?
 
-Some other laws refer to Article 14(A). For example, Article 8(1) of Law No. 5774 gives a special passport, on application, to athletes who receive an honorary pension and hold the title of State Athlete.
+Article 14(A) of the Passport Law lists those entitled:
 
-The paragraph on lawyers was added in 2019 by Law No. 7188. It comes with conditions: there must be no investigation or prosecution against the lawyer for the offences in Book Two, Part Four, Chapters Four to Seven of the Turkish Criminal Code (TCK) or under Anti-Terror Law No. 3713. The law says the passport “may be issued”, and the details are set by a regulation of the Ministry of the Interior. This is the provision in Article 14 that grants the special passport to a self-employed profession based on seniority and conditions. Bill No. 2/3200, described below, proposes a similar structure: fifteen years of seniority and no pending investigation or prosecution.
+- **Senior public officials:** civil servants and other public officials in first, second and third grade posts (including contract staff counted against those posts),
+- **Professors at foundation universities** with at least 15 years of professional seniority,
+- **Mayors:** provincial and district mayors during their term of office, and mayors who earned a pension from a first grade post,
+- **Retirees:** people from these groups who left office through retirement or resignation,
+- **Lawyers** registered with a bar and with at least 15 years of seniority,
+- **Exporters:** executives of companies whose average annual exports over the last three years exceed a value set by the President, for four years and only if they have not been convicted of the offences listed in the law.
 
-## Green passport for spouses and children
+Some special laws refer to this provision. For example, under Article 8(1) of Law No. 5774, athletes who receive an honorary pension and hold the title of State Athlete get a special passport on application.
 
-Article 14(A) also covers family members:
+### Why are lawyers mentioned separately?
 
-- **Spouses** of people entitled to a special passport receive the same passport.
-- The widow or widower of a person who was entitled at the time of death may receive it, as long as they have not remarried.
-- **Children:** minor children; adult children who live with the holder, are unmarried, have no job and are still in education, **until they turn 25**; and adult children who live with the holder, are unmarried, have no job and need permanent care because of a disability, as certified by an official medical board report.
+Lawyers are the only self-employed profession listed in Article 14. The right was added in 2019 by Law No. 7188 and comes with conditions: there must be no investigation or prosecution against the lawyer for the offences in Book Two, Part Four, Chapters Four to Seven of the Turkish Criminal Code (TCK) or under Anti-Terror Law No. 3713. The law says the passport “may be issued”, and the details are set by a regulation of the Ministry of the Interior.
 
-For adult children all conditions must be met together. A child who marries or starts working drops out, even if still studying.
+This matters because most of the bills for other professions follow the same model: a minimum number of years in the profession and no pending investigation or prosecution.
 
-In the text, the paragraphs on spouses and children come after the paragraph on lawyers and before the paragraph on exporters. Whether the families of export company executives also qualify is not clear from the wording. This point is disputed: I have found no express provision and no binding court decision on it, so the practice should be confirmed with the Ministry of the Interior.
+## Can spouses and children get one too?
 
-## What does “green passport for 10 professions” mean?
+Yes, under certain conditions. Under Article 14(A):
 
-As of November 2026 there is **no** new law giving green passports to professional groups. I checked this in three official sources:
+- The **spouse** of an entitled person receives the same passport.
+- The **widow or widower** of a person who was entitled at the time of death can receive it as long as they do not remarry.
+- **Minor children** qualify.
+- **Adult children** qualify only if they live with their parent, are unmarried, are not working and are still in education, and then **until they turn 25**.
+- There is no age limit for children who live with their parent, are unmarried, are not working and need permanent care because of a disability, as certified by an official medical board report.
 
-- The current text of the Passport Law in the Ministry of Justice’s UYAP Mevzuat system (recorded 21/11/2024) and the official PDF on mevzuat.gov.tr carry the same date. The last entry in the list of amendments is the Constitutional Court decision of 24/9/2024, E. 2024/112, K. 2024/160, on Article 22. Article 14 was last amended by Law No. 7243 (in force since 17/4/2020).
-- The Official Gazette (Resmî Gazete) of 7 November 2026, issue 33423, published no law and nothing on the Passport Law.
-- In the records of the Grand National Assembly (TBMM) the relevant bills are listed as “Komisyonda” (in committee).
+For adult children all conditions must be met together. A child who is at university but marries or starts working drops out.
 
-I looked at two bills on the TBMM website:
+The position is less clear for the families of export company executives. In the text of the law the paragraphs on family members come before the paragraph on exporters, and the law does not say expressly whether they also apply to exporters. I have not found a court decision on this either. If this is your situation, I recommend asking the Ministry of the Interior about its practice before you apply.
 
-- **Bill No. 2/3836** (28th term, 5th legislative year, received 16/09/2026): according to its summary it would allow village heads (muhtar), accountants (mali müşavir), pharmacists, doctors, engineers and architects who meet set criteria to receive a special passport. Lead committee: Interior Affairs Committee (received 01/10/2026). Status: in committee.
-- **Bill No. 2/3200** (28th term, 3rd legislative year, received 08/07/2025): it would give a special passport to engineers and architects who are members of a TMMOB chamber with at least fifteen years of seniority, provided there is no investigation or prosecution for certain offences. Lead committee: Interior Affairs Committee (received 09/07/2025). Status: in committee.
+## How far have the bills for other professions got?
 
-I found no bill or official text matching “10 professions”; press reports mention different numbers of professions and different bills. A bill gives no one any right until it is adopted in committee, debated in the plenary, published in the Official Gazette as a law and in force. A bill in committee can change or never pass.
+Press reports speak of six, seven or ten professions, because different MPs have submitted different bills. I looked at two of them in the TBMM records:
 
-## Where do you apply?
+- **Bill No. 2/3836** (received 16/09/2026): would allow village heads (muhtar), accountants (mali müşavir), pharmacists, doctors, engineers and architects who meet set criteria to receive a green passport. Referred to the Interior Affairs Committee on 01/10/2026.
+- **Bill No. 2/3200** (received 08/07/2025): would give a green passport to engineers and architects who are members of a TMMOB chamber, have at least 15 years of seniority and face no investigation or prosecution for certain offences. Referred to the Interior Affairs Committee on 09/07/2025.
 
-The procedure is in Article 14(C). The special passport is issued by the Ministry of the Interior on the application of the competent superior of the authority the applicant belongs to. Under the same conditions, Turkish embassies and legations may issue it with the consent of the Ministry of the Interior and on the instruction of the Ministry of Foreign Affairs. The same written application is needed for spouses and children.
+As of 10 December 2026 both are listed as **“Komisyonda”** (in committee). There is no committee report, and the plenary has not debated them.
 
-People who left office through retirement or resignation apply directly to the Ministry of the Interior with documents showing their status. The Ministry sets the validity period, at least six months; an expired passport can be extended five times by embassies and legations, again with the Ministry’s consent and the Foreign Ministry’s instruction.
+A bill creates rights only once it has been adopted in committee, passed by the plenary, published in the Official Gazette (Resmî Gazete) and has entered into force. Until then the text can change, or the bill may never pass. So there is currently no way for these professions to apply.
 
-Which office takes applications in practice today, which documents are required and what it costs is not in the law. Please check the official notices of the General Directorate of Population and Citizenship Affairs (NVİ) and the Turkish missions. I give no amounts here.
+## How do you apply?
 
-## What it means if you live in Europe
+The procedure is in Article 14(C). For people in office, the application is made not by the person themselves but by the competent superior of their authority; the passport is issued by the Ministry of the Interior. Under the same conditions, Turkish embassies and legations can issue it with the consent of the Ministry of the Interior and on the instruction of the Ministry of Foreign Affairs. The same written application is needed for spouses and children.
 
-The visa advantage of a green passport does not come from Turkish law. Turkish law only decides the type of passport and who gets it. Whether you can enter a country without a visa is up to that country or group of countries.
+People who left office through retirement or resignation apply directly to the Ministry of the Interior with documents showing their status.
 
-For the Schengen area the basic rule is Regulation (EU) 2018/1806. Turkey is in its Annex I, the list of countries whose nationals need a visa. Article 6(1)(a) says member states may exempt “holders of diplomatic, service/official or special passports” from the visa requirement. “May” means each member state decides for itself. How Germany, the Netherlands or another Schengen state treats the Turkish special passport today should be checked with that state’s official sources. I do not advise on German or Dutch law; for that you need a lawyer admitted in that country or the competent authority.
+The Ministry sets the validity period, at least six months. An expired passport can be extended up to five times by embassies and legations, again with the Ministry's consent and the Foreign Ministry's instruction.
 
-If you live in Germany or the Netherlands on a residence permit, your right to live there comes from that permit. A green passport does not replace it. The rights of people who left Turkish citizenship with permission are a separate topic, covered in our [article on the Blue Card (Mavi Kart)](/en/publications/blue-card-turkey-mavi-kart-rights). Other legal matters between the two countries are on the [Türkiye–Germany page](/en/turkiye-germany).
+Which office takes applications in practice, which documents are required and what it costs is not in the law and changes from time to time. For these, see the current notices of the General Directorate of Population and Citizenship Affairs (NVİ) and the Turkish missions.
+
+## If you live in Europe
+
+The visa advantage of a green passport does not come from Turkish law. Turkish law only decides the type of passport and who gets it. Whether you can enter a country without a visa is up to that country.
+
+For the Schengen area the basic rule is Regulation (EU) 2018/1806. Turkey is in its Annex I, the list of countries whose nationals need a visa. Under Article 6(1)(a), member states **may** exempt holders of special passports from the visa requirement, so each member state decides for itself. How Germany or the Netherlands treats the Turkish green passport today should be checked with that country's official sources. For questions of German or Dutch law, the right contact is a lawyer admitted in that country or the competent authority.
+
+If you live in Germany or the Netherlands on a residence permit, your right to stay comes from that permit; a green passport does not replace it. The rights in Turkey of people who left Turkish citizenship with permission are covered in my [article on the Blue Card (Mavi Kart)](/en/publications/blue-card-turkey-mavi-kart-rights). Other legal matters between the two countries are on the [Türkiye–Germany page](/en/turkiye-germany).
 
 ## Frequently asked questions
 
 ### Have doctors and engineers been given green passports?
 
-No. As of November 2026, Article 14 of the Passport Law does not list doctors, engineers, architects, pharmacists, accountants or village heads. Bills No. 2/3836 and 2/3200 cover these professions and are both before the TBMM Interior Affairs Committee.
+No. Article 14 of the Passport Law does not list doctors, engineers, architects, pharmacists, accountants or village heads. Bills No. 2/3836 and 2/3200 for these professions are, as of 10 December 2026, still before the TBMM Interior Affairs Committee.
 
-### Do all Turkish civil servants get a green passport?
+### Does every Turkish civil servant get a green passport?
 
-No. The law covers civil servants and other public officials in first, second and third grade posts, and those of them who left through retirement or resignation.
+No. The law covers only civil servants and other public officials in first, second and third grade posts. Those who left these posts through retirement or resignation remain entitled.
 
-### Up to what age can children of holders get a green passport?
+### Up to what age can children get a green passport?
 
-Minor children qualify. Adult children qualify only if they live with the holder, are unmarried, have no job and are in education, and then until they turn 25. There is no age limit for children with a disability who need permanent care.
+Minor children always qualify. Adult children qualify only if they live with their parent, are unmarried, are not working and are in education, and then until they turn 25. There is no age limit for children with a disability who need permanent care.
 
 ### Can you travel to Germany visa-free with a green passport?
 
@@ -93,11 +100,10 @@ That is decided by Regulation (EU) 2018/1806 and German practice, not by Turkish
 
 ## Sources
 
-- [Passport Law No. 5682 (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.3.5682.pdf); UYAP Mevzuat, recorded 21/11/2024
+- [Passport Law No. 5682 (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuatmetin/1.3.5682.pdf), Articles 12 and 14
 - [Law No. 5774 (mevzuat.gov.tr)](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5774&MevzuatTur=1&MevzuatTertip=5), Article 8
 - [TBMM, bill No. 2/3836](https://www.tbmm.gov.tr/Yasama/KanunTeklifi/c53caf39-0900-4f51-97b2-01a0aa3fa3af)
 - [TBMM, bill No. 2/3200](https://www.tbmm.gov.tr/Yasama/KanunTeklifi/9cdca4ef-621a-48fa-8f36-0197ea59303f)
-- [Resmî Gazete, 7 November 2026, issue 33423](https://www.resmigazete.gov.tr/eskiler/2026/11/20261107.htm)
 - [Regulation (EU) 2018/1806 (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1806)
 
 ## Questions about your case
