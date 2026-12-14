@@ -1,3 +1,5 @@
 {
+  "qrTimeout": 0,
+  "authTimeout": 0,
   "chromiumArgs": ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"]
 }
