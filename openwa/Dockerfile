@@ -28,6 +28,11 @@ WORKDIR /usr/src/app
 RUN npm init -y >/dev/null && npm install --omit=dev --ignore-scripts @open-wa/wa-automate@${WA_AUTOMATE_VERSION} \
     && npm cache clean --force
 
+# Docker Swarm (Dokploy) kapsayıcılarında Chrome kendi sandbox'ını açamıyor
+# ("Failed to move to new namespace"); kapsayıcı yalıtımı yeterli olduğundan
+# sandbox kapatılır. /dev/shm de küçük olduğundan paylaşımlı bellek kullanılmaz.
+COPY wa.config.json ./
+
 RUN groupadd -r owauser && useradd -r -g owauser -G audio,video -m owauser \
     && mkdir -p /sessions && chown -R owauser:owauser /sessions /usr/src/app
 
