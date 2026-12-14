@@ -5,7 +5,7 @@
 # bildirimleri gönderecek WhatsApp hesabıyla (Bağlı cihazlar) okutun.
 services:
   openwa:
-    image: openwa/wa-automate:latest
+    build: .
     init: true
     restart: unless-stopped
     ports:

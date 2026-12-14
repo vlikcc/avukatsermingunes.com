@@ -65,7 +65,7 @@ SMTP tanımlı değilse sistem çalışmaya devam eder; talepler yalnızca yöne
 
 Yeni randevu talebi, müvekkilin randevu iptali ve iletişim formu mesajı, e-postaya ek olarak `site.config.js` içindeki `notify.whatsapp` numarasına (şu an 0536 715 10 45) WhatsApp’tan gönderilir. Gönderimi [open-wa](https://github.com/open-wa/wa-automate-nodejs) Easy API sunucusu yapar; site ona `POST /api/messages/sendText` isteği atar (`src/whatsapp.js`).
 
-1. open-wa’yı çalıştırın: `openwa/` klasöründe `WA_API_KEY=uzun-rastgele-deger docker compose up -d`.
+1. open-wa’yı çalıştırın: `openwa/` klasöründe `WA_API_KEY=uzun-rastgele-deger docker compose up -d`. İmaj `openwa/Dockerfile` ile derlenir; open-wa sürümü oradaki `WA_AUTOMATE_VERSION` ile sabitlenir (Docker Hub’daki hazır imaj eski ve güncel sürümle açılmıyor). Dokploy’da `sermin-openwa` uygulaması aynı Dockerfile’ı GitHub’dan derler; yalnızca `openwa/` klasörü değişince yeniden kurulur.
 2. `docker compose logs -f openwa` çıktısındaki QR kodu, bildirimleri **gönderecek** WhatsApp hesabıyla okutun (WhatsApp › Bağlı cihazlar). Oturum `openwa/sessions/` klasöründe saklanır; konteyner yeniden başlasa da QR tekrar istenmez.
 3. Sitenin `.env` dosyasına `OPENWA_URL` (ör. `http://127.0.0.1:8080` veya aynı Docker ağındaysa `http://openwa:8080`) ve `OPENWA_API_KEY` (= `WA_API_KEY`) yazın.
 
