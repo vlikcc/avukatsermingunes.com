@@ -124,6 +124,13 @@ function importFiles() {
   }
   setSetting('import_tracking', '1');
   for (const k of pending) setSetting(k, new Date().toISOString());
+  // Onay bekleyen bütün yazılar avukatın isteğiyle 14.12.2026’da bir kez topluca yayına alındı.
+  // Yayın saati gelecekte olanlar o saate kadar görünmez.
+  if (!getSetting('publish_all_drafts_2026_12_14')) {
+    const r = db.prepare(`UPDATE posts SET status = 'published' WHERE status = 'draft'`).run();
+    setSetting('publish_all_drafts_2026_12_14', new Date().toISOString());
+    console.log(`[yazılar] ${r.changes} taslak topluca yayına alındı.`);
+  }
   return added;
 
   function refreshDraft(lang, p) {
