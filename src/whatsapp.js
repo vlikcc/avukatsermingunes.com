@@ -35,7 +35,7 @@ async function send(content) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'X-API-Key': process.env.OPENWA_API_KEY || '' },
       body: JSON.stringify({ to, content }),
-      signal: AbortSignal.timeout(15_000),
+      signal: AbortSignal.timeout(60_000), // büyük hesaplarda gönderim uzun sürebilir; ziyaretçi beklemez
     });
     if (!res.ok) console.error(`[whatsapp] gönderilemedi: HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
   } catch (err) {
