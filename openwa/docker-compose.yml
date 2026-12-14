@@ -1,0 +1,23 @@
+# WhatsApp bildirimleri için open-wa (Easy API) sunucusu.
+# Site bu servise OPENWA_URL üzerinden bağlanır; API dışarıya açılmaz.
+# Başlatma: WA_API_KEY=uzun-rastgele-deger docker compose up -d
+# İlk açılışta `docker compose logs -f openwa` çıktısındaki QR kodu,
+# bildirimleri gönderecek WhatsApp hesabıyla (Bağlı cihazlar) okutun.
+services:
+  openwa:
+    image: openwa/wa-automate:latest
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./sessions:/sessions
+    environment:
+      WA_SESSION_ID: site-bildirim
+      WA_SESSION_DATA_PATH: /sessions
+      WA_API_KEY: ${WA_API_KEY:?WA_API_KEY tanımlayın}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:8080/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

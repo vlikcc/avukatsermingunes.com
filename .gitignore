@@ -7,3 +7,4 @@ deploy.zip
 .claude/*
 !.claude/skills/
 .env.github
+openwa/sessions/

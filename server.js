@@ -17,6 +17,7 @@ const { KANUNLAR, maddeList, maddeUrl, kanunUrl, maddeFromPath, findMadde } = aw
 const { db, purgeOld } = await import('./src/db.js');
 const booking = await import('./src/booking.js');
 const mail = await import('./src/mail.js');
+const whatsapp = await import('./src/whatsapp.js');
 const admin = await import('./src/admin.js');
 const { absUrl } = await import('./src/layout.js');
 const lastmod = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'src/lastmod.json'), 'utf8'));
@@ -304,6 +305,7 @@ async function apiAppointments(req, res) {
   const row = booking.createAppointment(input);
   if (!row) return json(res, 409, { error: 'taken' });
   mail.bookingReceived(row);
+  whatsapp.bookingReceived(row);
   return json(res, 201, { ok: true, ref: row.ref, token: row.token, start: row.start_utc });
 }
 
@@ -341,6 +343,7 @@ async function apiContact(req, res) {
     m.lang,
   );
   mail.contactReceived(m);
+  whatsapp.contactReceived(m);
   return json(res, 201, { ok: true });
 }
 
@@ -451,6 +454,7 @@ async function handle(req, res) {
       if (req.method === 'POST' && appt && ['pending', 'confirmed'].includes(appt.status) && new Date(appt.start_utc) > new Date()) {
         db.prepare(`UPDATE appointments SET status = 'cancelled', updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE id = ?`).run(appt.id);
         mail.bookingCancelledByClient(appt);
+        whatsapp.bookingCancelledByClient(appt);
         return send(res, 200, pages.cancelPage(lang, { ...appt, status: 'cancelled' }, 'done', token), undefined, { 'Cache-Control': 'no-store' });
       }
       return send(res, appt ? 200 : 404, pages.cancelPage(lang, appt, null, token), undefined, { 'Cache-Control': 'no-store' });
@@ -520,5 +524,6 @@ server.listen(PORT, () => {
   if (!config.insurance.insurer) missing.push('insurance');
   if (!admin.passwordEnabled()) missing.push('ADMIN_PASSWORD (.env)');
   if (!process.env.SMTP_HOST) missing.push('SMTP (.env)');
+  if (!process.env.OPENWA_URL) missing.push('OPENWA_URL (.env, WhatsApp bildirimleri)');
   if (missing.length) console.warn('Eksik yapılandırma:', missing.join(', '));
 });

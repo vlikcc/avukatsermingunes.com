@@ -53,6 +53,13 @@ export default {
   },
   vatId: null, // USt-IdNr. varsa
 
+  // Yeni randevu talebi, randevu iptali ve iletişim mesajı bildirimleri.
+  // WhatsApp mesajları open-wa üzerinden bu numaraya gönderilir (.env: OPENWA_URL, OPENWA_API_KEY).
+  // .env içindeki WHATSAPP_NOTIFY_NUMBER bu değeri geçersiz kılar.
+  notify: {
+    whatsapp: '05367151045',
+  },
+
   // Gizlilik metinlerinde adı geçecek hizmet sağlayıcılar.
   privacy: {
     hostingProvider: null, // ör. "Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen"

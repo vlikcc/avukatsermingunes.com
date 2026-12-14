@@ -7,7 +7,7 @@ set -a; . ./.env; set +a
 : "${DOKPLOY_URL:?.env içinde DOKPLOY_URL yok}" "${DOKPLOY_API_KEY:?.env içinde DOKPLOY_API_KEY yok}" "${DOKPLOY_APP_ID:?.env içinde DOKPLOY_APP_ID yok}"
 
 rm -f deploy.zip
-zip -qr deploy.zip . -x 'node_modules/*' 'data/*' '.env' '.env.production' '.claude/*' '*.DS_Store' 'deploy.zip' 'public/img/logo-original.png'
+zip -qr deploy.zip . -x 'node_modules/*' 'data/*' '.env' '.env.production' '.claude/*' '*.DS_Store' 'deploy.zip' 'public/img/logo-original.png' 'openwa/sessions/*'
 echo "Yükleniyor: $(du -h deploy.zip | cut -f1)"
 curl -sS -f -m 300 -X POST "$DOKPLOY_URL/api/application.dropDeployment" \
   -H "x-api-key: $DOKPLOY_API_KEY" \
