@@ -63,7 +63,7 @@ Almanya'da ya da Hollanda'da yaşayan mirasçılar için iki pratik nokta var:
 - Mirasbırakan Türkiye'de görülen butlan davası sırasında öldüyse davaya devam etmek için mirasçılık belgesi ve Türkiye'de bir vekil gerekir; dava ret süresi boyunca ertelendiğinden bunun için zaman vardır.
 - Sağ kalan eş, butlan kararından önce mirasçılık belgesi almış olabilir. Kesinleşmiş butlan kararına sonradan "eş mirasçı olamaz" diye bir ek yapılamaz; kararda iyiniyet tespiti yoksa bu soruyu mirasçılık belgesi uyuşmazlığına bakan mahkeme çözer (aşağıda). Bu yüzden iyiniyetin yokluğunu butlan davasında ayrıca istemek işinizi kolaylaştırır. Belgenin iptali için [mirasçılık belgesinin iptali davası](/yayinlar/mirascilik-belgesinin-iptali-davasi-yetkili-mahkeme) yazısına bakabilirsiniz.
 
-Butlan davası aile mahkemesinde görülür (4787 sayılı Kanun m. 4/1). Yurt dışında verilmiş bir butlan kararı Türkiye'de ancak tanınırsa sonuç doğurur (MÖHUK m. 58).
+Butlan davası aile mahkemesinde görülür (4787 sayılı Kanun m. 4/1). Yurt dışında verilmiş bir butlan kararı Türkiye'de ancak tanınırsa sonuç doğurur (MÖHUK m. 58). Evliliğin geçerliliği ve mirasçılık Alman ya da Hollanda hukukuna göre de önem taşıyorsa bunu o ülkede yetkili bir avukata danışmanız gerekir.
 
 ## Yargıtay kararları
 
@@ -91,7 +91,7 @@ Dava, mirasın reddi süreleri geçinceye kadar ertelenir (HMK m. 55) ve mirasç
 
 ## Kaynaklar
 
-- [4721 sayılı Türk Medenî Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5) (m. 3, 145–148, 156, 158, 159, 181, 499, 506, 514, 606)
+- [4721 sayılı Türk Medenî Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5) (m. 3, 145–148, 156, 159, 181, 499, 506, 514, 606)
 - [6100 sayılı Hukuk Muhakemeleri Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5) (m. 55)
 - [5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5) (m. 13, 20, 58)
 - [4787 sayılı Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Kanun – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4787&MevzuatTur=1&MevzuatTertip=5) (m. 4)
