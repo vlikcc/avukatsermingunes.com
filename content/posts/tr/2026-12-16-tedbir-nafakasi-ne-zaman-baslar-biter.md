@@ -55,7 +55,9 @@ Tedbir nafakası kesinleşme beklenmeden icra edilebilir. Yargıtay 2. Hukuk Dai
 
 "Tedbir nafakası ilamlı mı ilamsız mı" sorusunda Yargıtay 12. Hukuk Dairesinin okuduğum kararları, yargılama sırasında verilen tedbir nafakası ara kararının ilam ya da İİK m. 38'deki ilam niteliğindeki belgelerden olmadığını, bu yüzden ilamlı takibe konu yapılamayacağını belirtir (E. 2018/6711, K. 2019/5725, T. 08.04.2019). Aynı kararlara göre ilam niteliğini, nafakanın nihai kararda hükme bağlanması kazandırır.
 
-Nafakaya ilişkin kararların gereğini yerine getirmeyen borçlu hakkında alacaklının şikâyeti üzerine üç aya kadar tazyik hapsine karar verilir; borçlu öderse tahliye edilir (İİK m. 344). Şikâyet hakkı öğrenmeden itibaren üç ay, her hâlde bir yıl içinde kullanılır (İİK m. 347). Asgari ücretin altındaki takiplerde tazyik hapsini dışlayan kural nafaka takiplerine uygulanmaz (İİK m. 354 son fıkra). Tazyik hapsinin ara kararla verilen tedbir nafakası için ilamsız takipte de uygulanıp uygulanmayacağı konusunda doğrulanmış güncel bir karar görmedim. Bu noktada kesin bir şey söylemiyorum; hükümle kurulan tedbir nafakasında m. 344'ün uygulanacağını düşünüyorum.
+Nafakaya ilişkin kararların gereğini yerine getirmeyen borçlu hakkında alacaklının şikâyeti üzerine üç aya kadar tazyik hapsine karar verilir; borçlu öderse tahliye edilir (İİK m. 344). Şikâyet hakkı öğrenmeden itibaren üç ay, her hâlde bir yıl içinde kullanılır (İİK m. 347). Asgari ücretin altındaki takiplerde tazyik hapsini dışlayan kural nafaka takiplerine uygulanmaz (İİK m. 354 son fıkra). Ancak boşanma davası sürerken ara kararla bağlanan tedbir nafakası için bu yol uygulamada işlemiyor. Ara karar kesinleşmiş bir hüküm değildir ve yukarıda anlattığım gibi ilam niteliği de taşımaz. Uygulamada icra ceza mahkemeleri bu gerekçeyle ara karara dayanan tazyik hapsi taleplerini reddediyor. Şikâyet reddedildiğinde, kendini avukatla temsil ettiren borçlu eş lehine şikâyetçi aleyhine vekâlet ücretine de hükmedilebiliyor. Ayrıca ilamsız takipte borçlu ödeme emrine itiraz ederse takip kesinleşmez ve itiraz kaldırılmadan tazyik hapsi zaten gündeme gelmez.
+
+Bu yüzden dava sürerken ödenmeyen tedbir nafakası için tazyik hapsi istemenizi önermiyorum. Birikmiş nafakayı icra takibiyle, maaş, hesap veya mal haczi yoluyla tahsil etmek daha doğru yoldur. Kesinleşmiş hükümle bağlanan nafakalarda (örneğin yoksulluk veya iştirak nafakası) ise İİK m. 344 işletilebilir.
 
 ## Eşiniz Almanya'da veya Hollanda'daysa
 
@@ -83,7 +85,7 @@ Evet. Yargıtay'a göre tedbir nafakasında kusur aranmaz (2. HD, E. 2016/5532, 
 
 ### Tedbir nafakası ödenmezse hapis cezası var mı?
 
-İİK m. 344'teki tazyik hapsi bir ceza değil, ödemeye zorlama aracıdır: üç aya kadar sürer ve borçlu ödeyince tahliye edilir.
+İİK m. 344'teki tazyik hapsi bir ceza değil, ödemeye zorlama aracıdır: üç aya kadar sürer ve borçlu ödeyince tahliye edilir. Ancak boşanma davası sürerken ara kararla bağlanan tedbir nafakası için uygulamada tazyik hapsi istenemiyor; talep reddedilirse şikâyetçi aleyhine vekâlet ücreti bile çıkabiliyor. Bu dönemde ödenmeyen nafaka icra takibi ve haciz yoluyla tahsil edilir.
 
 ## Kaynaklar
 

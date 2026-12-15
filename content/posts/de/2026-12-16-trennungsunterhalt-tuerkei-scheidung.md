@@ -55,7 +55,9 @@ Der tedbir nafakası ist vollstreckbar, ohne dass die Rechtskraft abgewartet wer
 
 Nach den von mir gelesenen Entscheidungen der 12. Zivilkammer ist eine im laufenden Verfahren ergangene Zwischenentscheidung über den tedbir nafakası weder ein Urteil (ilam) noch eine urteilsgleiche Urkunde nach Art. 38 des Vollstreckungsgesetzes (İcra ve İflas Kanunu, İİK); die Vollstreckung aus einem Urteil (ilamlı takip) ist daher nicht möglich (E. 2018/6711, K. 2019/5725, 08.04.2019). Urteilsqualität erhält der Unterhalt nach denselben Entscheidungen erst, wenn er im Endurteil festgesetzt ist.
 
-Erfüllt der Schuldner eine Unterhaltsentscheidung nicht, wird auf Beschwerde des Gläubigers Beugehaft (tazyik hapsi) bis zu drei Monaten angeordnet; zahlt er, wird er entlassen (Art. 344 İİK). Die Beschwerde muss binnen drei Monaten ab Kenntnis, spätestens binnen eines Jahres eingelegt werden (Art. 347 İİK). Die Regel, die Beugehaft bei Forderungen unter dem Mindestlohn ausschließt, gilt für Unterhalt nicht (Art. 354 letzter Absatz İİK). Ob Beugehaft auch bei einer Vollstreckung ohne Urteil aus einer Zwischenentscheidung angeordnet werden kann, dazu habe ich keine überprüfte aktuelle Entscheidung gefunden; ich lege mich hier nicht fest. Für einen im Endurteil festgesetzten tedbir nafakası halte ich Art. 344 für anwendbar.
+Erfüllt der Schuldner eine Unterhaltsentscheidung nicht, wird auf Beschwerde des Gläubigers Beugehaft (tazyik hapsi) bis zu drei Monaten angeordnet; zahlt er, wird er entlassen (Art. 344 İİK). Die Beschwerde muss binnen drei Monaten ab Kenntnis, spätestens binnen eines Jahres eingelegt werden (Art. 347 İİK). Die Regel, die Beugehaft bei Forderungen unter dem Mindestlohn ausschließt, gilt für Unterhalt nicht (Art. 354 letzter Absatz İİK). Für einen tedbir nafakası, der während des Scheidungsverfahrens durch Zwischenentscheidung (ara karar) festgesetzt wurde, funktioniert dieser Weg in der Praxis jedoch nicht. Die Zwischenentscheidung ist kein rechtskräftiges Urteil und hat, wie oben erläutert, auch keinen Urteilscharakter (ilam). In der Praxis weisen die Vollstreckungsstrafgerichte (icra ceza mahkemesi) Anträge auf Beugehaft aus einer Zwischenentscheidung deshalb zurück. Wird die Beschwerde zurückgewiesen, kann dem Beschwerdeführer sogar auferlegt werden, dem anwaltlich vertretenen Schuldner die Anwaltsgebühr (vekâlet ücreti) zu erstatten. Hinzu kommt: Widerspricht der Schuldner im Verfahren ohne Urteil dem Zahlungsbefehl, wird die Vollstreckung nicht endgültig, und Beugehaft kommt ohnehin erst nach Beseitigung des Widerspruchs in Betracht.
+
+Ich rate deshalb davon ab, während des laufenden Scheidungsverfahrens wegen unbezahlten tedbir nafakası Beugehaft zu beantragen. Rückstände werden besser durch Zwangsvollstreckung eingetrieben, also durch Pfändung von Lohn, Konto oder Vermögen. Bei Unterhalt, der durch rechtskräftiges Urteil festgesetzt ist (etwa nachehelicher Unterhalt oder Kindesunterhalt), kann Art. 344 İİK dagegen angewandt werden.
 
 ## Wenn Sie oder Ihr Ehepartner in Deutschland leben
 
@@ -83,7 +85,7 @@ Ja. Nach dem Kassationshof wird beim tedbir nafakası kein Verschulden verlangt 
 
 ### Droht bei Nichtzahlung Haft?
 
-Die Beugehaft nach Art. 344 İİK ist keine Strafe, sondern ein Druckmittel: höchstens drei Monate, und sie endet, sobald gezahlt wird.
+Die Beugehaft nach Art. 344 İİK ist keine Strafe, sondern ein Druckmittel: höchstens drei Monate, und sie endet, sobald gezahlt wird. Für einen tedbir nafakası, der während des Scheidungsverfahrens durch Zwischenentscheidung festgesetzt wurde, wird Beugehaft in der Praxis jedoch nicht angeordnet; wird der Antrag zurückgewiesen, kann der Antragsteller sogar die Anwaltsgebühr der Gegenseite tragen müssen. In dieser Zeit wird unbezahlter Unterhalt durch Zwangsvollstreckung und Pfändung eingetrieben.
 
 ## Quellen
 

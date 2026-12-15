@@ -55,7 +55,9 @@ Interim maintenance can be enforced without waiting for finality. The 2nd Civil 
 
 In the 12th Civil Chamber decisions I have read, an interim order on maintenance made during the case is neither a judgment (ilam) nor one of the documents treated as a judgment under Article 38 of the Enforcement and Bankruptcy Law (İcra ve İflas Kanunu, İİK), so enforcement proceedings based on a judgment (ilamlı takip) cannot be started on it (E. 2018/6711, K. 2019/5725, 08.04.2019). According to the same decisions, maintenance becomes a judgment once it is set in the final decision.
 
-If the debtor does not comply with a maintenance decision, the court orders coercive detention (tazyik hapsi) of up to three months on the creditor's complaint; the debtor is released once they pay (Article 344 İİK). The complaint must be made within three months of learning of the non-payment and in any case within one year (Article 347 İİK). The rule excluding coercive detention for claims below the minimum wage does not apply to maintenance (Article 354, last paragraph İİK). I have not found a verified recent decision on whether coercive detention is also available where an interim order is enforced without a judgment, so I am not stating a firm view on that. For interim maintenance set in the final judgment, I believe Article 344 applies.
+If the debtor does not comply with a maintenance decision, the court orders coercive detention (tazyik hapsi) of up to three months on the creditor's complaint; the debtor is released once they pay (Article 344 İİK). The complaint must be made within three months of learning of the non-payment and in any case within one year (Article 347 İİK). The rule excluding coercive detention for claims below the minimum wage does not apply to maintenance (Article 354, last paragraph İİK). For interim maintenance ordered by an interim decision (ara karar) while the divorce case is still running, however, this route does not work in practice. An interim decision is not a final judgment and, as explained above, does not count as a judgment (ilam) for enforcement. In practice the enforcement criminal courts (icra ceza mahkemesi) reject requests for coercive detention based on an interim decision for this reason. When the complaint is rejected, the complainant may even be ordered to pay the legal fee (vekâlet ücreti) of the debtor's lawyer. In addition, if the debtor objects to the payment order in enforcement without a judgment, the enforcement does not become final, and coercive detention cannot be considered until the objection is removed.
+
+I therefore advise against asking for coercive detention for unpaid interim maintenance while the divorce case is pending. Arrears are better collected through enforcement proceedings, by attaching wages, bank accounts or other assets. For maintenance set by a final judgment (such as post-divorce or child maintenance), Article 344 İİK can be used.
 
 ## If you or your spouse live in Germany, the Netherlands or elsewhere
 
@@ -83,7 +85,7 @@ Yes. The Court of Cassation holds that fault is not required for interim mainten
 
 ### Can you go to prison for not paying?
 
-Coercive detention under Article 344 İİK is not a penalty but a means of pressure: it lasts up to three months and ends as soon as the debt is paid.
+Coercive detention under Article 344 İİK is not a penalty but a means of pressure: it lasts up to three months and ends as soon as the debt is paid. For interim maintenance ordered by an interim decision while the divorce case is pending, however, coercive detention is not granted in practice; if the request is rejected, the complainant may even have to pay the other side's legal fee. During this period unpaid maintenance is collected through enforcement and attachment.
 
 ## Sources
 

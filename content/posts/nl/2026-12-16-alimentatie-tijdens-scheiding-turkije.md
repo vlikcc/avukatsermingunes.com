@@ -55,7 +55,9 @@ Tedbir nafakası kan worden geïnd zonder dat het vonnis onherroepelijk hoeft te
 
 Volgens de uitspraken van de 12e civiele kamer die ik heb gelezen, is een tussenbeslissing over tedbir nafakası tijdens de procedure geen vonnis (ilam) en ook geen stuk dat volgens art. 38 van de Turkse Executie- en Faillissementswet (İcra ve İflas Kanunu, İİK) met een vonnis gelijkstaat; executie op grond van een vonnis (ilamlı takip) is daarom niet mogelijk (E. 2018/6711, K. 2019/5725, 08.04.2019). Volgens dezelfde uitspraken krijgt de alimentatie die status pas als zij in de einduitspraak is vastgesteld.
 
-Voldoet de schuldenaar niet aan een alimentatiebeslissing, dan wordt op klacht van de schuldeiser gijzeling (tazyik hapsi) van ten hoogste drie maanden bevolen; betaalt hij, dan wordt hij vrijgelaten (art. 344 İİK). De klacht moet binnen drie maanden na kennisname en uiterlijk binnen een jaar worden ingediend (art. 347 İİK). De regel die gijzeling uitsluit bij vorderingen onder het minimumloon, geldt niet voor alimentatie (art. 354 laatste lid İİK). Of gijzeling ook mogelijk is bij inning zonder vonnis op grond van een tussenbeslissing, daarover heb ik geen geverifieerde recente uitspraak gevonden; ik neem daar geen vast standpunt in. Voor tedbir nafakası die in de einduitspraak is vastgesteld, denk ik dat art. 344 van toepassing is.
+Voldoet de schuldenaar niet aan een alimentatiebeslissing, dan wordt op klacht van de schuldeiser gijzeling (tazyik hapsi) van ten hoogste drie maanden bevolen; betaalt hij, dan wordt hij vrijgelaten (art. 344 İİK). De klacht moet binnen drie maanden na kennisname en uiterlijk binnen een jaar worden ingediend (art. 347 İİK). De regel die gijzeling uitsluit bij vorderingen onder het minimumloon, geldt niet voor alimentatie (art. 354 laatste lid İİK). Voor tedbir nafakası die tijdens de echtscheidingsprocedure bij tussenbeslissing (ara karar) is vastgesteld, werkt deze weg in de praktijk echter niet. Een tussenbeslissing is geen onherroepelijk vonnis en geldt, zoals hierboven uitgelegd, ook niet als vonnis (ilam) voor de executie. In de praktijk wijzen de executiestrafrechters (icra ceza mahkemesi) verzoeken om gijzeling op grond van een tussenbeslissing daarom af. Wordt de klacht afgewezen, dan kan de klager zelfs worden veroordeeld tot betaling van het advocatenhonorarium (vekâlet ücreti) van de schuldenaar. Daarnaast geldt: tekent de schuldenaar bij inning zonder vonnis verzet aan tegen het betalingsbevel, dan wordt de inning niet definitief en komt gijzeling pas in beeld nadat het verzet is opgeheven.
+
+Ik raad daarom af om tijdens een lopende echtscheidingsprocedure gijzeling te vragen wegens onbetaalde tedbir nafakası. Achterstanden kunt u beter innen via executie, door beslag op loon, bankrekening of vermogen. Bij alimentatie die bij onherroepelijk vonnis is vastgesteld (zoals partneralimentatie na de scheiding of kinderalimentatie) kan art. 344 İİK wel worden toegepast.
 
 ## Als u of uw echtgenoot in Nederland woont
 
@@ -83,7 +85,7 @@ Ja. Volgens het Hof van Cassatie wordt bij tedbir nafakası geen schuld vereist 
 
 ### Kan niet betalen tot gevangenisstraf leiden?
 
-Gijzeling op grond van art. 344 İİK is geen straf maar een pressiemiddel: ten hoogste drie maanden, en zij eindigt zodra er is betaald.
+Gijzeling op grond van art. 344 İİK is geen straf maar een pressiemiddel: ten hoogste drie maanden, en zij eindigt zodra er is betaald. Voor tedbir nafakası die tijdens de echtscheidingsprocedure bij tussenbeslissing is vastgesteld, wordt gijzeling in de praktijk echter niet bevolen; wordt het verzoek afgewezen, dan kan de klager zelfs het advocatenhonorarium van de wederpartij moeten betalen. In die periode wordt onbetaalde alimentatie geïnd via executie en beslag.
 
 ## Bronnen
 

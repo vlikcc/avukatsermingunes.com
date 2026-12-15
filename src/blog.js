@@ -81,6 +81,12 @@ const LIVE_REFRESH = {
   'refresh_2026_12_10_yazar_gorusu': {
     posts: JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'refresh/2026-12-10-yazar-gorusu.json'), 'utf8')),
   },
+  // Tedbir nafakası yazısında ara karara dayalı tazyik hapsi uygulamaya göre düzeltildi (talep reddediliyor,
+  // şikâyetçi aleyhine vekâlet ücreti çıkabiliyor). Avukatın isteğiyle 15.12.2026’da düzeltildi.
+  'refresh_2026_12_15_tedbir_nafakasi': {
+    pairs: ['2026-12-16-tedbir-nafakasi'],
+    bodies: { tr: 'a2a5ec5e6d983b44', de: '2dfc6bebc302aaf9', en: 'cc714227624c6585', nl: 'a45e7b9e6b62cbeb' },
+  },
 };
 
 function importFiles() {
