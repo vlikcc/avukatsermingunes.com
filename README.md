@@ -3,7 +3,7 @@
 Türkçe (ana dil), Almanca, İngilizce ve Hollandaca (Felemenkçe) mesleki web sitesi; online randevu sistemi, iletişim formu, hukuki yayınlar ve yönetim paneli.
 
 - Node.js 22.13 veya üzeri (yerleşik SQLite kullanılır, ayrı veritabanı kurulumu gerekmez)
-- Harici takip, analiz, Google Fonts veya CDN yok; yazı tipleri sitenin kendi sunucusundan yüklenir (DSGVO).
+- Harici takip ve analiz hizmeti, Google Fonts veya üçüncü taraf betiği yok; yazı tipleri sitenin kendi sunucusundan yüklenir (DSGVO). Ziyaretler sitenin kendi sunucusunda, çerezsiz ölçülür.
 
 ## Çalıştırma
 
@@ -34,10 +34,11 @@ npm start
 | `src/content/crossborder.js` | Türkiye–Almanya başlıkları ve mesleki değerler |
 | `src/pages.js` | Sayfa şablonları |
 | `src/legal.js` | Impressum, gizlilik/KVKK ve çerez metinleri |
+| `src/stats.js`, `src/admin-stats.js` | Çerezsiz ziyaret ölçümü ve yönetim panelindeki İstatistik sayfası |
 | `content/posts/{tr,de,en,nl}` | Veritabanına aktarılan yazılar (Markdown; yayın rutini buraya ekler) |
 | `content/RUTIN.md`, `content/yayin-plani.md` | Yayın rutininin kuralları, mevzuat sırası ve kayıtları |
 | `public/` | CSS, JavaScript, logo, yazı tipleri |
-| `data/site.db` | Randevular, mesajlar, blog yazıları ve yönetim şifresi (yedekleyin; paylaşmayın) |
+| `data/site.db` | Randevular, mesajlar, blog yazıları, ziyaret ölçümü ve yönetim şifresi (yedekleyin; paylaşmayın) |
 
 ## Randevu sistemi
 
@@ -143,7 +144,30 @@ Tüm metinler taslaktır ve **yayından önce hukuki incelemeden geçmelidir**. 
 - `www.` adresine gelen istekler `PUBLIC_URL` adresine 301 ile yönlendirilir.
 - Sitemap’teki sabit sayfa tarihleri `src/lastmod.json` dosyasından gelir. Sayfa metinlerini değiştirdiğinizde commit’ten önce `npm run lastmod` çalıştırın. Yazıların tarihleri veritabanından gelir.
 - `/llms.txt` yapay zekâ araçları için kısa bir site özeti sunar; `site.config.js` ve çalışma alanlarından üretilir.
-- Site çerez ve analiz kullanmaz. Cloudflare panelindeki **Web Analytics** kapalı tutulmalıdır; açık olursa Cloudflare sayfalara betik ekler, güvenlik politikası (CSP) bunu engeller ve gizlilik metinleriyle çelişir.
+- Site ziyaretçiler için çerez ve üçüncü taraf analiz hizmeti kullanmaz; ziyaretler sitenin kendi ölçümüyle sayılır (aşağıda “Ziyaret istatistikleri”). Cloudflare panelindeki **Web Analytics** kapalı tutulmalıdır; açık olursa Cloudflare sayfalara betik ekler, güvenlik politikası (CSP) bunu engeller ve gizlilik metinleriyle çelişir.
+
+## Ziyaret istatistikleri
+
+Yönetim panelindeki **İstatistik** sayfası (`/yonetim/istatistik`) ziyaretleri, en çok okunan makaleleri ve mevzuat yazılarını, ziyaretçilerin geldiği kaynakları (arama motoru, yapay zekâ asistanı, sosyal medya, doğrudan), ülkeleri, cihazları, günün saatlerini, randevu ve mesaj sayılarını ve siteyi tarayan robotları gösterir. Dönem (bugün, 7/30/90 gün, 12 ay) ve site dili seçilebilir.
+
+- **Nasıl ölçülür:** Her sayfadaki küçük betik (`public/js/site.js`) sayfa açılınca sitenin kendi sunucusuna (`/api/olcum`) bir bildirim gönderir; sayfa kapanırken okuma süresini ve yazının ne kadarının görüldüğünü ekler. Betik çalıştırmayan robotlar sayılmaz, bu yüzden rakamlar Cloudflare’deki istek sayılarından çok düşüktür ve gerçek okura yakındır. Cloudflare önbelleğinden karşılanan sayfalar da sayılır.
+- **Gizlilik:** Çerez veya tarayıcı depolaması kullanılmaz, IP adresi kaydedilmez. Tekil ziyaretçi sayısı için IP ve tarayıcı türünden, her gün değişen rastgele bir anahtarla karma değer üretilir; anahtar ertesi gün silinir. Tarayıcısı Do Not Track / Global Privacy Control sinyali gönderenler sayılmaz. Kayıtlar `site.config.js` → `stats.retentionDays` (400) gün sonra silinir. Bunlar gizlilik metinlerinde ve çerez politikasında dört dilde yazar (`src/legal.js`); ölçümde bir şeyi değiştirirseniz metinleri de güncelleyin.
+- **Kendi ziyaretleriniz:** Yönetim paneline giriş yapılan tarayıcıya bir yıl geçerli `olcme` çerezi yerleştirilir; o tarayıcıdan yapılan site ziyaretleri sayılmaz.
+- **Robotlar:** Sunucuya ulaşan sayfa istekleri robotun adına göre günlük toplam olarak tutulur (`src/stats.js` → `KNOWN_BOTS`).
+- **Sınırlar:** Geçmişe dönük veri yoktur; sayım bu sürümün yayına alındığı gün başlar. Arama motorunda hangi sorgularla bulunduğunuzu göstermez, bunun için Google Search Console gerekir.
+
+## Cloudflare ayarları
+
+Site Cloudflare’in arkasındadır. Aşağıdaki üç ayar Cloudflare panelinden yapılır; kod tarafı hazırdır.
+
+1. **Sayfaları önbelleğe alma (Caching → Cache Rules).** Herkese açık sayfalar `Cache-Control: public, max-age=0, s-maxage=600` ile gönderilir (`site.config.js` → `cache.edgeSeconds`). Cloudflare HTML’i kendiliğinden önbelleğe almaz; şu kural gerekir:
+   - Eşleşme: `http.host eq "avukatsermingunes.com" and not starts_with(http.request.uri.path, "/yonetim") and not starts_with(http.request.uri.path, "/api/")`
+   - Cache eligibility: **Eligible for cache**; Edge TTL: **Use cache-control header if present, bypass cache if not**.
+   - Form cevapları, randevu iptal sayfaları ve yönetim paneli `no-store` gönderdiği için önbelleğe girmez. Yayımlanan ya da düzeltilen bir yazı en geç 10 dakika içinde görünür; hemen görünmesi için Caching → Configuration → **Purge Everything**.
+2. **Yönetim panelini kapatma.** Tercih edilen yol Cloudflare **Zero Trust → Access**: `avukatsermingunes.com/yonetim` için bir uygulama tanımlayıp yalnızca kendi e-posta adreslerinize izin verin (girişte e-postaya tek kullanımlık kod gelir). Sabit bir IP adresiniz varsa bunun yerine ya da buna ek olarak `.env` içinde `ADMIN_ALLOWED_IPS` tanımlanabilir; panel diğer adreslere 404 döner.
+3. **Robotlar.** Security → WAF → Rate limiting rules altında bir hız sınırı (ör. aynı IP’den 10 saniyede 20’den fazla istek → 10 saniye engelle) bot dalgalarını sunucuya ulaşmadan keser. Hangi yapay zekâ tarayıcılarına izin verileceği **AI Crawl Control** bölümünden seçilir. Sunucu ayrıca bir adresin 5 dakikada isteyebileceği sayfa sayısını sınırlar (`limits.pagesPer5Min`, varsayılan 60; aşan istemci 429 alır). Bir robotu robots.txt ile tümüyle uzak tutmak için adını `site.config.js` → `crawlers.disallow` listesine yazın.
+
+`TRUST_PROXY=true` olmalıdır: ziyaretçinin adresi `CF-Connecting-IP`, ülkesi `CF-IPCountry` başlığından okunur. Bu ayar kapalıyken adres başına sınırlar ve ülke bilgisi çalışmaz.
 
 ## Sunucuya kurulum
 

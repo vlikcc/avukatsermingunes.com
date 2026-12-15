@@ -73,6 +73,10 @@ export function newSessionCookie(secure) {
 }
 export const clearSessionCookie = 'sid=; Path=/yonetim; HttpOnly; SameSite=Strict; Max-Age=0';
 
+// Yönetim paneline giriş yapılan tarayıcının kendi site ziyaretleri ölçüme yazılmaz.
+// Çerez yalnızca ölçüm adresine gönderilir ve bir yıl geçerlidir.
+export const noStatCookie = (secure) => `olcme=1; Path=/api/olcum; HttpOnly; SameSite=Strict; Max-Age=${365 * 86400}${secure ? '; Secure' : ''}`;
+
 const STATUS = {
   pending: 'Onay bekliyor',
   confirmed: 'Onaylandı',
@@ -80,7 +84,7 @@ const STATUS = {
   done: 'Tamamlandı',
 };
 
-function shell(title, body, session) {
+export function shell(title, body, session) {
   return `<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -92,7 +96,7 @@ function shell(title, body, session) {
   <a class="brand" href="/yonetim"><img src="/img/logo-104.png" width="40" height="36" alt=""><span class="brand-name">Yönetim</span></a>
   ${
     session
-      ? `<nav class="admin-nav"><a href="/yonetim">Randevular</a><a href="/yonetim/takvim">Kapalı günler</a><a href="/yonetim/mesajlar">Mesajlar${unreadBadge()}</a><a href="/yonetim/yazilar">Yazılar</a><a href="/yonetim/sifre">Şifre</a><a href="/" target="_blank" rel="noopener">Siteyi aç</a>
+      ? `<nav class="admin-nav"><a href="/yonetim">Randevular</a><a href="/yonetim/takvim">Kapalı günler</a><a href="/yonetim/mesajlar">Mesajlar${unreadBadge()}</a><a href="/yonetim/yazilar">Yazılar</a><a href="/yonetim/istatistik">İstatistik</a><a href="/yonetim/sifre">Şifre</a><a href="/" target="_blank" rel="noopener">Siteyi aç</a>
       <form method="post" action="/yonetim/cikis"><input type="hidden" name="csrf" value="${session.csrf}"><button class="link-btn" type="submit">Çıkış</button></form></nav>`
       : ''
   }

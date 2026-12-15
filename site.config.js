@@ -68,6 +68,30 @@ export default {
     retentionDays: 180, // Randevu talepleri ve mesajların otomatik silinme süresi
   },
 
+  // Ziyaret ölçümü (yönetim paneli → İstatistik). Çerez kullanmaz, IP adresi saklamaz.
+  // Bu süre gizlilik metinlerinde de yazar.
+  stats: {
+    retentionDays: 400,
+  },
+
+  // Herkese açık sayfaların Cloudflare'de kaç saniye önbellekte kalacağı (0: önbelleğe alınmaz).
+  // Yayımlanan ya da düzeltilen bir yazı sitede en geç bu süre sonunda görünür.
+  cache: {
+    edgeSeconds: 600,
+  },
+
+  // Bir adresin 5 dakikada isteyebileceği sayfa sayısı (0: sınır yok). Aşan istemci 429 alır.
+  // Statik dosyalar sayılmaz; Googlebot ve Bingbot bu sınırın dışındadır.
+  limits: {
+    pagesPer5Min: 60,
+  },
+
+  // robots.txt ile siteden tümüyle uzak tutulacak robotlar, ör. ['Bytespider', 'CCBot'].
+  // Boşken bütün arama motorları ve yapay zekâ araçları siteyi okuyabilir.
+  crawlers: {
+    disallow: [],
+  },
+
   // Sosyal medya hesapları: yalnızca gerçek hesaplar eklenmeli. Boş bırakılırsa gösterilmez.
   social: [],
 

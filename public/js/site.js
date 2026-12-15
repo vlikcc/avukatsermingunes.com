@@ -83,3 +83,48 @@
     document.addEventListener(type, (e) => (guarded(e.target) || touchesPost()) && e.preventDefault());
   }
 })();
+
+// Ziyaret ölçümü: hangi sayfaların okunduğunu sitenin kendi sunucusuna bildirir.
+// Çerez veya tarayıcı depolaması kullanmaz; "izlenmek istemiyorum" sinyali (DNT / GPC)
+// gönderen tarayıcılarda hiç çalışmaz. Ayrıntı: gizlilik metni, "Erişim ölçümü".
+(() => {
+  if (!navigator.sendBeacon || navigator.webdriver || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  const start = () => {
+    // Yalnızca bu görüntüleme için, bellekte tutulan rastgele kimlik: süre bildirimi aynı kayda yazılır.
+    const id = [...crypto.getRandomValues(new Uint8Array(8))].map((b) => b.toString(16).padStart(2, '0')).join('');
+    const send = (data) => navigator.sendBeacon('/api/olcum', new URLSearchParams(data));
+    send({ t: 'v', id, p: location.pathname, r: document.referrer, u: new URLSearchParams(location.search).get('utm_source') || '' });
+
+    // Sayfanın görünür kaldığı süre ve yazının (yoksa sayfanın) ne kadarının görüldüğü.
+    const target = document.querySelector('.post') || document.documentElement;
+    let since = document.visibilityState === 'visible' ? performance.now() : null;
+    let total = 0;
+    let depth = 0;
+    let sent = '';
+    const measure = () => {
+      const r = target.getBoundingClientRect();
+      if (r.height) depth = Math.max(depth, Math.min(100, Math.round(((innerHeight - r.top) / r.height) * 100)));
+    };
+    const flush = () => {
+      if (since !== null) {
+        total += performance.now() - since;
+        since = null;
+      }
+      measure();
+      const s = String(Math.round(total / 1000));
+      if (s + ':' + depth === sent) return;
+      sent = s + ':' + depth;
+      send({ t: 'e', id, s, d: String(depth) });
+    };
+    const resume = () => {
+      if (since === null && document.visibilityState === 'visible') since = performance.now();
+    };
+    addEventListener('scroll', measure, { passive: true });
+    measure();
+    document.addEventListener('visibilitychange', () => (document.visibilityState === 'hidden' ? flush() : resume()));
+    addEventListener('pagehide', flush);
+    addEventListener('pageshow', resume);
+  };
+  if (document.prerendering) document.addEventListener('prerenderingchange', start, { once: true });
+  else start();
+})();
