@@ -1,6 +1,6 @@
 ---
 title: Artikel 156 TMK – Nietig huwelijk geldt tot de uitspraak
-description: Artikel 156 Turks BW: een nietig huwelijk eindigt alleen door een uitspraak van de rechter en geldt tot dan als geldig. Gevolgen voor register, erfenis, hertrouwen.
+description: Artikel 156 Turks BW: een nietig huwelijk eindigt alleen door een uitspraak van de rechter en geldt tot dan als geldig. Gevolgen voor register en erfenis.
 date: 2026-12-16
 slug: artikel-156-tmk-nietig-huwelijk-tot-uitspraak
 pair: 2026-12-16-tmk-156
@@ -59,13 +59,13 @@ Een huwelijk met een nietigheidsgrond blijft in het Turkse bevolkingsregister (n
 
 ### Een nietigverklaring of vernietiging uit het buitenland
 
-Beslissingen van buitenlandse rechters of autoriteiten over de nietigheid of vernietiging van een huwelijk kunnen op grond van artikel 27/A van de Wet op de bevolkingsadministratie nr. 5490 (Nüfus Hizmetleri Kanunu) rechtstreeks in het Turkse register worden ingeschreven. De voorwaarden: beide partijen doen samen de aanvraag (is een van hen overleden of buitenlander, dan mag de Turkse partij dat alleen), de beslissing is gegeven door een instantie die volgens het recht van de staat van herkomst bevoegd is, zij is formeel onherroepelijk en is niet kennelijk in strijd met de Turkse openbare orde. In het buitenland zorgt de Turkse vertegenwoordiging in het land van de beslissing voor de inschrijving, in Turkije doen dat de door het ministerie aangewezen afdelingen burgerzaken. Wordt de inschrijving geweigerd, dan moet de beslissing door de rechter worden erkend volgens wet nr. 5718 op het internationaal privaatrecht en procesrecht (MÖHUK) (erkenning, tanıma; artikel 27/A lid 3 wet nr. 5490, artikel 58 MÖHUK). De voorwaarden: [artikel 58 MÖHUK](/nl/publicaties/wetgeving/artikel-58-mohuk-erkenning-buitenlands-vonnis-turkije).
+Beslissingen van buitenlandse rechters of autoriteiten over de nietigheid of vernietiging van een huwelijk kunnen op grond van artikel 27/A van de Wet bevolkingsdiensten nr. 5490 (Nüfus Hizmetleri Kanunu) rechtstreeks in het Turkse register worden ingeschreven. De voorwaarden: beide partijen doen samen de aanvraag (is een van hen overleden of buitenlander, dan mag de Turkse partij dat alleen), de beslissing is gegeven door een instantie die volgens het recht van de staat van herkomst bevoegd is, zij is formeel onherroepelijk en is niet kennelijk in strijd met de Turkse openbare orde. In het buitenland zorgt de Turkse vertegenwoordiging in het land van de beslissing voor de inschrijving, in Turkije doen dat de door het ministerie aangewezen afdelingen burgerzaken. Wordt de inschrijving geweigerd, dan moet de beslissing door de rechter worden erkend volgens wet nr. 5718 op het internationaal privaatrecht en procesrecht (MÖHUK) (erkenning, tanıma; artikel 27/A lid 3 wet nr. 5490, artikel 58 MÖHUK). De voorwaarden: [artikel 58 MÖHUK](/nl/publicaties/wetgeving/artikel-58-mohuk-erkenning-buitenlands-vonnis-turkije).
 
 Zonder inschrijving of erkenning heeft de buitenlandse beslissing in Turkije geen gezag van gewijsde (artikel 58 lid 1 en 3 MÖHUK). Is zij erkend, dan werkt dat gezag vanaf het moment dat de buitenlandse beslissing onherroepelijk werd (artikel 59 MÖHUK). Als ik beide bepalingen samen lees, komt een erkende buitenlandse nietigverklaring naar mijn mening in de plaats van de „uitspraak van de rechter” in artikel 156 en eindigt het huwelijk naar Turks recht op de datum waarop de buitenlandse beslissing onherroepelijk werd. De wet heeft geen aparte regel voor nietigverklaringen, en ik kan mij hiervoor niet op een geverifieerde uitspraak van het Hof van Cassatie beroepen.
 
 ### Erfenis en nabestaandenpensioen
 
-In Turkije wordt de verklaring van erfrecht (mirasçılık belgesi) opgesteld aan de hand van het bevolkingsregister. Staan daar twee huwelijken tegelijk ingeschreven en is geen van beide nietig verklaard, dan heeft het Hof van Cassatie een beslissing bekrachtigd waarin beide echtgenotes als erfgenaam werden behandeld (zie hieronder de 7e civiele kamer). Voor erfgenamen in Nederland betekent dit: vindt u het tweede huwelijk van een overleden familielid nietig, dan valt het alleen via een rechterlijke uitspraak uit de verklaring van erfrecht. Over het Turkse nabestaandenpensioen oordeelde het Hof van Cassatie dat uitkeringen die tot het onherroepelijk worden van de nietigverklaring zijn betaald, niet onverschuldigd zijn betaald. Hoe het Nederlandse pensioenstelsel of erfrecht met zo'n geval omgaat, hangt af van het Nederlandse recht; daarvoor kunt u terecht bij een in Nederland bevoegde advocaat of de bevoegde instantie.
+Voor de Turkse verklaring van erfrecht (mirasçılık belgesi) wordt de verwantschap met de overledene in beginsel bewezen met het bevolkingsregister. Staan daar twee huwelijken tegelijk ingeschreven en is geen van beide nietig verklaard, dan heeft het Hof van Cassatie een beslissing bekrachtigd waarin beide echtgenotes als erfgenaam werden behandeld (zie hieronder de 7e civiele kamer). Vindt u dus het tweede huwelijk van een overleden familielid nietig, dan valt het alleen via een rechterlijke uitspraak uit de verklaring van erfrecht. Over het Turkse nabestaandenpensioen oordeelde het Hof van Cassatie dat uitkeringen die tot het onherroepelijk worden van de nietigverklaring zijn betaald, niet onverschuldigd zijn betaald. Hoe het Nederlandse pensioenstelsel of erfrecht met zo'n geval omgaat, hangt af van het Nederlandse recht; daarvoor kunt u terecht bij een in Nederland bevoegde advocaat of de bevoegde instantie.
 
 ## Uitspraken van het Hof van Cassatie
 
@@ -95,7 +95,7 @@ Nee. Zij moet in het Turkse register worden ingeschreven (artikel 27/A wet nr. 5
 
 - [Turks Burgerlijk Wetboek nr. 4721 – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5) (artikelen 130, 145–160, 225, 499)
 - [Wet nr. 5718 op het internationaal privaatrecht en procesrecht (MÖHUK) – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5) (artikelen 58, 59)
-- [Wet op de bevolkingsadministratie nr. 5490 – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTertip=5) (artikel 27/A)
+- [Wet bevolkingsdiensten nr. 5490 – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTertip=5) (artikel 27/A)
 - Uitspraken van het Hof van Cassatie: [UYAP Emsal](https://emsal.uyap.gov.tr)
 - Zie ook [familierecht](/nl/rechtsgebieden/familierecht)
 

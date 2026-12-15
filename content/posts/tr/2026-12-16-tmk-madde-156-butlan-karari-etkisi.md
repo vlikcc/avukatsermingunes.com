@@ -55,7 +55,7 @@ Tescil ya da tanıma olmadan yabancı karar Türkiye'de kesin hüküm etkisi do�
 
 ### Miras ve ölüm aylığı
 
-Türkiye'de mirasçılık belgesi nüfus kayıtlarına göre düzenlenir. Kayıtta iki evlilik birden görünüyor ve hiçbiri hakkında butlan kararı yoksa, Yargıtay iki eşi birlikte mirasçı kabul eden kararı onamıştır (aşağıda 7. Hukuk Dairesi kararı). Yurt dışında yaşayan mirasçılar için bunun anlamı açıktır: ölen yakınınızın ikinci evliliğinin batıl olduğunu düşünüyorsanız, bu evlilik mirasçılık belgesinde ancak bir mahkeme kararıyla dışarıda kalır. Türk sosyal güvenlik sisteminden bağlanan ölüm aylığında da Yargıtay, butlan kararının kesinleşmesine kadar ödenen aylıkların yersiz sayılamayacağını kabul etmiştir. Yaşadığınız ülkedeki dul aylığı ya da miras kurallarının bu duruma nasıl baktığı ise o ülkenin hukukuna tabidir; bunun için orada yetkili bir avukata ya da kuruma başvurmanız gerekir.
+Mirasçılık belgesi verilirken mirasçılık ilişkisi kural olarak nüfus kayıtlarıyla ispat edilir. Kayıtta iki evlilik birden görünüyor ve hiçbiri hakkında butlan kararı yoksa, Yargıtay iki eşi birlikte mirasçı kabul eden kararı onamıştır (aşağıda 7. Hukuk Dairesi kararı). Buna göre, ölen yakınınızın ikinci evliliğinin batıl olduğunu düşünüyorsanız, bu evlilik mirasçılık belgesinde ancak bir mahkeme kararıyla dışarıda kalır. Türk sosyal güvenlik sisteminden bağlanan ölüm aylığında da Yargıtay, butlan kararının kesinleşmesine kadar ödenen aylıkların yersiz sayılamayacağını kabul etmiştir. Yaşadığınız ülkedeki dul aylığı ya da miras kurallarının bu duruma nasıl baktığı ise o ülkenin hukukuna tabidir; bunun için orada yetkili bir avukata ya da kuruma başvurmanız gerekir.
 
 ## Yargıtay kararları
 
