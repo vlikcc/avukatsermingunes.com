@@ -29,7 +29,7 @@ Madde, 743 sayılı eski Medenî Kanunun 125. maddesini karşılar. Metin sadele
 
 ## Açıklama
 
-### İyiniyet çocuk için değil, eşler için önemlidir
+### İyiniyet eşler için aranır, çocuk için aranmaz
 
 Butlan kararının sonuçlarında kanun eşleri ve çocukları ayrı tutar. Eşler bakımından evlenirken iyiniyetli olup olmamak belirleyicidir: iyiniyetli eş evlenmeyle kazandığı kişisel durumunu korur (m. 158/1), iyiniyetli olmadığı anlaşılan sağ kalan eş yasal mirasçı olamaz (m. 159). Çocuk bakımından bu soru hiç sorulmaz. Baba evli olduğunu bile bile ikinci kez evlenmiş olsa da çocuk evlilik içinde doğmuş sayılır.
 
@@ -41,7 +41,7 @@ Kanaatimce m. 157 kocanın babalığını tartışılmaz hâle getirmez; yalnız
 
 İkinci fıkranın yollamasıyla mahkeme, butlan kararı verirken velayeti ve kişisel ilişkiyi düzenler (m. 182/1); velayet çocuğun bırakıldığı tarafa geçer (m. 336/3). Mahkeme kararında, kişisel ilişki düzenlemesine uyulmazsa çocuğun menfaatine aykırı olmamak kaydıyla velayetin değiştirilebileceğini ihtar eder (m. 182/2). Velayeti almayan ana veya baba, çocuğun bakım ve eğitim giderlerine gücü oranında katılır (m. 182/3). Bu iştirak nafakası kural olarak çocuğun ergin olmasına kadar, eğitimi sürüyorsa eğitimi bitene kadar ödenir (m. 328).
 
-Velayet ve kişisel ilişki butlan davasında taraflar istemese de düzenlenir; Yargıtay bunu atlayan kararı bozmuştur (aşağıda). Nüfus kaydı için de karar önemlidir: evliliğin iptaline ilişkin kararlarda evlilik içinde doğmuş çocukların ve kimlik bilgilerinin yer alması zorunludur (5490 sayılı Nüfus Hizmetleri Kanunu m. 27/1-b).
+Velayet ve kişisel ilişki butlan davasında taraflar istemese de düzenlenir; Yargıtay bunu atlayan kararı bozmuştur (aşağıda). Karar nüfus kaydına da yansır: evliliğin iptaline ilişkin kararlarda evlilik içinde doğmuş çocukların ve kimlik bilgilerinin yer alması zorunludur (5490 sayılı Nüfus Hizmetleri Kanunu m. 27/1-b).
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
@@ -85,7 +85,7 @@ Boşanmadaki gibi mahkeme karar verir; ölçüt çocuğun yararıdır. Velayeti 
 
 ## Kaynaklar
 
-- [4721 sayılı Türk Medenî Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5) (m. 145, 156–159, 182, 183, 285, 286, 289, 328, 336)
+- [4721 sayılı Türk Medenî Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5) (m. 145, 156–159, 182, 285, 286, 289, 328, 336)
 - [5490 sayılı Nüfus Hizmetleri Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTertip=5) (m. 24, 27, 27/A)
 - [5901 sayılı Türk Vatandaşlığı Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5901&MevzuatTur=1&MevzuatTertip=5) (m. 7)
 - [5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5) (m. 1, 14, 16, 17, 19)
