@@ -1,6 +1,6 @@
 ---
 title: Artikel 194 TMK – Gezinswoning en toestemming echtgenoot
-description: Gezinswoning in Turkije: verkoop, hypotheek of opzegging van de huur alleen met uitdrukkelijke toestemming van de echtgenoot. Gevolgen, goede trouw en rechtspraak
+description: Gezinswoning in Turkije: verkoop, hypotheek of opzegging van de huur alleen met uitdrukkelijke toestemming van de echtgenoot. Gevolgen en rechtspraak.
 date: 2026-12-23
 slug: artikel-194-tmk-gezinswoning-toestemming-echtgenoot
 pair: 2026-12-23-tmk-194
