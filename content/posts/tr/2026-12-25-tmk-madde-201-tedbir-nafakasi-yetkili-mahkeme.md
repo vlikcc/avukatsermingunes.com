@@ -33,7 +33,7 @@ Madde İsviçre Medenî Kanununun 180. maddesinden alınmıştır. Gerekçeye g�
 
 Madde m. 195–200'deki önlemlere uygulanır: hâkimin müdahalesi, parasal katkı (m. 196), ayrı yaşama hâlinde nafaka, konut ve çocuklarla ilgili önlemler (m. 197), borçlulara talimat (m. 198), tasarruf yetkisinin sınırlanması (m. 199) ve bunların değiştirilmesi (m. 200). Uygulamada en sık karşılaşılan, m. 197'ye dayanan tedbir nafakası davasıdır. Görevli mahkeme aile mahkemesidir (4787 sayılı Kanun m. 4); aile mahkemesi bulunmayan yerde HSK'nın belirlediği asliye hukuk mahkemesi bakar (m. 2).
 
-Sınırlar şöyle: Boşanma davası açılınca dava süresince geçici önlemleri boşanma mahkemesi alır (m. 169); boşanma davasının yetkisi m. 168'e, boşanmadan sonraki nafaka davalarının yetkisi m. 177'ye tabidir ([TMK Madde 177](/yayinlar/mevzuat/tmk-madde-177-nafaka-davasi-yetkili-mahkeme)). Aile konutu şerhi davasında (m. 194) Yargıtay'ın kapatılan 20. Hukuk Dairesi m. 201'i değil, davalının yerleşim yerini esas alan genel kuralı (HMK m. 6) uyguladı (aşağıdaki 2020 tarihli karar). Daha eski bir kararda ise 2. Hukuk Dairesi şerhin kaldırılması davasında m. 201'e dayanmıştı (E. 2006/10548, K. 2007/184, T. 22.01.2007). Bu noktada içtihadın tam yerleştiğini söyleyemem.
+Sınırlar şöyle: Boşanma davası açılınca dava süresince geçici önlemleri boşanma mahkemesi alır (m. 169); boşanma davasının yetkisi m. 168'e, boşanmadan sonraki nafaka davalarının yetkisi m. 177'ye tabidir ([TMK Madde 177](/yayinlar/mevzuat/tmk-madde-177-nafaka-davasi-yetkili-mahkeme)). Aile konutu şerhi davasında (m. 194) Yargıtay'ın kapatılan 20. Hukuk Dairesi m. 201'i değil, davalının yerleşim yerini esas alan genel kuralı (HMK m. 6) uyguladı (aşağıdaki 2020 tarihli karar). Daha eski bir kararda ise 2. Hukuk Dairesi şerhin kaldırılması davasında m. 201'e atıf yapmıştı (E. 2006/10548, K. 2007/184, T. 22.01.2007). Bu noktada içtihadın tam yerleştiğini söyleyemem.
 
 ### Seçimlik hak ve yetki itirazı
 
@@ -75,7 +75,7 @@ Kadın Ankara'da, koca Bursa'da oturuyordu; dava ise boşanma davasının görü
 
 **Yargıtay 3. Hukuk Dairesi, E. 2012/17769, K. 2012/23108, T. 08.11.2012**
 
-Tedbir nafakasının kaldırılması istenmişti. Nafakayı veren mahkemenin yeri dışında iki eşin de yerleşim yeri değiştiğinden Daire, m. 201/3'e göre davacının kendi yeni yerleşim yerinde dava açabileceğini kabul etti.
+Tedbir nafakasının kaldırılması istenmişti. Nafakaya hükmedilmesinden sonra eşlerin yerleşim yerleri değişmişti; davacı davayı kendi yerleşim yerinde açtı, mahkeme ise davalının itirazı üzerine yetkisizlik kararı verdi. Daire, davacının m. 201/3'teki seçimlik yetkiyi kullandığını belirterek kararı bozdu.
 
 **Yargıtay (kapatılan) 20. Hukuk Dairesi, E. 2020/1569, K. 2020/2130, T. 25.06.2020**
 

@@ -57,9 +57,9 @@ Rejim değişikliği alacaklılara karşı bir kalkan değildir. Mal rejiminin k
 
 Türk hukukunun sınırları ancak mal rejimine Türk hukuku uygulanıyorsa devreye girer. Bunu MÖHUK m. 15 belirler: Eşler evlenme anındaki mutad mesken veya millî hukuklarından birini açıkça seçebilir; seçim yoksa evlenme anındaki ortak millî hukuk uygulanır (ayrıntılar: [MÖHUK Madde 15](/yayinlar/mevzuat/mohuk-madde-15-evlilik-mallari)). Evlenirken ikisi de Türk vatandaşı olan ve hukuk seçimi yapmayan çiftler için Türk mahkemesi Türk hukukunu uygular. MÖHUK m. 15, 2007'den bu yana değişmedi (UYAP Mevzuat, kayıt 5/6/2025; son değişiklik 7550 sayılı Kanun, yalnız m. 27).
 
-Bu durumda Almanya'da ya da Hollanda'da evlendikten sonra noterde yapılan ve "evlenme tarihinden itibaren" mal ayrılığı öngören bir sözleşme, Türk mahkemesinde ancak sözleşme tarihinden itibaren hüküm doğurabilir. Türkiye'deki taşınmazların tasfiyesinde her durumda Türk hukuku uygulanır (MÖHUK m. 15/2). Sözleşmenin Alman veya Hollanda hukukuna göre etkisi ayrı bir sorudur ve o ülkede yetkili bir noter ya da avukat tarafından değerlendirilmelidir.
+Bu durumda evlendikten sonra Almanya'da ya da Hollanda'da noterde yapılan ve "evlenme tarihinden itibaren" mal ayrılığı öngören bir sözleşme, yukarıdaki içtihada göre Türk mahkemesinde ancak sözleşme tarihinden itibaren hüküm doğurabilir. Türkiye'deki taşınmazların tasfiyesinde her durumda Türk hukuku uygulanır (MÖHUK m. 15/2). Sözleşmenin Alman veya Hollanda hukukuna göre etkisi ayrı bir sorudur ve o ülkede yetkili bir noter ya da avukat tarafından değerlendirilmelidir.
 
-Evlendikten sonra ikisi de aynı yeni vatandaşlığı edinen eşler, üçüncü kişilerin hakları saklı kalmak üzere yeni ortak hukuklarına tabi olabilir (MÖHUK m. 15/3). Maddede bunun nasıl ve hangi tarihten itibaren hüküm doğuracağı düzenlenmemiştir.
+Evlendikten sonra yeni bir ortak hukuka sahip olan eşler, örneğin ikisi de aynı yeni vatandaşlığı edinenler, üçüncü kişilerin hakları saklı kalmak üzere yeni ortak hukuklarına tabi olabilir (MÖHUK m. 15/3). Maddede bunun nasıl ve hangi tarihten itibaren hüküm doğuracağı düzenlenmemiştir.
 
 ## Yargıtay kararları
 
