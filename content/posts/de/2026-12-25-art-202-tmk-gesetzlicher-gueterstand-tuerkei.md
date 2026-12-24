@@ -1,6 +1,6 @@
 ---
 title: Art. 202 TMK – Gesetzlicher Güterstand in der Türkei
-description: Art. 202 TMK: gesetzlicher Güterstand Türkei ist die Errungenschaftsbeteiligung. Was gilt für Ehen vor 2002, und welches Recht für türkische Paare in Deutschland?
+description: Art. 202 TMK: Gesetzlicher Güterstand in der Türkei ist die Errungenschaftsbeteiligung. Was gilt für Ehen vor 2002, welches Recht für Paare in Deutschland?
 date: 2026-12-25
 slug: art-202-tmk-gesetzlicher-gueterstand-tuerkei
 pair: 2026-12-25-tmk-202
@@ -41,7 +41,7 @@ Art. 202 entspricht Art. 170 des früheren Zivilgesetzbuchs Nr. 743, nach dem di
 
 Für den gesetzlichen Güterstand müssen Sie nichts unternehmen. Wer behauptet, dass ein anderer Güterstand gilt, muss einen wirksamen Ehevertrag vorlegen. Fehlt er oder ist er formunwirksam, gilt die Errungenschaftsbeteiligung. Durch Vertrag wählbar sind die Gütertrennung (Art. 242), die Gütertrennung mit Teilung (paylaşmalı mal ayrılığı, Art. 244) und die Gütergemeinschaft (mal ortaklığı, Art. 256). Inhalt und notarielle Form habe ich im Beitrag zum [Ehevertrag in der Türkei](/de/publikationen/ehevertrag-tuerkei-gueterstand-notar) beschrieben.
 
-Auch ein Gericht kann den Güterstand ändern. Liegt ein wichtiger Grund vor, ordnet der Richter auf Antrag eines Ehegatten die Gütertrennung an (Art. 206). Das ist kein Vertrag, sondern ein außerordentlicher Güterstand.
+Auch ein Gericht kann den Güterstand ändern. Liegt ein wichtiger Grund vor, kann der Richter auf Antrag eines Ehegatten anordnen, dass der bestehende Güterstand in Gütertrennung übergeht (Art. 206). Das ist kein Vertrag, sondern ein außerordentlicher Güterstand.
 
 ### Kein gemeinsames Eigentum während der Ehe
 
@@ -67,11 +67,11 @@ Lassen sich Ehegatten im Ausland scheiden, endet der Güterstand an dem Tag, an 
 
 ### Welches Recht wendet ein deutsches Gericht an?
 
-Deutschland und die Niederlande bestimmen das auf den Güterstand anwendbare Recht seit dem 29.01.2019 nach der EU-Güterrechtsverordnung (EU) 2016/1103 (EuGüVO). Sie gilt für Ehegatten, die nach dem 29.01.2019 geheiratet oder nach diesem Tag eine Rechtswahl getroffen haben (Art. 69 Abs. 3). Ohne Rechtswahl gilt das Recht des Staates, in dem die Ehegatten nach der Eheschließung ihren **ersten gemeinsamen gewöhnlichen Aufenthalt** haben; die gemeinsame Staatsangehörigkeit kommt erst auf der zweiten Stufe (Art. 26 Abs. 1). Das so bestimmte Recht ist auch anzuwenden, wenn es nicht das Recht eines Mitgliedstaats ist (Art. 20), und dessen Kollisionsrecht bleibt außer Betracht (Art. 32).
+Deutschland und die Niederlande bestimmen das auf den Güterstand anwendbare Recht seit dem 29.01.2019 nach der EU-Güterrechtsverordnung (EU) 2016/1103 (EuGüVO). Sie gilt für Ehegatten, die nach dem 29.01.2019 geheiratet oder nach diesem Tag eine Rechtswahl getroffen haben (Art. 69 Abs. 3 EuGüVO). Ohne Rechtswahl gilt das Recht des Staates, in dem die Ehegatten nach der Eheschließung ihren **ersten gemeinsamen gewöhnlichen Aufenthalt** haben; die gemeinsame Staatsangehörigkeit kommt erst auf der zweiten Stufe (Art. 26 Abs. 1 EuGüVO). Das so bestimmte Recht ist auch anzuwenden, wenn es nicht das Recht eines Mitgliedstaats ist (Art. 20 EuGüVO), und dessen Kollisionsrecht bleibt außer Betracht (Art. 32 EuGüVO).
 
 Die Folge in der Praxis: Bei zwei türkischen Staatsangehörigen, die nach 2019 geheiratet und von Anfang an in Deutschland gelebt haben, wendet ein türkisches Gericht türkisches Recht an, ein deutsches Gericht in der Regel deutsches Recht. Für dieselbe Ehe kann es also in beiden Ländern unterschiedliche güterrechtliche Ergebnisse geben. Haben Ehegatten vor dem 29.01.2019 geheiratet und danach keine Rechtswahl getroffen, wenden deutsche Gerichte Art. 15 EGBGB in der bis zum 28.01.2019 geltenden Fassung weiter an (Art. 229 § 47 Abs. 2 EGBGB). Zu welchem Ergebnis diese alte Regel bei Ihrer Ehe führt und was der deutsche gesetzliche Güterstand beinhaltet, beurteilt eine in Deutschland zugelassene Rechtsanwältin oder ein Rechtsanwalt.
 
-Die Verordnung erlaubt eine Rechtswahl: Die Ehegatten können das Recht des Staates wählen, in dem einer von ihnen zum Zeitpunkt der Wahl seinen gewöhnlichen Aufenthalt hat oder dessen Staatsangehörigkeit einer von ihnen besitzt (Art. 22 Abs. 1). Waren beide bei der Heirat Türken, bestätigt eine ausdrückliche Wahl des türkischen Rechts meines Erachtens das Recht, das ein türkisches Gericht ohnehin anwendet, und bringt die Ergebnisse in beiden Ländern näher zusammen. Art. 15 Abs. 1 MÖHUK knüpft die wählbaren Rechte allerdings an den Zeitpunkt der Eheschließung und sagt nicht ausdrücklich, ob die Wahl auch nach der Heirat getroffen werden kann; eine überprüfte Entscheidung des Kassationshofs dazu kenne ich nicht. Für Form und Wirkung der Rechtswahl in Deutschland ist eine deutsche Notarin oder ein deutscher Notar beziehungsweise eine Anwältin oder ein Anwalt dort zuständig.
+Die Verordnung erlaubt eine Rechtswahl: Die Ehegatten können das Recht des Staates wählen, in dem einer von ihnen zum Zeitpunkt der Wahl seinen gewöhnlichen Aufenthalt hat oder dessen Staatsangehörigkeit einer von ihnen besitzt (Art. 22 Abs. 1 EuGüVO). Waren beide bei der Heirat Türken, bestätigt eine ausdrückliche Wahl des türkischen Rechts meines Erachtens das Recht, das ein türkisches Gericht ohnehin anwendet, und bringt die Ergebnisse in beiden Ländern näher zusammen. Art. 15 Abs. 1 MÖHUK knüpft die wählbaren Rechte allerdings an den Zeitpunkt der Eheschließung und sagt nicht ausdrücklich, ob die Wahl auch nach der Heirat getroffen werden kann; eine überprüfte Entscheidung des Kassationshofs dazu kenne ich nicht. Für Form und Wirkung der Rechtswahl in Deutschland ist eine deutsche Notarin oder ein deutscher Notar beziehungsweise eine Anwältin oder ein Anwalt dort zuständig.
 
 ## Entscheidungen des Kassationshofs
 

@@ -1,6 +1,6 @@
 ---
 title: Artikel 205 TMK – Vorm van huwelijkse voorwaarden in Turkije
-description: Artikel 205 TMK: huwelijkse voorwaarden bij de notaris via akte of legalisatie, verklaring bij de huwelijksaangifte, eigen handtekening, consulaat en buitenlandse notaris.
+description: Artikel 205 TMK: huwelijkse voorwaarden bij de notaris via akte of legalisatie, opgave bij de huwelijksaanvraag, zelf tekenen, consulaat, buitenlandse notaris.
 date: 2026-12-25
 slug: artikel-205-tmk-huwelijkse-voorwaarden-vorm
 pair: 2026-12-25-tmk-205

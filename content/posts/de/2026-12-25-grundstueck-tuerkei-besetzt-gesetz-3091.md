@@ -1,6 +1,6 @@
 ---
 title: Grundstück in der Türkei besetzt: Antrag nach Gesetz 3091
-description: Grundstück oder Haus in der Türkei besetzt? Antrag beim Landrat nach Gesetz Nr. 3091: Fristen, Verfahren, Anfechtung, Streit unter Erben und Antrag mit Vollmacht.
+description: Grundstück oder Haus in der Türkei besetzt? Antrag beim Landrat nach Gesetz Nr. 3091: Fristen, Verfahren, Anfechtung, Streit unter Erben, Antrag mit Vollmacht.
 date: 2026-12-25
 slug: grundstueck-tuerkei-besetzt-gesetz-3091
 pair: 2026-12-25-3091-zilyetlik

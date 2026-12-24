@@ -1,6 +1,6 @@
 ---
 title: Article 205 TMK – Form of a prenuptial agreement in Turkey
-description: Article 205 TMK: a marital property contract is made before a notary, by drawing up or certification. Declaring at marriage, own signature, consulate, foreign notary.
+description: Article 205 TMK: a marital property contract is made before a notary, by deed or certification. Declaring at marriage, own signature, consulate, foreign notary.
 date: 2026-12-25
 slug: article-205-tmk-prenuptial-agreement-form
 pair: 2026-12-25-tmk-205

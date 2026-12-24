@@ -1,6 +1,6 @@
 ---
 title: Article 202 TMK – Statutory matrimonial property regime
-description: Article 202 Turkish Civil Code: participation in acquired property is the default regime. Marriages before 2002, and which law applies to Turkish couples in Germany.
+description: Article 202 Turkish Civil Code: participation in acquired property is the default regime. Marriages before 2002 and the law for Turkish couples in Germany.
 date: 2026-12-25
 slug: article-202-tmk-statutory-matrimonial-property-regime
 pair: 2026-12-25-tmk-202
@@ -67,11 +67,11 @@ When spouses divorce abroad, the regime ends on the date the foreign divorce cas
 
 ### Which law does a German court apply?
 
-Since 29 January 2019, Germany and the Netherlands determine the law applicable to a matrimonial property regime under EU Regulation 2016/1103. It covers spouses who married, or made a choice of law, after 29 January 2019 (Article 69(3)). Without a choice of law, the regime is governed by the law of the state where the spouses set up their **first common habitual residence** after the marriage; common nationality only comes second (Article 26(1)). The law designated in this way applies even if it is not the law of a Member State (Article 20), and its conflict-of-laws rules are disregarded (Article 32).
+Since 29 January 2019, Germany and the Netherlands determine the law applicable to a matrimonial property regime under EU Regulation 2016/1103. It covers spouses who married, or made a choice of law, after 29 January 2019 (Article 69(3) of the Regulation). Without a choice of law, the regime is governed by the law of the state where the spouses set up their **first common habitual residence** after the marriage; common nationality only comes second (Article 26(1)). The law designated in this way applies even if it is not the law of a Member State (Article 20), and its conflict-of-laws rules are disregarded (Article 32).
 
 In practice, for two Turkish citizens who married after 2019 and have lived in Germany from the start, a Turkish court applies Turkish law while a German court will generally apply German law. The same marriage can lead to different property outcomes in the two countries. For spouses who married before 29 January 2019 and have not made a choice of law since, German courts continue to apply Article 15 of the EGBGB in the version in force until 28 January 2019 (Article 229 § 47(2) EGBGB). What that old rule means for your marriage, and what the German statutory regime involves, is a question for a lawyer admitted in Germany.
 
-The Regulation allows a choice of law: the spouses may choose the law of the state where either of them is habitually resident, or of which either of them is a national, at the time of the choice (Article 22(1)). Where both spouses were Turkish when they married, in my view an express choice of Turkish law confirms the law a Turkish court would apply anyway and brings the results in the two countries closer together. Article 15(1) MÖHUK, however, ties the choice to the time of the marriage and does not say expressly whether it can be made after the wedding; I know of no verified Court of Cassation decision on the point. The form and effect of such a choice in Germany are matters for a German notary or lawyer.
+The Regulation allows a choice of law: the spouses may choose the law of the state where either of them is habitually resident, or of which either of them is a national, at the time of the choice (Article 22(1) of the Regulation). Where both spouses were Turkish when they married, in my view an express choice of Turkish law confirms the law a Turkish court would apply anyway and brings the results in the two countries closer together. Article 15(1) MÖHUK, however, ties the choice to the time of the marriage and does not say expressly whether it can be made after the wedding; I know of no verified Court of Cassation decision on the point. The form and effect of such a choice in Germany are matters for a German notary or lawyer.
 
 ## Court of Cassation decisions
 

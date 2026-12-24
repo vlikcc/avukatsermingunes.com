@@ -49,7 +49,7 @@ Eine gesetzlich vorgeschriebene Form ist grundsätzlich Gültigkeitsvoraussetzun
 
 ### Erklärung bei der Anmeldung zur Eheschließung
 
-Einzelheiten regelt Zusatzartikel 1 der türkischen Eheschließungsverordnung (Evlendirme Yönetmeliği). Der Standesbeamte muss die Verlobten nicht nach ihrem Güterstand fragen, und fehlt eine Erklärung, steht das der Eheschließung nicht entgegen. Er kann die Wahl eines der gesetzlichen Wahlgüterstände entgegennehmen, aber keine davon abweichenden Vereinbarungen; dafür bleibt nur der Notar. Wird ein Dokument über den gewählten Güterstand vorgelegt oder beim Standesamt aufgenommen, werden ausstellende Stelle, Datum und Nummer im Eheregister vermerkt und das Dokument zur Eheakte genommen.
+Einzelheiten regelt Zusatzartikel 1 der türkischen Eheschließungsverordnung (Evlendirme Yönetmeliği). Der türkische Standesbeamte (evlendirme memuru) muss die Verlobten nicht nach ihrem Güterstand fragen, und fehlt eine Erklärung, steht das der Eheschließung nicht entgegen. Er kann die Wahl eines der gesetzlichen Wahlgüterstände entgegennehmen, aber keine davon abweichenden Vereinbarungen; dafür bleibt nur der Notar. Wird ein Dokument über den gewählten Güterstand vorgelegt oder dort aufgenommen, werden ausstellende Stelle, Datum und Nummer im Eheregister vermerkt und das Dokument zur Eheakte genommen.
 
 So lässt sich etwa Gütertrennung (mal ayrılığı) wählen. Für Einzelregelungen innerhalb des gesetzlichen Güterstands, wie sie Art. 221 oder 237 TMK erlauben, braucht es den Notar. Welche Güterstände es gibt, erklärt der Beitrag [Ehevertrag Türkei](/de/publikationen/ehevertrag-tuerkei-gueterstand-notar).
 

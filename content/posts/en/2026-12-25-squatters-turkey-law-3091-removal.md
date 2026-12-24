@@ -1,6 +1,6 @@
 ---
 title: Squatters in Turkey: removal under Law No. 3091
-description: Squatters or trespass on your property in Turkey: applying to the district governor under Law No. 3091, deadlines, procedure, appeal, disputes between heirs and acting by proxy.
+description: Squatters on your property in Turkey: applying to the governor under Law No. 3091, deadlines, procedure, appeal, disputes between heirs and acting by proxy.
 date: 2026-12-25
 slug: squatters-turkey-law-3091-removal
 pair: 2026-12-25-3091-zilyetlik

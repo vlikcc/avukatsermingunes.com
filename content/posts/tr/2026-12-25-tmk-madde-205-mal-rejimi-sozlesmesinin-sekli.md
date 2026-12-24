@@ -45,7 +45,7 @@ Bu yolla örneğin mal ayrılığı seçilebilir. TMK m. 221 veya 237'deki gibi 
 
 ### Bizzat imza: vekâletname yetmez
 
-Sözleşmeyi taraflar kendileri imzalar; küçük veya kısıtlı eş için yasal temsilcisi de imzalar (m. 205/2; rıza şartı için [TMK m. 204](/yayinlar/mevzuat/tmk/madde-204), kısıtlı için ayrıca vesayet makamı izni m. 462/9). Yargıtay, eşlerden biri adına vekilin imzaladığı mal ayrılığı sözleşmesini geçersiz sayan kararı onamıştır (aşağıda, 2024). Yurt dışında yaşayan eşin Türkiye'deki bir yakınına vekâlet verip sözleşmeyi onun imzalatması bu yüzden sonuç doğurmaz.
+Sözleşmeyi taraflar kendileri imzalar; küçük veya kısıtlı eş için yasal temsilcisi de imzalar (m. 205/2; rıza şartı için [TMK m. 204](/yayinlar/mevzuat/tmk/madde-204), kısıtlı için ayrıca vesayet makamı izni m. 462/9). Yargıtay, eşlerden biri adına vekilin imzaladığı mal ayrılığı sözleşmesini geçersiz sayan kararı onamıştır (aşağıda, 2024). Yurt dışında yaşıyorsanız Türkiye'deki bir yakınınıza vekâlet verip sözleşmeyi onun imzalaması bu yüzden sonuç doğurmaz.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 

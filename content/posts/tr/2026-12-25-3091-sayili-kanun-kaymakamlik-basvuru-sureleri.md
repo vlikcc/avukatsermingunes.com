@@ -1,6 +1,6 @@
 ---
 title: 3091 sayılı Kanun nedir? Kaymakamlığa başvuru ve süreler
-description: 3091 sayılı Kanun nedir, kimler başvurur? Kaymakamlığa başvuru süresi, soruşturma, men kararı, itiraz, mirasçılar arasında uygulama ve yurt dışından vekâletle başvuru.
+description: 3091 sayılı Kanun nedir? Kaymakamlığa başvuru süresi, soruşturma, men kararı, itiraz, mirasçılar arasında uygulama ve yurt dışından vekâletle başvuru.
 date: 2026-12-25
 slug: 3091-sayili-kanun-kaymakamlik-basvuru-sureleri
 pair: 2026-12-25-3091-zilyetlik
