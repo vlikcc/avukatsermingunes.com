@@ -71,7 +71,7 @@ Nach der Begründung entspricht die Vorschrift Art. 175 und 176 des früheren Zi
 
 ### Der wichtige Grund (haklı sebep)
 
-Das Gesetz nennt mit „insbesondere“ fünf Beispiele; die Liste ist nicht abschließend. Die Pfändung des Anteils am Gesamtgut und die verweigerte Zustimmung zu Verfügungen über das Gesamtgut passen nur zur Gütergemeinschaft. Im gesetzlichen Güterstand der Errungenschaftsbeteiligung (Art. 202 TMK) geht es in der Praxis eher um Überschuldung, Gefährdung der Interessen und verweigerte Auskunft. Der Kassationshof (Yargıtay) verlangt eine Prüfung im Einzelfall und stellt darauf ab, ob am ehelichen Vermögen ein schwer wiedergutzumachender, ernsthafter Rechtsverlust droht (siehe die Entscheidung unten). Auch wenn ein Grund vorliegt, lässt das Wort „kann“ dem Richter Ermessen.
+Das Gesetz nennt mit „insbesondere“ fünf Beispiele; die Liste ist nicht abschließend. Die Pfändung des Anteils am Gesamtgut und die verweigerte Zustimmung zu Verfügungen über das Gesamtgut passen nur zur Gütergemeinschaft. Im gesetzlichen Güterstand der Errungenschaftsbeteiligung (Art. 202 TMK) kommen dagegen Gründe wie Überschuldung, Gefährdung der Interessen, verweigerte Auskunft oder dauernde Urteilsunfähigkeit in Betracht. Der Kassationshof (Yargıtay) verlangt eine Prüfung im Einzelfall und stellt darauf ab, ob am ehelichen Vermögen ein schwer wiedergutzumachender, ernsthafter Rechtsverlust droht (siehe die Entscheidung unten). Auch wenn ein Grund vorliegt, lässt das Wort „kann“ dem Richter Ermessen.
 
 ### Wirkung: Stichtag ist der Tag der Antragstellung
 

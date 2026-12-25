@@ -45,7 +45,7 @@ Gerekçeye göre madde, 743 sayılı eski Medenî Kanunun 175 ve 176. maddelerin
 
 ### Haklı sebep
 
-Kanun "özellikle" diyerek beş örnek sayar; liste sınırlı değildir. Bunlardan ortaklıktaki payın haczi ve ortaklık mallarıyla ilgili rızanın esirgenmesi yalnızca mal ortaklığında söz konusu olur. Yasal rejim olan edinilmiş mallara katılmada (TMK m. 202) uygulamada daha çok borca batıklık, menfaatlerin tehlikeye düşürülmesi ve bilgi vermekten kaçınma ileri sürülür. Yargıtay, haklı sebebin her somut olayda ayrıca değerlendirileceğini ve evlilik malları üzerinde telafisi güç, ciddi bir hak kaybı tehlikesine bakılacağını belirtiyor (aşağıdaki karar). Hâkim sebebi kabul etse bile "karar verebilir" ifadesi ona takdir alanı bırakır.
+Kanun "özellikle" diyerek beş örnek sayar; liste sınırlı değildir. Bunlardan ortaklıktaki payın haczi ve ortaklık mallarıyla ilgili rızanın esirgenmesi yalnızca mal ortaklığında söz konusu olur. Yasal rejim olan edinilmiş mallara katılmada (TMK m. 202) ise borca batıklık, menfaatlerin tehlikeye düşürülmesi, bilgi vermekten kaçınma ve ayırt etme gücünden sürekli yoksunluk gibi sebepler ileri sürülebilir. Yargıtay, haklı sebebin her somut olayda ayrıca değerlendirileceğini ve evlilik malları üzerinde telafisi güç, ciddi bir hak kaybı tehlikesine bakılacağını belirtiyor (aşağıdaki karar). Hâkim sebebi kabul etse bile "karar verebilir" ifadesi ona takdir alanı bırakır.
 
 ### Kararın etkisi: dava tarihi
 
