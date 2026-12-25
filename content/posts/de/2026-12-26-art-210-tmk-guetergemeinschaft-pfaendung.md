@@ -79,10 +79,6 @@ Das Familiengericht hatte den Antrag eines Gläubigers abgelehnt, den Güterstan
 
 Das hängt vom Güterstand ab; dieser Beitrag behandelt nur die Gütergemeinschaft. Dort haftet ein Ehegatte für seine persönlichen Schulden mit seinem Eigengut und der Hälfte des Wertes des Gesamtguts (Art. 269 TMK); der Gläubiger kann seinen Anteil am Gesamtgut pfänden lassen (Art. 94 İİK).
 
-### Gegen wen und wo stellt der Gläubiger den Antrag?
-
-Gegen beide Ehegatten, beim Familiengericht am Wohnsitz des Schuldners (Art. 210 TMK; Art. 4 Abs. 1 Gesetz Nr. 4787).
-
 ### Kann die Gütergemeinschaft nach Zahlung der Schuld wiederhergestellt werden?
 
 Ja. Ist der Gläubiger befriedigt, kann der Richter auf Antrag eines Ehegatten die Gütergemeinschaft wiederherstellen (Art. 211 TMK).

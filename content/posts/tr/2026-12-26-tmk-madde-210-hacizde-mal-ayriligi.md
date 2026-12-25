@@ -31,7 +31,7 @@ Gerekçeye göre madde, İsviçre Medenî Kanununun 189 ve 190. maddelerinden al
 
 ### Neden ayrı bir hükme ihtiyaç var?
 
-Genel mal ortaklığında eşler ortaklık mallarına bölünmemiş bir bütün olarak sahiptir (TMK m. 257/2). Eşin kişisel borcundan kişisel malları ve ortaklık mallarının değerinin yarısı kadarı sorumludur (TMK m. 269). Alacaklı borçlunun ortaklıktaki payını haczettirebilir. Bu durumda icra dairesi, yerleşim yeri bilinen ilgili üçüncü kişilere, yani diğer eşe, haczi bildirir. Borçlunun belirli bir taşınmazdaki "tasfiye sonundaki hissesi" haczedilmişse haciz tapu kaydına şerh edilir (İİK m. 94/1). Payın nasıl paraya çevrileceğini icra memuru icra mahkemesine sorar; mahkeme ilgilileri dinledikten sonra açık artırma yaptırabilir, satış için bir memur atayabilir ya da başka bir tedbir alabilir (İİK m. 121). Haczedilen şey ortaklığın tasfiyesinde borçluya düşecek değerdir, somut bir mal değildir. TMK m. 210 bu nedenle alacaklıya ortaklığı sona erdirme imkânı verir.
+Genel mal ortaklığında eşler ortaklık mallarına bölünmemiş bir bütün olarak sahiptir (TMK m. 257/2). Eşin kişisel borcundan kişisel malları ve ortaklık mallarının değerinin yarısı kadarı sorumludur (TMK m. 269). Alacaklı borçlunun ortaklıktaki payını haczettirebilir; icra dairesi haczi diğer eşe bildirir, borçlunun belirli bir taşınmazdaki "tasfiye sonundaki hissesi" haczedilmişse haciz tapuya şerh edilir (İİK m. 94/1). Payın nasıl paraya çevrileceğini icra memuru icra mahkemesine sorar; mahkeme ilgilileri dinleyip açık artırma, satış memuru atanması ya da başka bir tedbire karar verebilir (İİK m. 121). Haczedilen şey somut bir mal değil, tasfiyede borçluya düşecek değerdir. TMK m. 210 bu yüzden alacaklıya ortaklığı sona erdirme imkânı verir.
 
 ### "Haczin uygulanmasında zarar" ne demek?
 
@@ -41,15 +41,15 @@ Kanun bunu tanımlamıyor ve bu konuda doğrulanmış bir Yargıtay kararı bula
 
 İstem iki eşe birlikte yöneltilir. Yetkili mahkeme borçlu eşin yerleşim yeri mahkemesidir (TMK m. 210/3); eşlerden birinin açtığı mal ayrılığı davasındaki "eşlerden herhangi birinin yerleşim yeri" kuralı (TMK m. 207) burada uygulanmaz.
 
-Görevli mahkeme aile mahkemesidir: 4787 sayılı Kanunun 4/1. maddesi, TMK İkinci Kitabından (Üçüncü Kısım hariç) doğan dava ve işleri aile mahkemesine verir ve m. 210 bu kitaptadır. Aile mahkemesi bulunmayan yerlerde, aynı Kanunun 2. maddesine göre belirlenen asliye hukuk mahkemesi bakar. Davacının eş değil üçüncü kişi olması bu sonucu değiştirmez diye düşünüyorum; görevin bu sebeple asliye hukuk ya da icra mahkemesine ait olduğunu söyleyen doğrulanmış bir karar görmedim. Aşağıdaki Yargıtay kararına konu dosya da aile mahkemesinde görülmüştür.
+Görevli mahkeme aile mahkemesidir: 4787 sayılı Kanunun 4/1. maddesi TMK İkinci Kitabından (Üçüncü Kısım hariç) doğan dava ve işleri aile mahkemesine verir, m. 210 da bu kitaptadır. Aile mahkemesi olmayan yerde m. 2'ye göre belirlenen asliye hukuk mahkemesi bakar. Davacının eş değil üçüncü kişi olması bu sonucu değiştirmez diye düşünüyorum; aksini söyleyen doğrulanmış bir karar görmedim ve aşağıdaki karara konu dosya da aile mahkemesinde görülmüştür.
 
-HMK m. 382/2-b-8, mal rejiminin "alacaklıların talebiyle" mal ayrılığına dönüştürülmesini açıkça çekişmesiz yargı işleri arasında sayar. Bu yüzden basit yargılama usulü uygulanır ve hâkim kendiliğinden araştırır (HMK m. 385). Karara karşı öğrenmeden itibaren iki hafta içinde istinafa başvurulabilir (HMK m. 387); bölge adliye mahkemesinin kararı temyiz edilemez (HMK m. 362/1-ç).
+HMK m. 382/2-b-8, mal rejiminin "alacaklıların talebiyle" mal ayrılığına dönüştürülmesini açıkça çekişmesiz yargı işi sayar; basit yargılama usulü ve re'sen araştırma uygulanır (HMK m. 385). Karara karşı öğrenmeden itibaren iki hafta içinde istinafa başvurulabilir (HMK m. 387); bölge adliye mahkemesinin kararı temyiz edilemez (HMK m. 362/1-ç).
 
 ### Kararın sonuçları
 
-Mal ayrılığına karar verilirse mal rejimi dava tarihinden geçerli olmak üzere sona erer (TMK m. 271/2). Ortaklık mal ortaklığı hükümlerine göre tasfiye edilir (TMK m. 212) ve borçlu eşe düşen mallar alacaklının takibine açılır. Rejimin değişmesi ya da tasfiye, alacaklıların haklarını alabilecekleri malları sorumluluk dışında bırakamaz (TMK m. 213).
+Mal ayrılığına karar verilirse mal rejimi dava tarihinden geçerli olmak üzere sona erer (TMK m. 271/2). Ortaklık mal ortaklığı hükümlerine göre tasfiye edilir (TMK m. 212); borçlu eşe düşen mallar alacaklının takibine açılır. Tasfiye, alacaklıların haklarını alabilecekleri malları sorumluluk dışında bırakamaz (TMK m. 213).
 
-Borçlu olmayan eş açısından da durum değişir. Diğer eşin ortaklıktaki payının haczedilmiş olması onun için de mal ayrılığı istemenin haklı sebebidir (TMK m. 206/2-1). Alacaklı tatmin edilince eşlerden biri mal ortaklığının yeniden kurulmasını isteyebilir; eşler sözleşmeyle edinilmiş mallara katılmayı da seçebilir (TMK m. 211). Bu dönüşün TMK m. 208'den farkı [TMK Madde 208](/yayinlar/mevzuat/tmk-madde-208-mal-ayriligina-geciste-donme) yazısında anlatıldı.
+Borçlu olmayan eş de bekleyip görmek zorunda değildir: Diğer eşin ortaklıktaki payının haczedilmesi onun için de mal ayrılığı istemenin haklı sebebidir (TMK m. 206/2-1). Alacaklı tatmin edilince eşlerden biri mal ortaklığının yeniden kurulmasını isteyebilir; eşler sözleşmeyle edinilmiş mallara katılmayı da seçebilir (TMK m. 211). Bu dönüşün TMK m. 208'den farkı [TMK Madde 208](/yayinlar/mevzuat/tmk-madde-208-mal-ayriligina-geciste-donme) yazısında anlatıldı.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
@@ -59,17 +59,13 @@ Evliliğinize Türk mal rejimi hükümlerinin uygulanıp uygulanmadığı MÖHUK
 
 **Yargıtay 2. Hukuk Dairesi, E. 2025/9274, K. 2026/7321, T. 29.06.2026**
 
-İlk derece aile mahkemesi, mal rejiminin alacaklının talebiyle mal ayrılığına dönüştürülmesi istemini reddetmiş, bölge adliye mahkemesi de istinaf başvurusunu esastan reddetmişti. Daire, bu işin HMK m. 382/2-b-8 gereği çekişmesiz yargı işi olduğunu, bölge adliye mahkemelerinin çekişmesiz yargı işlerindeki kararlarının HMK m. 362/1-ç gereği temyiz edilemeyeceğini belirterek alacaklının temyiz dilekçesini reddetti.
+Aile mahkemesi alacaklının mal ayrılığı istemini reddetmiş, bölge adliye mahkemesi istinaf başvurusunu esastan reddetmişti. Daire, işin HMK m. 382/2-b-8 gereği çekişmesiz yargı işi olduğunu ve bu işlerde bölge adliye mahkemesi kararlarının temyiz edilemeyeceğini (HMK m. 362/1-ç) belirterek alacaklının temyiz dilekçesini reddetti.
 
 ## Sık sorulan sorular
 
 ### Eşimin borcundan dolayı ortak mallarımıza haciz gelir mi?
 
 Bu, mal rejiminize bağlıdır; bu yazı yalnızca mal ortaklığını anlatır. Mal ortaklığında eşin kişisel borcundan kişisel malları ve ortaklık mallarının değerinin yarısı kadarı sorumludur (TMK m. 269); alacaklı borçlu eşin ortaklıktaki payını haczettirebilir (İİK m. 94).
-
-### Alacaklı mal ayrılığını kime karşı ve nerede ister?
-
-İstem her iki eşe yöneltilir. Yetkili mahkeme borçlu eşin yerleşim yerindeki mahkeme, görevli mahkeme aile mahkemesidir (TMK m. 210; 4787 sayılı Kanun m. 4/1).
 
 ### Borç ödenince mal ortaklığına dönülebilir mi?
 
