@@ -21,22 +21,28 @@ export default {
       name: 'İzmir Barosu',
       nameDe: 'Rechtsanwaltskammer İzmir (İzmir Barosu)',
       licenseDate: '2018-01-30',
-      registryNo: null, // İzmir Barosu sicil numarası
+      registryNo: null, // İzmir Barosu sicil numarası (doldurulursa Impressum'da gösterilir)
+      address: '1456 Sokak, No: 14, Alsancak, İzmir, Türkei',
+      phone: '+90 232 463 00 14',
+      email: 'info@izmirbarosu.org.tr',
       url: 'https://www.izmirbarosu.org.tr',
     },
     barDe: {
       name: 'Rechtsanwaltskammer Düsseldorf',
       memberNo: '59669',
       registeredAt: '2024-10-31',
-      address: 'Freiligrathstraße 25, 40479 Düsseldorf',
-      url: 'https://www.rak-dus.de',
+      address: 'Freiligrathstraße 25, 40479 Düsseldorf, Deutschland',
+      phone: '+49 211 49502-0',
+      fax: '+49 211 49502-28',
+      email: 'info@rak-dus.de',
+      url: 'https://rak-dus.de',
     },
   },
 
   contact: {
     email: null, // ör. "info@ornek-alanadi.com" — Impressum için zorunlu
-    phoneDe: null, // ör. "+49 211 ..." — Impressum için zorunlu (veya başka hızlı iletişim yolu)
-    phoneTr: null,
+    phoneDe: '+49 1520 9798839',
+    phoneTr: '+90 536 715 10 45',
     addressDe: {
       street: 'Kaiserswerther Str. 239',
       city: '40474 Düsseldorf',
@@ -47,11 +53,17 @@ export default {
 
   // Impressum / mesleki sorumluluk sigortası (§ 2 DL-InfoV)
   insurance: {
-    insurer: null, // Sigorta şirketinin adı
-    address: null, // Sigorta şirketinin adresi
-    scope: null, // Coğrafi kapsam, ör. "Deutschland und Türkei"
+    // Poliçe numarası, prim ve sigorta yazışmaları buraya yazılmaz; yayımlanmaz.
+    // Kapsam metni dört dilde src/legal.js içindedir (insuranceText).
+    insurer: 'ALLCURA Versicherungs-Aktiengesellschaft',
+    street: 'Schauenburgerstraße 27',
+    city: '20095 Hamburg, Deutschland',
+    sumPerClaim: 250_000,
+    sumPerYear: 1_000_000,
+    conditions: 'RB RA 206 BRAO 2015-09',
   },
-  vatId: null, // USt-IdNr. varsa
+  vatId: null, // USt-IdNr. varsa (kişisel vergi numarası / Steuernummer yazılmaz)
+  wIdNr: null, // Wirtschafts-Identifikationsnummer (§ 139c AO) varsa
 
   // Yeni randevu talebi, randevu iptali ve iletişim mesajı bildirimleri.
   // WhatsApp mesajları open-wa üzerinden bu numaraya gönderilir (.env: OPENWA_URL, OPENWA_API_KEY).
@@ -62,6 +74,9 @@ export default {
 
   // Gizlilik metinlerinde adı geçecek hizmet sağlayıcılar.
   privacy: {
+    updated: '2026-12', // Gizlilik ve çerez metinlerindeki "Stand" tarihi; metin değişince elle güncellenir
+    // Sitenin önündeki ağ (Cloudflare proxy). Kullanılmıyorsa null yapın; metinden de çıkar.
+    cdnProvider: 'Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA',
     hostingProvider: null, // ör. "Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen"
     hostingLocation: null, // ör. "Almanya" / "Deutschland"
     mailProvider: null, // E-posta bildirimleri için kullanılan SMTP sağlayıcısı

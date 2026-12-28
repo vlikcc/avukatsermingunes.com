@@ -70,7 +70,7 @@ Yeni randevu talebi, müvekkilin randevu iptali ve iletişim formu mesajı, e-po
 2. `docker compose logs -f openwa` çıktısındaki QR kodu, bildirimleri **gönderecek** WhatsApp hesabıyla okutun (WhatsApp › Bağlı cihazlar). Oturum `openwa/sessions/` klasöründe saklanır; konteyner yeniden başlasa da QR tekrar istenmez.
 3. Sitenin `.env` dosyasına `OPENWA_URL` (ör. `http://127.0.0.1:8080` veya aynı Docker ağındaysa `http://openwa:8080`) ve `OPENWA_API_KEY` (= `WA_API_KEY`) yazın.
 
-`OPENWA_URL` boşsa ya da open-wa’ya ulaşılamazsa form yine kaydedilir; yalnızca konsola hata düşülür. open-wa resmî olmayan bir WhatsApp Web istemcisidir; bunun için ayrı bir numara kullanmak önerilir. Mesajlarda müvekkilin kişisel verileri bulunduğundan WhatsApp (Meta) aydınlatma metninde/Datenschutzerklärung’da alıcı olarak belirtilmelidir.
+`OPENWA_URL` boşsa ya da open-wa’ya ulaşılamazsa form yine kaydedilir; yalnızca konsola hata düşülür. open-wa resmî olmayan bir WhatsApp Web istemcisidir; bunun için ayrı bir numara kullanmak önerilir. Mesajlarda yalnızca referans numarası, randevu zamanı ve panel bağlantısı bulunur; ad, iletişim bilgisi ve mesaj içeriği gönderilmez. `OPENWA_URL` tanımlıysa gizlilik metinlerine WhatsApp bölümü kendiliğinden eklenir.
 
 ## Blog (Hukuki Yayınlar)
 
@@ -115,13 +115,11 @@ node scripts/sifre-sifirla.js
 Aşağıdaki bilgiler bende yoktu; uydurulmadı. Sitede sarı **[eklenecek]** işaretiyle görünürler:
 
 - [ ] `siteUrl` — alan adı (canonical, hreflang, sitemap ve e-posta bağlantıları için)
-- [ ] `contact.email` ve `contact.phoneDe` — Impressum için zorunlu
-- [ ] `contact.phoneTr`, `contact.addressTr` — İzmir büro adresi ve telefonu (varsa)
+- [ ] `contact.email` — Impressum için zorunlu
+- [ ] `contact.addressTr` — İzmir büro adresi (varsa)
 - [ ] `lawyer.barTr.registryNo` — İzmir Barosu sicil numarası
-- [ ] `insurance` — mesleki sorumluluk sigortası: şirket, adres, coğrafi kapsam (§ 2 DL-InfoV)
-- [ ] `vatId` — USt-IdNr. (varsa)
+- [ ] `vatId`, `wIdNr` — USt-IdNr. ve Wirtschafts-IdNr. (varsa)
 - [ ] `privacy.hostingProvider`, `privacy.hostingLocation`, `privacy.mailProvider`
-- [ ] `lawyer.barDe.address` — Rechtsanwaltskammer Düsseldorf adresi (girildi, lütfen doğrulayın)
 
 ### 2. Hukuki inceleme
 Tüm metinler taslaktır ve **yayından önce hukuki incelemeden geçmelidir**. Özellikle:
@@ -133,7 +131,7 @@ Tüm metinler taslaktır ve **yayından önce hukuki incelemeden geçmelidir**. 
 - [ ] Örnek yayınlar (`content/posts/`): tanıma–tenfiz ve vekâletname yazılarındaki madde atıfları ve uygulama bilgileri
 - [ ] İngilizce ve Hollandaca çeviriler (`src/i18n.js`, `src/pages.js`, `src/legal.js`, `src/content/`, `src/mail.js`): özellikle Hollandaca metinlerde unvan kullanımı (Hollanda’da “advocaat” korumalı unvandır; metinlerde “Avukat (Türkei)” ve “in Turkije toegelaten advocaat” ifadeleri kullanıldı)
 - [ ] İngilizce ve Hollandaca yasal metinlerde “bağlayıcı olan Almanca metindir” notu bulunur; bu yaklaşımın uygunluğu
-- [ ] Randevu sayfasındaki “görüşmenin kapsamı ve ücretine ilişkin bilgi onayla birlikte iletilir” ifadesi — uygulamanızla örtüşmüyorsa değiştirin (`src/pages.js`)
+- [ ] Randevu sayfasındaki “görüşmenin kapsamı ve ücretine ilişkin bilgi, randevunuz kesinleşmeden önce yazılı olarak iletilir” ifadesi — uygulamanızla örtüşmüyorsa değiştirin (`src/pages.js`)
 
 ### 3. Diğer
 - [ ] Haftalık çalışma saatlerini (`booking.weekly`) kendi takviminize göre ayarlayın

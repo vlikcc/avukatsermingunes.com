@@ -30,7 +30,7 @@ const timeline = (lang) =>
     ],
     de: [
       ['2016', 'Abschluss an der Juristischen Fakultät der Dokuz-Eylül-Universität'],
-      ['30.01.2018', 'Anwaltszulassung, İzmir Barosu'],
+      ['30.01.2018', 'Zulassung als Avukat in der Türkei, İzmir Barosu'],
       ['2018', 'Gründung von Güneş Hukuk Bürosu in İzmir'],
       ['31.10.2024', 'Aufnahme in die Rechtsanwaltskammer Düsseldorf nach § 206 BRAO'],
     ],
@@ -42,7 +42,7 @@ const timeline = (lang) =>
     ],
     nl: [
       ['2016', 'Afgestudeerd aan de Juridische Faculteit van de Dokuz Eylül Universiteit'],
-      ['30.01.2018', 'Toegelaten als advocaat, İzmir Barosu'],
+      ['30.01.2018', 'In Turkije toegelaten als Avukat, İzmir Barosu'],
       ['2018', 'Oprichting van Güneş Hukuk Bürosu in İzmir'],
       ['31.10.2024', 'Toegelaten tot de Rechtsanwaltskammer Düsseldorf op grond van § 206 BRAO'],
     ],
@@ -152,7 +152,7 @@ export function home(lang) {
         tr: '2018 yılından bu yana İzmir Barosuna kayıtlı avukat olarak çalışıyorum. Aynı yıl İzmir’de Güneş Hukuk Bürosunu kurdum.',
         de: 'Seit 2018 bin ich in der Türkei als Avukat zugelassen und Mitglied der Rechtsanwaltskammer İzmir. Im selben Jahr habe ich in İzmir die Kanzlei Güneş Hukuk Bürosu gegründet.',
         en: 'I have been admitted as a lawyer (Avukat) in Türkiye and a member of the İzmir Bar since 2018. In the same year I founded the law firm Güneş Hukuk Bürosu in İzmir.',
-        nl: 'Sinds 2018 ben ik in Turkije toegelaten als advocaat (Avukat) en lid van de Orde van Advocaten in İzmir. In datzelfde jaar heb ik in İzmir het advocatenkantoor Güneş Hukuk Bürosu opgericht.',
+        nl: 'Sinds 2018 ben ik in Turkije toegelaten als Avukat en lid van de Orde van Advocaten in İzmir. In datzelfde jaar heb ik in İzmir het advocatenkantoor Güneş Hukuk Bürosu opgericht.',
       })}</p>
       <p>${T({
         tr: '31 Ekim 2024’ten bu yana § 206 BRAO kapsamında Rechtsanwaltskammer Düsseldorf’a da kayıtlıyım. Türkiye’deki uyuşmazlıkların yanı sıra Almanya’da yaşayan Türk vatandaşlarının Türkiye’deki hukuki işlemleriyle ilgileniyorum.',
@@ -230,16 +230,16 @@ ${bookingBand(lang)}
     lang,
     fullTitle: T({
       tr: 'Av. Sermin Güneş Keçeci | Türkiye–Almanya Hukuki İşlemler',
-      de: 'Türkisches Recht in Düsseldorf | Avukat Sermin Güneş Keçeci',
-      en: 'Turkish Lawyer in Düsseldorf | Sermin Güneş Keçeci',
-      nl: 'Turks recht in Düsseldorf | Avukat Sermin Güneş Keçeci',
+      de: 'Türkisches Recht in Düsseldorf | Avukat (Türkei) Sermin Güneş Keçeci',
+      en: 'Turkish Law in Düsseldorf | Avukat (Türkei) Sermin Güneş Keçeci',
+      nl: 'Turks recht in Düsseldorf | Avukat (Türkei) Sermin Güneş Keçeci',
     }),
     attorney: true,
     description: T({
       tr: 'Av. Sermin Güneş Keçeci – İzmir Barosu ve Rechtsanwaltskammer Düsseldorf. Türkiye ve Almanya bağlantılı boşanma, miras, gayrimenkul ve tanıma-tenfiz süreçleri.',
       de: 'Avukat (Türkei) Sermin Güneş Keçeci, Düsseldorf: Beratung im türkischen Recht – Scheidung, Erbschaft, Immobilien und Anerkennung deutscher Urteile in der Türkei.',
-      en: 'Avukat (Turkey) Sermin Güneş Keçeci, Düsseldorf: advice under Turkish law – divorce, inheritance, real estate and recognition of foreign judgments in Türkiye.',
-      nl: 'Avukat (Turkije) Sermin Güneş Keçeci, Düsseldorf: advies naar Turks recht – echtscheiding, erfrecht, vastgoed en erkenning van buitenlandse vonnissen in Turkije.',
+      en: 'Avukat (Türkei) Sermin Güneş Keçeci, Düsseldorf: advice under Turkish law – divorce, inheritance, real estate and recognition of foreign judgments in Türkiye.',
+      nl: 'Avukat (Türkei) Sermin Güneş Keçeci, Düsseldorf: advies naar Turks recht – echtscheiding, erfrecht, vastgoed en erkenning van buitenlandse vonnissen in Turkije.',
     }),
     path: paths.home[lang],
     alt: paths.home,
@@ -347,8 +347,8 @@ export function about(lang) {
     <p class="page-lead">${T({
       tr: 'Av. Sermin Güneş Keçeci — eğitim, mesleki geçmiş ve baro kayıtları.',
       de: 'Avukat (Türkei) Sermin Güneş Keçeci — Werdegang, Zulassungen und Arbeitsweise.',
-      en: 'Avukat (Turkey) Sermin Güneş Keçeci — career, bar admissions and approach.',
-      nl: 'Avukat (Turkije) Sermin Güneş Keçeci — loopbaan, toelatingen en werkwijze.',
+      en: 'Avukat (Türkei) Sermin Güneş Keçeci — career, bar admissions and approach.',
+      nl: 'Avukat (Türkei) Sermin Güneş Keçeci — loopbaan, toelatingen en werkwijze.',
     })}</p>
   </div>
 </header>
@@ -364,7 +364,7 @@ export function about(lang) {
       <p>31 Ekim 2024 tarihinde Almanya’da Düsseldorf Barosuna (Rechtsanwaltskammer Düsseldorf) § 206 BRAO kapsamında kaydolarak mesleki faaliyetlerimi uluslararası boyuta taşıdım. Bugün Türkiye’deki hukuki uyuşmazlıkların yanı sıra Almanya’da yaşayan Türk vatandaşlarının Türkiye’deki hukuki işlemleriyle ve yabancılık unsuru taşıyan uyuşmazlıklarla ilgileniyorum.</p>
       <p>Mesleki yaklaşımımda hukuki titizliği, müvekkil haklarının korunmasını, şeffaf iletişimi ve her uyuşmazlığın kendine özgü koşullarıyla değerlendirilmesini ön planda tutuyorum.</p>`,
         de: `<p class="lead">2016 habe ich mein Studium an der Juristischen Fakultät der Dokuz-Eylül-Universität in İzmir abgeschlossen.</p>
-      <p>Nach dem Referendariat (staj) bei der Rechtsanwaltskammer İzmir erhielt ich am 30. Januar 2018 meine Anwaltszulassung. Im selben Jahr gründete ich in İzmir die Kanzlei Güneş Hukuk Bürosu und bin seitdem selbstständig als Avukat tätig.</p>
+      <p>Nach der praktischen Anwaltsausbildung (staj) bei der Rechtsanwaltskammer İzmir wurde ich am 30. Januar 2018 in der Türkei als Avukat zugelassen. Im selben Jahr gründete ich in İzmir die Kanzlei Güneş Hukuk Bürosu und bin seitdem selbstständig als Avukat tätig.</p>
       <p>In meiner beruflichen Tätigkeit habe ich in zahlreichen Bereichen des Privatrechts und des öffentlichen Rechts gearbeitet, insbesondere im Familien-, Straf-, Erb-, Immobilien-, Arbeits-, Vollstreckungs-, Schadensersatz- und Vertragsrecht.</p>
       <p>Am 31. Oktober 2024 wurde ich gemäß § 206 BRAO in die Rechtsanwaltskammer Düsseldorf aufgenommen. Seitdem berate ich von Düsseldorf aus vor allem Menschen, die in Deutschland leben, in ihren Rechtsangelegenheiten in der Türkei sowie in Fällen mit Auslandsbezug nach türkischem Recht.</p>
       <p>Im Mittelpunkt meiner Arbeit stehen juristische Sorgfalt, der Schutz der Rechte meiner Mandantinnen und Mandanten, eine offene Kommunikation und die Prüfung jedes Falls unter seinen besonderen Umständen.</p>`,
@@ -374,7 +374,7 @@ export function about(lang) {
       <p>On 31 October 2024 I was admitted to the Rechtsanwaltskammer Düsseldorf under § 206 BRAO. Since then, working from Düsseldorf, I have mainly advised people living outside Türkiye on their legal matters in Türkiye and on cases with an international element under Turkish law.</p>
       <p>My work is guided by legal diligence, the protection of my clients’ rights, open communication and the assessment of each case in light of its particular circumstances.</p>`,
         nl: `<p class="lead">In 2016 ben ik afgestudeerd aan de Juridische Faculteit van de Dokuz Eylül Universiteit in İzmir.</p>
-      <p>Na mijn stage (staj) bij de Orde van Advocaten in İzmir ben ik op 30 januari 2018 als advocaat toegelaten. In datzelfde jaar heb ik in İzmir het advocatenkantoor Güneş Hukuk Bürosu opgericht; sindsdien ben ik zelfstandig werkzaam als Avukat.</p>
+      <p>Na mijn stage (staj) bij de Orde van Advocaten in İzmir ben ik op 30 januari 2018 in Turkije als Avukat toegelaten. In datzelfde jaar heb ik in İzmir het advocatenkantoor Güneş Hukuk Bürosu opgericht; sindsdien ben ik zelfstandig werkzaam als Avukat.</p>
       <p>In mijn loopbaan heb ik op uiteenlopende terreinen van het privaatrecht en het publiekrecht gewerkt, met name familierecht, strafrecht, erfrecht, vastgoedrecht, arbeidsrecht, executierecht, schadevergoedingsrecht en contractenrecht.</p>
       <p>Op 31 oktober 2024 ben ik op grond van § 206 BRAO toegelaten tot de Rechtsanwaltskammer Düsseldorf. Sindsdien adviseer ik vanuit Düsseldorf vooral mensen die buiten Turkije wonen over hun juridische zaken in Turkije en over zaken met een internationaal element naar Turks recht.</p>
       <p>Centraal in mijn werk staan juridische zorgvuldigheid, de bescherming van de rechten van mijn cliënten, open communicatie en de beoordeling van elke zaak in het licht van de bijzondere omstandigheden.</p>`,
@@ -415,8 +415,8 @@ ${bookingBand(lang)}`;
     description: T({
       tr: 'Av. Sermin Güneş Keçeci: Dokuz Eylül Üniversitesi Hukuk Fakültesi, 2018’den beri İzmir Barosu, Güneş Hukuk Bürosu ve § 206 BRAO kapsamında Düsseldorf Barosu kaydı.',
       de: 'Werdegang von Avukat (Türkei) Sermin Güneş Keçeci: Studium in İzmir, Zulassung 2018, Güneş Hukuk Bürosu und Mitgliedschaft in der Rechtsanwaltskammer Düsseldorf nach § 206 BRAO.',
-      en: 'Career of Avukat (Turkey) Sermin Güneş Keçeci: law degree in İzmir, admitted in 2018, Güneş Hukuk Bürosu and membership of the Rechtsanwaltskammer Düsseldorf under § 206 BRAO.',
-      nl: 'Loopbaan van Avukat (Turkije) Sermin Güneş Keçeci: rechtenstudie in İzmir, toegelaten in 2018, Güneş Hukuk Bürosu en lidmaatschap van de Rechtsanwaltskammer Düsseldorf op grond van § 206 BRAO.',
+      en: 'Career of Avukat (Türkei) Sermin Güneş Keçeci: law degree in İzmir, admitted in 2018, Güneş Hukuk Bürosu and membership of the Rechtsanwaltskammer Düsseldorf under § 206 BRAO.',
+      nl: 'Loopbaan van Avukat (Türkei) Sermin Güneş Keçeci: rechtenstudie in İzmir, toegelaten in 2018, Güneş Hukuk Bürosu en lidmaatschap van de Rechtsanwaltskammer Düsseldorf op grond van § 206 BRAO.',
     }),
     path: paths.about[lang],
     alt: paths.about,
@@ -633,9 +633,9 @@ ${bookingBand(lang)}`;
     }),
     description: T({
       tr: 'Almanya’da yaşayanlar için Türkiye’de boşanma, Almanya boşanma kararının Türkiye’de tanınması, miras ve taşınmaz işlemleri, yurt dışından vekâletname ve dava takibi.',
-      de: 'Türkischer Avukat in Düsseldorf: Scheidung in der Türkei, Anerkennung deutscher Scheidungsurteile, Erbschaft und Immobilien in der Türkei, Vollmacht aus Deutschland.',
-      en: 'Avukat (Turkey) in Düsseldorf: divorce in Türkiye, recognition of foreign divorce judgments, inheritance and real estate in Türkiye, power of attorney from abroad.',
-      nl: 'Avukat (Turkije) in Düsseldorf: echtscheiding in Turkije, erkenning van buitenlandse echtscheidingsvonnissen, erfenis en vastgoed in Turkije, volmacht vanuit het buitenland.',
+      de: 'Avukat (Türkei) in Düsseldorf: Scheidung in der Türkei, Anerkennung deutscher Scheidungsurteile, Erbschaft und Immobilien in der Türkei, Vollmacht aus Deutschland.',
+      en: 'Avukat (Türkei) in Düsseldorf: divorce in Türkiye, recognition of foreign divorce judgments, inheritance and real estate in Türkiye, power of attorney from abroad.',
+      nl: 'Avukat (Türkei) in Düsseldorf: echtscheiding in Turkije, erkenning van buitenlandse echtscheidingsvonnissen, erfenis en vastgoed in Turkije, volmacht vanuit het buitenland.',
     }),
     path: paths.crossborder[lang],
     alt: paths.crossborder,
@@ -663,8 +663,8 @@ const SECTIONS = {
     description: {
       tr: 'Av. Sermin Güneş Keçeci’nin Türk hukukundaki güncel gelişmeler ve Avrupa’da yaşayan Türklerin hukuki sorunları üzerine bilgilendirme yazıları.',
       de: 'Beiträge von Avukat (Türkei) Sermin Güneş Keçeci zu aktuellen Entwicklungen im türkischen Recht und Rechtsfragen in der Türkei.',
-      en: 'Articles by Avukat (Turkey) Sermin Güneş Keçeci on current developments in Turkish law and legal matters in Türkiye.',
-      nl: 'Artikelen van Avukat (Turkije) Sermin Güneş Keçeci over actuele ontwikkelingen in het Turkse recht en juridische zaken in Turkije.',
+      en: 'Articles by Avukat (Türkei) Sermin Güneş Keçeci on current developments in Turkish law and legal matters in Türkiye.',
+      nl: 'Artikelen van Avukat (Türkei) Sermin Güneş Keçeci over actuele ontwikkelingen in het Turkse recht en juridische zaken in Turkije.',
     },
   },
   mevzuat: {
@@ -678,8 +678,8 @@ const SECTIONS = {
     description: {
       tr: 'Türk mevzuatından kanun maddeleri: güncel madde metni, madde gerekçesi, açıklama ve uygulama bilgileri.',
       de: 'Türkische Gesetzesartikel erklärt: Wortlaut, Begründung und Anwendung in der Praxis – Avukat (Türkei) Sermin Güneş Keçeci.',
-      en: 'Turkish statutory provisions explained: wording, legislative reasoning and application in practice – Avukat (Turkey) Sermin Güneş Keçeci.',
-      nl: 'Turkse wetsartikelen uitgelegd: tekst, toelichting en toepassing in de praktijk – Avukat (Turkije) Sermin Güneş Keçeci.',
+      en: 'Turkish statutory provisions explained: wording, legislative reasoning and application in practice – Avukat (Türkei) Sermin Güneş Keçeci.',
+      nl: 'Turkse wetsartikelen uitgelegd: tekst, toelichting en toepassing in de praktijk – Avukat (Türkei) Sermin Güneş Keçeci.',
     },
   },
 };
@@ -910,8 +910,8 @@ export function blogHub(lang, { question } = {}) {
     description: T({
       tr: 'Av. Sermin Güneş Keçeci’nin Türk hukuku üzerine makaleleri ve kanun maddesi açıklamaları; konunuzu yazın, ilgili yazıları bulun.',
       de: 'Beiträge und Erläuterungen türkischer Gesetzesartikel von Avukat (Türkei) Sermin Güneş Keçeci – mit Suche nach Ihrem Anliegen.',
-      en: 'Articles and explanations of Turkish statutory provisions by Avukat (Turkey) Sermin Güneş Keçeci – describe your issue to find related posts.',
-      nl: 'Artikelen en uitleg van Turkse wetsartikelen door Avukat (Turkije) Sermin Güneş Keçeci – beschrijf uw vraag en vind passende teksten.',
+      en: 'Articles and explanations of Turkish statutory provisions by Avukat (Türkei) Sermin Güneş Keçeci – describe your issue to find related posts.',
+      nl: 'Artikelen en uitleg van Turkse wetsartikelen door Avukat (Türkei) Sermin Güneş Keçeci – beschrijf uw vraag en vind passende teksten.',
     }),
     path: paths.blog[lang],
     alt: paths.blog,
@@ -1233,6 +1233,28 @@ ${bookingBand('tr')}`;
 /* İletişim                                                            */
 /* ------------------------------------------------------------------ */
 
+/* ------------------------------------------------------------------ */
+/* Ücret bilgilendirmesi (İletişim ve Randevu formları)                */
+/* ------------------------------------------------------------------ */
+
+function feeNotice(id, title, text) {
+  return `<aside class="fee-notice" aria-labelledby="${id}">
+      <p class="fee-notice-title" id="${id}">${title}</p>
+      <p>${text}</p>
+    </aside>`;
+}
+
+// Yalnızca bilgilendirmenin teyididir; sözleşme kabulü veya ödeme taahhüdü değildir.
+function feeAck(lang, id) {
+  return `<div class="field check fee-ack"><input id="${id}" name="feeNotice" type="checkbox" value="1" required>
+        <label for="${id}">${pick(lang)({
+          tr: 'Hukuki danışmanlık hizmetinin ücretli olduğu konusunda bilgilendirildim.',
+          de: 'Ich wurde darüber informiert, dass die Rechtsberatung kostenpflichtig ist.',
+          en: 'I have been informed that legal consultation is a paid service.',
+          nl: 'Ik ben erover geïnformeerd dat aan juridisch advies kosten zijn verbonden.',
+        })}</label></div>`;
+}
+
 export function contactPage(lang) {
   const T = pick(lang);
   const f = T({
@@ -1258,8 +1280,8 @@ export function contactPage(lang) {
       T({
         tr: `Av. ${L.name} çalışma masasında`,
         de: `Avukat (Türkei) ${L.name} an ihrem Schreibtisch`,
-        en: `Avukat (Turkey) ${L.name} at her desk`,
-        nl: `Avukat (Turkije) ${L.name} aan haar bureau`,
+        en: `Avukat (Türkei) ${L.name} at her desk`,
+        nl: `Avukat (Türkei) ${L.name} aan haar bureau`,
       }),
     )}"></figure>
   </div>
@@ -1278,13 +1300,29 @@ export function contactPage(lang) {
         <p>İzmir Barosu<br>Rechtsanwaltskammer Düsseldorf, ${T({ tr: 'Nr.', de: 'Nr.', en: 'no.', nl: 'nr.' })} ${h(L.barDe.memberNo)}</p>
       </div>
     </div>
+    <div>
+    ${feeNotice(
+      'c-fee-title',
+      T({
+        tr: 'Hukuki Danışmanlık Bilgilendirmesi',
+        de: 'Hinweis zur Rechtsberatung',
+        en: 'Information on Legal Consultation',
+        nl: 'Informatie over juridisch advies',
+      }),
+      T({
+        tr: 'Bu bölüm, hukuki danışmanlık taleplerinizi iletebilmeniz amacıyla oluşturulmuştur. Hukuki değerlendirme ve danışmanlık hizmetleri ücretli olup hizmet kapsamı ve ücret bilgisi tarafınıza önceden bildirilecektir.',
+        de: 'Über diesen Bereich können Sie Ihre Anfragen zur Rechtsberatung übermitteln. Rechtliche Einschätzungen und Beratungen sind kostenpflichtig; über Leistungsumfang und Honorar werden Sie vorab informiert.',
+        en: 'This section is provided so that you can submit your requests for legal consultation. Legal assessments and consultations are paid services; you will be informed of the scope of the service and the fee in advance.',
+        nl: 'Via dit onderdeel kunt u uw verzoeken om juridisch advies indienen. Aan juridische beoordelingen en adviezen zijn kosten verbonden; u wordt vooraf geïnformeerd over de omvang van de dienstverlening en het honorarium.',
+      }),
+    )}
     <form class="form js-contact" method="post" action="/api/contact" novalidate>
       <h2>${T({ tr: 'Mesaj formu', de: 'Nachricht', en: 'Message', nl: 'Bericht' })}</h2>
       <p class="form-warn">${T({
-        tr: 'Lütfen bu formda gizli ayrıntılar veya belgeler paylaşmayın. Konunun kısa bir tanımı yeterlidir.',
-        de: 'Bitte übermitteln Sie über dieses Formular keine vertraulichen Einzelheiten oder Dokumente. Eine kurze Beschreibung des Anliegens genügt.',
-        en: 'Please do not send confidential details or documents through this form. A brief description of your matter is sufficient.',
-        nl: 'Stuur via dit formulier geen vertrouwelijke details of documenten. Een korte omschrijving van uw zaak is voldoende.',
+        tr: 'Lütfen bu formda gizli ayrıntı, belge, sağlık bilgisi veya ceza mahkûmiyetine ilişkin bilgi paylaşmayın. Konunun kısa bir tanımı yeterlidir.',
+        de: 'Bitte übermitteln Sie über dieses Formular keine vertraulichen Einzelheiten, Dokumente, Gesundheitsdaten oder Angaben zu Straftaten. Eine kurze Beschreibung des Anliegens genügt.',
+        en: 'Please do not send confidential details, documents, health data or information on criminal offences through this form. A brief description of your matter is sufficient.',
+        nl: 'Stuur via dit formulier geen vertrouwelijke details, documenten, gezondheidsgegevens of gegevens over strafbare feiten. Een korte omschrijving van uw zaak is voldoende.',
       })}</p>
       <input type="hidden" name="lang" value="${lang}">
       <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -1301,10 +1339,10 @@ export function contactPage(lang) {
       <div class="field"><label for="c-message">${f.message}</label><textarea id="c-message" name="message" rows="6" required maxlength="3000"></textarea></div>
       <div class="field check"><input id="c-consent" name="consent" type="checkbox" value="1" required>
         <label for="c-consent">${T({
-          tr: `${privacyLink('Aydınlatma metnini')} okudum; bilgilerimin talebimin yanıtlanması amacıyla işlenmesini kabul ediyorum.`,
-          de: `Ich habe die ${privacyLink('Datenschutzerklärung')} gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung meiner Anfrage einverstanden.`,
-          en: `I have read the ${privacyLink('privacy policy')} and agree to my details being processed in order to handle my enquiry.`,
-          nl: `Ik heb de ${privacyLink('privacyverklaring')} gelezen en ga akkoord met de verwerking van mijn gegevens voor de behandeling van mijn vraag.`,
+          tr: `${privacyLink('Aydınlatma metnini')} okudum; bilgilerimin talebimin yanıtlanması amacıyla işleneceği konusunda bilgilendirildim.`,
+          de: `Ich habe die ${privacyLink('Datenschutzerklärung')} zur Kenntnis genommen; meine Angaben werden zur Bearbeitung meiner Anfrage verarbeitet.`,
+          en: `I have read the ${privacyLink('privacy policy')} and understand that my details will be processed in order to handle my enquiry.`,
+          nl: `Ik heb de ${privacyLink('privacyverklaring')} gelezen en weet dat mijn gegevens worden verwerkt voor de behandeling van mijn vraag.`,
         })}</label></div>
       <p class="form-note">${T({
         tr: 'Bu formun gönderilmesiyle avukat–müvekkil ilişkisi kurulmaz.',
@@ -1312,9 +1350,11 @@ export function contactPage(lang) {
         en: 'Submitting this form does not create a lawyer–client relationship.',
         nl: 'Door het versturen van dit formulier ontstaat geen advocaat-cliëntrelatie.',
       })}</p>
+      ${feeAck(lang, 'c-fee')}
       <button class="btn" type="submit">${f.send}</button>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
+    </div>
   </div>
 </section>`;
   return layout({
@@ -1323,8 +1363,8 @@ export function contactPage(lang) {
     description: T({
       tr: 'Av. Sermin Güneş Keçeci iletişim bilgileri ve iletişim formu. Kaiserswerther Str. 239, 40474 Düsseldorf.',
       de: 'Kontakt zu Avukat (Türkei) Sermin Güneş Keçeci, Kaiserswerther Str. 239, 40474 Düsseldorf.',
-      en: 'Contact details for Avukat (Turkey) Sermin Güneş Keçeci, Kaiserswerther Str. 239, 40474 Düsseldorf.',
-      nl: 'Contactgegevens van Avukat (Turkije) Sermin Güneş Keçeci, Kaiserswerther Str. 239, 40474 Düsseldorf.',
+      en: 'Contact details for Avukat (Türkei) Sermin Güneş Keçeci, Kaiserswerther Str. 239, 40474 Düsseldorf.',
+      nl: 'Contactgegevens van Avukat (Türkei) Sermin Güneş Keçeci, Kaiserswerther Str. 239, 40474 Düsseldorf.',
     }),
     path: paths.contact[lang],
     alt: paths.contact,
@@ -1367,6 +1407,16 @@ export function bookingPage(lang) {
       en: 'JavaScript is required to book an appointment. Alternatively, you can write to us using the contact form.',
       nl: 'Voor het maken van een afspraak is JavaScript nodig. U kunt ook het contactformulier gebruiken.',
     })} <a href="${paths.contact[lang]}">${h(t[lang].nav.contact)}</a></p></noscript>
+    ${feeNotice(
+      'b-fee-title',
+      T({ tr: 'Danışmanlık Ücreti', de: 'Beratungshonorar', en: 'Consultation Fee', nl: 'Honorarium voor advies' }),
+      T({
+        tr: 'Hukuki danışmanlık görüşmeleri ücretlidir. Danışmanlık ücretine ilişkin bilgi, randevunuz kesinleşmeden önce tarafınıza yazılı olarak iletilecektir.',
+        de: 'Rechtsberatungsgespräche sind kostenpflichtig. Informationen zum Beratungshonorar erhalten Sie schriftlich, bevor Ihr Termin verbindlich wird.',
+        en: 'Legal consultations are subject to a fee. Information on the consultation fee will be sent to you in writing before your appointment is finalised.',
+        nl: 'Aan juridische adviesgesprekken zijn kosten verbonden. Informatie over het honorarium ontvangt u schriftelijk voordat uw afspraak definitief wordt.',
+      }),
+    )}
     <form class="booking js-booking" novalidate data-lang="${lang}" data-tz="${h(B.timezone)}" data-tz2="${h(B.secondaryTimezone)}" data-cancel-path="${paths.cancel[lang]}">
       <input type="hidden" name="lang" value="${lang}">
       <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -1422,28 +1472,29 @@ export function bookingPage(lang) {
         <div class="field"><label for="b-note">${T({ tr: 'Konunun kısa açıklaması', de: 'Kurze Beschreibung Ihres Anliegens', en: 'Brief description of your matter', nl: 'Korte omschrijving van uw zaak' })}</label>
           <textarea id="b-note" name="note" rows="4" maxlength="1500" aria-describedby="b-note-hint"></textarea>
           <p id="b-note-hint" class="hint">${T({
-            tr: 'Lütfen yalnızca kısa bir açıklama yazın; gizli ayrıntıları görüşmede paylaşabilirsiniz.',
-            de: 'Bitte nur eine kurze Beschreibung, keine vertraulichen Einzelheiten.',
-            en: 'Please give only a brief description, without confidential details.',
-            nl: 'Geef alleen een korte omschrijving, zonder vertrouwelijke details.',
+            tr: 'Lütfen yalnızca kısa bir açıklama yazın; gizli ayrıntı, sağlık bilgisi veya ceza mahkûmiyetine ilişkin bilgi paylaşmayın.',
+            de: 'Bitte nur eine kurze Beschreibung, keine vertraulichen Einzelheiten, Gesundheitsdaten oder Angaben zu Straftaten.',
+            en: 'Please give only a brief description, without confidential details, health data or information on criminal offences.',
+            nl: 'Geef alleen een korte omschrijving, zonder vertrouwelijke details, gezondheidsgegevens of gegevens over strafbare feiten.',
           })}</p>
         </div>
         <div class="field check"><input id="b-consent" name="consent" type="checkbox" value="1" required>
           <label for="b-consent">${T({
-            tr: `${privacyLink('Aydınlatma metnini')} okudum; bilgilerimin randevu planlaması amacıyla işlenmesini kabul ediyorum.`,
-            de: `Ich habe die ${privacyLink('Datenschutzerklärung')} gelesen und bin mit der Verarbeitung meiner Angaben zur Terminvereinbarung einverstanden.`,
-            en: `I have read the ${privacyLink('privacy policy')} and agree to my details being processed in order to arrange an appointment.`,
-            nl: `Ik heb de ${privacyLink('privacyverklaring')} gelezen en ga akkoord met de verwerking van mijn gegevens voor het plannen van een afspraak.`,
+            tr: `${privacyLink('Aydınlatma metnini')} okudum; bilgilerimin randevu planlaması amacıyla işleneceği konusunda bilgilendirildim.`,
+            de: `Ich habe die ${privacyLink('Datenschutzerklärung')} zur Kenntnis genommen; meine Angaben werden zur Terminvereinbarung verarbeitet.`,
+            en: `I have read the ${privacyLink('privacy policy')} and understand that my details will be processed in order to arrange an appointment.`,
+            nl: `Ik heb de ${privacyLink('privacyverklaring')} gelezen en weet dat mijn gegevens worden verwerkt voor het plannen van een afspraak.`,
           })}</label></div>
       </fieldset>
 
       <div class="bk-summary" hidden></div>
       <p class="form-note">${T({
-        tr: 'Randevu talebi avukat–müvekkil ilişkisi kurmaz. Görüşmenin kapsamı ve ücretine ilişkin bilgi, randevu onayıyla birlikte iletilir.',
-        de: 'Die Terminanfrage begründet noch kein Mandatsverhältnis. Informationen zu Honorar und Ablauf erhalten Sie mit der Terminbestätigung.',
-        en: 'An appointment request does not create a lawyer–client relationship. Information on fees and the procedure will be sent with the appointment confirmation.',
-        nl: 'Een afspraakaanvraag doet nog geen advocaat-cliëntrelatie ontstaan. Informatie over het honorarium en de werkwijze ontvangt u bij de bevestiging van de afspraak.',
+        tr: 'Randevu talebi avukat–müvekkil ilişkisi kurmaz. Görüşmenin kapsamı ve ücretine ilişkin bilgi, randevunuz kesinleşmeden önce yazılı olarak iletilir.',
+        de: 'Die Terminanfrage begründet noch kein Mandatsverhältnis. Informationen zu Honorar und Ablauf erhalten Sie schriftlich, bevor Ihr Termin verbindlich wird.',
+        en: 'An appointment request does not create a lawyer–client relationship. Information on fees and the procedure will be sent to you in writing before your appointment is finalised.',
+        nl: 'Een afspraakaanvraag doet nog geen advocaat-cliëntrelatie ontstaan. Informatie over het honorarium en de werkwijze ontvangt u schriftelijk voordat uw afspraak definitief wordt.',
       })}</p>
+      ${feeAck(lang, 'b-fee')}
       <button class="btn" type="submit">${T({ tr: 'Randevu talebini gönder', de: 'Terminanfrage senden', en: 'Send appointment request', nl: 'Afspraakaanvraag versturen' })}</button>
       <p class="form-status" role="status" aria-live="polite"></p>
     </form>
@@ -1456,8 +1507,8 @@ export function bookingPage(lang) {
     description: T({
       tr: 'Av. Sermin Güneş Keçeci ile online görüntülü, telefonla veya Düsseldorf’ta yüz yüze görüşme için randevu alın.',
       de: 'Online einen Gesprächstermin mit Avukat (Türkei) Sermin Güneş Keçeci buchen – per Video, Telefon oder persönlich in Düsseldorf.',
-      en: 'Book a consultation online with Avukat (Turkey) Sermin Güneş Keçeci – by video, by telephone or in person in Düsseldorf.',
-      nl: 'Maak online een afspraak met Avukat (Turkije) Sermin Güneş Keçeci – via video, telefonisch of persoonlijk in Düsseldorf.',
+      en: 'Book a consultation online with Avukat (Türkei) Sermin Güneş Keçeci – by video, by telephone or in person in Düsseldorf.',
+      nl: 'Maak online een afspraak met Avukat (Türkei) Sermin Güneş Keçeci – via video, telefonisch of persoonlijk in Düsseldorf.',
     }),
     path: paths.booking[lang],
     alt: paths.booking,

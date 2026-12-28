@@ -558,6 +558,10 @@ code { font-size: 0.9em; background: var(--beige); padding: 0.1em 0.35em; border
 .hint { font-size: 0.8125rem; color: var(--muted); margin: 0.35rem 0 0; }
 .form-warn { background: var(--beige); border-left: 2px solid var(--gold); padding: 0.9rem 1.1rem; font-size: 0.875rem; }
 .form-note { font-size: 0.8125rem; color: var(--muted); }
+.fee-notice { max-width: 980px; margin: 0 0 2.5rem; padding: 1.2rem 1.4rem; background: #fff; border: 1px solid var(--line); border-left: 2px solid var(--gold); border-radius: var(--radius); font-size: 0.9375rem; }
+.fee-notice p { margin: 0; }
+.fee-notice .fee-notice-title { margin-bottom: 0.35rem; font-family: var(--serif); font-size: 1.4rem; font-weight: 600; line-height: 1.25; color: var(--green); }
+.fee-ack input[aria-invalid='true'] { outline: 2px solid var(--danger); outline-offset: 1px; }
 .form-status { margin-top: 1rem; font-weight: 500; }
 .form-status.error, .form-error { color: var(--danger); }
 .form-status.ok { color: var(--green); }

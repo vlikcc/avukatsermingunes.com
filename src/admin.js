@@ -177,6 +177,7 @@ export function dashboard(session, query) {
                 actions.length
                   ? `<label class="sr-only" for="n${a.id}">Müvekkile not</label>
               <input id="n${a.id}" name="admin_note" placeholder="Müvekkile iletilecek not (isteğe bağlı)" value="${h(a.admin_note || '')}" maxlength="500">
+              ${a.status === 'pending' ? '<p class="muted small">Onaylamadan önce görüşmenin ücretini ve kapsamını müvekkile yazılı olarak bildirin; randevu sayfasında bu taahhüt yer alır.</p>' : ''}
               <div class="appt-actions">${actions.map(([s, l, c]) => `<button class="${c}" name="status" value="${s}">${l}</button>`).join('')}</div>`
                   : ''
               }

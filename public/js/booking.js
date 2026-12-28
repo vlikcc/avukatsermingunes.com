@@ -260,6 +260,7 @@
     const fd = new FormData(form);
     const data = Object.fromEntries(fd);
     data.consent = form.elements.consent.checked;
+    data.feeNotice = form.elements.feeNotice.checked;
     data.start = selectedSlot.start;
     button.disabled = true;
     status.className = 'form-status';

@@ -12,10 +12,9 @@ export const intlLocale = { tr: 'tr-TR', de: 'de-DE', en: 'en-GB', nl: 'nl-NL' }
 // "Avukat (Türkei)" unvanı ve § 206 BRAO kapsam açıklaması gösterilir.
 export const isForeign = (lang) => lang !== 'tr';
 
-// Başlık, menü ve açıklamalarda gösterilen unvan. Almanya'daki resmî biçim "Avukat (Türkei)"
-// yasal metinlerde (Impressum, § 206 BRAO açıklaması) olduğu gibi kalır; İngilizce ve
-// Hollandaca sayfalarda ülke adı o dilde yazılır.
-export const proTitle = { tr: 'Avukat', de: 'Avukat (Türkei)', en: 'Avukat (Turkey)', nl: 'Avukat (Turkije)' };
+// Başlık, menü ve açıklamalarda gösterilen unvan. § 207 Abs. 4 BRAO menşe ülkenin Almanca
+// belirtilmesini ister; bu yüzden İngilizce ve Hollandaca sayfalarda da "Avukat (Türkei)" yazılır.
+export const proTitle = { tr: 'Avukat', de: 'Avukat (Türkei)', en: 'Avukat (Türkei)', nl: 'Avukat (Türkei)' };
 
 export const paths = {
   home: { tr: '/', de: '/de/', en: '/en/', nl: '/nl/' },
@@ -128,7 +127,7 @@ export const t = {
     langLabel: 'Choose language',
     menu: 'Menu',
     close: 'Close',
-    titleLine: 'Avukat (Turkey)',
+    titleLine: 'Avukat (Türkei)',
     bars: 'İzmir Barosu | Rechtsanwaltskammer Düsseldorf',
     footer: {
       disclaimer:
@@ -164,7 +163,7 @@ export const t = {
     langLabel: 'Taal kiezen',
     menu: 'Menu',
     close: 'Sluiten',
-    titleLine: 'Avukat (Turkije)',
+    titleLine: 'Avukat (Türkei)',
     bars: 'İzmir Barosu | Rechtsanwaltskammer Düsseldorf',
     footer: {
       disclaimer:
@@ -185,8 +184,8 @@ export const t = {
 
 // § 206 BRAO kapsam açıklaması — sitenin birçok yerinde aynı metin kullanılır.
 export const scopeNotice = {
-  tr: 'Sermin Güneş Keçeci, Almanya’da § 206 BRAO kapsamında Rechtsanwaltskammer Düsseldorf’a kayıtlı Türk avukattır ve Almanya’da “Avukat (Türkei)” mesleki unvanını kullanır. Almanya’daki hukuki danışmanlık faaliyeti Türk hukuku ve uluslararası hukuk alanlarıyla sınırlıdır; Alman hukukuna ilişkin konularda danışmanlık ve temsil hizmeti verilmez.',
-  de: 'Sermin Güneş Keçeci ist in der Türkei zugelassene Avukat und gemäß § 206 BRAO Mitglied der Rechtsanwaltskammer Düsseldorf. Sie führt die Berufsbezeichnung „Avukat (Türkei)“. Ihre Rechtsberatung in Deutschland ist auf das türkische Recht und das Völkerrecht beschränkt. Sie ist keine in Deutschland zugelassene Rechtsanwältin und berät nicht im deutschen Recht.',
-  en: 'Sermin Güneş Keçeci is a lawyer (Avukat) admitted in Türkiye and, under § 206 of the German Federal Lawyers’ Act (BRAO), a member of the Düsseldorf Bar (Rechtsanwaltskammer Düsseldorf). In Germany she practises under the professional title “Avukat (Türkei)”. Her legal advice in Germany is limited to Turkish law and public international law. She is not admitted as a German Rechtsanwältin and does not advise on German law or the law of any other country.',
-  nl: 'Sermin Güneş Keçeci is in Turkije toegelaten advocaat (Avukat) en op grond van § 206 van de Duitse advocatenwet (BRAO) lid van de Orde van Advocaten in Düsseldorf (Rechtsanwaltskammer Düsseldorf). In Duitsland voert zij de beroepstitel „Avukat (Türkei)”. Haar juridisch advies in Duitsland is beperkt tot het Turkse recht en het internationaal publiekrecht. Zij is niet toegelaten als Rechtsanwältin in Duitsland of als advocaat in Nederland en adviseert niet over Duits of Nederlands recht.',
+  tr: 'Sermin Güneş Keçeci, § 206 BRAO uyarınca Avukat (Türkei) olarak Rechtsanwaltskammer Düsseldorf üyesidir. Almanya’da hukuki hizmet sunma yetkisi, § 206 Abs. 3 Nr. 1 BRAO uyarınca Türk hukuku ve devletler genel hukuku (Völkerrecht) alanlarını kapsar. Alman avukatlık ruhsatı (Rechtsanwältin) bulunmamaktadır. Alman hukukunda danışmanlık verilmez.',
+  de: 'Sermin Güneş Keçeci ist als Avukat (Türkei) gemäß § 206 BRAO Mitglied der Rechtsanwaltskammer Düsseldorf. Ihre Befugnis zur Erbringung von Rechtsdienstleistungen in Deutschland erstreckt sich gemäß § 206 Abs. 3 Nr. 1 BRAO auf die Gebiete des türkischen Rechts und des Völkerrechts. Eine Zulassung als deutsche Rechtsanwältin besteht nicht. Eine Beratung im deutschen Recht wird nicht angeboten.',
+  en: 'Sermin Güneş Keçeci is, as an Avukat (Türkei), a member of the Düsseldorf Bar (Rechtsanwaltskammer Düsseldorf) under § 206 of the German Federal Lawyers’ Act (BRAO). Under § 206(3) no. 1 BRAO, her authority to provide legal services in Germany extends to the fields of Turkish law and public international law. She is not admitted as a German Rechtsanwältin. No advice on German law is offered.',
+  nl: 'Sermin Güneş Keçeci is als Avukat (Türkei) op grond van § 206 van de Duitse advocatenwet (BRAO) lid van de Orde van Advocaten in Düsseldorf (Rechtsanwaltskammer Düsseldorf). Haar bevoegdheid om in Duitsland juridische diensten te verlenen omvat volgens § 206 lid 3 nr. 1 BRAO het Turkse recht en het volkenrecht. Zij is niet toegelaten als Rechtsanwältin in Duitsland of als advocaat in Nederland. Over Duits of Nederlands recht wordt niet geadviseerd.',
 };

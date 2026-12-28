@@ -4,8 +4,7 @@
 // Gönderim hatası siteyi hiçbir zaman etkilemez; form yine kaydedilir.
 
 import config from '../site.config.js';
-import { formatWhen, typeLabel } from './booking.js';
-import { topicLabel } from './mail.js';
+import { formatWhen } from './booking.js';
 
 let warned = false;
 
@@ -43,37 +42,17 @@ async function send(content) {
   }
 }
 
+// Meslek sırrı ve veri minimizasyonu (§ 43a Abs. 2 ve § 43e BRAO, § 203 StGB, DSGVO m. 5): WhatsApp'a ad, iletişim
+// bilgisi, konu veya mesaj içeriği GÖNDERİLMEZ; ayrıntılar yalnızca yönetim panelinde ve e-postada görülür.
+// İçerik değişirse gizlilik metni de güncellenmelidir (src/legal.js → whatsappText).
 export function bookingReceived(a) {
-  return send(
-    `*Yeni randevu talebi* ${a.ref}\n\n` +
-      `*Tarih:* ${formatWhen(a.start_utc, 'tr')} (Almanya saati)\n` +
-      `*Tür:* ${typeLabel(a.type, 'tr')}\n` +
-      `*Konu:* ${topicLabel(a.topic, 'tr')}\n` +
-      `*Ad:* ${a.name}\n` +
-      `*E-posta:* ${a.email}\n` +
-      `*Telefon:* ${a.phone}\n\n` +
-      `*Açıklama:*\n${a.note || '-'}\n\n` +
-      `Yönetim: ${base()}/yonetim`,
-  );
+  return send(`*Yeni randevu talebi* ${a.ref}\n${formatWhen(a.start_utc, 'tr')} (Almanya saati)\n\nAyrıntılar: ${base()}/yonetim`);
 }
 
 export function bookingCancelledByClient(a) {
-  return send(
-    `*Randevu iptal edildi* ${a.ref}\n\n` +
-      `${a.name} (${a.email}) ${formatWhen(a.start_utc, 'tr')} tarihli randevuyu iptal etti.\n\n` +
-      `Yönetim: ${base()}/yonetim`,
-  );
+  return send(`*Randevu iptal edildi* ${a.ref}\n${formatWhen(a.start_utc, 'tr')} (Almanya saati)\n\nAyrıntılar: ${base()}/yonetim`);
 }
 
-export function contactReceived(m) {
-  return send(
-    `*Yeni iletişim mesajı*\n\n` +
-      `*Ad:* ${m.name}\n` +
-      `*E-posta:* ${m.email}\n` +
-      `*Telefon:* ${m.phone || '-'}\n` +
-      `*Konu:* ${topicLabel(m.subject, 'tr')}\n` +
-      `*Dil:* ${m.lang}\n\n` +
-      `${m.message}\n\n` +
-      `Yönetim: ${base()}/yonetim/mesajlar`,
-  );
+export function contactReceived() {
+  return send(`*Yeni iletişim mesajı*\n\nAyrıntılar: ${base()}/yonetim/mesajlar`);
 }

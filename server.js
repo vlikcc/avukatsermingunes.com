@@ -228,7 +228,7 @@ function llmsTxt() {
   const link = (title, p) => `- [${title}](${absUrl(p)})`;
   return `# Avukat ${L.name}
 
-> Türk hukuku avukatı (İzmir Barosu, ${L.barTr.licenseDate.slice(0, 4)}'den beri). § 206 BRAO kapsamında Rechtsanwaltskammer Düsseldorf üyesi; Almanya'da "${L.titleDe}" unvanını kullanır. Almanya'da yalnızca Türk hukuku ve uluslararası hukuk alanında danışmanlık verir; Alman hukukunda danışmanlık ve temsil yapmaz. Görüşmeler Türkçe yapılır.
+> Türk hukuku avukatı (İzmir Barosu, ${L.barTr.licenseDate.slice(0, 4)}'den beri). § 206 BRAO kapsamında Rechtsanwaltskammer Düsseldorf üyesi; Almanya'da "${L.titleDe}" unvanını kullanır. Almanya'da yalnızca Türk hukuku ve devletler genel hukuku (Völkerrecht) alanlarında danışmanlık verir; Alman hukukunda danışmanlık ve temsil yapmaz. Görüşmeler Türkçe yapılır.
 
 - Büro: ${L.office}, İzmir (kuruluş ${L.officeFounded})
 - Düsseldorf adresi: ${c.addressDe.street}, ${c.addressDe.city}, ${c.addressDe.country}${c.addressTr ? `\n- İzmir adresi: ${c.addressTr.street}, ${c.addressTr.city}` : ''}${c.email ? `\n- E-posta: ${c.email}` : ''}${c.phoneDe ? `\n- Telefon (DE): ${c.phoneDe}` : ''}${c.phoneTr ? `\n- Telefon (TR): ${c.phoneTr}` : ''}
@@ -344,6 +344,7 @@ async function apiAppointments(req, res) {
   if (!EMAIL_RE.test(input.email)) errors.push('email');
   if (input.phone.replace(/\D/g, '').length < 6) errors.push('phone');
   if (b.consent !== true) errors.push('consent');
+  if (b.feeNotice !== true) errors.push('feeNotice');
   if (Number.isNaN(Date.parse(input.start))) errors.push('start');
   if (errors.length) return json(res, 422, { error: 'validation', fields: errors });
 
@@ -381,6 +382,7 @@ async function apiContact(req, res) {
   if (!validTopics().includes(m.subject)) errors.push('subject');
   if (m.message.length < 10) errors.push('message');
   if (b.consent !== true) errors.push('consent');
+  if (b.feeNotice !== true) errors.push('feeNotice');
   if (errors.length) return json(res, 422, { error: 'validation', fields: errors });
   db.prepare('INSERT INTO messages (name, email, phone, subject, message, site_lang) VALUES (?, ?, ?, ?, ?, ?)').run(
     m.name,

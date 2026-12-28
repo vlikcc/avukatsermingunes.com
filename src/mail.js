@@ -29,7 +29,8 @@ async function send({ to, subject, text, attachments }) {
       console.warn('[mail] SMTP yapılandırılmamış; e-posta bildirimleri gönderilmiyor.');
       warned = true;
     }
-    console.log(`[mail:devre dışı] ${to} — ${subject}`);
+    // Alıcı ve konu yazılmaz: müvekkil adı ve e-postası sunucu kayıtlarına düşmesin.
+    console.log('[mail:devre dışı] bir bildirim gönderilmedi');
     return;
   }
   try {
@@ -48,7 +49,7 @@ const topicLabel = (key, lang) =>
 
 const signature = (lang) =>
   lang === 'tr'
-    ? `\n\n—\nAv. ${config.lawyer.name}\nİzmir Barosu · Rechtsanwaltskammer Düsseldorf\n${config.contact.addressDe.street}, ${config.contact.addressDe.city}`
+    ? `\n\n—\n${config.lawyer.name}\nAvukat (Türkei) · İzmir Barosu · Rechtsanwaltskammer Düsseldorf\n${config.contact.addressDe.street}, ${config.contact.addressDe.city}`
     : `\n\n—\n${config.lawyer.name}\nAvukat (Türkei) · Rechtsanwaltskammer Düsseldorf\n${config.contact.addressDe.street}, ${config.contact.addressDe.city}`;
 
 // Müvekkile giden e-postaların sitenin diline göre metinleri.

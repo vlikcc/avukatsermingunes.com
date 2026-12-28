@@ -24,6 +24,7 @@
     }
     const data = Object.fromEntries(new FormData(form));
     data.consent = form.elements.consent.checked;
+    data.feeNotice = form.elements.feeNotice.checked;
     button.disabled = true;
     status.className = 'form-status';
     status.textContent = T.sending;
