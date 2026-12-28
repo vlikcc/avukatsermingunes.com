@@ -1,6 +1,6 @@
 ---
 title: Turkey minimum wage 2027: gross, net and what it affects
-description: Turkey minimum wage 2027 is TRY 42,966 gross and TRY 36,521.10 net a month. The Official Gazette decision, deductions, employer cost and the effect on borçlanma.
+description: Turkey minimum wage 2027 is TRY 42,966 gross and TRY 36,521.10 net a month. The Official Gazette decision, deductions, employer cost and borçlanma.
 date: 2026-12-29
 slug: turkey-minimum-wage-2027-gross-net-effects
 pair: 2026-12-29-asgari-ucret-2027

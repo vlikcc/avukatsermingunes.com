@@ -1,6 +1,6 @@
 ---
 title: Artikel 225 TMK – Peildatum bij scheiding in Turkije
-description: Artikel 225 TMK: bij scheiding in Turkije eindigt het huwelijksvermogensstelsel per de datum van het verzoek. Latere aankopen, scheiding in Nederland, waardering.
+description: Artikel 225 TMK: bij scheiding in Turkije eindigt het huwelijksvermogensstelsel op de datum van het verzoek. Latere aankopen, scheiding in Nederland.
 date: 2026-12-29
 slug: artikel-225-tmk-peildatum-huwelijksvermogen-scheiding
 pair: 2026-12-29-tmk-225
@@ -73,7 +73,7 @@ Eerst moet vaststaan welk recht op het huwelijksvermogen van toepassing is. Zond
 
 **Procedures in Turkije én in het buitenland.** Is de Turkse echtscheiding onherroepelijk en ingeschreven in het bevolkingsregister, dan is er geen rechtens te respecteren belang meer bij erkenning van een eerdere buitenlandse echtscheidingsuitspraak (2e civiele kamer, E. 2023/5707, K. 2023/6196, 13-12-2023; een Belgische uitspraak). Mijn conclusie daaruit: in zo'n geval wordt het in de praktijk moeilijk om u op de eerdere buitenlandse procedure te beroepen, en kan het stelsel worden geacht te zijn geëindigd op de datum van de Turkse zaak. De uitspraak beantwoordt deze vraag niet rechtstreeks; dit is mijn eigen beoordeling.
 
-**Wanneer moet de vereffeningszaak worden ingesteld?** Er geldt de algemene verjaringstermijn van tien jaar (artikel 146 van het Turkse Wetboek van Verbintenissen nr. 6098, TBK). Die termijn begint niet op de peildatum van artikel 225. Zolang het huwelijk bestaat, loopt de verjaring tussen echtgenoten niet (artikel 153 punt 3 TBK); volgens de Grote Civiele Kamer begint zij zodra vaststaat dat het huwelijk onherroepelijk is ontbonden. Bij een buitenlandse echtscheiding liet de Grote Civiele Kamer de termijn in 2023 lopen vanaf het onherroepelijk worden van de buitenlandse uitspraak (HGK 2023/1188, meerderheid); in 2021 was zij uitgegaan van het onherroepelijk worden van de exequaturbeslissing. Details en de discussie: [Artikel 179 TMK](/nl/publicaties/wetgeving/artikel-179-tmk-verdeling-huwelijksvermogen-scheiding). In de pers wordt bericht over plannen om deze termijn te verkorten; op 28 december 2026 is zo'n wet niet in het Turkse Staatsblad (Resmî Gazete) gepubliceerd.
+**Wanneer moet de vereffeningszaak worden ingesteld?** Er geldt de algemene verjaringstermijn van tien jaar (artikel 146 van het Turkse Wetboek van Verbintenissen nr. 6098, TBK). Die termijn begint niet op de peildatum van artikel 225. Zolang het huwelijk bestaat, loopt de verjaring tussen echtgenoten niet (artikel 153 punt 3 TBK); volgens de Grote Civiele Kamer begint zij zodra vaststaat dat het huwelijk onherroepelijk is ontbonden. Wanneer de termijn begint na een scheiding in het buitenland, is omstreden; details: [Artikel 179 TMK](/nl/publicaties/wetgeving/artikel-179-tmk-verdeling-huwelijksvermogen-scheiding). In de pers wordt bericht over plannen om deze termijn te verkorten; op 28 december 2026 is zo'n wet niet in het Turkse Staatsblad (Resmî Gazete) gepubliceerd.
 
 ## Uitspraken van het Hof van Cassatie
 
