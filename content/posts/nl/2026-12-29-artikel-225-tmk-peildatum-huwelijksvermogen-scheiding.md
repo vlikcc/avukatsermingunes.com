@@ -1,6 +1,6 @@
 ---
 title: Artikel 225 TMK – Peildatum bij scheiding in Turkije
-description: Artikel 225 TMK: bij scheiding in Turkije eindigt het huwelijksvermogensstelsel per de datum van de dagvaarding. Latere aankopen, scheiding in Nederland, waardering.
+description: Artikel 225 TMK: bij scheiding in Turkije eindigt het huwelijksvermogensstelsel per de datum van het verzoek. Latere aankopen, scheiding in Nederland, waardering.
 date: 2026-12-29
 slug: artikel-225-tmk-peildatum-huwelijksvermogen-scheiding
 pair: 2026-12-29-tmk-225
