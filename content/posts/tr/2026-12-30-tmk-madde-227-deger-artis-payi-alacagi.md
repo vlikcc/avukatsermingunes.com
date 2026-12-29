@@ -89,7 +89,7 @@ Eşler evi yarı yarıya almıştı; kadın, kocanın payının borcunu ödemek 
 
 **Yargıtay 2. Hukuk Dairesi, E. 2024/8166, K. 2025/11072, T. 11.12.2025**
 
-Kadına miras kalan 60.000 TL, nemalanıp 124.000 TL olmuş ve evin alımında kullanılmıştı. Mahkeme 124.000 TL'nin tamamını kişisel mal saymıştı. Daire, kişisel malın gelirinin edinilmiş mal olduğunu hatırlatarak değer artış payının yalnız 60.000 TL'lik ana para üzerinden hesaplanmasını istedi.
+Kadına miras kalan 60.000 TL, nemalanıp 124.000 TL olmuş ve evin alımında kullanılmıştı. Mahkeme 124.000 TL'nin tamamını kişisel mal saymıştı. Daire, kişisel malın gelirinin edinilmiş mal olduğunu hatırlattı; 60.000 TL'nin enflasyondan arındırılmış gelirinin edinilmiş mal sayılarak değer artış payının yeniden hesaplanmasını istedi.
 
 ## Sık sorulan sorular
 
