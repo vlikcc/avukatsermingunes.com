@@ -45,7 +45,7 @@ Bu kararlardan çıkardığım sonuç şu: Mahkeme, malı diğer eşten daha ço
 
 ### Ödeme: değer, depo ve hükmün biçimi
 
-Maddeye göre diğer eşin payını ödemek gerekir. 8. Hukuk Dairesi payın değerinin karar tarihine yakın bir tarihteki sürüm (piyasa) değerine göre belirlenmesini istedi. Paranın hükümden önce mahkemeye depo edilmesi için süre verilmeli, "para yatırılırsa tescil edilsin" biçiminde şartlı hüküm kurulmamalıdır (2010 ve 2012 kararları). Muayenehane olduğu için bilirkişinin eklediği "ticari ek değer" ise kabul edilmedi. Davaya aile mahkemesi bakar.
+8. Hukuk Dairesi diğer eşin payının değerinin karar tarihine yakın bir tarihteki sürüm (piyasa) değerine göre belirlenmesini istedi. Paranın hükümden önce mahkemeye depo edilmesi için süre verilmeli, "para yatırılırsa tescil edilsin" biçiminde şartlı hüküm kurulmamalıdır (2010 ve 2012 kararları). Davaya aile mahkemesi bakar.
 
 ### Tasfiye ancak rejim bitince istenir
 
@@ -64,7 +64,7 @@ Maddedeki "kanunda öngörülen diğer olanaklar"ın başında ortaklığın gid
 İki yol arasındaki farklar:
 
 - **Mahkeme ve ön şart.** M. 226/2 talebi mal rejimi tasfiyesi kapsamında aile mahkemesinde görülür. Ortaklığın giderilmesi davası taşınmazın bulunduğu yerdeki sulh hukuk mahkemesinde açılır ve dava açmadan önce arabulucuya başvurmak dava şartıdır (6325 sayılı HUAK m. 18/B/1-b).
-- **Zamanlama.** Ortaklığın giderilmesi mal rejiminin sona ermesini beklemez; ama uygun olmayan zamanda paylaşma istenemez (TMK m. 698/3). 14. Hukuk Dairesi, anlaşmalı boşanma protokolünde ortak evde kadının ve çocuğun oturacağını kabul eden eşin ortaklığın giderilmesi davasının, malın bu amaca özgülenmesi ve dürüstlük kuralı nedeniyle reddedilmesi gerektiğine karar verdi (2020 kararı).
+- **Zamanlama.** Ortaklığın giderilmesi mal rejiminin sona ermesini beklemez. Ancak hukuki bir işlem ya da malın sürekli bir amaca özgülenmesi paylı mülkiyeti sürdürmeyi gerektiriyorsa paylaşma istenemez (TMK m. 698/1). 14. Hukuk Dairesi bu yüzden, anlaşmalı boşanma protokolünde ortak evde kadının ve çocuğun oturacağını kabul eden eşin ortaklığın giderilmesi davasının reddedilmesi gerektiğine karar verdi (2020 kararı).
 - **Mirasçılar arasındaki yeni artırma kuralı.** 31 Temmuz 2026'dan beri, tüm maliklerin miras yoluyla edindiği ve mirasçılar dışında malik bulunmayan taşınmazlarda birinci artırma yalnız mirasçılar arasında yapılır (İİK m. 114/2, 7589 sayılı Kanunla eklendi). Eşlerin birlikte satın aldığı ev bu kapsamda değildir; orada m. 699/3'teki rıza kuralı geçerlidir. Bir eşin ölümünden sonra da sağ kalan eşin payının bir kısmı satın almaya dayanıyorsa, kanaatimce "tüm maliklerin miras yoluyla edindiği" koşulu gerçekleşmez. Bu soruyu çözen bir karar bulamadım. Ayrıntılar: [ortaklığın giderilmesi davası](/yayinlar/ortakligin-giderilmesi-davasi-yurt-disindan).
 
 Tasfiye davası sürerken diğer eş ortaklığın giderilmesi davası açarsa iki davanın birbirini nasıl etkileyeceğini doğrudan çözen, tam metnini okuduğum bir Yargıtay kararı bulamadım. Ben m. 226/2 talebinin bekletici sorun yapılması gerektiğini düşünüyorum (6100 sayılı HMK m. 165), çünkü ihale sonuçlanırsa talebin konusu kalmaz. Bu bir değerlendirmedir; mahkeme bunu re'sen yapmayabilir, talebinizi o dosyaya bildirmeniz gerekir.
@@ -83,31 +83,31 @@ Tasfiye davası sürerken diğer eş ortaklığın giderilmesi davası açarsa i
 
 **Yargıtay 8. Hukuk Dairesi, E. 2009/6961, K. 2010/1449, T. 30.03.2010**
 
-Ortak dairede muayenehane işleten diş hekimi eşin üstün yararı kabul edildi. Daire hakkı yasal önalım hakkına benzetti; payın değerinin karar tarihine yakın tarihte belirlenmesini, bedelin hükümden önce depo ettirilmesini ve faize hükmedilmemesini istedi. Üstün yarar kanıtlanamazsa yolun m. 699'daki paylaşma olduğunu belirtti; şartlı hüküm nedeniyle kararı bozdu.
+Ortak dairede muayenehane işleten diş hekimi eşin üstün yararı kabul edildi. Daire, payın değerinin karar tarihine yakın tarihte belirlenmesini ve bedelin hükümden önce depo ettirilmesini istedi; üstün yarar kanıtlanamazsa yolun m. 699'daki paylaşma olduğunu belirtti. Şartlı kurulan hüküm bozuldu.
 
 **Yargıtay 8. Hukuk Dairesi, E. 2011/6790, K. 2012/2847, T. 16.04.2012**
 
-Rejim kadının ölümüyle sona ermişti. Sağ kalan eş, yarı payı ölen eşe ait dükkânda mesleğini icra ettiğini ileri sürdü. Daire, bu meslek sürdürülüyorsa üstün yararın kabul edilmesini, ölene ait payın karar tarihine en yakın sürüm değerinin bilirkişiyle belirlenip davacıya depo için süre verilmesini istedi.
+Rejim ölümle sona ermişti. Sağ kalan eş yarı payı ölen eşe ait dükkânda mesleğini sürdürüyorsa üstün yararının kabul edilmesi, payın sürüm değeri belirlenip depo için süre verilmesi gerektiği belirtildi.
 
 **Yargıtay 8. Hukuk Dairesi, E. 2016/18529, K. 2018/18925, T. 20.11.2018**
 
-Eşler adına 1/2 paylı konutta davacı; yaşını, birikimsizliğini, kredi borcunu ve evlilik için şehir değiştirmesini üstün yarar olarak ileri sürdü. Daire bu sebeplerin m. 226/2'deki koşulu sağlamadığını belirterek ret kararını gerekçesini düzelterek onadı.
+Yaş, birikimsizlik, kredi borcu ve evlilik için şehir değiştirme m. 226/2'deki üstün yarar koşulunu sağlamadı; ret kararı gerekçesi düzeltilerek onandı.
 
 **Yargıtay 2. Hukuk Dairesi, E. 2013/25001, K. 2014/13730, T. 18.06.2014**
 
-Eşlerin paylı mülkiyetindeki eşyanın tasfiyesi için mal rejiminin sona ermiş olması gerektiği, bunun için de boşanma kararının kesinleşmesinin beklenmesi gerektiği belirtildi. Bölünemeyen taşınır mallar için "yarısının aynen iadesi" biçimindeki hüküm infazı mümkün olmadığı için bozuldu.
+Paylı eşyanın tasfiyesi için boşanma kararının kesinleşmesi beklenmelidir; bölünemeyen eşya için "yarısının aynen iadesi" hükmü infaz edilemeyeceği için bozuldu.
 
 **Yargıtay 8. Hukuk Dairesi, E. 2019/2880, K. 2019/7226, T. 10.09.2019**
 
-Tasfiye isteyen eşin hakkının ayni değil şahsi alacak hakkı olduğu, istisnaların m. 226/2 ve m. 240'ta sınırlı olarak belirlendiği tekrarlandı; tapu iptali ve tescil isteğinin reddi onandı.
+Tasfiye isteyen eşin hakkı ayni değil şahsi alacak hakkıdır; istisnalar m. 226/2 ve m. 240'ta sınırlı olarak belirlenmiştir.
 
 **Yargıtay 14. Hukuk Dairesi, E. 2016/13509, K. 2020/1648, T. 11.02.2020**
 
-Anlaşmalı boşanma protokolünde ortak evde kadının ve çocuğun oturacağı kabul edilmişti. Daire, evin bu amaca özgülendiğini ve ortaklığın giderilmesi isteğinin ahde vefa ve dürüstlük kuralıyla bağdaşmadığını belirterek kabul kararını bozdu.
+Boşanma protokolüyle kadının ve çocuğun oturmasına özgülenen ortak evde ortaklığın giderilmesi isteği ahde vefa ve dürüstlük kuralıyla bağdaşmadığı için kabul kararı bozuldu.
 
 **Yargıtay 2. Hukuk Dairesi, E. 2025/5357, K. 2026/4887, T. 30.04.2026**
 
-Sağ kalan eş, ölen eşinin mirasçılarına geçen payın bedeli depo edilerek kendi adına tescilini istemişti. Daire talebin m. 226/2 delaletiyle mal rejiminin tasfiyesine yönelik olduğunu, davanın bu kapsamda esastan incelenmesi gerektiğini belirterek ret kararını bozdu.
+Sağ kalan eşin, mirasçılara geçen payın bedelini depo ederek kendi adına tescil istemi m. 226/2 kapsamında esastan incelenmeden reddedilemez; karar bozuldu.
 
 ## Sık sorulan sorular
 

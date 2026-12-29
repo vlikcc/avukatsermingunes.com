@@ -11,7 +11,7 @@ draft: true
 
 Konut dokunulmazlığının ihlali suçunun temel hâli altı aydan iki yıla kadar hapis cezası gerektirir ve şikâyete bağlıdır (5237 sayılı Türk Ceza Kanunu, TCK m. 116/1). Fiil cebir veya tehditle ya da gece vakti işlenirse ceza bir yıldan üç yıla kadar hapistir ve kanun bu hâlde şikâyet aramaz (m. 116/4). Suç uzlaştırma kapsamındadır; ancak silahla veya birden fazla kişiyle birlikte işlenmesi gibi m. 119'daki hâllerde Yargıtay Ceza Genel Kurulu uzlaştırmayı uygulamaz.
 
-Bilgiler Aralık 2026 itibarıyla günceldir. TCK metnini UYAP Mevzuat'tan aldım (kayıt 18/8/2026, değişiklik listesindeki son kanun 7593 sayılı Kanun). M. 116'daki son değişiklik 2005 tarihli 5328 sayılı Kanunla yapılmıştır; m. 119 hiç değişmemiştir. Ceza Muhakemesi Kanunu'ndaki (CMK) uzlaştırma listesinin konut dokunulmazlığına ilişkin alt bendi de son yargı paketlerinde değişmedi. Yazı somut bir olayı ya da kişiyi değerlendirmez.
+Bilgiler Aralık 2026 itibarıyla günceldir. TCK metnini UYAP Mevzuat'tan aldım (kayıt 18/8/2026, son değişiklik 7593 sayılı Kanun). M. 116'daki son değişiklik 2005 tarihli 5328 sayılı Kanunla yapılmıştır, m. 119 hiç değişmemiştir. Yazı somut bir olayı ya da kişiyi değerlendirmez.
 
 ## TCK m. 116: konut dokunulmazlığının ihlali suçunun kanun metni
 
@@ -23,7 +23,7 @@ Bilgiler Aralık 2026 itibarıyla günceldir. TCK metnini UYAP Mevzuat'tan aldı
 >
 > (4) Fiilin, cebir veya tehdit kullanılmak suretiyle ya da gece vakti işlenmesi halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
 
-Suç iki biçimde işlenir: konuta ya da bahçe, avlu, garaj gibi eklentilerine rızaya aykırı girmek veya izinle girdikten sonra çıkması istendiği hâlde çıkmamak. Kanun "konut" kavramını tanımlamaz. Yargıtay, kişilerin sürekli ya da geçici olarak oturmasına elverişli yerleri konut sayar. Korunan şey tapu değil, orada süren hayatın huzurudur.
+Suç iki biçimde işlenir: konuta ya da bahçe, avlu gibi eklentilerine rızaya aykırı girmek veya izinle girdikten sonra çıkmamak. Kanun "konut" kavramını tanımlamaz; Yargıtay, sürekli ya da geçici olarak oturmaya elverişli yerleri konut sayar.
 
 ## Cezası ne kadar? Gece vakti, cebir ve m. 119'daki nitelikli hâller
 
@@ -35,11 +35,11 @@ Suç iki biçimde işlenir: konuta ya da bahçe, avlu, garaj gibi eklentilerine 
 
 **Ortak hüküm (m. 119/1):** Suç silahla; failin kendini tanınmayacak hâle koymasıyla, imzasız mektupla veya özel işaretlerle; birden fazla kişi tarafından birlikte; var olan veya var sayılan suç örgütlerinin korkutucu gücünden yararlanılarak ya da kamu görevinin sağladığı nüfuz kötüye kullanılarak işlenirse ceza bir kat artırılır. Bu artırım hem temel hâle hem m. 116/4'e uygulanır. Eve girerken kasten yaralamanın neticesi sebebiyle ağırlaşmış hâlleri gerçekleşirse ayrıca kasten yaralama hükümleri uygulanır (m. 119/2).
 
-Eve hırsızlık için girilmişse konut dokunulmazlığının ihlali ve hırsızlık ayrı suçlar olarak yargılanır; aşağıda anılan Yargıtay kararlarındaki dosyalar da böyledir. Hırsızlığın cezası için [hırsızlık suçu yazısına](/yayinlar/hirsizlik-sucu-cezasi-sikayet-etkin-pismanlik), kapı veya cam kırıldıysa [mala zarar verme yazısına](/yayinlar/mala-zarar-verme-sucu-cezasi-sikayet-uzlasma) bakabilirsiniz.
+Eve hırsızlık için girilmişse iki suç ayrı ayrı yargılanır; aşağıda anılan kararlardaki dosyalar da böyledir. Hırsızlığın cezası için [hırsızlık suçu yazısına](/yayinlar/hirsizlik-sucu-cezasi-sikayet-etkin-pismanlik), kapı veya cam kırıldıysa [mala zarar verme yazısına](/yayinlar/mala-zarar-verme-sucu-cezasi-sikayet-uzlasma) bakabilirsiniz.
 
 ## Konut dokunulmazlığının ihlali şikâyete bağlı mı? Süre ve zamanaşımı
 
-M. 116/1 ve 116/2 metninde "mağdurun şikâyeti üzerine" ibaresi vardır; bu hâller şikâyete bağlıdır. M. 116/4'te bu ibare yoktur. Cebir, tehdit veya gece vakti işlenen fiilde savcılık suçu öğrendiği anda kendiliğinden soruşturur ve şikâyetten vazgeçme davayı düşürmez. Ceza Genel Kurulu da birden fazla kişiyle birlikte işlenen konut veya işyeri dokunulmazlığının ihlalini, gece veya gündüz fark etmeksizin, şikâyete tabi saymamıştır (E. 2022/183, K. 2023/675, T. 20.12.2023).
+M. 116/1 ve 116/2'de "mağdurun şikâyeti üzerine" ibaresi vardır; m. 116/4'te yoktur. Cebir, tehdit veya gece vakti işlenen fiili savcılık kendiliğinden soruşturur ve şikâyetten vazgeçme davayı düşürmez. Ceza Genel Kurulu da birden fazla kişiyle birlikte işlenen konut veya işyeri dokunulmazlığının ihlalini, gece veya gündüz fark etmeksizin, şikâyete tabi saymamıştır (E. 2022/183, K. 2023/675, T. 20.12.2023).
 
 Şikâyete bağlı hâlde şikâyet, fiili ve failin kim olduğunu öğrendiğiniz günden başlayarak altı ay içinde yapılmalıdır; bu süre dava zamanaşımını geçemez (m. 73/1-2). Şikâyetten vazgeçmek davayı düşürür, hüküm kesinleştikten sonraki vazgeçme ise cezanın infazını engellemez (m. 73/4).
 
@@ -51,18 +51,13 @@ CMK m. 253/1-b-4, şikâyete bağlı olup olmadığına bakmaksızın "Konut dok
 
 M. 119'daki hâller ise listede yoktur. Ceza Genel Kurulu, kanun koyucunun m. 253'te yalnız m. 116'yı gösterip m. 119'u göstermemesini bilinçli bir tercih saymış ve m. 119'daki hâllerin gerçekleşmesi durumunda konut veya işyeri dokunulmazlığının ihlalinin uzlaşma kapsamında olmadığına karar vermiştir (E. 2022/183, K. 2023/675, T. 20.12.2023). Silahla ya da birkaç kişi birlikte eve girildiyse uzlaştırma yapılmaz.
 
-Uzlaştırmada dikkat edilecek kurallar şunlardır:
+Uzlaştırmacının teklifine yedi gün içinde cevap vermeyen teklifi reddetmiş sayılır (CMK m. 253/4). Evde birlikte oturan birden fazla mağdur varsa hepsinin kabul etmesi gerekir (m. 253/7). Uzlaştırma kapsamındaki suç, kapsam dışındaki başka bir suçla birlikte aynı mağdura karşı işlenmişse uzlaşma hükümleri uygulanmaz; diğer suç ön ödeme kapsamındaysa uygulanır (m. 253/3; son cümle 7571 sayılı Kanunla eklendi, yürürlük 25/12/2025). Uzlaşma sağlanırsa, o anda tespit edilemeyen veya sonradan ortaya çıkan zararlar hariç, aynı suç nedeniyle tazminat davası açılamaz (m. 253/19).
 
-- Uzlaştırmacının teklifine yedi gün içinde cevap vermeyen teklifi reddetmiş sayılır (CMK m. 253/4).
-- Birden fazla mağdur varsa, örneğin evde birlikte oturan aile bireyleri, hepsinin uzlaşmayı kabul etmesi gerekir (m. 253/7).
-- Uzlaştırma kapsamındaki suç, kapsam dışındaki başka bir suçla birlikte aynı mağdura karşı işlenmişse uzlaşma hükümleri uygulanmaz; diğer suç ön ödeme kapsamındaysa uygulanır (m. 253/3; son cümle 7571 sayılı Kanunla eklendi, yürürlük 25/12/2025).
-- Şüpheli edimini bir defada yerine getirirse kovuşturmaya yer olmadığına karar verilir; uzlaşma anında tespit edilemeyen veya sonradan ortaya çıkan zararlar hariç, aynı suç nedeniyle tazminat davası açılamaz (m. 253/19).
-
-Ön ödeme uygulanmaz, çünkü TCK m. 75/1 uzlaşma kapsamındaki suçları açıkça hariç tutar. M. 116/1 ve 116/2'nin üst sınırı iki yılı geçmediğinden asliye ceza mahkemesi iddianamenin kabulünden sonra basit yargılama usulüne karar verebilir (CMK m. 251/1); m. 116/4 bu sınırı aşar. Hükmün açıklanmasının geri bırakılması ayrı şartlara bağlıdır; bunun için [HAGB yazısına](/yayinlar/hagb-nedir-sartlari-denetim-suresi) bakabilirsiniz.
+Ön ödeme uygulanmaz; TCK m. 75/1 uzlaşma kapsamındaki suçları hariç tutar. Hükmün açıklanmasının geri bırakılması ayrı şartlara bağlıdır; bunun için [HAGB yazısına](/yayinlar/hagb-nedir-sartlari-denetim-suresi) bakabilirsiniz.
 
 ## Konut dokunulmazlığının ihlaline teşebbüs
 
-Fail elverişli hareketlerle suçu doğrudan icraya başlar ama elinde olmayan nedenlerle tamamlayamazsa teşebbüsten sorumlu olur ve cezası dörtte birinden dörtte üçüne kadar indirilir (TCK m. 35). Kapı kilidini zorlarken ya da pencereden girmeye çalışırken yakalanmak bu kapsamda değerlendirilebilir. Fail kendi isteğiyle vazgeçerse teşebbüsten cezalandırılmaz; ancak o ana kadar yaptığı başka bir suç oluşturuyorsa, örneğin kapıya zarar verdiyse, o suçtan sorumlu olur (m. 36).
+Fail elverişli hareketlerle suçu doğrudan icraya başlar ama elinde olmayan nedenlerle tamamlayamazsa teşebbüsten sorumlu olur ve cezası dörtte birinden dörtte üçüne kadar indirilir (TCK m. 35). Kilidi zorlarken yakalanmak buna örnektir. Fail kendi isteğiyle vazgeçerse teşebbüsten cezalandırılmaz; ama örneğin kapıya zarar verdiyse o suçtan sorumlu olur (m. 36).
 
 Teşebbüste kalan fiilin şikâyet ve uzlaştırma bakımından hangi fıkraya göre değerlendirileceğine ilişkin özel bir hüküm yoktur. Kanaatimce fiil hangi fıkraya uyuyorsa onun kuralları teşebbüse de uygulanır: gündüz ve cebirsiz bir teşebbüs şikâyete bağlıdır, gece vakti teşebbüs değildir. Bu konuda doğrulanmış bir Yargıtay kararına dayanamıyorum.
 
@@ -84,9 +79,7 @@ Fiil Türkiye'de işlendiğinden Türk kanunları uygulanır (TCK m. 8/1); sizin
 
 Yılın büyük kısmında boş duran evin konut sayılıp sayılmadığı sık sorulur. Yargıtay 2. Ceza Dairesi, mirasla intikal eden ve sahibinin kullanmadığını söylediği bir evi konut saymıştır. Ev, içinde yaşamaya elverişli eşyalarla birlikte kilit altında tutuluyor ve zaman zaman kontrol ediliyordu. Daire, terk iradesi bulunmadığını kabul ederek beraat kararını bozmuş, gece vakti birden fazla kişiyle girilmesi nedeniyle m. 116/4 ve m. 119/1-c'ye göre mahkûmiyet gerektiğini belirtmiştir (E. 2022/14093, K. 2023/177, T. 17.01.2023). Tamamen boşaltılmış, oturmaya elverişli olmayan bir yapı için sonuç farklı olabilir. Arsa veya evin işgal edilmesinde idari yol için [3091 sayılı Kanun yazısına](/yayinlar/3091-sayili-kanun-kaymakamlik-basvuru-sureleri) bakabilirsiniz.
 
-Yurt dışındayken akrabanızın, eski kiracınızın ya da eski eşinizin anahtarla eve girdiğini komşudan veya kamera kaydından öğrenebilirsiniz. Böyle bir durumda şikâyet süresi, fiili ve failin kim olduğunu öğrendiğiniz günden başlar. Şikâyeti Türkiye'ye gitmeden nasıl yapabileceğinizi [yurt dışından suç duyurusu](/yayinlar/yurt-disindan-suc-duyurusu-savciliga-sikayet) yazısında anlattım. Dilekçede yurt dışı adresinizi ve ulaşılabilir bir telefonu açıkça yazın: Mağdura yurt dışında olduğu için ulaşılamazsa uzlaştırma yoluna gidilmeden soruşturma sonuçlandırılır (CMK m. 253/6).
-
-Kira süresi bittiği hâlde evden çıkmayan kiracının durumu "rıza ile girdikten sonra çıkmama" olarak görülebilir mi? Kanaatimce evde oturmayı sürdüren kiracı bakımından çözüm kira hukukundaki tahliye yollarıdır; ceza yoluna ilişkin doğrulanmış bir karara dayanamıyorum.
+Akrabanızın, eski kiracınızın ya da eski eşinizin anahtarla eve girdiğini komşudan veya kamera kaydından öğrendiyseniz şikâyet süresi, fiili ve failin kim olduğunu öğrendiğiniz günden başlar. Şikâyeti Türkiye'ye gitmeden nasıl yapabileceğinizi [yurt dışından suç duyurusu](/yayinlar/yurt-disindan-suc-duyurusu-savciliga-sikayet) yazısında anlattım. Dilekçede yurt dışı adresinizi ve ulaşılabilir bir telefonu açıkça yazın: Mağdura yurt dışında olduğu için ulaşılamazsa uzlaştırma yoluna gidilmeden soruşturma sonuçlandırılır (CMK m. 253/6).
 
 Almanya'da Hausfriedensbruch (§ 123 StGB), Hollanda'da huisvredebreuk (Wetboek van Strafrecht art. 138) benzer fiilleri düzenler. Oradaki başvuru ve yargılama o ülkenin hukukuna tabidir; bunun için orada yetkili bir avukata veya polise başvurmanız gerekir.
 
@@ -94,7 +87,7 @@ Almanya'da Hausfriedensbruch (§ 123 StGB), Hollanda'da huisvredebreuk (Wetboek 
 
 ### Konut dokunulmazlığının ihlali cezası ne kadar?
 
-Temel hâlde altı aydan iki yıla kadar hapis (TCK m. 116/1); cebir, tehdit veya gece vakti bir yıldan üç yıla kadar hapis (m. 116/4). Silahla veya birden fazla kişiyle birlikte işlenmesi gibi hâllerde ceza bir kat artırılır (m. 119/1).
+Temel hâlde altı aydan iki yıla kadar hapis (TCK m. 116/1); cebir, tehdit veya gece vakti bir yıldan üç yıla kadar hapis (m. 116/4). M. 119/1'deki hâllerde ceza bir kat artırılır.
 
 ### Konut dokunulmazlığının ihlali şikâyete bağlı mı?
 
@@ -104,10 +97,6 @@ M. 116/1 ve 116/2 şikâyete bağlıdır; süre altı aydır. M. 116/4 şikâyet
 
 M. 116'nın bütün fıkraları uzlaştırma kapsamındadır (CMK m. 253/1-b-4). M. 119'daki nitelikli hâllerden biri varsa uzlaştırma yapılmaz.
 
-### Konut dokunulmazlığının ihlaline teşebbüs mümkün mü?
-
-Evet. Fail icraya başlayıp elinde olmayan nedenlerle tamamlayamazsa ceza dörtte birinden dörtte üçüne kadar indirilir (TCK m. 35).
-
 ### Eski eşin evine izinsiz girmek suç mu?
 
 Boşanma kesinleştikten sonra eski eşin evine onun rızası olmadan girmek m. 116 kapsamındadır; m. 116/3'teki aile içi rıza istisnası artık uygulanmaz.
@@ -115,10 +104,12 @@ Boşanma kesinleştikten sonra eski eşin evine onun rızası olmadan girmek m. 
 ## Kaynaklar
 
 - [5237 sayılı Türk Ceza Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5) (m. 6, 8, 35, 36, 52, 66, 73, 75, 116, 119, 167; UYAP Mevzuat kaydı 18/8/2026, son değişiklik 7593 sayılı Kanun)
-- [5271 sayılı Ceza Muhakemesi Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5) (m. 251, 253; UYAP Mevzuat kaydı 3/9/2026)
+- [5271 sayılı Ceza Muhakemesi Kanunu – mevzuat.gov.tr](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5) (m. 253; UYAP Mevzuat kaydı 3/9/2026)
 - Yargıtay Ceza Genel Kurulu, E. 2022/183, K. 2023/675, T. 20.12.2023: [UYAP Emsal](https://emsal.uyap.gov.tr)
 - Yargıtay 2. Ceza Dairesi, E. 2022/14093, K. 2023/177, T. 17.01.2023: [UYAP Emsal](https://emsal.uyap.gov.tr)
 - Yargıtay 2. Ceza Dairesi, E. 2023/736, K. 2023/5519, T. 16.10.2023: [UYAP Emsal](https://emsal.uyap.gov.tr)
+- [§ 123 StGB – gesetze-im-internet.de](https://www.gesetze-im-internet.de/stgb/__123.html)
+- [Wetboek van Strafrecht – wetten.overheid.nl](https://wetten.overheid.nl/BWBR0001854/) (art. 138)
 
 ## Sorularınız için
 
