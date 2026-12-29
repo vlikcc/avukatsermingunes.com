@@ -231,6 +231,7 @@ Metin…
 
 - `category`: `mevzuat` veya `blog`. Gündem makalelerinde ayrıca `source: trend` satırı bulunur.
 - `date`: `D`. `publish_at`: `<D>T08:00:00+03:00`. `draft: true` her zaman (avukat onayı olmadan yayımlanmaz).
+- Hukuki inceleme kaydı (`inceleyen`, `inceleme_tarihi`) **hiçbir dosyaya yazılmaz**; incelemeyi yalnızca avukat kaydeder. `content/kanunlar` altındaki bir dosyanın metni değişirse ön bilgisine `guncelleme: <değişikliğin yapıldığı gün>` ekle ya da var olanı güncelle.
 - `pair`: `<D>-<kısa-anahtar>`; dört dilde aynı. Mevzuat yazılarında `<D>-<kanun>-<no>` (ör. `2026-10-31-mohuk-1`, iki madde birlikteyse `2026-10-31-tmk-79-80`).
 - Ön bilgi değerleri tek satırdır; tırnak kullanma.
 - Metinde desteklenen biçimler yalnızca şunlardır: `##` ve `###` başlık, paragraf (aralarında boş satır), `- ` liste, `1. ` numaralı liste, `**kalın**`, `*italik*`, `[metin](adres)`, `> ` alıntı. **Tablo, görsel, HTML, `#` (H1) başlık kullanma.** Bir listenin her satırı aynı blokta olmalı; liste ile paragrafı aynı blokta karıştırma.

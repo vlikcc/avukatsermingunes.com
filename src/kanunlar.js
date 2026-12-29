@@ -10,6 +10,9 @@
 // bolum: İkinci Kitap – Aile Hukuku › Birinci Kısım – Evlilik Hukuku › İkinci Bölüm – Boşanma
 // tasari_no: 166             (gerekçenin ait olduğu tasarı maddesi)
 // gerekce_not: …             (isteğe bağlı)
+// guncelleme: 2026-11-02     (isteğe bağlı; sayfanın metni yayımdan sonra değiştiyse o gün)
+// inceleyen: …               (isteğe bağlı; yalnızca açıklamanın hukuki incelemesi gerçekten yapıldıysa,
+// inceleme_tarihi: …          inceleyen kişi ve YYYY-MM-DD tarih birlikte; yayın rutini doldurmaz)
 // ---
 // ## Madde metni / ## Dipnotlar / ## Gerekçe / ## Açıklama
 import fs from 'node:fs';
@@ -17,6 +20,9 @@ import path from 'node:path';
 import { paths } from './i18n.js';
 
 const ROOT = path.resolve(import.meta.dirname, '../content/kanunlar');
+
+// Madde sayfalarının sitede ilk yayımlandığı gün (git kaydı: 86aba6d).
+export const MADDE_YAYIN = '2026-10-29';
 
 export const KANUNLAR = {
   tmk: {

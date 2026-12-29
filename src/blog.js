@@ -99,7 +99,7 @@ function importFiles() {
   const refresh = db.prepare(
     `UPDATE posts SET title = ?, description = ?, body = ?, date = ?, pair = ?, category = ?, publish_at = ? WHERE id = ?`,
   );
-  const touch = db.prepare(`UPDATE posts SET updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE id = ?`);
+  const touch = db.prepare(`UPDATE posts SET updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now'), content_updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE id = ?`);
   const pending = Object.keys(LIVE_REFRESH).filter((k) => !getSetting(k));
   const firstBody = (r, p) => r.posts?.[`${p.lang}/${p.slug}`] || r.bodies?.[p.lang];
   const original = (r, p) => Boolean(firstBody(r, p)) && crypto.createHash('sha256').update(p.body).digest('hex').startsWith(firstBody(r, p));
@@ -129,6 +129,7 @@ function importFiles() {
     }
   }
   setSetting('import_tracking', '1');
+  backfillContentDates();
   for (const k of pending) setSetting(k, new Date().toISOString());
   // Onay bekleyen bütün yazılar avukatın isteğiyle 14.12.2026’da ve 28.12.2026’da birer kez topluca yayına alındı.
   // Yayın saati gelecekte olanlar o saate kadar görünmez.
@@ -138,6 +139,27 @@ function importFiles() {
     console.log(`[yazılar] ${r.changes} taslak topluca yayına alındı.`);
   }
   return added;
+
+  // Güncelleme tarihi mevcut kayıtlara bir kez işlenir. İnceleme alanlarına dokunulmaz: inceleme kaydı üretilmez.
+  function backfillContentDates() {
+    if (getSetting('content_dates_backfill')) return;
+    const files = LANGS.flatMap((lang) => {
+      const dir = path.join(ROOT, lang);
+      return fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => x.endsWith('.md')).map((f) => ({ lang, ...parse(path.join(dir, f)) })) : [];
+    }).filter((f) => f.slug);
+    const key = (lang, v) => `${lang}/${v}`;
+    const byKey = new Map(files.flatMap((f) => [[key(f.lang, f.slug), f], ...(f.pair ? [[key(f.lang, f.pair), f]] : [])]));
+    const set = db.prepare('UPDATE posts SET content_updated_at = ? WHERE id = ?');
+    for (const p of allPosts()) {
+      const f = byKey.get(key(p.lang, p.slug)) || (p.pair && byKey.get(key(p.lang, p.pair)));
+      // Panelde kaydedilmiş ama metni dosyayla birebir aynı kalmış yazı güncellenmiş sayılmaz
+      // (yayındayken dosyadan düzeltilenler hariç).
+      const refreshed = Object.values(LIVE_REFRESH).some((r) => covers(r, p));
+      const same = f && contentKey(f) === contentKey(p);
+      set.run(panelEdited(p) && (refreshed || !same) ? p.updated_at : null, p.id);
+    }
+    setSetting('content_dates_backfill', new Date().toISOString());
+  }
 
   function refreshDraft(lang, p) {
     const cur = p?.slug && p.title && bySlug.get(lang, p.slug);
@@ -157,6 +179,11 @@ function importFiles() {
 }
 
 const panelEdited = (p) => Date.parse(p.updated_at) - Date.parse(p.created_at) > 60_000;
+
+// Metnin değişip değişmediğini karşılaştırmak için.
+function contentKey(p) {
+  return JSON.stringify([p.title, (p.description || '').trim().replace(/\s+/g, ' ').slice(0, 300), p.body.replace(/\r\n/g, '\n').trim()]);
+}
 
 const today = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Berlin' });
 
@@ -180,13 +207,13 @@ export const pairOf = (post, lang) =>
   post?.pair ? db.prepare(`SELECT * FROM posts WHERE lang = ? AND pair = ? AND ${LIVE}`).get(lang, post.pair, now()) : undefined;
 
 /**
- * Yazının yayım ve son düzenleme zamanı (ISO). updated_at yalnızca metin panelden
- * düzenlendiğinde değişir; aktarılıp hiç düzenlenmeyen yazıda yayım zamanı kullanılır.
+ * Yazının yayım ve son güncelleme zamanı (ISO). Güncelleme zamanı yalnızca başlık, açıklama veya
+ * metin gerçekten değiştiğinde oluşur; aksi hâlde yayım zamanı kullanılır.
  */
 export function postDates(p) {
   const published = p.publish_at || `${p.date}T08:00:00+03:00`;
-  const edited = p.updated_at && Date.parse(p.updated_at) - Date.parse(p.created_at) > 60_000;
-  const modified = edited && Date.parse(p.updated_at) > Date.parse(published) ? p.updated_at : published;
+  const edited = p.content_updated_at;
+  const modified = edited && Date.parse(edited) > Date.parse(published) ? edited : published;
   return { published, modified };
 }
 
@@ -244,12 +271,16 @@ export function savePost(id, input) {
     category: CATEGORIES.includes(input.category) ? input.category : 'blog',
     publishTime: /^\d{2}:\d{2}$/.test(input.publishTime || '') ? input.publishTime : '',
     translationOf: Number(input.translationOf) || null,
+    reviewed_by: String(input.reviewed_by || '').trim().replace(/\s+/g, ' ').slice(0, 120),
+    reviewed_at: String(input.reviewed_at || '').trim(),
   };
   const errors = {};
   if (v.title.length < 3) errors.title = 'Başlık en az 3 karakter olmalı.';
   if (!v.slug) errors.slug = 'Geçerli bir adres girin (harf, rakam ve tire).';
   else if (slugTaken(v.lang, v.slug, id)) errors.slug = 'Bu dilde aynı adresli başka bir yazı var.';
   if (v.body.length < 20) errors.body = 'Metin en az 20 karakter olmalı.';
+  if (Boolean(v.reviewed_by) !== Boolean(v.reviewed_at)) errors.review = 'İnceleyen kişi ve inceleme tarihi birlikte girilmeli ya da ikisi de boş bırakılmalı.';
+  else if (v.reviewed_at && (!/^\d{4}-\d{2}-\d{2}$/.test(v.reviewed_at) || v.reviewed_at > today())) errors.review = 'İnceleme tarihi bugün veya geçmiş bir gün olmalı.';
   if (Object.keys(errors).length) return { errors, values: v };
 
   // Çeviri bağlantısı: seçilen yazının ortak anahtarı kullanılır, yoksa yeni anahtar üretilir.
@@ -265,21 +296,24 @@ export function savePost(id, input) {
   }
 
   // Yayın saati Türkiye saatiyle girilir (Türkiye 2016'dan beri yıl boyu UTC+3).
-  const row = { ...v, pair, publish_at: v.publishTime ? toUtc(`${v.date}T${v.publishTime}:00+03:00`) : null };
+  const row = { ...v, reviewed_by: v.reviewed_by || null, reviewed_at: v.reviewed_at || null, pair, publish_at: v.publishTime ? toUtc(`${v.date}T${v.publishTime}:00+03:00`) : null };
   delete row.translationOf;
   delete row.publishTime;
   if (id) {
+    const cur = getPost(id);
+    row.content_updated_at = contentKey(cur) === contentKey(v) ? cur.content_updated_at : new Date().toISOString();
     db.prepare(
       `UPDATE posts SET lang = :lang, slug = :slug, title = :title, description = :description, body = :body, date = :date,
        pair = :pair, status = :status, category = :category, publish_at = :publish_at,
+       reviewed_by = :reviewed_by, reviewed_at = :reviewed_at, content_updated_at = :content_updated_at,
        updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE id = :id`,
     ).run({ ...row, id });
     return { id, values: v };
   }
   const r = db
     .prepare(
-      `INSERT INTO posts (lang, slug, title, description, body, date, pair, status, category, publish_at)
-       VALUES (:lang, :slug, :title, :description, :body, :date, :pair, :status, :category, :publish_at)`,
+      `INSERT INTO posts (lang, slug, title, description, body, date, pair, status, category, publish_at, reviewed_by, reviewed_at)
+       VALUES (:lang, :slug, :title, :description, :body, :date, :pair, :status, :category, :publish_at, :reviewed_by, :reviewed_at)`,
     )
     .run(row);
   return { id: Number(r.lastInsertRowid), values: v };

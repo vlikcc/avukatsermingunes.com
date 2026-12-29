@@ -6,8 +6,10 @@ import { layout, h, strandsSvg, formatDate, missing, absUrl, asset, attorneyId }
 import { posts, pairOf, markdown, readingMinutes, postUrl, headings, postDates } from './blog.js';
 import { legalPage } from './legal.js';
 import { findPosts } from './finder.js';
-import { KANUNLAR, maddeList, maddeUrl, maddeTitle, maddeLabel, kanunUrl, neighbours } from './kanunlar.js';
+import { KANUNLAR, maddeList, maddeUrl, maddeTitle, maddeLabel, kanunUrl, neighbours, MADDE_YAYIN } from './kanunlar.js';
 import { areaIcon } from './icons.js';
+import { authorRef, publisherRef, profilePageLd, webPageLd, reviewOf, authorByline, dateNotes, authorCard, profileLinks, sourceLabel, labelSections } from './author.js';
+import lastmod from './lastmod.json' with { type: 'json' };
 
 const L = config.lawyer;
 const C = config.contact;
@@ -301,6 +303,7 @@ function contactCards(lang) {
 
 export function about(lang) {
   const T = pick(lang);
+  const latest = posts(lang, 'blog').slice(0, 4);
   const facts = T({
     tr: [
       ['Mesleki unvan', 'Avukat'],
@@ -395,12 +398,38 @@ export function about(lang) {
     <h2 id="facts-title">${T({ tr: 'Baro kayıtları ve bilgiler', de: 'Zulassungen und Angaben', en: 'Bar admissions and details', nl: 'Toelatingen en gegevens' })}</h2>
     <div>
       <dl class="facts">${facts.map(([k, v]) => `<div><dt>${h(k)}</dt><dd>${h(v)}</dd></div>`).join('')}</dl>
+      ${profileLinks(lang)}
       ${scopeBox(lang)}
     </div>
   </div>
 </section>
 
-<section class="section section-alt" aria-labelledby="values-title">
+<section class="section section-alt" aria-labelledby="profile-pub-title">
+  <div class="wrap split">
+    <div>
+      <h2 id="profile-pub-title">${T({ tr: 'Yayınlar ve çalışma alanları', de: 'Publikationen und Rechtsgebiete', en: 'Publications and practice areas', nl: 'Publicaties en rechtsgebieden' })}</h2>
+      <p>${T({
+        tr: 'Avrupa’da yaşayan Türkler için Türkiye’deki hukuki süreçleri ve sınır ötesi konuları anlaşılır biçimde ele alan yazılar.',
+        de: 'Beiträge, die rechtliche Verfahren in der Türkei und grenzüberschreitende Fragen für in Europa lebende Türkinnen und Türken verständlich erklären.',
+        en: 'Articles explaining legal procedures in Türkiye and cross-border matters in plain language for Turkish people living in Europe.',
+        nl: 'Artikelen die juridische procedures in Turkije en grensoverschrijdende kwesties begrijpelijk uitleggen voor Turken in Europa.',
+      })}</p>
+      <ul class="profile-areas">${areas.map((a) => `<li><a href="${areaPath(lang, a)}">${h(a.title[lang])}</a></li>`).join('')}</ul>
+    </div>
+    <div>
+      ${
+        latest.length
+          ? `<ul class="post-list post-list-compact">${latest
+              .map((p) => `<li><article><p class="post-meta"><time datetime="${h(p.date)}">${h(fmtFull(p.date, lang))}</time></p><h3><a href="${postUrl(p)}">${h(p.title)}</a></h3></article></li>`)
+              .join('')}</ul>`
+          : ''
+      }
+      <p class="profile-all"><a class="link-arrow" href="${paths.makaleler[lang]}">${T({ tr: 'Bütün makaleler', de: 'Alle Beiträge', en: 'All articles', nl: 'Alle artikelen' })}</a> <a class="link-arrow" href="${paths.mevzuat[lang]}">${T({ tr: 'Mevzuat yazıları', de: 'Gesetzeserläuterungen', en: 'Legislation', nl: 'Wetgeving' })}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="values-title">
   <div class="wrap">
     <div class="section-head"><h2 id="values-title">${T({ tr: 'Mesleki değerler', de: 'Berufliches Selbstverständnis', en: 'Professional principles', nl: 'Beroepsopvatting' })}</h2></div>
     ${valuesGrid(lang)}
@@ -421,6 +450,7 @@ ${bookingBand(lang)}`;
     path: paths.about[lang],
     alt: paths.about,
     attorney: true,
+    jsonLd: [profilePageLd(lang, { title: T({ tr: 'Hakkımda', de: 'Über mich', en: 'About me', nl: 'Over mij' }), modified: lastmod.about })],
     active: 'about',
     body,
   });
@@ -940,12 +970,7 @@ export function postPage(lang, p, { preview = false } = {}) {
   const toc = headings(p.body);
   const { published, modified } = postDates(p);
   const twins = allLangs((l) => (l === lang ? p : pairOf(p, l)));
-  const author = {
-    '@type': 'Person',
-    name: `${proTitle[lang]} ${L.name}`,
-    url: absUrl(paths.about[lang]),
-    jobTitle: proTitle[lang],
-  };
+  const review = reviewOf(p.reviewed_by, p.reviewed_at);
   const section = mevzuat ? SECTIONS.mevzuat : SECTIONS.blog;
   const crumbItems = [[t[lang].nav.blog, paths.blog[lang]], [section.name[lang], sectionPath(p.category)[lang]], [p.title, postUrl(p)]];
   const body = `
@@ -954,7 +979,8 @@ export function postPage(lang, p, { preview = false } = {}) {
     <div class="wrap wrap-narrow">
       <nav class="crumbs" aria-label="${T({ tr: 'Sayfa yolu', de: 'Brotkrumen', en: 'Breadcrumb', nl: 'Kruimelpad' })}"><a href="${paths.blog[lang]}">${h(t[lang].nav.blog)}</a> <span aria-hidden="true">/</span> <a href="${sectionPath(p.category)[lang]}">${h(section.name[lang])}</a></nav>
       <h1>${h(p.title)}</h1>
-      <p class="post-meta"><time datetime="${h(p.date)}">${h(fmtFull(p.date, lang))}</time> <span aria-hidden="true">/</span> ${readingMinutes(p.body)} ${T({ tr: 'dk okuma', de: 'Min. Lesezeit', en: 'min read', nl: 'min. leestijd' })} <span aria-hidden="true">/</span> ${h(isForeign(lang) ? proTitle[lang] : 'Av.')} ${h(L.name)}</p>
+      <p class="post-meta"><time datetime="${h(p.date)}">${h(fmtFull(p.date, lang))}</time> <span aria-hidden="true">/</span> ${readingMinutes(p.body)} ${T({ tr: 'dk okuma', de: 'Min. Lesezeit', en: 'min read', nl: 'min. leestijd' })} <span aria-hidden="true">/</span> ${authorByline(lang)}</p>
+      ${dateNotes(lang, { published, modified, review })}
     </div>
   </header>
   <div class="wrap wrap-narrow section-tight">
@@ -965,7 +991,8 @@ export function postPage(lang, p, { preview = false } = {}) {
             .join('')}</ol></nav>`
         : ''
     }
-    <div class="prose prose-article">${markdown(p.body)}</div>
+    <div class="prose prose-article">${mevzuat ? labelSections(lang, markdown(p.body)) : markdown(p.body)}</div>
+    ${authorCard(lang)}
     <aside class="post-disclaimer">
       <p>${T({
         tr: 'Bu yazı yayım tarihindeki mevzuatı esas alır ve yalnızca genel bilgilendirme amacı taşır; somut durumlar için hukuki danışmanlık yerine geçmez.',
@@ -1005,10 +1032,10 @@ ${bookingBand(lang)}`;
         inLanguage: lang,
         datePublished: published,
         dateModified: modified,
-        author,
-        publisher: author,
+        author: authorRef(lang),
+        publisher: publisherRef(lang),
         image: absUrl('/img/portre-ana.jpg'),
-        mainEntityOfPage: absUrl(postUrl(p)),
+        mainEntityOfPage: webPageLd(lang, absUrl(postUrl(p)), review),
         articleSection: section.name[lang],
         wordCount: p.body.split(/\s+/).length,
       },
@@ -1134,6 +1161,7 @@ export function maddePage(m) {
   const key = `${m.kanun}${m.no}`;
   const { prev, next } = neighbours(m);
   const related = relatedPosts(m);
+  const review = reviewOf(m.inceleyen, m.inceleme_tarihi);
   // Madde metni Markdown olarak işlenmez ("1." ile başlayan bentler numaralı listeye dönmesin).
   const metin = footRefs(
     m.metin
@@ -1164,25 +1192,29 @@ export function maddePage(m) {
       <nav class="crumbs" aria-label="Sayfa yolu"><a href="${paths.blog.tr}">${h(t.tr.nav.blog)}</a> <span aria-hidden="true">/</span> <a href="${paths.mevzuat.tr}">${h(SECTIONS.mevzuat.name.tr)}</a> <span aria-hidden="true">/</span> <a href="${kanunUrl(m.kanun)}">${h(K.kisa)}</a></nav>
       <h1>${h(title)}</h1>
       <p class="post-meta">${h(K.no)} sayılı ${h(K.ad)}${m.bolum.length ? ` <span aria-hidden="true">/</span> ${h(m.bolum.at(-1))}` : ''}</p>
+      <p class="post-meta"><time datetime="${MADDE_YAYIN}">${h(fmtFull(MADDE_YAYIN, 'tr'))}</time> <span aria-hidden="true">/</span> Açıklama: ${authorByline('tr')}</p>
+      ${dateNotes('tr', { published: MADDE_YAYIN, modified: m.guncelleme, review })}
     </div>
   </header>
   <div class="wrap wrap-narrow section-tight">
     <nav class="toc" aria-labelledby="toc-title"><p class="toc-title" id="toc-title">İçindekiler</p><ol>${toc.map(([id, text]) => `<li><a href="#${id}">${h(text)}</a></li>`).join('')}</ol></nav>
     <div class="prose prose-article">
       <h2 id="metin">${h(label)} metni</h2>
+      ${sourceLabel('tr', 'statute')}
       <blockquote class="madde-metni">${m.kenar.length ? `<p class="madde-kenar">${h(m.kenar.join(' / '))}</p>` : ''}<p class="madde-no-line"><strong>${h(maddeLabel(m))}</strong></p>${metin}</blockquote>
       ${dipnotlar ? `<p class="dipnot-baslik">Değişiklik notları</p>${dipnotlar}` : ''}
       <p class="madde-kaynak">Güncel metin: <a href="${K.kaynak}" rel="noopener">mevzuat.gov.tr</a>, son karşılaştırma ${h(fmtFull(K.guncel, 'tr'))}.</p>
       ${
         m.gerekce
           ? `<h2 id="gerekce">${h(label)} gerekçesi</h2>
+      ${sourceLabel('tr', 'reason')}
       ${markdown(m.gerekce)}
       <p class="madde-kaynak">Kaynak: <a href="${K.gerekceUrl}" rel="noopener">${h(K.gerekceKaynak)}</a>${m.tasari_no && m.tasari_no !== m.no ? `, tasarının ${h(m.tasari_no)}. maddesi` : ''}. Gerekçe, tasarının Meclis’e sunulan metnine aittir; madde sonradan değiştirilmişse güncel metinle farklılık gösterebilir. ${h(K.gerekceSozluk)}</p>`
           : m.gerekce_not
             ? `<p class="madde-kaynak">${h(m.gerekce_not)}</p>`
             : ''
       }
-      ${m.aciklama ? `<h2 id="aciklama">Açıklama</h2>\n${markdown(m.aciklama)}` : ''}
+      ${m.aciklama ? `<h2 id="aciklama">Açıklama</h2>\n${sourceLabel('tr', 'original')}\n${markdown(m.aciklama)}` : ''}
       ${
         related.length
           ? `<h2 id="yazilar">İlgili yazılar</h2><ul>${related.map((p) => `<li><a href="${postUrl(p)}">${h(p.title)}</a></li>`).join('')}</ul>`
@@ -1194,6 +1226,7 @@ export function maddePage(m) {
       <a class="madde-nav-index" href="${kanunUrl(m.kanun)}">${h(K.kisa)} madde listesi</a>
       ${next ? `<a rel="next" href="${maddeUrl(next)}"><small>Sonraki</small>${h(maddeTitle(next).replace(/^\S+ /, ''))}</a>` : '<span></span>'}
     </nav>
+    ${m.aciklama ? authorCard('tr') : ''}
     <aside class="post-disclaimer">
       <p>Madde metni mevzuat.gov.tr’deki güncel metinden alınmıştır; bağlayıcı olan Resmî Gazete’de yayımlanan metindir. Açıklama genel bilgilendirme amacı taşır ve somut durumlar için hukuki danışmanlık yerine geçmez.</p>
     </aside>
@@ -1214,8 +1247,13 @@ ${bookingBand('tr')}`;
         '@type': 'Article',
         headline: title,
         inLanguage: 'tr',
-        author: { '@type': 'Person', name: `Avukat ${L.name}`, url: absUrl(paths.about.tr) },
-        mainEntityOfPage: absUrl(maddeUrl(m)),
+        description,
+        datePublished: MADDE_YAYIN,
+        dateModified: m.guncelleme || MADDE_YAYIN,
+        author: authorRef('tr'),
+        publisher: publisherRef('tr'),
+        image: absUrl('/img/portre-ana.jpg'),
+        mainEntityOfPage: webPageLd('tr', absUrl(maddeUrl(m)), review),
         about: {
           '@type': 'Legislation',
           name: K.ad,

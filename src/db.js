@@ -79,6 +79,11 @@ db.exec(`
 const postCols = db.prepare('PRAGMA table_info(posts)').all().map((c) => c.name);
 if (!postCols.includes('category')) db.exec("ALTER TABLE posts ADD COLUMN category TEXT NOT NULL DEFAULT 'blog'"); // blog | mevzuat
 if (!postCols.includes('publish_at')) db.exec('ALTER TABLE posts ADD COLUMN publish_at TEXT'); // UTC ISO; dolmadan yayında görünmez
+// Metnin (başlık, açıklama, gövde) gerçekten değiştiği son an; updated_at ise her kayıtta değişir.
+if (!postCols.includes('content_updated_at')) db.exec('ALTER TABLE posts ADD COLUMN content_updated_at TEXT');
+// Hukuki inceleme: yalnızca yönetim panelinden, inceleme gerçekten yapıldıysa elle girilir.
+if (!postCols.includes('reviewed_by')) db.exec('ALTER TABLE posts ADD COLUMN reviewed_by TEXT');
+if (!postCols.includes('reviewed_at')) db.exec('ALTER TABLE posts ADD COLUMN reviewed_at TEXT'); // YYYY-MM-DD
 
 // content/posts altından veritabanına aktarılmış dosyalar (bir dosya yalnızca bir kez aktarılır).
 db.exec('CREATE TABLE IF NOT EXISTS imported_files (path TEXT PRIMARY KEY, imported_at TEXT NOT NULL)');

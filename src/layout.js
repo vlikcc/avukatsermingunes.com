@@ -29,6 +29,9 @@ const clip = (text, max = 160) => {
 /** Avukatın yapılandırılmış veri kimliği; diğer sayfalar bu kimliğe başvurur. */
 export const attorneyId = () => absUrl('/#avukat');
 
+/** Yazarın (kişinin) yapılandırılmış veri kimliği; bütün dillerde aynıdır. */
+export const personId = () => absUrl('/#yazar');
+
 export const formatDate = (iso, lang) =>
   new Date(iso + 'T12:00:00Z').toLocaleDateString(intlLocale[lang], {
     day: 'numeric',
@@ -96,11 +99,11 @@ function attorneyLd(lang) {
       { '@type': 'Organization', name: L.barTr.name, url: L.barTr.url },
       { '@type': 'Organization', name: L.barDe.name, url: L.barDe.url },
     ],
-    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Dokuz Eylül Üniversitesi' },
+    // Kişiye ait bilgiler (eğitim, sosyal medya) Person kaydındadır (src/author.js).
+    employee: { '@type': 'Person', '@id': personId(), name: L.name, url: absUrl(paths.about[lang]) },
   };
   if (c.email) data.email = c.email;
   if (c.phoneDe || c.phoneTr) data.telephone = c.phoneDe || c.phoneTr;
-  if (config.social?.length) data.sameAs = config.social.map((x) => x.url || x);
   return data;
 }
 

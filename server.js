@@ -198,7 +198,7 @@ function sitemap() {
   for (const K of Object.values(KANUNLAR)) {
     if (!maddeList(K.key).length) continue;
     urls.push(`<url><loc>${absUrl(kanunUrl(K.key))}</loc><lastmod>${K.guncel}</lastmod></url>`);
-    for (const m of maddeList(K.key)) urls.push(`<url><loc>${absUrl(maddeUrl(m))}</loc><lastmod>${K.guncel}</lastmod></url>`);
+    for (const m of maddeList(K.key)) urls.push(`<url><loc>${absUrl(maddeUrl(m))}</loc><lastmod>${m.guncelleme || K.guncel}</lastmod></url>`);
   }
   for (const lang of LANGS) {
     for (const p of posts(lang)) {

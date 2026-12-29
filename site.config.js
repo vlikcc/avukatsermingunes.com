@@ -26,6 +26,7 @@ export default {
       phone: '+90 232 463 00 14',
       email: 'info@izmirbarosu.org.tr',
       url: 'https://www.izmirbarosu.org.tr',
+      registerUrl: 'https://www.izmirbarosu.org.tr/BaroLevha.aspx', // resmî levha sorgulama sayfası
     },
     barDe: {
       name: 'Rechtsanwaltskammer Düsseldorf',
@@ -36,6 +37,8 @@ export default {
       fax: '+49 211 49502-28',
       email: 'info@rak-dus.de',
       url: 'https://rak-dus.de',
+      // Bundesrechtsanwaltskammer'in resmî sicili (§ 206 BRAO üyelerini de içerir).
+      registerUrl: 'https://bravsearch.bea-brak.de/bravsearch/',
     },
   },
 
@@ -107,8 +110,13 @@ export default {
     disallow: [],
   },
 
-  // Sosyal medya hesapları: yalnızca gerçek hesaplar eklenmeli. Boş bırakılırsa gösterilmez.
-  social: [],
+  // Sosyal medya hesapları: yalnızca doğrulanmış, tam https adresleri yazın.
+  // null olanlar sitede ve yapısal veride (sameAs) hiç görünmez.
+  social: {
+    instagram: 'https://www.instagram.com/av.serminguneskececi/',
+    linkedin: null,
+    substack: null,
+  },
 
   booking: {
     // Randevu saatleri bu saat dilimine göre tanımlanır ve gösterilir.

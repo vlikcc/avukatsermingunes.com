@@ -89,6 +89,13 @@ Yazılar yönetim panelindeki **Yazılar** sayfasından yazılır, düzenlenir v
 
 `content/posts/{tr,de,en,nl}/` klasörüne eklenen her yeni Markdown dosyası, sunucu açılırken bir kez veritabanına aktarılır (panelden silinen yazı geri gelmez). Aktarılan yeni yazılar `NOTIFY_EMAIL` adresine bildirilir.
 
+### Yazar, inceleme ve tarih alanları
+
+- **Yazar profili:** Hakkımda sayfası (dört dilde). Yazılardaki yazar adı ve sondaki yazar kartı buraya bağlanır; bileşenler ve `Person` / `ProfilePage` kayıtları `src/author.js` içindedir.
+- **Sosyal medya:** `site.config.js` → `social`. Yalnızca doğrulanmış tam `https://` adresi yazın; `null` olan hesap sitede ve yapısal veride görünmez.
+- **Hukuki inceleme:** Yazı düzenleme sayfasında inceleyen kişi ve tarih elle, birlikte girilir; her dil ayrı incelenir. Boşsa hiçbir inceleme bilgisi gösterilmez. Kanun maddesi sayfalarında aynı bilgi dosyanın ön bilgisine `inceleyen` ve `inceleme_tarihi` olarak yazılır.
+- **Son güncelleme:** Yalnızca başlık, kısa açıklama veya metin gerçekten değişince yenilenir; durum ya da ayar kaydetmek tarihi değiştirmez. Madde sayfalarında metin değişirse `guncelleme: YYYY-MM-DD` eklenir.
+
 ### Yayın rutini
 
 Her gün Türkiye saatiyle 18:00’de (ve eksikleri tamamlamak için 20:00’de) bulutta bir Claude rutini çalışır, ertesi gün için dört dilde (TR/DE/EN/NL) her gün beş mevzuat yazısı (sırayla MÖHUK, TMK, TCK), iki makale ve uygun bir Google Trends konusu varsa gündem makalesi hazırlar ve bunları `content/posts/` altına **taslak** olarak, 08:00 yayın saatiyle ekleyip `master` dalına gönderir. Site yeniden kurulur, taslaklar panele düşer ve e-posta gelir. Yazıları okuyup doğruladıktan sonra “Tüm dilleriyle yayınla” ile onaylayın; ertesi sabah 08:00’de görünürler.

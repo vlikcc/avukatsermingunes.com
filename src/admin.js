@@ -440,6 +440,14 @@ export function postEditor(session, post, { values, errors = {}, saved } = {}) {
         <div class="field"><label for="p-desc">Kısa açıklama</label>
           <textarea id="p-desc" name="description" rows="3" maxlength="300">${h(v.description)}</textarea>
           <p class="hint">Yazı listesinde ve arama motoru sonuçlarında görünür (en fazla 300 karakter).</p></div>
+        <fieldset class="field">
+          <legend>Hukuki inceleme</legend>
+          <label for="p-rev-by">İnceleyen kişi</label>
+          <input id="p-rev-by" name="reviewed_by" value="${h(v.reviewed_by || '')}" maxlength="120" placeholder="ör. ${h(config.lawyer.name)}"${inv('review')}>
+          <label for="p-rev-at">İnceleme tarihi</label>
+          <input id="p-rev-at" name="reviewed_at" type="date" max="${today}" value="${h(v.reviewed_at || '')}"${inv('review')}>${err('review')}
+          <p class="hint">Yalnızca bu dildeki metnin hukuki incelemesi gerçekten tamamlandıysa doldurun; ad ve tarih yazıda ve arama motoru verisinde görünür. Boşsa hiçbir inceleme bilgisi gösterilmez. Metni sonradan değiştirirseniz yeniden inceleyip tarihi güncelleyin.</p>
+        </fieldset>
         <div class="field"><label for="p-pair">Çevirisi olduğu yazı</label>
           <select id="p-pair" name="translationOf"><option value="">Yok</option>${others
             .map((p) => `<option value="${p.id}"${linked === p.id ? ' selected' : ''}>[${p.lang.toUpperCase()}] ${h(p.title)}</option>`)
