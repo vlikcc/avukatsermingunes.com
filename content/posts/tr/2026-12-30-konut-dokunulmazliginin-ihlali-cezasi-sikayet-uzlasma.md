@@ -43,7 +43,7 @@ M. 116/1 ve 116/2'de "mağdurun şikâyeti üzerine" ibaresi vardır; m. 116/4't
 
 Şikâyete bağlı hâlde şikâyet, fiili ve failin kim olduğunu öğrendiğiniz günden başlayarak altı ay içinde yapılmalıdır; bu süre dava zamanaşımını geçemez (m. 73/1-2). Şikâyetten vazgeçmek davayı düşürür, hüküm kesinleştikten sonraki vazgeçme ise cezanın infazını engellemez (m. 73/4).
 
-Dava zamanaşımı, cezanın üst sınırı beş yılı aşmayan suçlarda sekiz yıldır (m. 66/1-e). M. 116'nın bütün fıkraları bu sınırdadır. M. 116/4'teki fiil m. 119/1'deki bir hâlle birlikte işlenirse üst sınır altı yıla çıkar ve zamanaşımı on beş yıl olur (m. 66/1-d). Süre belirlenirken dosyadaki delillere göre nitelikli hâller de dikkate alınır (m. 66/3).
+Dava zamanaşımı m. 116'nın bütün fıkraları için sekiz yıldır (m. 66/1-e). M. 116/4'teki fiile m. 119/1 artırımı eklenirse üst sınır altı yıla çıkar ve süre on beş yıl olur (m. 66/1-d, 66/3).
 
 ## Konut dokunulmazlığının ihlali uzlaşmaya tabi mi?
 
@@ -63,21 +63,19 @@ Teşebbüste kalan fiilin şikâyet ve uzlaştırma bakımından hangi fıkraya 
 
 ## Eş, eski eş, akraba ve kiracı: kimin rızası yeter?
 
-**Ortak konut.** Evlilik birliğindeki aile bireylerinden ya da evi birlikte kullananlardan birinin rızası varsa suç oluşmaz; ama bu rızanın meşru bir amaca yönelik olması gerekir (m. 116/3). Yargıtay 2. Ceza Dairesi, eşin diğer eşin yokluğunda birlikte olduğu kişiyi ortak konuta almasında kamu davası açılması için yeterli şüphe bulunduğunu kabul etmiştir (E. 2023/736, K. 2023/5519, T. 16.10.2023).
+**Ortak konut.** Evlilik birliğindeki aile bireylerinden ya da evi birlikte kullananlardan birinin rızası varsa suç oluşmaz; ama bu rızanın meşru bir amaca yönelik olması gerekir (m. 116/3). Yargıtay 2. Ceza Dairesi, evli bir kişinin eşinin yokluğunda birliktelik yaşadığı kişiyi ortak konuta aldığı olayda, eve giren kişi hakkında kamu davası açılması için yeterli şüphe bulunduğunu kabul etmiştir (E. 2023/736, K. 2023/5519, T. 16.10.2023).
 
-**Eski eş.** Boşanma kesinleştikten sonra evlilik birliği kalmaz. Eski eşin evinde oturmayan kişi, oradaki kişinin rızası olmadan girerse m. 116/3'ün koruması dışındadır ve m. 116/1 ya da 116/4 gündeme gelir.
+**Eski eş.** Boşanma kesinleştikten sonra evlilik birliği kalmaz. Artık orada oturmayan eski eşin, diğerinin rızası olmadan eve girmesi m. 116/3'teki istisnaya girmez; m. 116/1 ya da 116/4 gündeme gelir.
 
 **Boşanma davası sürerken ayrı yaşayan eş.** Bu konu tartışmalıdır. Kanunda evden ayrılmış ama hâlâ evli olan eşin ortak konuta dönmesini düzenleyen açık bir hüküm yoktur ve bu soruya ilişkin doğrulanmış bir Yargıtay kararına ulaşamadım. Ben, eşin o evi fiilen kullanmayı bıraktığı ve diğer eşin karşı çıktığı durumda m. 116/3'teki ortak kullanım şartının artık bulunmadığını düşünüyorum. Ancak somut bir olayda mahkemenin hangi görüşü benimseyeceği kesin değildir.
 
-**Akrabalar.** Akrabalar arasındaki cezasızlık ve indirim (TCK m. 167) yalnız malvarlığına karşı suçlar bölümüne uygulanır. Konut dokunulmazlığının ihlali hürriyete karşı suçlar bölümündedir; kardeş, yeğen ya da anne baba olmak tek başına suçu ortadan kaldırmaz.
+**Akrabalar.** Akrabalar arasındaki cezasızlık ve indirim (TCK m. 167) yalnız malvarlığına karşı suçlara uygulanır; konut dokunulmazlığının ihlali ise hürriyete karşı suçlar bölümündedir. Akrabalık tek başına suçu ortadan kaldırmaz.
 
-**Ev sahibi ve kiracı.** Kanun "bir kimsenin konutu" der; konut, orada oturan kişinindir. Bu yüzden kanaatimce ev sahibinin kiracının oturduğu eve anahtarını kullanarak izinsiz girmesi de m. 116 kapsamına girebilir. Bu konuda doğrulanmış bir karara dayanamıyorum.
+**Ev sahibi ve kiracı.** Kanun "bir kimsenin konutu" der; konut, orada oturan kişinindir. Bu yüzden ev sahibinin, anahtarını kullanarak kiracının oturduğu eve izinsiz girmesinin de m. 116 kapsamına girebileceğini düşünüyorum; ancak buna ilişkin doğrulanmış bir karar gösteremiyorum.
 
 ## Yurt dışında yaşıyorsanız: Türkiye'deki boş eviniz
 
-Fiil Türkiye'de işlendiğinden Türk kanunları uygulanır (TCK m. 8/1); sizin Almanya'da veya Hollanda'da yaşamanız bunu değiştirmez.
-
-Yılın büyük kısmında boş duran evin konut sayılıp sayılmadığı sık sorulur. Yargıtay 2. Ceza Dairesi, mirasla intikal eden ve sahibinin kullanmadığını söylediği bir evi konut saymıştır. Ev, içinde yaşamaya elverişli eşyalarla birlikte kilit altında tutuluyor ve zaman zaman kontrol ediliyordu. Daire, terk iradesi bulunmadığını kabul ederek beraat kararını bozmuş, gece vakti birden fazla kişiyle girilmesi nedeniyle m. 116/4 ve m. 119/1-c'ye göre mahkûmiyet gerektiğini belirtmiştir (E. 2022/14093, K. 2023/177, T. 17.01.2023). Tamamen boşaltılmış, oturmaya elverişli olmayan bir yapı için sonuç farklı olabilir. Arsa veya evin işgal edilmesinde idari yol için [3091 sayılı Kanun yazısına](/yayinlar/3091-sayili-kanun-kaymakamlik-basvuru-sureleri) bakabilirsiniz.
+Fiil Türkiye'de işlendiğinden Türk kanunları uygulanır (TCK m. 8/1). Yılın çoğunda boş duran ev de konut sayılabilir. Yargıtay 2. Ceza Dairesi, mirasla intikal eden ve sahibinin kullanmadığını söylediği, ancak eşyalarıyla kilit altında tutulan ve zaman zaman kontrol edilen bir evi konut saymıştır. Daire, terk iradesi bulunmadığını kabul ederek beraat kararını bozmuş, gece vakti birden fazla kişiyle girilmesi nedeniyle m. 116/4 ve m. 119/1-c'ye göre mahkûmiyet gerektiğini belirtmiştir (E. 2022/14093, K. 2023/177, T. 17.01.2023). Tamamen boşaltılmış, oturmaya elverişli olmayan bir yapı için sonuç farklı olabilir. Arsa veya evin işgal edilmesinde idari yol için [3091 sayılı Kanun yazısına](/yayinlar/3091-sayili-kanun-kaymakamlik-basvuru-sureleri) bakabilirsiniz.
 
 Akrabanızın, eski kiracınızın ya da eski eşinizin anahtarla eve girdiğini komşudan veya kamera kaydından öğrendiyseniz şikâyet süresi, fiili ve failin kim olduğunu öğrendiğiniz günden başlar. Şikâyeti Türkiye'ye gitmeden nasıl yapabileceğinizi [yurt dışından suç duyurusu](/yayinlar/yurt-disindan-suc-duyurusu-savciliga-sikayet) yazısında anlattım. Dilekçede yurt dışı adresinizi ve ulaşılabilir bir telefonu açıkça yazın: Mağdura yurt dışında olduğu için ulaşılamazsa uzlaştırma yoluna gidilmeden soruşturma sonuçlandırılır (CMK m. 253/6).
 
