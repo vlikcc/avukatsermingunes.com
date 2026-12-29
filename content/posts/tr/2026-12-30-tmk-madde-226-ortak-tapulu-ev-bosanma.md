@@ -31,15 +31,11 @@ Madde İsviçre Medenî Kanununun 205. maddesini karşılar. Gerekçeye göre bi
 
 ### Tasfiye hakkı kural olarak para alacağıdır
 
-Mal rejimi sona erdiğinde eşlerden birinin diğerinin malı üzerinde mülkiyet isteme hakkı yoktur; tasfiyeden doğan hak katılma alacağı ve değer artış payı gibi bir para alacağıdır. Yargıtay 8. Hukuk Dairesi bu kuralın istisnalarının TMK m. 226/2 (paylı malda üstün yarar) ve m. 240 (sağ kalan eşin aile konutu ve ev eşyası üzerindeki hakları) olduğunu ve bunların sınırlı sayıda belirlendiğini açıkça söyledi (aşağıdaki 2019 kararı). Eşinizin tek başına adına kayıtlı bir evi m. 226/2 ile alamazsınız; madde yalnız ikinizin paydaş olduğu mallar içindir. Paylaşmalı mal ayrılığı rejimi için benzer bir hüküm m. 248'dedir.
+Tasfiyeden doğan hak, katılma alacağı ve değer artış payı gibi bir para alacağıdır; eş, diğerinin malının mülkiyetini isteyemez. Yargıtay 8. Hukuk Dairesi bu kuralın istisnalarını sınırlı olarak m. 226/2 (paylı malda üstün yarar) ve m. 240 (sağ kalan eşin aile konutu ve ev eşyası üzerindeki hakları) diye saydı (2019 kararı). Eşinizin tek başına adına kayıtlı bir evi m. 226/2 ile alamazsınız; madde yalnız ikinizin paydaş olduğu mallar içindir. Paylaşmalı mal ayrılığı rejimi için benzer bir hüküm m. 248'dedir.
 
 ### Üstün yarar nedir?
 
-Kanun "üstün yarar"ı tanımlamaz, Yargıtay kararları ölçüyü somut olaylar üzerinden koyar:
-
-- Eşlerden biri ortak dairede diş hekimi olarak muayenehane işletiyordu. Daire bu eşin üstün yararını kabul etti (8. HD, 2010).
-- Eşin ölümüyle rejim sona ermişti; sağ kalan eş, yarı payı ölen eşe ait dükkânda tornacılık ve kalıpçılık yapıyordu. Daire bu mesleğin hâlâ sürdürülüp sürdürülmediğinin araştırılmasını, sürdürülüyorsa üstün yararın kabul edilmesini istedi (8. HD, 2012).
-- Bir eş elli yaşında olduğunu, birikimi kalmadığını, ev için kredi çektiğini ve evlilik için şehir değiştirdiğini ileri sürdü. Daire bunların üstün yarar koşulunu sağlamadığını belirtti (8. HD, 2018).
+Kanun "üstün yarar"ı tanımlamaz. Yargıtay, ortak dairede muayenehane işleten diş hekimi eşin üstün yararını kabul etti (8. HD, 2010). Ölen eşle ortak dükkânda tornacılık yapan sağ kalan eş için de bu mesleği sürdürüyorsa üstün yararının kabul edilmesi gerektiğini belirtti (8. HD, 2012). Yaş, birikimsizlik, kredi borcu ve evlilik için şehir değiştirme ise yeterli görülmedi (8. HD, 2018).
 
 Bu kararlardan çıkardığım sonuç şu: Mahkeme, malı diğer eşten daha çok kullanmanızı gerektiren somut ve süregelen bir bağ arar, örneğin orada mesleğinizi icra etmeniz. Paraya ihtiyaç duymanız ya da ödemelere daha çok katkı yapmış olmanız tek başına yetmiyor. Ortak çocukların o evde kalması gibi gerekçeleri doğrudan ele alan, tam metnini okuduğum bir karar bulamadım; bu yüzden bu konuda bir ölçü veremiyorum.
 
@@ -51,11 +47,11 @@ Bu kararlardan çıkardığım sonuç şu: Mahkeme, malı diğer eşten daha ço
 
 M. 226/2 talebi tasfiyenin parçasıdır; mal rejimi sona ermeden istenemez. Boşanmada rejim dava tarihinden geçerli olarak sona erer (TMK m. 225/2), ama 2. Hukuk Dairesi tasfiye talebi için boşanma kararının kesinleşmesini aradı ve talebin ayrılıp kesinleşmenin beklenmesini istedi (2014 kararı). Sona erme anı için: [TMK Madde 225](/yayinlar/mevzuat/tmk-madde-225-mal-rejiminin-sona-ermesi).
 
-Ölümle sona ermede de madde uygulanır. 2. Hukuk Dairesi 2026'da, ölen eşin mirasçılarına ait payın depo karşılığında sağ kalan eşe tescilini isteyen davanın m. 226/2 kapsamında incelenmesi gerektiğine karar verdi. Sağ kalan eş ayrıca m. 240'a ve miras payına mahsuben m. 652'ye dayanabilir.
+Ölümle sona ermede de madde uygulanır; sağ kalan eş mirasçılara geçen payı isteyebilir (2. HD, 2026). Ayrıca m. 240'a ve miras payına mahsuben m. 652'ye dayanabilir.
 
 ### Taşınır mallar ve birinci, üçüncü fıkralar
 
-Ev eşyası da eşlerin paylı mülkiyetinde olabilir, örneğin çeyiz senedinde ayrılıkta yarısının kadına ait olacağı yazılmışsa. Böyle bir eşya paylara göre bölünemiyorsa 2. Hukuk Dairesi "yarısının aynen iadesi" gibi infazı mümkün olmayan hüküm yerine bedelin yarısına karar verilmesini istedi (2014 ve 2015 kararları). Birinci fıkra ise mülkiyete dayanır: diğer eşte kalan kendi aracınızı ya da ziynetinizi geri istersiniz. Üçüncü fıkra eşlerin karşılıklı borçlarını, örneğin birbirlerine verdikleri ödünçleri, anlaşarak çözmelerine izin verir.
+Ev eşyası da eşlerin paylı mülkiyetinde olabilir, örneğin çeyiz senedinde ayrılıkta yarısının kadına ait olacağı yazılmışsa. Böyle bir eşya paylara göre bölünemiyorsa 2. Hukuk Dairesi "yarısının aynen iadesi" gibi infazı mümkün olmayan hüküm yerine bedelin yarısına karar verilmesini istedi (2015 kararı). Birinci fıkra ise mülkiyete dayanır: diğer eşte kalan kendi aracınızı ya da ziynetinizi geri istersiniz. Üçüncü fıkra eşlerin karşılıklı borçlarını, örneğin birbirlerine verdikleri ödünçleri, anlaşarak çözmelerine izin verir.
 
 ## Ortaklığın giderilmesiyle ilişkisi
 
@@ -67,7 +63,7 @@ Maddedeki "kanunda öngörülen diğer olanaklar"ın başında ortaklığın gid
 - **Zamanlama.** Ortaklığın giderilmesi mal rejiminin sona ermesini beklemez. Ancak hukuki bir işlem ya da malın sürekli bir amaca özgülenmesi paylı mülkiyeti sürdürmeyi gerektiriyorsa paylaşma istenemez (TMK m. 698/1). 14. Hukuk Dairesi bu yüzden, anlaşmalı boşanma protokolünde ortak evde kadının ve çocuğun oturacağını kabul eden eşin ortaklığın giderilmesi davasının reddedilmesi gerektiğine karar verdi (2020 kararı).
 - **Mirasçılar arasındaki yeni artırma kuralı.** 31 Temmuz 2026'dan beri, tüm maliklerin miras yoluyla edindiği ve mirasçılar dışında malik bulunmayan taşınmazlarda birinci artırma yalnız mirasçılar arasında yapılır (İİK m. 114/2, 7589 sayılı Kanunla eklendi). Eşlerin birlikte satın aldığı ev bu kapsamda değildir; orada m. 699/3'teki rıza kuralı geçerlidir. Bir eşin ölümünden sonra da sağ kalan eşin payının bir kısmı satın almaya dayanıyorsa, kanaatimce "tüm maliklerin miras yoluyla edindiği" koşulu gerçekleşmez. Bu soruyu çözen bir karar bulamadım. Ayrıntılar: [ortaklığın giderilmesi davası](/yayinlar/ortakligin-giderilmesi-davasi-yurt-disindan).
 
-Tasfiye davası sürerken diğer eş ortaklığın giderilmesi davası açarsa iki davanın birbirini nasıl etkileyeceğini doğrudan çözen, tam metnini okuduğum bir Yargıtay kararı bulamadım. Ben m. 226/2 talebinin bekletici sorun yapılması gerektiğini düşünüyorum (6100 sayılı HMK m. 165), çünkü ihale sonuçlanırsa talebin konusu kalmaz. Bu bir değerlendirmedir; mahkeme bunu re'sen yapmayabilir, talebinizi o dosyaya bildirmeniz gerekir.
+Tasfiye davası sürerken diğer eş ortaklığın giderilmesi davası açarsa iki davanın birbirini nasıl etkileyeceğini doğrudan çözen, tam metnini okuduğum bir Yargıtay kararı bulamadım. Ben m. 226/2 talebinin bekletici sorun yapılması gerektiğini düşünüyorum (6100 sayılı HMK m. 165), çünkü ihale sonuçlanırsa talebin konusu kalmaz. Bu bir değerlendirmedir; mahkeme bunu kendiliğinden yapmayabilir, bu yüzden tasfiye davasındaki talebinizi ortaklığın giderilmesi dosyasına bildirmeniz yararlı olur.
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
@@ -96,6 +92,10 @@ Yaş, birikimsizlik, kredi borcu ve evlilik için şehir değiştirme m. 226/2'd
 **Yargıtay 2. Hukuk Dairesi, E. 2013/25001, K. 2014/13730, T. 18.06.2014**
 
 Paylı eşyanın tasfiyesi için boşanma kararının kesinleşmesi beklenmelidir; bölünemeyen eşya için "yarısının aynen iadesi" hükmü infaz edilemeyeceği için bozuldu.
+
+**Yargıtay 2. Hukuk Dairesi, E. 2015/918, K. 2015/1462, T. 11.02.2015**
+
+Mahkeme ev eşyasının eşlerin ortak malı olduğunu kabul etmişti. Daire, paylı eşyanın tasfiye şeklinin m. 226/2'de gösterildiğini, eşyalar paya göre bölünemediği ve bedel de istendiği için aynen iade yerine bedelin yarısına hükmedilmesi gerektiğini belirterek kararı bozdu.
 
 **Yargıtay 8. Hukuk Dairesi, E. 2019/2880, K. 2019/7226, T. 10.09.2019**
 
