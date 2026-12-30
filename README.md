@@ -72,6 +72,8 @@ Yeni randevu talebi, müvekkilin randevu iptali ve iletişim formu mesajı, e-po
 
 `OPENWA_URL` boşsa form yine kaydedilir ve bildirim gönderilmez. open-wa’ya ulaşılamazsa ya da WhatsApp oturumu kopmuşsa bildirim kaybolmaz: veritabanındaki kuyruğa (`wa_outbox`) yazılır ve yaklaşık bir gün boyunca artan aralıklarla yeniden denenir. Site ayrıca beş dakikada bir open-wa’nın `/health` adresini yoklar. Gönderim ya da oturum bozulduğunda yönetim panelinin her sayfasında nedeni yazan bir uyarı çıkar, `NOTIFY_EMAIL` adresine bir kez e-posta gider ve konsola `[whatsapp]` satırı düşer. **Bildirimler** sayfasından (`/yonetim/bildirim`) son başarılı gönderim görülür ve deneme bildirimi gönderilir.
 
+open-wa, açılışta tarayıcıyı başlatamazsa (ör. sunucu yeniden açılırken Chrome 30 saniyede gelmezse: `Bootstrap failed`) API sunucusunu ayakta bırakır ama WhatsApp’ı bir daha denemez; konteyner sağlıklı görünürken her gönderim `HTTP 503` ile reddedilir. Bu yüzden imaj open-wa’yı `openwa/start.cjs` üzerinden çalıştırır: bu durumda süreç kapanır ve Docker konteyneri yeniden başlatır.
+
 Bildirim gelmiyorsa sık görülen nedenler: WhatsApp oturumu kapanmıştır (QR kod yeniden okutulur), open-wa konteyneri çalışmıyordur, `OPENWA_API_KEY` ile `WA_API_KEY` farklıdır ya da bildirim numarası gönderen hesaba hiç yazmamıştır (open-wa lisanssız olarak yeni sohbet başlatamaz; bildirim numarasından gönderen numaraya bir kez mesaj yazmak yeter). open-wa resmî olmayan bir WhatsApp Web istemcisidir; bunun için ayrı bir numara kullanmak önerilir. Mesajlarda yalnızca referans numarası, randevu zamanı ve panel bağlantısı bulunur; ad, iletişim bilgisi ve mesaj içeriği gönderilmez. `OPENWA_URL` tanımlıysa gizlilik metinlerine WhatsApp bölümü kendiliğinden eklenir.
 
 ## Blog (Hukuki Yayınlar)

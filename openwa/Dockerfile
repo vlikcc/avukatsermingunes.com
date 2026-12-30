@@ -31,7 +31,7 @@ RUN npm init -y >/dev/null && npm install --omit=dev --ignore-scripts @open-wa/w
 # Docker Swarm (Dokploy) kapsayıcılarında Chrome kendi sandbox'ını açamıyor
 # ("Failed to move to new namespace"); kapsayıcı yalıtımı yeterli olduğundan
 # sandbox kapatılır. /dev/shm de küçük olduğundan paylaşımlı bellek kullanılmaz.
-COPY wa.config.json ./
+COPY wa.config.json start.cjs ./
 
 RUN groupadd -r owauser && useradd -r -g owauser -G audio,video -m owauser \
     && mkdir -p /sessions && chown -R owauser:owauser /sessions /usr/src/app
@@ -39,4 +39,5 @@ RUN groupadd -r owauser && useradd -r -g owauser -G audio,video -m owauser \
 USER owauser
 EXPOSE 8080
 ENTRYPOINT ["/usr/bin/dumb-init", "--"]
-CMD ["node", "node_modules/@open-wa/wa-automate/dist/cli.cjs"]
+# start.cjs: tarayıcı açılamazsa süreci kapatır; Docker yeniden başlatır (bkz. dosyanın başı).
+CMD ["node", "start.cjs"]
