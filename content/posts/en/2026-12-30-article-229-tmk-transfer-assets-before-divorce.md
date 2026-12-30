@@ -53,7 +53,7 @@ Point 2 has no time limit; the transfer only has to happen while the regime was 
 
 If the transferred asset was personal property (Article 220 TMK), there is nothing to add back. The 2nd Civil Chamber upheld the dismissal of a claim where the flat transferred to the father had come to the husband from his mother without payment (E. 2022/7200, K. 2023/4827, 18.10.2023).
 
-The value added back is the value on the date of transfer (Article 235(2) TMK). Nothing changes in the land register; your claim remains a money claim against your spouse.
+The asset is added back in the condition it was in on the date of transfer, but at its market value at the time of liquidation; the transfer price or the value on the transfer date is not used (Article 235(2) TMK; Court of Cassation, 2nd Civil Chamber, E. 2025/5731, K. 2026/6413, 11.06.2026). Nothing changes in the land register; your claim remains a money claim against your spouse.
 
 ### What about the relative who received the asset?
 

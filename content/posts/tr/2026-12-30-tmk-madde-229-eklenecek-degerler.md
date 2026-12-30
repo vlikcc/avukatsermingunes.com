@@ -39,7 +39,7 @@ Birinci bentte üç şart vardır: karşılıksız kazandırma (bağış gibi), 
 
 Devredilen mal kişisel malsa (TMK m. 220) eklenecek bir şey yoktur. Yargıtay 2. Hukuk Dairesi, babaya devredilen dairenin anneden karşılıksız geldiği bir davada talebin reddini onadı (E. 2022/7200, K. 2023/4827, T. 18.10.2023).
 
-Eklenen değer devir tarihine göre hesaplanır (TMK m. 235/2). Tapuda bir şey değişmez; alacağınız eşinize karşı bir para alacağıdır.
+Eklenen değer, malın devir tarihindeki durumu esas alınarak tasfiye tarihindeki sürüm değeriyle hesaplanır; devir bedeli ya da devir günündeki fiyat esas alınmaz (TMK m. 235/2; Yargıtay 2. HD, E. 2025/5731, K. 2026/6413, T. 11.06.2026). Tapuda bir şey değişmez; alacağınız eşinize karşı bir para alacağıdır.
 
 ### Malı alan akrabaya karşı ne yapılabilir?
 

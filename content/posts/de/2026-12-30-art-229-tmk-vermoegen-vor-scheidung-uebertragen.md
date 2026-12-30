@@ -53,7 +53,7 @@ Nr. 2 kennt keine Frist; die Übertragung muss nur während des Güterstands erf
 
 War der übertragene Gegenstand Eigengut (Art. 220 TMK), gibt es nichts hinzuzurechnen. Die 2. Zivilkammer bestätigte die Abweisung in einem Fall, in dem die an den Vater übertragene Wohnung unentgeltlich von der Mutter stammte (E. 2022/7200, K. 2023/4827, 18.10.2023).
 
-Der hinzugerechnete Wert bemisst sich nach dem Tag der Übertragung (Art. 235 Abs. 2 TMK). Im Grundbuch ändert sich nichts; Ihr Anspruch bleibt eine Geldforderung gegen Ihren Ehegatten.
+Für den hinzugerechneten Wert ist der Zustand der Sache am Tag der Übertragung maßgeblich, bewertet wird sie aber mit ihrem Verkehrswert zum Zeitpunkt der Auseinandersetzung; der damalige Kaufpreis oder Tageswert zählt nicht (Art. 235 Abs. 2 TMK; Yargıtay 2. Zivilkammer, E. 2025/5731, K. 2026/6413, 11.06.2026). Im Grundbuch ändert sich nichts; Ihr Anspruch bleibt eine Geldforderung gegen Ihren Ehegatten.
 
 ### Was gilt gegenüber dem Verwandten, der das Vermögen erhalten hat?
 

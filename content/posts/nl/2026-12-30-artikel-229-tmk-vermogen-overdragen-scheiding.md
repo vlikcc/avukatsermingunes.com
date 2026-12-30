@@ -53,7 +53,7 @@ Punt 2 kent geen termijn; de overdracht moet alleen tijdens het stelsel hebben p
 
 Was het overgedragen goed eigen vermogen (artikel 220 TMK), dan valt er niets bij te tellen. De 2e civiele kamer bevestigde de afwijzing in een zaak waarin de aan de vader overgedragen woning om niet van de moeder afkomstig was (E. 2022/7200, K. 2023/4827, 18-10-2023).
 
-De bijgetelde waarde is de waarde op de datum van overdracht (artikel 235 lid 2 TMK). In het kadaster verandert niets; uw vordering blijft een geldvordering op uw echtgenoot.
+Het goed wordt bijgeteld in de staat waarin het op de datum van overdracht was, maar tegen de marktwaarde op het moment van de vereffening; de overdrachtsprijs of de waarde op de overdrachtsdatum telt niet (artikel 235 lid 2 TMK; Hof van Cassatie, 2e civiele kamer, E. 2025/5731, K. 2026/6413, 11.06.2026). In het kadaster verandert niets; uw vordering blijft een geldvordering op uw echtgenoot.
 
 ### En het familielid dat het goed heeft gekregen?
 
