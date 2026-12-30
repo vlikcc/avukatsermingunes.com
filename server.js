@@ -489,6 +489,10 @@ async function handleAdmin(req, res, url) {
       admin.updateAppointment(Number(ap[1]), form.get('status'), clean(form.get('admin_note'), 500));
       return redirect(res, req.headers.referer?.includes('/yonetim') ? new URL(req.headers.referer).pathname + new URL(req.headers.referer).search : '/yonetim');
     }
+    if (p === '/yonetim/bildirim') {
+      const error = await whatsapp.sendTest();
+      return send(res, 200, admin.notifyPage(session, { tested: true, error }), undefined, noStore);
+    }
     if (p === '/yonetim/takvim') {
       admin.updateBlocked(form);
       return redirect(res, '/yonetim/takvim');
@@ -504,6 +508,7 @@ async function handleAdmin(req, res, url) {
   if (p === '/yonetim') return send(res, 200, admin.dashboard(session, url.searchParams), undefined, noStore);
   if (p === '/yonetim/takvim') return send(res, 200, admin.blockedPage(session), undefined, noStore);
   if (p === '/yonetim/mesajlar') return send(res, 200, admin.messagesPage(session), undefined, noStore);
+  if (p === '/yonetim/bildirim') return send(res, 200, admin.notifyPage(session), undefined, noStore);
   if (p === '/yonetim/istatistik') return send(res, 200, statsPage(session, url.searchParams), undefined, noStore);
   if (p === '/yonetim/sifre') return send(res, 200, admin.passwordPage(session, { ok: url.searchParams.has('degisti') }), undefined, noStore);
   if (p === '/yonetim/yazilar') return send(res, 200, admin.postsPage(session, url.searchParams), undefined, noStore);
@@ -637,4 +642,5 @@ server.listen(PORT, () => {
   if (!process.env.SMTP_HOST) missing.push('SMTP (.env)');
   if (!process.env.OPENWA_URL) missing.push('OPENWA_URL (.env, WhatsApp bildirimleri)');
   if (missing.length) console.warn('Eksik yapılandırma:', missing.join(', '));
+  whatsapp.start();
 });

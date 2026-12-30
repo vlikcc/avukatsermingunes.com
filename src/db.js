@@ -88,6 +88,16 @@ if (!postCols.includes('reviewed_at')) db.exec('ALTER TABLE posts ADD COLUMN rev
 // content/posts altından veritabanına aktarılmış dosyalar (bir dosya yalnızca bir kez aktarılır).
 db.exec('CREATE TABLE IF NOT EXISTS imported_files (path TEXT PRIMARY KEY, imported_at TEXT NOT NULL)');
 
+// Gönderilemeyen WhatsApp bildirimleri burada bekler ve yeniden denenir (src/whatsapp.js).
+// Metinde kişisel veri yoktur; teslim edilen ya da süresi dolan satır silinir.
+db.exec(`CREATE TABLE IF NOT EXISTS wa_outbox (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  content    TEXT NOT NULL,
+  attempts   INTEGER NOT NULL DEFAULT 0,
+  next_try   TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
+)`);
+
 export const getSetting = (key) => db.prepare('SELECT value FROM settings WHERE key = ?').get(key)?.value ?? null;
 export const setSetting = (key, value) => db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(key, value);
 

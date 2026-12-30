@@ -207,6 +207,15 @@ export function contactReceived(m) {
   });
 }
 
+// WhatsApp bildirimleri çalışmadığında (src/whatsapp.js) bir kez gönderilir.
+export function whatsappFailed(reason) {
+  send({
+    to: process.env.NOTIFY_EMAIL,
+    subject: 'WhatsApp bildirimleri çalışmıyor',
+    text: `Sitenin WhatsApp bildirimleri şu anda gönderilemiyor.\n\nNeden: ${reason}\n\nBu süre içinde gelen randevu ve mesaj bildirimleri kuyrukta bekler ve bağlantı düzelince gönderilir; yeni talepleri o zamana kadar yönetim panelinden izleyin.\n\nDurum ve deneme bildirimi: ${base()}/yonetim/bildirim`,
+  });
+}
+
 // Yayın rutininin eklediği yazılar (genellikle onay bekleyen taslaklar).
 export function postsImported(list) {
   const drafts = list.filter((p) => p.status === 'draft');

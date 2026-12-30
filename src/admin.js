@@ -11,6 +11,7 @@ import { topicLabel, bookingStatusChanged } from './mail.js';
 import { ASSET_VERSION } from './layout.js';
 import { LANGS, langNames, paths } from './i18n.js';
 import { allPosts, slugify, postUrl, isScheduled } from './blog.js';
+import * as whatsapp from './whatsapp.js';
 
 const SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 const SESSION_HOURS = 8;
@@ -96,13 +97,21 @@ export function shell(title, body, session) {
   <a class="brand" href="/yonetim"><img src="/img/logo-104.png" width="40" height="36" alt=""><span class="brand-name">Yönetim</span></a>
   ${
     session
-      ? `<nav class="admin-nav"><a href="/yonetim">Randevular</a><a href="/yonetim/takvim">Kapalı günler</a><a href="/yonetim/mesajlar">Mesajlar${unreadBadge()}</a><a href="/yonetim/yazilar">Yazılar</a><a href="/yonetim/istatistik">İstatistik</a><a href="/yonetim/sifre">Şifre</a><a href="/" target="_blank" rel="noopener">Siteyi aç</a>
+      ? `<nav class="admin-nav"><a href="/yonetim">Randevular</a><a href="/yonetim/takvim">Kapalı günler</a><a href="/yonetim/mesajlar">Mesajlar${unreadBadge()}</a><a href="/yonetim/yazilar">Yazılar</a><a href="/yonetim/istatistik">İstatistik</a><a href="/yonetim/bildirim">Bildirimler</a><a href="/yonetim/sifre">Şifre</a><a href="/" target="_blank" rel="noopener">Siteyi aç</a>
       <form method="post" action="/yonetim/cikis"><input type="hidden" name="csrf" value="${session.csrf}"><button class="link-btn" type="submit">Çıkış</button></form></nav>`
       : ''
   }
 </div></header>
-<main class="wrap admin-main">${body}</main>
+<main class="wrap admin-main">${session ? whatsappWarning() : ''}${body}</main>
 <script src="/js/admin.js?v=${ASSET_VERSION}" defer></script></body></html>`;
+}
+
+// WhatsApp bildirimleri çalışmıyorsa panelin her sayfasında görünür; yoksa sorun ancak bir bildirim eksik kalınca fark edilirdi.
+function whatsappWarning() {
+  const w = whatsapp.status();
+  const error = w.sendError || w.sessionError;
+  if (!w.configured || !error) return '';
+  return `<p class="form-warn admin-alert" role="alert"><strong>WhatsApp bildirimleri şu anda çalışmıyor.</strong> ${h(error)}${w.pending ? ` Bekleyen bildirim: ${w.pending}.` : ''} <a href="/yonetim/bildirim">Ayrıntılar ve deneme</a></p>`;
 }
 
 function unreadBadge() {
@@ -283,6 +292,37 @@ export function messagesPage(session) {
             )
             .join('')
         : '<p class="empty">Mesaj yok.</p>'
+    }`,
+    session,
+  );
+}
+
+/* ------------------------------ bildirimler ------------------------------ */
+
+export function notifyPage(session, { tested, error } = {}) {
+  const w = whatsapp.status();
+  const when = (iso) => (iso ? new Date(iso).toLocaleString('tr-TR', { timeZone: config.booking.timezone, dateStyle: 'medium', timeStyle: 'short' }) : 'henüz yok');
+  const state = !w.configured
+    ? '<p class="form-warn">WhatsApp bildirimleri kapalı: sunucuda <code>OPENWA_URL</code> ya da bildirim numarası tanımlı değil.</p>'
+    : w.sendError || w.sessionError
+      ? '<p class="form-error"><strong>Çalışmıyor.</strong> Neden yukarıdaki uyarıda yazıyor.</p>'
+      : '<p class="form-ok">Çalışıyor.</p>';
+  return shell(
+    'Bildirimler',
+    `<div class="admin-title"><h1>WhatsApp bildirimleri</h1>
+      <p class="muted">Yeni randevu talebi, randevu iptali ve iletişim mesajı geldiğinde WhatsApp’a kısa bir haber gönderilir. Gönderilemeyen bildirim kaybolmaz; yaklaşık bir gün boyunca yeniden denenir.</p></div>
+    ${tested ? (error ? `<p class="form-error" role="alert">Deneme bildirimi gönderilemedi: ${h(error)}</p>` : '<p class="form-ok" role="status">Deneme bildirimi gönderildi. WhatsApp’a birkaç saniye içinde düşmesi gerekir.</p>') : ''}
+    ${state}
+    <ul class="blocked-list">
+      <li><span>Son başarılı gönderim</span><span class="muted">${h(when(w.okAt))}</span></li>
+      <li><span>Son başarısız deneme</span><span class="muted">${h(when(w.failAt))}</span></li>
+      <li><span>Kuyrukta bekleyen bildirim</span><span class="muted">${w.pending}</span></li>
+    </ul>
+    ${
+      w.configured
+        ? `<form method="post" action="/yonetim/bildirim" class="form admin-narrow"><input type="hidden" name="csrf" value="${session.csrf}">
+      <button class="btn" type="submit">Deneme bildirimi gönder</button></form>`
+        : ''
     }`,
     session,
   );
