@@ -17,7 +17,7 @@ draft: true
 >
 > Madde 243- İspat, borçlardan sorumluluk ve paylı mülkün özgülenmesi konularında paylaşmalı mal ayrılığı rejimine ilişkin hükümler uygulanır.
 
-UYAP Mevzuat'taki güncel TMK metninde (kayıt 31/7/2026, işlenen son değişiklik 7589 sayılı Kanun) maddeye değişiklik notu yoktur. 1 Ocak 2027'ye kadarki Resmî Gazete sayılarında da maddeye dokunan bir düzenleme bulamadım. Tam metin, gerekçe ve açıklama: [TMK m. 243](/yayinlar/mevzuat/tmk/madde-243).
+UYAP Mevzuat'taki güncel TMK metninde (kayıt 31/7/2026, işlenen son değişiklik 7589 sayılı Kanun) maddeye değişiklik notu yoktur. 1 Ocak 2027'ye kadar baktığım Resmî Gazete sayılarında da maddeye dokunan bir düzenleme bulamadım. Tam metin, gerekçe ve açıklama: [TMK m. 243](/yayinlar/mevzuat/tmk/madde-243).
 
 ## Madde gerekçesi
 
@@ -51,11 +51,11 @@ Gönderme maddede sayılan üç konuyla sınırlıdır. Paylaşmalı mal ayrıl�
 
 ## Yurt dışında yaşayanlar için uygulamada önemli noktalar
 
-Bu kurallar mal rejiminize Türk hukuku uygulanıyorsa geçerlidir. Hukuk seçimi yapılmamışsa eşlerin evlenme anındaki ortak millî hukuku esas alınır (5718 sayılı MÖHUK m. 15/1).
+Bu kurallar mal rejiminize Türk hukuku uygulanıyorsa geçerlidir. Hukuk seçimi yapılmamışsa eşlerin evlenme anındaki ortak millî hukuku esas alınır (5718 sayılı MÖHUK m. 15/1). Almanya'da ya da Hollanda'da yapılmış bir evlilik sözleşmesinin geçerliliği ve sonuçları uygulanacak hukuka göre belirlenir; o ülkenin hukukuna ilişkin kısım için orada yetkili bir avukata başvurmanız gerekir.
 
 - **Belgeleri saklayın.** Almanya'da ya da Hollanda'da ortak kullandığınız bir hesaptan Türkiye'deki bir evin ya da arabanın parası ödendiyse, kimin ne kadar ödediğini gösteren banka dökümleri ileride hem ispat hem katkı payı için en önemli delildir.
-- **Mal ayrılığı sözleşmesinin tarihi.** Sözleşmeden önceki dönem için edinilmiş mallara katılma, sonrası için mal ayrılığı kuralları uygulanır. Aynı ev için hangi rejimin geçerli olduğu, malın hangi tarihte edinildiğine bakılarak belirlenir.
-- **Türkiye'deki ortak tapu.** Yarı yarıya tapulu bir yazlık boşanmadan sonra iki yolla çözülür: m. 248/2 ile üstün yararı ispatlayıp diğer eşin payını almak ya da arabuluculuktan sonra ortaklığın giderilmesi davası. Yalnız tatilde kullanılan bir evde üstün yararı ispatlamak bence zordur.
+- **Mal ayrılığı sözleşmesinin tarihi.** Sözleşmeden önceki dönem için yasal rejim olan edinilmiş mallara katılma (1 Ocak 2002'den önceki evlilik yılları için eski 743 sayılı Kanundaki mal ayrılığı), sonrası için mal ayrılığı kuralları uygulanır. Aynı ev için hangi rejimin geçerli olduğu, malın hangi tarihte edinildiğine bakılarak belirlenir.
+- **Türkiye'deki ortak tapu.** Yarı yarıya tapulu bir yazlık için boşanmadan sonra anlaşma olmazsa iki yol vardır: m. 248/2 ile üstün yararı ispatlayıp diğer eşin payını almak ya da arabuluculuktan sonra ortaklığın giderilmesi davası. Yalnız tatilde kullanılan bir evde üstün yararı ispatlamak bence zordur.
 
 ## Yargıtay kararları
 
