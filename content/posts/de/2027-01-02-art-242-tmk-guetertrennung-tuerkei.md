@@ -1,6 +1,6 @@
 ---
 title: Art. 242 TMK – Gütertrennung im türkischen Recht
-description: Art. 242 TMK: Bei Gütertrennung verwaltet jeder Ehegatte sein Vermögen selbst. Grenzen, Folgen bei Scheidung und Tod, Ehen vor 2002 und Eheverträge aus Deutschland.
+description: Art. 242 TMK: Bei Gütertrennung verwaltet jeder Ehegatte sein Vermögen selbst. Grenzen, Folgen bei Scheidung und Tod, Ehen vor 2002, Eheverträge aus Deutschland
 date: 2027-01-02
 slug: art-242-tmk-guetertrennung-tuerkei
 pair: 2027-01-02-tmk-242
@@ -43,7 +43,7 @@ Die allgemeinen Ehewirkungen gelten auch bei Gütertrennung. Die Ehegatten trage
 
 ### Folgen bei Scheidung und Tod
 
-Bei Gütertrennung gibt es keine Beteiligungsforderung (katılma alacağı) und keinen Mehrwertanteil; jeder behält sein Vermögen. Für Beweis, Haftung für Schulden und die Zuweisung von Miteigentum gelten die Regeln der Gütertrennung mit Teilung (Art. 243 TMK). Das Erbrecht ist davon getrennt: Der überlebende Ehegatte erhält auch bei Gütertrennung seinen gesetzlichen Erbteil nach Art. 499 TMK.
+Bei Gütertrennung gibt es keine Beteiligungsforderung (katılma alacağı) und keinen Mehrwertanteil; jeder behält sein Vermögen. Für Beweis, Haftung für Schulden und die Zuweisung von Miteigentum gelten die Regeln der Gütertrennung mit Teilung (Art. 243 TMK; siehe [Art. 243 TMK](/de/publikationen/gesetze/art-243-tmk-guetertrennung-beweis-schulden)). Das Erbrecht ist davon getrennt: Der überlebende Ehegatte erhält auch bei Gütertrennung seinen gesetzlichen Erbteil nach Art. 499 TMK.
 
 Für Beiträge eines Ehegatten zu einem Vermögenswert, der auf den anderen eingetragen ist, sieht das Gesetz bei diesem Güterstand keinen besonderen Anspruch vor. Meines Erachtens kann ein solcher Beitrag, etwa ein Darlehen, nach den allgemeinen Vorschriften zurückverlangt werden; eine überprüfte Entscheidung des Kassationshofs dazu kann ich nicht nennen.
 

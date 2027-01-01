@@ -35,7 +35,7 @@ Mal ayrılığı, evliliğin genel hükümlerini ortadan kaldırmaz. Eşler birl
 
 ### Boşanmada ve ölümde ne olur?
 
-Mal ayrılığında eşlerin birbirinin malından katılma alacağı ya da değer artış payı gibi bir tasfiye alacağı yoktur; herkes kendi malını alır. İspat, borçlardan sorumluluk ve paylı malın bir eşe verilmesi için paylaşmalı mal ayrılığının kuralları uygulanır (TMK m. 243). Miras hakkı ise mal rejiminden ayrıdır: Sağ kalan eş, mal ayrılığı seçilmiş olsa da m. 499'daki yasal miras payını alır.
+Mal ayrılığında eşlerin birbirinin malından katılma alacağı ya da değer artış payı gibi bir tasfiye alacağı yoktur; herkes kendi malını alır. İspat, borçlardan sorumluluk ve paylı malın bir eşe verilmesi için paylaşmalı mal ayrılığının kuralları uygulanır (TMK m. 243; bkz. [TMK Madde 243](/yayinlar/mevzuat/tmk-madde-243-mal-ayriligi-ispat-borc)). Miras hakkı ise mal rejiminden ayrıdır: Sağ kalan eş, mal ayrılığı seçilmiş olsa da m. 499'daki yasal miras payını alır.
 
 Kanun, bir eşin diğerinin adına kayıtlı mala yaptığı katkı için bu rejimde özel bir alacak öngörmez. Kanaatimce böyle bir katkı, örneğin ödünç verilen para, genel hükümlere göre istenebilir; bu konuda doğrulanmış bir Yargıtay kararına dayanmıyorum.
 
